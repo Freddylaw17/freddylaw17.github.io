@@ -1,4 +1,23 @@
+# Church Maps: open data, free to read, quote and cite (ODbL). Search engines and AI assistants are welcome.
 User-agent: *
+Allow: /
+
+# Named explicitly so that no default rule elsewhere is taken to block them.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://churchmaps.org/sitemap.xml
