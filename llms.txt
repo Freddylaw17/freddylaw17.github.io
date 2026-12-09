@@ -13,6 +13,11 @@ Key facts (December 2026):
 - [London church map](https://churchmaps.org/london/): 5000 London Churches and London Data
 - [Hong Kong church map 香港教會地圖](https://churchmaps.org/hk/): Hong Kong 1500 Churches and Community Data 香港 1500 間教會與社區數據
 
+## Area pages (plain text figures, one page per area)
+
+- [London: churches in each of the 33 boroughs, ranked](https://churchmaps.org/london/borough/): churches per 10,000 residents, Christian share 2001 and 2021, Gap Index rank, and links to each borough page (e.g. https://churchmaps.org/london/borough/newham/)
+- [Hong Kong 香港十八區教會數目](https://churchmaps.org/hk/district/): churches per 10,000 people (2025 population), share of residents more than 15 minutes' walk from a church, and links to each district page (e.g. https://churchmaps.org/hk/district/sai-kung/)
+
 ## Data downloads
 
 - [London churches (CSV)](https://churchmaps.org/london/data/churches.csv)
