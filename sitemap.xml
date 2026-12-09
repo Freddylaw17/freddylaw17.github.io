@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://churchmaps.org/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/london/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://churchmaps.org/london/facts/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/london/borough/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/london/borough/barking-and-dagenham/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/london/borough/barnet/</loc><lastmod>2026-12-09</lastmod></url>
@@ -37,6 +38,7 @@
   <url><loc>https://churchmaps.org/london/borough/wandsworth/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/london/borough/westminster/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/hk/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://churchmaps.org/hk/facts/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/hk/district/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/hk/district/central-and-western/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://churchmaps.org/hk/district/eastern/</loc><lastmod>2026-12-09</lastmod></url>

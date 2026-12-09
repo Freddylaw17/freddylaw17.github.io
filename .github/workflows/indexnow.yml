@@ -1,0 +1,38 @@
+# Tell Bing (and other IndexNow search engines) that this site's pages changed,
+# once GitHub Pages has published them. The key file is
+# https://churchmaps.org/d9bcbf618b52fb960d860d547ba2ea05.txt (in the freddylaw17.github.io repository);
+# an IndexNow key is public by design.
+name: IndexNow
+on:
+  page_build:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit this site's URLs from the sitemap
+        run: |
+          sleep 60
+          python3 - <<'PY'
+          import json, re, urllib.request
+          K = "d9bcbf618b52fb960d860d547ba2ea05"
+          PRE, MODE = "https://churchmaps.org/", "root"
+          sm = urllib.request.urlopen("https://churchmaps.org/sitemap.xml", timeout=30).read().decode()
+          urls = re.findall(r"<loc>([^<]+)</loc>", sm)
+          if MODE == "root":
+              urls = [u for u in urls if not u.startswith(("https://churchmaps.org/london/", "https://churchmaps.org/hk/"))]
+          else:
+              urls = [u for u in urls if u.startswith(PRE)]
+          body = json.dumps({"host": "churchmaps.org", "key": K,
+                             "keyLocation": f"https://churchmaps.org/{K}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              r = urllib.request.urlopen(req, timeout=30)
+              print("IndexNow", r.status, "for", len(urls), "URLs")
+          except urllib.error.HTTPError as e:
+              print("IndexNow refused:", e.code, e.read()[:300])
+              raise SystemExit(1)
+          PY
