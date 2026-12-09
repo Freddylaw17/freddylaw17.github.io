@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Church Maps 教會地圖</title>
+<meta name="description" content="Open maps of every church in London and Hong Kong, with census and community data. 倫敦及香港教會地圖與社區數據。">
+<link rel="canonical" href="https://churchmaps.org/">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#f7f7fb;--panel:#fff;--ink:#17142e;--muted:#5b5875;--line:#e2e0ee;--accent:#3b2a8c;--accent-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#12101f;--panel:#1c1930;--ink:#f3f2fb;--muted:#b3afcc;--line:#2f2b48;--accent:#b9a8ff;--accent-ink:#17142e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang TC","Noto Sans TC",sans-serif}
+main{max-width:880px;margin:0 auto;padding:48px 20px 32px}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 32px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--accent);transform:translateY(-2px)}
+.card:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.card h2{margin:0;font-size:22px;line-height:1.25}
+.card p{margin:0;color:var(--muted)}
+.go{margin-top:auto;padding-top:8px;align-self:flex-start;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:8px 16px;font-weight:700}
+.src{margin-top:8px;font-size:14px}
+.src a,footer a{color:var(--accent)}
+footer{max-width:880px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:14px}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Church Maps 教會地圖</h1>
+  <p class="lead">Open maps of every church in two cities, set against census, housing and community data. Free to use; the data and code are on GitHub.<br>兩個城市的教會地圖，配合人口普查、房屋及社區數據。免費使用，數據及程式碼公開於 GitHub。</p>
+  <div class="grid">
+    <a class="card" href="/london/">
+      <h2>5000 London Churches and London Data</h2>
+      <p>5,090 churches across 33 boroughs and 684 wards, with Census 2011 and 2021, GLA projections, transport and new-homes layers.</p>
+      <span class="go">Open the London map →</span>
+    </a>
+    <a class="card" href="/hk/" lang="zh-Hant">
+      <h2>香港 1500 間教會與社區數據<br><span lang="en" style="font-size:16px;font-weight:600">Hong Kong 1500 Churches and Community Data</span></h2>
+      <p>1,555 間教會，18 區及 452 個選區分界，配合人口普查、人口推算、港鐵及新屋苑規劃。</p>
+      <span class="go">打開香港地圖 Open the map →</span>
+    </a>
+  </div>
+  <p class="src">Data and code 數據及程式碼: <a href="https://github.com/Freddylaw17/london">London</a> · <a href="https://github.com/Freddylaw17/hk">Hong Kong</a></p>
+</main>
+<footer>Made by <a href="https://linktr.ee/freddylaw" rel="noopener">Freddy Law</a> 製作</footer>
+</body>
+</html>
