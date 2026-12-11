@@ -109,7 +109,7 @@ footer a,.prose a{color:var(--accent)}
 #mapbtns{position:absolute;right:10px;top:10px;z-index:1100;display:flex;gap:6px}
 #mapbtns button,#cclear{font:inherit;font-size:.8rem;line-height:1.2;text-align:left;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 9px;border-radius:8px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 #mapbtns small{display:block;font-size:.72rem;opacity:.85}
-#mapbtns button[aria-pressed="false"]{opacity:.75;text-decoration:line-through}
+#mapbtns button[aria-pressed="false"]{background:var(--land);color:var(--muted)}
 #cfilt{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;margin-top:8px;font-size:.8rem}
 #cfilt .chips,#cfilt .row{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 #cfilt select{font:inherit;font-size:.82rem;padding:5px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-width:0;width:100%}
@@ -122,6 +122,21 @@ footer a,.prose a{color:var(--accent)}
 #chcard select{font:inherit;width:100%;padding:7px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 #chcard .chl{display:block;width:100%;text-align:left;font:inherit;font-size:.84rem;padding:6px 0;border:0;border-top:1px solid var(--line);background:transparent;color:var(--accent);cursor:pointer}
 @media (max-width:820px){#mapbtns{right:6px;top:6px}#mapbtns button{padding:5px 7px}}
+
+.hbtn .tx small{display:block}
+#cavmore{display:none}
+@media (max-width:820px){
+ #map{height:min(54svh,470px);min-height:280px}
+ #chcard{max-height:78%}
+ .leaflet-control-zoom a{width:40px!important;height:40px!important;line-height:40px!important;font-size:22px!important}
+ nav button{min-height:36px}
+ header{flex-wrap:wrap;align-items:center}.brand{flex:1 1 100%}
+ nav{flex:1 1 0;min-width:0;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}nav::-webkit-scrollbar{display:none}nav button{flex:none}
+ .hbtn .tx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hbtn{flex:none;min-width:40px;min-height:40px;text-align:center!important;font-size:1.05rem!important;padding:4px 8px!important}
+ #mapcol>.caveat.clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;padding-bottom:0}
+ .dlbl{font-size:10.5px!important;line-height:1.15!important}
+ #cavmore{display:block;order:3;align-self:flex-start;font:inherit;font-size:.8rem;border:0;background:transparent;color:var(--accent);padding:2px 0 0;margin-top:-6px;cursor:pointer;text-decoration:underline}
+}
 </style></head><body>
 
 <a class="skip" href="#cq">Skip to church search 跳至教堂搜索</a>
@@ -133,8 +148,8 @@ footer a,.prose a{color:var(--accent)}
   <button role="tab" id="t-research" aria-controls="v-research" aria-selected="false" data-v="research">Research<small>研究</small></button>
   <button role="tab" id="t-method" aria-controls="v-method" aria-selected="false" data-v="method">Method &amp; sources<small>方法与来源</small></button>
  </nav>
- <button id="expimg" class="hbtn" type="button">⤓ Export image<small>导出图片</small></button>
- <button id="sharev" class="hbtn" type="button">⧉ Copy link<small>复制链接</small></button>
+ <button id="expimg" class="hbtn" type="button" aria-label="Export image 导出图片"><span class="ic" aria-hidden="true">⤓</span><span class="tx"> Export image<small>导出图片</small></span></button>
+ <button id="sharev" class="hbtn" type="button" aria-label="Copy link 复制链接"><span class="ic" aria-hidden="true">⧉</span><span class="tx"> Copy link<small>复制链接</small></span></button>
 </header>
 
 <main>
@@ -168,7 +183,7 @@ footer a,.prose a{color:var(--accent)}
   <div class="box" id="card" aria-live="polite"></div>
   <div class="box"><h2>City at a glance <span>全市概况</span></h2><div class="kpis" id="kpis"></div></div>
  </div>
- <div id="mapcol" style="display:flex;flex-direction:column;gap:8px;min-width:0;position:relative"><p class="caveat">This map shows only public church buildings: those named in official notices or church media. Apart from a few meeting points that church media have profiled by name, registered meeting points and house churches are not included, so a high index does not mean no Christians live there. · 本图只显示公开的教堂建筑（官方公告或教会媒体所列），除教会媒体具名介绍的几处聚会点外，不包括已登记聚会点及家庭教会；指数高并不代表该处没有基督徒。 <a href="district/">List of churches by district (text) · 各区教堂名单（文字版）</a></p><div id="mapwrap"><div id="map" role="region" aria-label="Map of Shenzhen 深圳地图"></div><div id="mapbtns"><button id="tgch" type="button" aria-pressed="true">● Churches<small>教堂</small></button><button id="tgly" type="button">☰ Layers<small>图层</small></button></div><details id="maplegend" open><summary>Legend 图例</summary><div id="mlbody"></div></details><aside id="chcard" hidden aria-label="Church details 教堂资料"></aside></div></div>
+ <div id="mapcol" style="display:flex;flex-direction:column;gap:8px;min-width:0;position:relative"><p class="caveat">This map shows only public church buildings: those named in official notices or church media. Apart from a few meeting points that church media have profiled by name, registered meeting points and house churches are not included, so a high index does not mean no Christians live there. · 本图只显示公开的教堂建筑（官方公告或教会媒体所列），除教会媒体具名介绍的几处聚会点外，不包括已登记聚会点及家庭教会；指数高并不代表该处没有基督徒。 <a href="district/">List of churches by district (text) · 各区教堂名单（文字版）</a></p><div id="mapwrap"><div id="map" role="region" aria-label="Map of Shenzhen 深圳地图"></div><div id="mapbtns"><button id="tgch" type="button" aria-pressed="true">● Churches on<small>教堂：显示</small></button><button id="tgly" type="button">☰ Layers<small>图层</small></button></div><details id="maplegend" open><summary>Legend 图例</summary><div id="mlbody"></div></details><aside id="chcard" hidden aria-label="Church details 教堂资料"></aside></div></div>
 </section>
 
 <section id="v-table" role="tabpanel" aria-labelledby="t-table" class="view" hidden>
@@ -310,17 +325,20 @@ function openLayers(){const lab=id=>{const l=document.querySelector('label[for="
  document.querySelectorAll('.side label.lyr input,.box label.lyr input').forEach(i=>{h+=`<label class="lyr"><input type="checkbox" data-for="${i.id}" ${i.checked?'checked':''}><span>${i.nextElementSibling.innerHTML}</span></label>`});
  const el=panel(h,'layers');
  el.querySelectorAll('[data-for]').forEach(c=>{const o=$('#'+c.dataset.for);if(c.tagName==='SELECT')c.value=o.value;c.onchange=()=>{if(c.tagName==='SELECT')o.value=c.value;else o.checked=c.checked;o.dispatchEvent(new Event('change'));syncCh()}})}
-function syncCh(){const on=['reg','med'].some(k=>$('#L-'+k).checked);$('#tgch').setAttribute('aria-pressed',on)}
+function syncCh(){const on=['reg','med'].some(k=>$('#L-'+k).checked);$('#tgch').setAttribute('aria-pressed',on);$('#tgch').innerHTML=on?'● Churches on<small>教堂：显示</small>':'○ Churches off<small>教堂：隐藏</small>'}
 function touchify(){if(!matchMedia('(hover:none)').matches)return;['rail','metro','school','hist'].forEach(k=>layers[k]&&layers[k].eachLayer(l=>{if((l instanceof L.Marker||l instanceof L.CircleMarker)&&l.getTooltip&&l.getTooltip()&&!l.getPopup()){const c=l.getTooltip().getContent();l.bindPopup(typeof c==='function'?c(l):c,{maxWidth:240})}}))}
 function enhance(){
  touchify();
+ if(innerWidth<=820&&!/^#at=/.test(location.hash)){map.invalidateSize();map.fitBounds(polyL.getBounds(),{padding:[4,4]})}
+ {const cv=document.querySelector('#mapcol>.caveat');if(cv){cv.id='cavtxt';const b=document.createElement('button');b.id='cavmore';b.type='button';b.setAttribute('aria-controls','cavtxt');cv.after(b);
+  const set=o=>{cv.classList.toggle('clamp',!o);b.setAttribute('aria-expanded',o);b.textContent=o?'Show less 收起':'Read the full note 阅读全文'};set(false);b.onclick=()=>set(cv.classList.contains('clamp'))}}
  $('#tgly').onclick=openLayers;
  $('#tgch').onclick=()=>{const on=$('#tgch').getAttribute('aria-pressed')!=='true';['reg','med'].forEach(k=>{const o=$('#L-'+k);o.checked=on;o.dispatchEvent(new Event('change'))});syncCh();if(!on&&$('#chcard').dataset.k&&$('#chcard').dataset.k.includes(','))closeCh()};
  ['reg','med'].forEach(k=>$('#L-'+k).addEventListener('change',syncCh));
  $('#cf-d').innerHTML='<option value="">Any 全部</option>'+[...new Set(D.churches.map(c=>c.d))].sort((a,b)=>a.localeCompare(b,'zh')).map(d=>`<option value="${d}">${d} (${D.churches.filter(c=>c.d===d).length})</option>`).join('');
 
  if(innerWidth<=820)$('#maplegend').open=false;
- $('#expimg').onclick=async()=>{const b=$('#expimg'),t=b.innerHTML;b.disabled=true;try{const cv=await exportImage();cv.toBlob(bl=>{const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='shenzhen-churches-'+metric().k+'.png';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);b.innerHTML='Saved<small>已保存</small>';setTimeout(()=>{b.innerHTML=t;b.disabled=false},1600)},'image/png')}catch(e){b.innerHTML=t;b.disabled=false}};
+ $('#expimg').onclick=async()=>{const b=$('#expimg'),t=b.innerHTML;b.disabled=true;try{const cv=await exportImage();cv.toBlob(bl=>{const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='shenzhen-churches-'+metric().k+'.png';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);b.innerHTML='<span class="ic" aria-hidden="true">✓</span><span class="tx"> Saved<small>已保存</small></span>';setTimeout(()=>{b.innerHTML=t;b.disabled=false},1600)},'image/png')}catch(e){b.innerHTML=t;b.disabled=false}};
 
  const list=[...D.churches].sort((a,b)=>a.d.localeCompare(b.d,'zh')||a.e.localeCompare(b.e));
  const SORT={d:(a,b)=>a.d.localeCompare(b.d,'zh')||a.e.localeCompare(b.e),e:(a,b)=>a.e.localeCompare(b.e),yr:(a,b)=>(a.yr||9999)-(b.yr||9999)||a.e.localeCompare(b.e),sm:(a,b)=>(b.sm||0)-(a.sm||0)||a.e.localeCompare(b.e)};
@@ -334,7 +352,7 @@ function enhance(){
  $('#cclear').onclick=()=>{CF={r:'',d:'',s:''};$('#cq').value='';$('#csort').value='d';setF()};
  $('#clist').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=D.churches.find(c=>chKey(c)===b.dataset.k);if(c){if($('#v-map').hidden)show('map');openCh(c,{fly:true});if(innerWidth<=820)$('#map').scrollIntoView({block:'start',behavior:'smooth'})}};
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCh()});
- $('#sharev').onclick=()=>{const b=$('#sharev'),t=b.innerHTML,done=()=>{b.innerHTML='Copied<small>已复制</small>';setTimeout(()=>b.innerHTML=t,1600)};
+ $('#sharev').onclick=()=>{const b=$('#sharev'),t=b.innerHTML,done=()=>{b.innerHTML='<span class="ic" aria-hidden="true">✓</span><span class="tx"> Copied<small>已复制</small></span>';setTimeout(()=>b.innerHTML=t,1600)};
   (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(location.href):Promise.reject()).then(done,()=>{const i=document.createElement('input');i.value=location.href;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(x){}i.remove()})};
  const at=location.hash.match(/^#at=(.+)$/);if(at){const c=D.churches.find(c=>chKey(c)===at[1]);if(c)openCh(c,{fly:true,focus:false})}
 }
