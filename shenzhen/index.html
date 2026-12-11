@@ -176,9 +176,9 @@ footer a,.prose a{color:var(--accent)}
    <label class="lyr"><input type="checkbox" id="L-lines"><span><i class="sw" style="background:linear-gradient(90deg,#00AB39,#DB6D1C,#00A2E1,#DC241F);border-radius:2px;height:4px;vertical-align:3px"></i>Metro and tram lines 地铁及有轨电车线路</span></label>
    <label class="lyr"><input type="checkbox" id="L-metro"><span><i class="sw" style="background:var(--panel);border:2px solid var(--ink)"></i>Metro stations 地铁站</span></label>
    <label class="lyr"><input type="checkbox" id="L-school"><span><i class="sw" style="background:var(--school)"></i>Schools and universities 学校及大学 (OSM)</span></label>
-   <label class="lyr"><input type="checkbox" id="L-rail" checked><span><i class="sw" style="background:var(--hsr);transform:rotate(45deg);border-radius:1px"></i>Railway stations and lines; dark diamonds = high-speed · 火车站及铁路，深色菱形为高铁站</span></label>
-   <label class="lyr"><input type="checkbox" id="L-hk" checked><span><i class="sw" style="background:var(--hk)"></i>Hong Kong districts and MTR, grey background · 香港各区及港铁（灰色背景）</span></label>
-   <label class="lyr"><input type="checkbox" id="L-cross" checked><span><i class="sw" style="background:var(--ink);border-radius:2px"></i>Border crossings to Hong Kong 深港口岸</span></label>
+   <label class="lyr"><input type="checkbox" id="L-rail"><span><i class="sw" style="background:var(--hsr);transform:rotate(45deg);border-radius:1px"></i>Railway stations and lines; dark diamonds = high-speed · 火车站及铁路，深色菱形为高铁站</span></label>
+   <label class="lyr"><input type="checkbox" id="L-hk"><span><i class="sw" style="background:var(--hk)"></i>Hong Kong districts and MTR, grey background · 香港各区及港铁（灰色背景）</span></label>
+   <label class="lyr"><input type="checkbox" id="L-cross"><span><i class="sw" style="background:var(--ink);border-radius:2px"></i>Border crossings to Hong Kong 深港口岸</span></label>
   </div>
   <div class="box" id="card" aria-live="polite"></div>
   <div class="box"><h2>City at a glance <span>全市概况</span></h2><div class="kpis" id="kpis"></div></div>
@@ -329,6 +329,7 @@ function syncCh(){const on=['reg','med'].some(k=>$('#L-'+k).checked);$('#tgch').
 function touchify(){if(!matchMedia('(hover:none)').matches)return;['rail','metro','school','hist'].forEach(k=>layers[k]&&layers[k].eachLayer(l=>{if((l instanceof L.Marker||l instanceof L.CircleMarker)&&l.getTooltip&&l.getTooltip()&&!l.getPopup()){const c=l.getTooltip().getContent();l.bindPopup(typeof c==='function'?c(l):c,{maxWidth:240})}}))}
 function enhance(){
  touchify();
+ ['hk','rail','cross','lines'].forEach(k=>{if(layers[k]&&!$('#L-'+k).checked&&map.hasLayer(layers[k]))map.removeLayer(layers[k])});
  if(innerWidth<=820&&!/^#at=/.test(location.hash)){map.invalidateSize();map.fitBounds(polyL.getBounds(),{padding:[4,4]})}
  {const cv=document.querySelector('#mapcol>.caveat');if(cv){cv.id='cavtxt';const b=document.createElement('button');b.id='cavmore';b.type='button';b.setAttribute('aria-controls','cavtxt');cv.after(b);
   const set=o=>{cv.classList.toggle('clamp',!o);b.setAttribute('aria-expanded',o);b.textContent=o?'Show less 收起':'Read the full note 阅读全文'};set(false);b.onclick=()=>set(cv.classList.contains('clamp'))}}
@@ -386,7 +387,7 @@ function drawPoints(){
  layers.rail=L.layerGroup([...Object.entries(D.rail.segs).flatMap(([k,ss])=>ss.map(p=>L.polyline(p,{color:css(RK[k][1]),weight:RK[k][2],opacity:.95,dashArray:k==='ic'?'6 5':null}).bindTooltip(RK[k][0],{sticky:true}))),
   ...D.rail.st.map(x=>L.marker([x.lat,x.lng],{zIndexOffset:500,icon:L.divIcon({className:'',html:x.k==='hs'?`<div style="width:7px;height:7px;transform:rotate(45deg);background:${css('--hsr')};border:1px solid ${css('--panel')};box-shadow:0 0 0 1px ${css('--hsr')}"></div>`:`<div style="width:5px;height:5px;transform:rotate(45deg);background:${css('--panel')};border:1.5px solid ${css('--rail')}"></div>`,iconSize:x.k==='hs'?[9,9]:[8,8]})}).bindTooltip(`<b>${x.e}</b> · ${x.z}<br>${RK[x.k][0]}<br>${x.lines}`,{direction:'top',className:'hov'}))]);
  layers.cross=L.layerGroup(D.crossings.map(x=>L.marker([+x.lat,+x.lng],{icon:L.divIcon({className:'',html:`<div style="width:7px;height:7px;background:${css('--ink')};border:1.5px solid ${css('--panel')}"></div>`,iconSize:[10,10]})}).bindPopup(`<b>${x.name_en}</b><br>${x.name_zh} · ${x.type}<br>Hong Kong side 香港一侧: ${x.hk_side_en} ${x.hk_side_zh}<br><span style="color:var(--muted)">Source 来源: ${x.source}</span>`)));
- ['rail','reg','med','cross'].forEach(k=>layers[k].addTo(map));
+ ['reg','med'].forEach(k=>layers[k].addTo(map));
 }
 function applyYear(){const Y=+$('#yr').value,all=Y>2026;$('#yrv').textContent=all?'all · 全部':Y;let n=0;
  ALLMK.forEach(mk=>{const show=(all||(mk.c.yr&&mk.c.yr<=Y))&&chFilter(mk.c);const g=layers[mk.c.cat];if(show){n++;if(!g.hasLayer(mk))g.addLayer(mk)}else if(g.hasLayer(mk))g.removeLayer(mk)});
