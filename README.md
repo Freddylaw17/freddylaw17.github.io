@@ -1,10 +1,11 @@
 # churchmaps.org
 
-Home page for [churchmaps.org](https://churchmaps.org/). The two maps are
-separate repositories served under this domain:
+Home page for [churchmaps.org](https://churchmaps.org/). The London and Hong Kong maps are
+separate repositories served under this domain; the Shenzhen map is the `shenzhen/` folder here:
 
 - London: [Freddylaw17/london](https://github.com/Freddylaw17/london) → https://churchmaps.org/london/
 - Hong Kong: [Freddylaw17/hk](https://github.com/Freddylaw17/hk) → https://churchmaps.org/hk/
+- Shenzhen: `shenzhen/` in this repository → https://churchmaps.org/shenzhen/
 
 This is the GitHub Pages user site (`freddylaw17.github.io`); its custom domain
 `churchmaps.org` (file `CNAME`) also applies to the project sites above.
