@@ -102,6 +102,26 @@ footer a,.prose a{color:var(--accent)}
 #expimg{font:inherit;font-size:.86rem;border:1px solid var(--line);background:transparent;color:var(--ink);padding:6px 10px;border-radius:6px;cursor:pointer;line-height:1.25;text-align:left}
 #expimg small{display:block;font-size:.78rem;opacity:.85}
 @media (max-width:820px){#expimg{padding:4px 7px;font-size:.78rem}#expimg small{font-size:.72rem}#maplegend{bottom:26px;left:6px}}
+
+.leaflet-tooltip.hov{white-space:normal;width:max-content;max-width:min(320px,70vw)}
+.leaflet-marker-icon.dlbl,.leaflet-marker-icon.lbl{pointer-events:none!important}
+@media (hover:none){.leaflet-tooltip{display:none!important}}
+#mapbtns{position:absolute;right:10px;top:10px;z-index:1100;display:flex;gap:6px}
+#mapbtns button,#cclear{font:inherit;font-size:.8rem;line-height:1.2;text-align:left;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 9px;border-radius:8px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+#mapbtns small{display:block;font-size:.72rem;opacity:.85}
+#mapbtns button[aria-pressed="false"]{opacity:.75;text-decoration:line-through}
+#cfilt{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;margin-top:8px;font-size:.8rem}
+#cfilt .chips,#cfilt .row{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#cfilt select{font:inherit;font-size:.82rem;padding:5px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-width:0;width:100%}
+#cfilt .chips button{font:inherit;font-size:.8rem;border:1px solid var(--line);background:transparent;color:var(--ink);padding:5px 9px;border-radius:999px;cursor:pointer}
+#cfilt .chips button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+#cclear{box-shadow:none}#cfilt .row a{color:var(--accent);font-size:.82rem}
+#chcard h2{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}#chcard h3{margin:0;font-size:1.05rem}
+#chcard dl{display:grid;grid-template-columns:1fr auto;gap:3px 12px;margin:8px 0 0}#chcard dt{color:var(--muted)}#chcard dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+#chcard .lyr{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:.84rem}#chcard .pl{display:block;margin:8px 0 3px;font-size:.8rem;color:var(--muted)}
+#chcard select{font:inherit;width:100%;padding:7px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+#chcard .chl{display:block;width:100%;text-align:left;font:inherit;font-size:.84rem;padding:6px 0;border:0;border-top:1px solid var(--line);background:transparent;color:var(--accent);cursor:pointer}
+@media (max-width:820px){#mapbtns{right:6px;top:6px}#mapbtns button{padding:5px 7px}}
 </style></head><body>
 
 <a class="skip" href="#cq">Skip to church search 跳至教堂搜索</a>
@@ -120,7 +140,7 @@ footer a,.prose a{color:var(--accent)}
 <main>
 <section id="v-map" role="tabpanel" aria-labelledby="t-map" class="view">
  <div id="side">
-  <div class="box"><h2>Find a church <span>查找教堂</span></h2><input id="cq" type="search" placeholder="Name, district or subdistrict · 名称、区或街道" aria-label="Find a church by name, district or subdistrict 按名称、区或街道查找教堂" autocomplete="off"><p id="ccount" style="font-size:.76rem;color:var(--muted);margin:6px 0 4px"></p><div id="clist" role="list"></div></div>
+  <div class="box"><h2>Find a church <span>查找教堂</span></h2><input id="cq" type="search" placeholder="Name, district or subdistrict · 名称、区或街道" aria-label="Find a church by name, district or subdistrict 按名称、区或街道查找教堂" autocomplete="off"><div id="cfilt"><div class="chips" role="group" aria-label="Tradition 传统"><button type="button" data-r="" aria-pressed="true">All 全部</button><button type="button" data-r="prot" aria-pressed="false">Protestant 基督教</button><button type="button" data-r="cath" aria-pressed="false">Catholic 天主教</button></div><label for="cf-d">District 区</label><select id="cf-d"></select><label for="cf-s">Source 出处</label><select id="cf-s"><option value="">Any 全部</option><option value="reg">Official source 官方出处</option><option value="med">Church media only 仅教会媒体</option></select><label for="csort">Sort 排序</label><select id="csort"><option value="d">District 按区</option><option value="e">Name 按名称</option><option value="yr">Opening year 按开放年份</option><option value="sm">Seats, largest first 按座位</option></select><div class="row"><button id="cclear" type="button">Clear all 清除</button><a href="exports/churches.csv" download>CSV</a></div></div><p id="ccount" style="font-size:.76rem;color:var(--muted);margin:6px 0 4px"></p><div id="clist" role="list"></div></div>
   <div class="box">
    <h2>Map display <span>地图显示</span></h2>
    <label class="blk" for="metric">Colour subdistricts by · 街道着色</label>
@@ -148,7 +168,7 @@ footer a,.prose a{color:var(--accent)}
   <div class="box" id="card" aria-live="polite"></div>
   <div class="box"><h2>City at a glance <span>全市概况</span></h2><div class="kpis" id="kpis"></div></div>
  </div>
- <div id="mapcol" style="display:flex;flex-direction:column;gap:8px;min-width:0;position:relative"><p class="caveat">This map shows only public church buildings: those named in official notices or church media. Apart from a few meeting points that church media have profiled by name, registered meeting points and house churches are not included, so a high index does not mean no Christians live there. · 本图只显示公开的教堂建筑（官方公告或教会媒体所列），除教会媒体具名介绍的几处聚会点外，不包括已登记聚会点及家庭教会；指数高并不代表该处没有基督徒。 <a href="district/">List of churches by district (text) · 各区教堂名单（文字版）</a></p><div id="mapwrap"><div id="map" role="region" aria-label="Map of Shenzhen 深圳地图"></div><details id="maplegend" open><summary>Legend 图例</summary><div id="mlbody"></div></details><aside id="chcard" hidden aria-label="Church details 教堂资料"></aside></div></div>
+ <div id="mapcol" style="display:flex;flex-direction:column;gap:8px;min-width:0;position:relative"><p class="caveat">This map shows only public church buildings: those named in official notices or church media. Apart from a few meeting points that church media have profiled by name, registered meeting points and house churches are not included, so a high index does not mean no Christians live there. · 本图只显示公开的教堂建筑（官方公告或教会媒体所列），除教会媒体具名介绍的几处聚会点外，不包括已登记聚会点及家庭教会；指数高并不代表该处没有基督徒。 <a href="district/">List of churches by district (text) · 各区教堂名单（文字版）</a></p><div id="mapwrap"><div id="map" role="region" aria-label="Map of Shenzhen 深圳地图"></div><div id="mapbtns"><button id="tgch" type="button" aria-pressed="true">● Churches<small>教堂</small></button><button id="tgly" type="button">☰ Layers<small>图层</small></button></div><details id="maplegend" open><summary>Legend 图例</summary><div id="mlbody"></div></details><aside id="chcard" hidden aria-label="Church details 教堂资料"></aside></div></div>
 </section>
 
 <section id="v-table" role="tabpanel" aria-labelledby="t-table" class="view" hidden>
@@ -214,7 +234,7 @@ function drawPolys(){
  if(polyL) map.removeLayer(polyL);
  const lv=$('#level').value, byN=Object.fromEntries(rows(lv).map(s=>[s.n,s]));
  const fe={type:'FeatureCollection',features:G.features.filter(f=>f.properties.level===lv)};
- polyL=L.geoJSON(fe,{style:()=>({}),onEachFeature:(f,l)=>{const s=byN[f.properties.name_zh];l.s=s;l.on('click',()=>{sel=s;card(s);style()});l.bindTooltip(()=>hover(s),{sticky:true,className:'hov'})}}).addTo(map);
+ polyL=L.geoJSON(fe,{style:()=>({}),onEachFeature:(f,l)=>{const s=byN[f.properties.name_zh];l.s=s;l.on('click',()=>{sel=s;card(s);style();openArea(s)});l.bindTooltip(()=>hover(s),{sticky:true,className:'hov'})}}).addTo(map);
  polyL.bringToBack(); style();
  if(!window._fit){map.fitBounds(polyL.getBounds(),{padding:[10,10]});window._fit=1}
 }
@@ -277,15 +297,41 @@ async function exportImage(){
  x.font='13px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillStyle=css('--muted');x.fillText(m.en+' · '+m.zh,pad,46);
  x.font='11px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillText('churchmaps.org/shenzhen · Public church buildings only 只含公开教堂建筑 · Data '+D.built+' · © OpenStreetMap contributors (ODbL)',pad,headH+R.height+footH/2);
  return cv}
+let CF={r:'',d:'',s:''};function chFilter(c){return(!CF.r||c.r===CF.r)&&(!CF.d||c.d===CF.d)&&(!CF.s||c.cat===CF.s)}
+function panel(html,key){const el=$('#chcard');lastFocus=document.activeElement;if(selRing){map.removeLayer(selRing);selRing=null}
+ el.innerHTML='<button class="x" type="button" aria-label="Close 关闭">×</button>'+html;el.hidden=false;el.dataset.k=key;el.scrollTop=0;el.querySelector('.x').onclick=closeCh;
+ document.querySelectorAll('#clist button').forEach(b=>b.removeAttribute('aria-current'));el.querySelector('.x').focus({preventScroll:true});zhLang();return el}
+function openArea(s){const src=$('#card .card');if(!src)return;const ch=D.churches.filter(c=>s.lv==='street'?inPoly(c,s.n):c.d===s.n);
+ const el=panel(src.innerHTML.replace(/<p style="font-size:.84rem;margin:8px 0 0">[\s\S]*?<\/p>/,'')+(ch.length?'<p style="margin:10px 0 2px"><b>Churches here · 区内教堂</b></p>'+ch.map(c=>`<button class="chl" type="button" data-k="${chKey(c)}">${c.e} <span lang="zh-Hans">${c.n}</span></button>`).join(''):'<p style="margin:10px 0 0;color:var(--muted)">No public church building on the map here · 图上此处没有公开教堂建筑</p>'),'area');
+ el.querySelectorAll('.chl').forEach(b=>b.onclick=()=>{const c=D.churches.find(c=>chKey(c)===b.dataset.k);if(c)openCh(c,{fly:true})})}
+function openLayers(){const lab=id=>{const l=document.querySelector('label[for="'+id+'"]');return l?l.textContent.split(':')[0]:''};
+ let h='<h2>Layers <span>图层</span></h2>';
+ ['metric','level'].forEach(id=>{const o=$('#'+id);h+=`<label class="pl" for="p-${id}">${lab(id)}</label><select id="p-${id}" data-for="${id}">${o.innerHTML}</select>`});
+ document.querySelectorAll('.side label.lyr input,.box label.lyr input').forEach(i=>{h+=`<label class="lyr"><input type="checkbox" data-for="${i.id}" ${i.checked?'checked':''}><span>${i.nextElementSibling.innerHTML}</span></label>`});
+ const el=panel(h,'layers');
+ el.querySelectorAll('[data-for]').forEach(c=>{const o=$('#'+c.dataset.for);if(c.tagName==='SELECT')c.value=o.value;c.onchange=()=>{if(c.tagName==='SELECT')o.value=c.value;else o.checked=c.checked;o.dispatchEvent(new Event('change'));syncCh()}})}
+function syncCh(){const on=['reg','med'].some(k=>$('#L-'+k).checked);$('#tgch').setAttribute('aria-pressed',on)}
+function touchify(){if(!matchMedia('(hover:none)').matches)return;['rail','metro','school','hist'].forEach(k=>layers[k]&&layers[k].eachLayer(l=>{if((l instanceof L.Marker||l instanceof L.CircleMarker)&&l.getTooltip&&l.getTooltip()&&!l.getPopup()){const c=l.getTooltip().getContent();l.bindPopup(typeof c==='function'?c(l):c,{maxWidth:240})}}))}
 function enhance(){
+ touchify();
+ $('#tgly').onclick=openLayers;
+ $('#tgch').onclick=()=>{const on=$('#tgch').getAttribute('aria-pressed')!=='true';['reg','med'].forEach(k=>{const o=$('#L-'+k);o.checked=on;o.dispatchEvent(new Event('change'))});syncCh();if(!on&&$('#chcard').dataset.k&&$('#chcard').dataset.k.includes(','))closeCh()};
+ ['reg','med'].forEach(k=>$('#L-'+k).addEventListener('change',syncCh));
+ $('#cf-d').innerHTML='<option value="">Any 全部</option>'+[...new Set(D.churches.map(c=>c.d))].sort((a,b)=>a.localeCompare(b,'zh')).map(d=>`<option value="${d}">${d} (${D.churches.filter(c=>c.d===d).length})</option>`).join('');
+
  if(innerWidth<=820)$('#maplegend').open=false;
  $('#expimg').onclick=async()=>{const b=$('#expimg'),t=b.innerHTML;b.disabled=true;try{const cv=await exportImage();cv.toBlob(bl=>{const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='shenzhen-churches-'+metric().k+'.png';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);b.innerHTML='Saved<small>已保存</small>';setTimeout(()=>{b.innerHTML=t;b.disabled=false},1600)},'image/png')}catch(e){b.innerHTML=t;b.disabled=false}};
 
  const list=[...D.churches].sort((a,b)=>a.d.localeCompare(b.d,'zh')||a.e.localeCompare(b.e));
- const render=()=>{const q=$('#cq').value.trim().toLowerCase();const r=list.filter(c=>!q||(c.n+' '+c.e+' '+c.d+' '+(c.addr||'')).toLowerCase().includes(q));
+ const SORT={d:(a,b)=>a.d.localeCompare(b.d,'zh')||a.e.localeCompare(b.e),e:(a,b)=>a.e.localeCompare(b.e),yr:(a,b)=>(a.yr||9999)-(b.yr||9999)||a.e.localeCompare(b.e),sm:(a,b)=>(b.sm||0)-(a.sm||0)||a.e.localeCompare(b.e)};
+ const render=()=>{const q=$('#cq').value.trim().toLowerCase();list.sort(SORT[$('#csort').value]);const r=list.filter(c=>chFilter(c)&&(!q||(c.n+' '+c.e+' '+c.d+' '+(c.addr||'')).toLowerCase().includes(q)));
   $('#ccount').textContent=r.length+' of '+list.length+' churches · 共 '+list.length+' 间，显示 '+r.length+' 间';
   $('#clist').innerHTML=r.map(c=>`<button type="button" role="listitem" data-k="${chKey(c)}">${c.e}<small lang="zh-Hans">${c.n} · ${c.d}</small></button>`).join('')||'<p style="margin:8px;color:var(--muted);font-size:.84rem">No match · 没有符合的教堂</p>'};
  $('#cq').oninput=render;render();
+ const setF=()=>{document.querySelectorAll('#cfilt .chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===CF.r));$('#cf-d').value=CF.d;$('#cf-s').value=CF.s;render();applyYear()};
+ document.querySelectorAll('#cfilt .chips button').forEach(b=>b.onclick=()=>{CF.r=b.dataset.r;setF()});
+ $('#cf-d').onchange=e=>{CF.d=e.target.value;setF()};$('#cf-s').onchange=e=>{CF.s=e.target.value;setF()};$('#csort').onchange=render;
+ $('#cclear').onclick=()=>{CF={r:'',d:'',s:''};$('#cq').value='';$('#csort').value='d';setF()};
  $('#clist').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=D.churches.find(c=>chKey(c)===b.dataset.k);if(c){if($('#v-map').hidden)show('map');openCh(c,{fly:true});if(innerWidth<=820)$('#map').scrollIntoView({block:'start',behavior:'smooth'})}};
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCh()});
  $('#sharev').onclick=()=>{const b=$('#sharev'),t=b.innerHTML,done=()=>{b.innerHTML='Copied<small>已复制</small>';setTimeout(()=>b.innerHTML=t,1600)};
@@ -325,10 +371,10 @@ function drawPoints(){
  ['lines','rail','reg','med','cross'].forEach(k=>layers[k].addTo(map));
 }
 function applyYear(){const Y=+$('#yr').value,all=Y>2026;$('#yrv').textContent=all?'all · 全部':Y;let n=0;
- ALLMK.forEach(mk=>{const show=all||(mk.c.yr&&mk.c.yr<=Y);const g=layers[mk.c.cat];if(show){n++;if(!g.hasLayer(mk))g.addLayer(mk)}else if(g.hasLayer(mk))g.removeLayer(mk)});
+ ALLMK.forEach(mk=>{const show=(all||(mk.c.yr&&mk.c.yr<=Y))&&chFilter(mk.c);const g=layers[mk.c.cat];if(show){n++;if(!g.hasLayer(mk))g.addLayer(mk)}else if(g.hasLayer(mk))g.removeLayer(mk)});
  const p=D.histpop.filter(([y])=>y<=Math.max(Y,1982)).pop();
  $('#yrn').textContent=all?'Drag left to see which churches existed in a given year. Churches with no known opening year are hidden until "all". · 向左拖动查看某年已开放的教堂；年份不详者只在"全部"显示。':`${n} churches open by ${Y} · ${Y} 年已开放 ${n} 间（按已知年份）. Nearest census: ${p[0]}, ${fmt(p[1])} residents · 最近人口数字 ${p[0]} 年 ${fmt(p[1])} 人`}
-function restylePoints(){Object.entries(layers).forEach(([k,g])=>k!=='hk'&&map.hasLayer(g)&&map.removeLayer(g));drawPoints();['rail','reg','med','hist','lines','metro','school','cross'].forEach(k=>$('#L-'+k).checked?layers[k].addTo(map):map.removeLayer(layers[k]));applyYear()}
+function restylePoints(){Object.entries(layers).forEach(([k,g])=>k!=='hk'&&map.hasLayer(g)&&map.removeLayer(g));drawPoints();['rail','reg','med','hist','lines','metro','school','cross'].forEach(k=>$('#L-'+k).checked?layers[k].addTo(map):map.removeLayer(layers[k]));applyYear();touchify()}
 function kpis(){
  const st=rows('street'),pop=st.reduce((a,s)=>a+s.pop,0),beyond=st.reduce((a,s)=>a+s.pop*s.b1/100,0);
  const reg=D.churches.filter(c=>c.cat==='reg').length,mp=D.churches.filter(c=>c.cat!=='reg').length,zero=st.filter(s=>s.ch===0).length;
