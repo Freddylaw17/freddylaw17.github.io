@@ -180,6 +180,10 @@ nav button[aria-selected="true"]{color:var(--accent-ink)}
 #aboutbtn{width:32px;height:32px}
 @media (max-width:820px){.brand{position:relative;padding-right:38px}#aboutbtn{position:absolute;right:0;top:0;margin:0}}
 .leaflet-control-attribution a{color:var(--accent)}
+
+.bivg{display:grid;grid-template-columns:repeat(3,22px);grid-auto-rows:22px;gap:1px;margin:6px 0 2px 16px}
+.bivx{font-size:.74rem;line-height:1.35;margin:2px 0}
+#walknote{font-size:.76rem;color:var(--muted);margin:8px 0 0}
 </style></head><body>
 
 <a class="skip" href="#cq">Skip to church search 跳至教堂搜索</a>
@@ -203,6 +207,8 @@ nav button[aria-selected="true"]{color:var(--accent-ink)}
    <h2>Map display <span>地图显示</span></h2>
    <label class="blk" for="metric">Colour subdistricts by · 街道着色</label>
    <select id="metric"></select>
+   <label class="blk" for="metric2" style="margin-top:8px">Compare with a second measure · 与第二指标比较</label>
+   <select id="metric2"><option value="">None: one measure only 不比较</option></select>
    <label class="blk" for="level" style="margin-top:8px">Area unit · 地区单位</label>
    <select id="level"><option value="street">Subdistricts (74) · 街道</option><option value="district">Districts (10) · 区</option></select>
    <label class="blk" for="ramp" style="margin-top:8px">Colours 色阶</label>
@@ -221,6 +227,7 @@ nav button[aria-selected="true"]{color:var(--accent-ink)}
    <label class="lyr"><input type="checkbox" id="L-reg" checked><span><i class="sw" style="background:var(--mreg)"></i>Registered churches, official source · 已登记教堂（有官方出处）</span></label>
    <label class="lyr"><input type="checkbox" id="L-med" checked><span><i class="sw" style="background:var(--mmed)"></i>Named as a church in church media or listings · 教会媒体或公开资料所列</span></label>
    <p style="font-size:.76rem;color:var(--muted);margin:2px 0 6px"><svg width="110" height="30" style="vertical-align:middle" aria-hidden="true"><circle cx="9" cy="18" r="4" fill="none" stroke="currentColor"/><circle cx="32" cy="18" r="5.4" fill="none" stroke="currentColor"/><circle cx="60" cy="18" r="7.7" fill="none" stroke="currentColor"/><circle cx="92" cy="17" r="10.2" fill="none" stroke="currentColor"/></svg> Circle size = seats (seats unknown · 200 · 1,000 · 2,000+). Seats are known for only a few churches; small circles mostly mean unknown, not small · 圆点大小代表座位数（不详 · 200 · 1,000 · 2,000+）；大部分教堂座位不详，小圆点多数只是未查到。 This applies when Dot style is “As legend”; purple = Catholic. By default the dots are small and grey · 以上适用于点样式选“按图例”时，紫色为天主教；默认为灰色小点. Dashed ring = approximate position (known only to the village, neighbourhood or a nearby landmark) · 虚线圆圈表示位置为约略（只知所在村、社区或附近地标）. Hover a dot for a summary, tap for details · 鼠标停在圆点上看摘要，点击看详情</p>
+   <label class="lyr"><input type="checkbox" id="L-walk" checked><span><i class="sw" style="background:var(--accent);opacity:.45;border-radius:2px"></i>Walking range of the selected church (5, 10, 20 min) · 所选教堂的步行范围（5、10、20 分钟）</span></label>
    <label class="lyr"><input type="checkbox" id="L-hist"><span><i class="sw" style="background:var(--hist);border-radius:2px"></i>Mission history 宣教历史</span></label>
    <label class="lyr"><input type="checkbox" id="L-lines"><span><i class="sw" style="background:linear-gradient(90deg,#00AB39,#DB6D1C,#00A2E1,#DC241F);border-radius:2px;height:4px;vertical-align:3px"></i>Metro and tram lines 地铁及有轨电车线路</span></label>
    <label class="lyr"><input type="checkbox" id="L-metro"><span><i class="sw" style="background:var(--panel);border:2px solid var(--ink)"></i>Metro stations 地铁站</span></label>
@@ -267,6 +274,11 @@ const METRICS=[
  {k:'p60',en:'Aged 60 and over (%)',zh:'60 岁及以上 (%)',d:1,sc:'cool'},
  {k:'house',en:'Floor space per household (m²)',zh:'平均每户住房面积（平方米）',d:1,sc:'cool',note:'Low values often mark urban villages (城中村) and dormitory areas · 数值低常见于城中村及宿舍区'},
 ];
+const BIV=[['#e8e8e8','#ace4e4','#5ac8c8'],['#dfb0d6','#a5add3','#5698b9'],['#be64ac','#8c62aa','#3b4994']];
+function m2(){const o=document.getElementById('metric2'),k=o&&o.value;return k&&k!==metric().k?METRICS.find(x=>x.k===k):null}
+function bivFn(m,lv){const b=m2();if(!b)return null;const T=k=>{const q=breaks(rows(lv).map(s=>s[k]),3),lo=q[0],hi=q.length>1?q[1]:q[0];return v=>v==null?null:v>=hi?2:v>=lo?1:0},ta=T(m.k),tb=T(b.k);return s=>{const x=ta(s[m.k]),y=tb(s[b.k]);return x==null||y==null?css('--land'):BIV[y][x]}}
+function bivLegend(m){const b=m2();let g='';for(let y=2;y>=0;y--)for(let x=0;x<3;x++)g+=`<i style="background:${BIV[y][x]}"></i>`;
+ return `<div style="font-size:.82rem;margin-bottom:4px"><b>Two measures compared</b><br><span style="color:var(--muted)">两个指标比较</span></div><div class="bivx"><b>↑ Up:</b> ${b.en}<br><span lang="zh-Hans">向上：${b.zh}</span></div><div class="bivg" role="img" aria-label="Three by three colour key: right is higher on the first measure, up is higher on the second">${g}</div><div class="bivx"><b>→ Right:</b> ${m.en}<br><span lang="zh-Hans">向右：${m.zh}</span></div><div class="bivx" style="color:var(--muted)">Each measure is split into thirds. Top right (dark blue) = high on both; bottom left (grey) = low on both. <span lang="zh-Hans">每个指标分三等分；右上（深蓝）两者皆高，左下（灰）两者皆低。</span></div>`}
 const RK=sc=>{const o=document.getElementById('ramp');return o&&o.value==='mono'?'mono':sc};
 const RAMP={mono:['#f0edf9','#d7cfee','#b5a6de','#8d78c8','#6249a8','#3b2a8c'],warm:['#fff3c4','#fed98e','#fdae61','#f46d43','#d73027','#a50026'],cool:['#e3f1ee','#bfe0d9','#8cc8bc','#57a99b','#2c8577','#0e5f55']};
 let ALLMK=[],D,G,HK,map,polyL,layers={},sel=null;
@@ -314,7 +326,8 @@ function hover(s){const m=metric();const v=s[m.k];
 function distLabels(){G.features.filter(f=>f.properties.level==='district').forEach(f=>{const s=D.streets.find(x=>x.lv==='district'&&x.n===f.properties.name_zh);if(!s)return;const c=L.geoJSON(f).getBounds().getCenter();const pt=f.properties.lab||[c.lat,c.lng];L.marker(pt,{interactive:false,zIndexOffset:-500,icon:L.divIcon({className:'dlbl',html:s.de.replace(' District','').replace(' New',' ')+'<br>'+s.n,iconSize:null})}).addTo(map)})}
 function style(){
  const m=metric(),lv=$('#level').value,vals=rows(lv).map(s=>s[m.k]),br=breaks(vals);window._br=br;
- polyL.eachLayer(l=>{const v=l.s[m.k];l.setStyle({fillColor:colorFor(v,br,m.sc),fillOpacity:.85,color:sel&&l.s.n===sel.n?css('--ink'):css('--bg'),weight:sel&&l.s.n===sel.n?2.5:.8})});
+ const BF=bivFn(m,lv);
+ polyL.eachLayer(l=>{const v=l.s[m.k];l.setStyle({fillColor:BF?BF(l.s):colorFor(v,br,m.sc),fillOpacity:.85,color:sel&&l.s.n===sel.n?css('--ink'):css('--bg'),weight:sel&&l.s.n===sel.n?2.5:.8})});
 }
 function legend(){
  const m=metric(),br=window._br||[],r=RAMP[RK(m.sc)],off=Math.max(0,r.length-1-br.length);
@@ -324,12 +337,13 @@ function legend(){
  if(m.note) h+=`<p style="font-size:.78rem;color:var(--muted);margin:6px 0 0">${m.note}</p>`;
  if(m.street&&$('#level').value==='district') h+=`<p style="font-size:.78rem;color:var(--muted)">The index is calculated for subdistricts only · 指数只按街道计算</p>`;
  h+=`<p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">Six equal-count classes across the ${$('#level').value==='street'?'74 subdistricts':'10 districts'} · 按数量分六级</p>`;
+ if(m2())h=bivLegend(m);
  $('#legend').innerHTML=h;
  const ml=$('#mlbody');if(ml){ml.innerHTML=h.split('<p')[0]+(CHCOL?'<div class="legend-row"><i style="background:var(--reg);border-radius:50%;width:12px;margin:0 5px"></i>Protestant, official source 基督教 · 官方出处</div><div class="legend-row"><i style="background:var(--med);border-radius:50%;width:12px;margin:0 5px"></i>Protestant, church media 基督教 · 教会媒体</div><div class="legend-row"><i style="background:var(--cath);border-radius:50%;width:12px;margin:0 5px"></i>Catholic church 天主教堂</div>':'<div class="legend-row"><i style="background:var(--chgrey);border-radius:50%;width:12px;margin:0 5px"></i>Church 教堂</div>')+'<div class="legend-row"><i style="background:transparent;border:1.5px dashed var(--ink);border-radius:50%;width:12px;margin:0 5px"></i>Approximate position 大约位置</div>';if(window.zhLang)zhLang()}
 }
 let CHCOL=false;function mkColor(c){return c.r==='cath'?css('--mcath'):(c.cat==='reg'?css('--mreg'):css('--mmed'))}
 const APPROX=c=>/village|nearby|neighbourhood/.test(c.conf||'');
-const chKey=c=>c.lat.toFixed(4)+','+c.lng.toFixed(4);let selRing=null,lastFocus=null;
+const chBase=c=>c.lat.toFixed(4)+','+c.lng.toFixed(4),chKey=c=>{if(c._k)return c._k;const b=chBase(c),n=D.churches.slice(0,D.churches.indexOf(c)).filter(x=>chBase(x)===b).length;return c._k=b+(n>0?'~'+n:'')};let selRing=null,lastFocus=null;
 function openCh(c,opt){opt=opt||{};const el=$('#chcard');lastFocus=document.activeElement;
  el.innerHTML='<button class="x" type="button" aria-label="Close 关闭">×</button>'+chPopup(c);el.hidden=false;el.dataset.k=chKey(c);el.scrollTop=0;el.querySelector('.x').onclick=closeCh;
  if(selRing)map.removeLayer(selRing);selRing=L.circleMarker([c.lat,c.lng],{radius:rad(c)+5,weight:2.5,color:css('--ink'),fill:false,interactive:false}).addTo(map);
@@ -374,7 +388,7 @@ function openArea(s){const src=$('#card .card');if(!src)return;const ch=D.church
  el.querySelectorAll('.chl').forEach(b=>b.onclick=()=>{const c=D.churches.find(c=>chKey(c)===b.dataset.k);if(c)openCh(c,{fly:true})})}
 function openLayers(){const lab=id=>{const l=document.querySelector('label[for="'+id+'"]');return l?l.textContent.split(':')[0]:''};
  let h='<h2>Layers <span>图层</span></h2>';
- ['metric','level','ramp','wdot'].forEach(id=>{const o=$('#'+id);h+=`<label class="pl" for="p-${id}">${lab(id)}</label><select id="p-${id}" data-for="${id}">${o.innerHTML}</select>`});
+ ['metric','metric2','level','ramp','wdot'].forEach(id=>{const o=$('#'+id);h+=`<label class="pl" for="p-${id}">${lab(id)}</label><select id="p-${id}" data-for="${id}">${o.innerHTML}</select>`});
  document.querySelectorAll('.side label.lyr input,.box label.lyr input').forEach(i=>{h+=`<label class="lyr"><input type="checkbox" data-for="${i.id}" ${i.checked?'checked':''}><span>${i.nextElementSibling.innerHTML}</span></label>`});
  const el=panel(h,'layers');
  el.querySelectorAll('[data-for]').forEach(c=>{const o=$('#'+c.dataset.for);if(c.tagName==='SELECT')c.value=o.value;c.onchange=()=>{if(c.tagName==='SELECT')o.value=c.value;else o.checked=c.checked;o.dispatchEvent(new Event('change'));syncCh()}})}
@@ -382,6 +396,14 @@ function syncCh(){const on=['reg','med'].some(k=>$('#L-'+k).checked);$('#tgch').
 function touchify(){if(!matchMedia('(hover:none)').matches)return;['rail','metro','school','hist'].forEach(k=>layers[k]&&layers[k].eachLayer(l=>{if((l instanceof L.Marker||l instanceof L.CircleMarker)&&l.getTooltip&&l.getTooltip()&&!l.getPopup()){const c=l.getTooltip().getContent();l.bindPopup(typeof c==='function'?c(l):c,{maxWidth:240})}}))}
 function enhance(){
  touchify();
+ {const o=$('#metric2');o.innerHTML+=$('#metric').innerHTML;o.value='';o.onchange=()=>{style();legend()};$('#metric').addEventListener('change',()=>{if(o.value===$('#metric').value){o.value=''}})}
+ {map.createPane('walk');map.getPane('walk').style.zIndex=410;map.getPane('walk').style.pointerEvents='none';const wr=L.svg({pane:'walk'});let WALK=null,wl=null,cur=null;
+  const clear=()=>{if(wl){map.removeLayer(wl);wl=null}const n=document.getElementById('walknote');if(n)n.remove()};
+  const draw=()=>{clear();const c=cur;if(!c||!$('#L-walk').checked||!WALK)return;const p=WALK.p[chBase(c)];const card=$('#chcard');
+   if(card&&!card.hidden&&card.dataset.k===chKey(c)){const n=document.createElement('p');n.id='walknote';n.innerHTML=p?'Shaded on the map: 5, 10 and 20 minutes on foot at 4.8 km/h along mapped paths (OpenStreetMap). A guide only. <span lang="zh-Hans">图上阴影：沿已测绘道路步行 5、10、20 分钟（时速 4.8 公里，OpenStreetMap）的范围，仅供参考。</span>':'No walking range is drawn because this position is approximate. <span lang="zh-Hans">此处位置为约略，故不显示步行范围。</span>';card.appendChild(n)}
+   if(!p)return;wl=L.layerGroup([2,1,0].filter(i=>p[i]&&p[i].length).map(i=>L.polygon(p[i],{renderer:wr,pane:'walk',interactive:false,color:css('--accent'),weight:i===2?1.5:.8,opacity:.8,fillColor:css('--accent'),fillOpacity:[.2,.14,.1][i]}))).addTo(map)};
+  const o0=openCh,c0=closeCh;openCh=function(c){const r=o0.apply(this,arguments);cur=c;if(WALK)draw();else if($('#L-walk').checked)fetch('walk.json').then(r=>r.json()).then(j=>{WALK=j;draw()}).catch(()=>{});return r};
+  closeCh=function(){cur=null;clear();return c0.apply(this,arguments)};$('#L-walk').addEventListener('change',()=>{if(cur&&!WALK&&$('#L-walk').checked)fetch('walk.json').then(r=>r.json()).then(j=>{WALK=j;draw()}).catch(()=>{});else draw()});window._walk=()=>({on:!!wl,n:wl?wl.getLayers().length:0})}
  $('#ramp').onchange=()=>{style();legend()};
  {const th=$('#theme');th.value=document.documentElement.dataset.theme||'';th.onchange=()=>{const v=th.value;if(v)document.documentElement.dataset.theme=v;else delete document.documentElement.dataset.theme;try{v?localStorage.setItem('szTheme',v):localStorage.removeItem('szTheme')}catch(e){}style();restylePoints();legend()}}
  {const side=$('#side'),bx=[...side.children],tab=['ch','ly','ly','ar','ar'];bx.forEach((b,i)=>b.dataset.tab=tab[i]);
