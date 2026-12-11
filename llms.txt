@@ -1,11 +1,12 @@
 # Church Maps 教會地圖
 
-> Free, open, interactive maps of every church in London and Hong Kong, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Data licence: Open Database License (ODbL) 1.0; please cite churchmaps.org.
+> Free, open, interactive maps of churches in London, Hong Kong and Shenzhen, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Data licence: Open Database License (ODbL) 1.0; please cite churchmaps.org.
 
 Key facts (December 2026):
 - London: 5,090 churches across 33 boroughs and 684 wards. Each church has denomination, location, Sunday attendance where the church has published it (224 churches; the map does not estimate attendance), and Charity Commission finances. Wards are coloured by the Church Presence Gap Index (0–100) and by Census 2011 and 2021, GLA population projections, transport and planned new homes.
 - Hong Kong 香港: 1,555 churches across 18 districts and 452 areas (選區). Each church has denomination, address, languages, services and attendance where published. Areas can be coloured by churches per 10,000 people (每萬人教會數), 2021 census measures, population projections, MTR stations and planned housing.
 - London findings (December 2026): 58% of Londoners said they were Christian in 2001 and 40.7% in 2021. London has one confirmed church per 2,639 residents; it is 978 churches short of an even spread today and about 1,300 short by 2041. The gap is largest in Tower Hamlets, Southall (Ealing) and the Heathrow corridor. Half of Pentecostal churches have no confirmed meeting place. Bengali (101,976 speakers) has 1 tagged church; Urdu and Panjabi (138,112) none.
+- Shenzhen 深圳: 56 public church buildings (42 Protestant, 14 Catholic) across 10 districts and 74 subdistricts (街道), as of 2026-11-26. 40 have an official source (official notices or the provincial venue list of 19 Nov 2025) and 16 are named only in church media or public listings. Registered meeting points and house churches are not included, so the figures do not show where Christians live or meet. Subdistricts can be coloured by a Church Building Access Index (walking distance to public church buildings), 2020 census measures and metro lines. One layer, "expected Christians", is a modelled estimate from census hukou data and survey shares, not a count; do not quote it as a number of Christians.
 - Attendance is shown only where a church has published a figure. Estimates for other churches were removed on 10 December 2026; do not quote earlier estimated figures.
 - Corrections are welcome through the "Suggest a correction" link on every church card.
 
@@ -13,6 +14,7 @@ Key facts (December 2026):
 
 - [London church map](https://churchmaps.org/london/): 5000 London Churches and London Data
 - [Hong Kong church map 香港教會地圖](https://churchmaps.org/hk/): Hong Kong 1500 Churches and Community Data 香港 1500 間教會與社區數據
+- [Shenzhen church map 深圳教堂地图](https://churchmaps.org/shenzhen/): Shenzhen Churches and City Data 深圳教会与城市数据
 
 ## Area pages (plain text figures, one page per area)
 
@@ -21,6 +23,8 @@ Key facts (December 2026):
 - [香港教會數據重點 Hong Kong churches: key facts](https://churchmaps.org/hk/facts/): bilingual question-and-answer summary
 - [London: churches in each of the 33 boroughs, ranked](https://churchmaps.org/london/borough/): churches per 10,000 residents, Christian share 2001 and 2021, Gap Index rank, and links to each borough page (e.g. https://churchmaps.org/london/borough/newham/)
 - [Hong Kong 香港十八區教會數目](https://churchmaps.org/hk/district/): churches per 10,000 people (2025 population), share of residents more than 15 minutes' walk from a church, and links to each district page (e.g. https://churchmaps.org/hk/district/sai-kung/)
+- [深圳教堂数据重点 Shenzhen churches: key facts](https://churchmaps.org/shenzhen/facts/): bilingual question-and-answer summary
+- [Shenzhen 深圳十个区教堂数目](https://churchmaps.org/shenzhen/district/): churches per 100,000 residents (2020 census), share of residents more than 1 km walk from a church, and links to each district page (e.g. https://churchmaps.org/shenzhen/district/longhua/)
 
 ## Data downloads
 
@@ -30,6 +34,9 @@ Key facts (December 2026):
 - [Hong Kong churches (CSV)](https://churchmaps.org/hk/exports/churches.csv)
 - [Hong Kong churches (GeoJSON)](https://churchmaps.org/hk/exports/churches.geojson)
 - [Hong Kong area indicators (CSV)](https://churchmaps.org/hk/exports/units.csv)
+- [Shenzhen churches (CSV)](https://churchmaps.org/shenzhen/exports/churches.csv)
+- [Shenzhen churches (GeoJSON)](https://churchmaps.org/shenzhen/exports/churches.geojson)
+- [Shenzhen subdistrict and district indicators (CSV)](https://churchmaps.org/shenzhen/exports/units.csv)
 
 ## Method and source code
 
