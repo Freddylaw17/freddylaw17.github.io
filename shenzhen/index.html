@@ -323,7 +323,7 @@ function hover(s){const m=metric();const v=s[m.k];
  `<br>Expected Christians 预期基督徒 ~${fmt(s.ex)}${s.ch?` · ${fmt(s.epc)} per church 每堂`:''}`+
  `<br>Beyond 1 km walk 步行超过 1 公里 ${fmt(s.b1,1)}% · avg ${fmt(s.mw,1)} km · Aged 60+ 长者 ${fmt(s.p60,1)}%`+
  `<br>Hukou elsewhere 人户分离 ${fmt(s.hk,1)}% · ${fmt(s.house,1)} m²/household 每户`}
-function distLabels(){G.features.filter(f=>f.properties.level==='district').forEach(f=>{const s=D.streets.find(x=>x.lv==='district'&&x.n===f.properties.name_zh);if(!s)return;const c=L.geoJSON(f).getBounds().getCenter();const pt=f.properties.lab||[c.lat,c.lng];L.marker(pt,{interactive:false,zIndexOffset:-500,icon:L.divIcon({className:'dlbl',html:s.de.replace(' District','').replace(' New',' ')+'<br>'+s.n,iconSize:null})}).addTo(map)})}
+function distLabels(){G.features.filter(f=>f.properties.level==='district').forEach(f=>{const s=D.streets.find(x=>x.lv==='district'&&x.n===f.properties.name_zh);if(!s)return;const c=L.geoJSON(f).getBounds().getCenter();const pt=f.properties.lab||[c.lat,c.lng];(window.DLBL=window.DLBL||[]).push(L.marker(pt,{interactive:false,zIndexOffset:-500,icon:L.divIcon({className:'dlbl',html:s.de.replace(' District','').replace(' New',' ')+'<br>'+s.n,iconSize:null})}).addTo(map))})}
 function style(){
  const m=metric(),lv=$('#level').value,vals=rows(lv).map(s=>s[m.k]),br=breaks(vals);window._br=br;
  const BF=bivFn(m,lv);
@@ -355,7 +355,7 @@ function closeCh(){const el=$('#chcard');if(el.hidden)return;el.hidden=true;el.i
 async function exportImage(){
  const box=$('#map'),R=box.getBoundingClientRect(),s=2,pad=16,m=metric();
  const rows=[...document.querySelectorAll('#mlbody .legend-row')].map(r=>({t:r.textContent.trim(),i:r.querySelector('i')}));
- const headH=64,footH=30,legW=Math.min(260,R.width*.5),legH=rows.length*18+16;
+ const headH=64,footH=30,bv=m2(),legW=Math.min(260,R.width*.5),legH=rows.length*18+16+(bv?112:0);
  const cv=document.createElement('canvas');cv.width=R.width*s;cv.height=(R.height+headH+footH)*s;const x=cv.getContext('2d');x.scale(s,s);
  x.fillStyle=css('--panel');x.fillRect(0,0,R.width,R.height+headH+footH);
  x.fillStyle=css('--sea');x.fillRect(0,headH,R.width,R.height);
@@ -374,8 +374,10 @@ async function exportImage(){
  rows.forEach((r,i)=>{const y=headH+R.height-legH-pad+17+i*18,cs=getComputedStyle(r.i);x.fillStyle=cs.backgroundColor;const round=cs.borderRadius.includes('50');
   if(round){x.beginPath();x.arc(pad+11,y,5,0,7);if(cs.borderStyle==='dashed'){x.setLineDash([3,2]);x.strokeStyle=css('--ink');x.stroke();x.setLineDash([])}else x.fill()}else x.fillRect(pad,y-6,22,12);
   x.fillStyle=css('--ink');x.font='11px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillText(r.t,pad+30,y)});
+ if(bv){const gx=pad+10,gy=headH+R.height-pad-98;x.font='11px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillStyle=css('--ink');x.fillText('↑ '+bv.en+' '+bv.zh,pad,gy-9,legW-18);
+  for(let yy=0;yy<3;yy++)for(let xx=0;xx<3;xx++){x.fillStyle=BIV[2-yy][xx];x.fillRect(gx+xx*19,gy+yy*19,18,18)}x.fillStyle=css('--ink');x.fillText('→ '+m.en+' '+m.zh,pad,gy+69,legW-18);x.fillStyle=css('--muted');x.fillText('Thirds; top right = high on both 三等分，右上两者皆高',pad,gy+86,legW-18)}
  x.fillStyle=css('--ink');x.font='700 17px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillText('Shenzhen Churches and City Data 深圳教会与城市数据',pad,22);
- x.font='13px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillStyle=css('--muted');x.fillText(m.en+' · '+m.zh,pad,46);
+ x.font='13px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillStyle=css('--muted');x.fillText(m.en+' · '+m.zh+(bv?'  ×  '+bv.en+' · '+bv.zh:''),pad,46,R.width-2*pad);
  x.font='11px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillText('churchmaps.org/shenzhen · Public church buildings only 只含公开教堂建筑 · Data '+D.built+' · © OpenStreetMap contributors (ODbL)',pad,headH+R.height+footH/2);
  return cv}
 let CF={r:'',d:'',s:'',y:'',z:''},NEAR=null;const KM=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r),y=(c-a)*r;return 6371*Math.sqrt(x*x+y*y)},DST=k=>k<1?Math.round(k*100)*10+' m':k.toFixed(1)+' km';
@@ -396,6 +398,20 @@ function syncCh(){const on=['reg','med'].some(k=>$('#L-'+k).checked);$('#tgch').
 function touchify(){if(!matchMedia('(hover:none)').matches)return;['rail','metro','school','hist'].forEach(k=>layers[k]&&layers[k].eachLayer(l=>{if((l instanceof L.Marker||l instanceof L.CircleMarker)&&l.getTooltip&&l.getTooltip()&&!l.getPopup()){const c=l.getTooltip().getContent();l.bindPopup(typeof c==='function'?c(l):c,{maxWidth:240})}}))}
 function enhance(){
  touchify();
+ {// district names step aside from church dots, then from each other
+  const fix=()=>{if(!window.DLBL||$('#v-map').hidden)return;const mr=$('#map').getBoundingClientRect();const pts=ALLMK.filter(m=>map.hasLayer(m)).map(m=>{const q=map.latLngToContainerPoint(m.getLatLng());return[q.x+mr.left,q.y+mr.top,m.options.radius+3]});const used=[];
+   DLBL.forEach(mk=>{const el=mk.getElement();if(!el)return;el.style.marginLeft=el.style.marginTop='';const r=el.getBoundingClientRect(),w=r.width,h=r.height;if(!w)return;const ml=parseFloat(getComputedStyle(el).marginLeft)||0,mt=parseFloat(getComputedStyle(el).marginTop)||0;
+    const hit=(dx,dy)=>{const a=r.left+dx,b=r.top+dy,c=a+w,d=b+h;return pts.filter(p=>p[0]>a-p[2]&&p[0]<c+p[2]&&p[1]>b-p[2]&&p[1]<d+p[2]).length+used.filter(u=>a<u[2]&&c>u[0]&&b<u[3]&&d>u[1]).length*3};
+    let best=[0,0],bs=hit(0,0);if(bs)for(const o of [[0,-h*.8],[0,h*.8],[-w*.7,0],[w*.7,0],[-w*.6,-h*.8],[w*.6,-h*.8],[-w*.6,h*.8],[w*.6,h*.8],[0,-h*1.5],[0,h*1.5]]){const v=hit(o[0],o[1]);if(v<bs){bs=v;best=o;if(!v)break}}
+    if(best[0]||best[1]){el.style.marginLeft=(ml+best[0])+'px';el.style.marginTop=(mt+best[1])+'px'}used.push([r.left+best[0],r.top+best[1],r.left+best[0]+w,r.top+best[1]+h])})};
+  window._lblfix=fix;map.on('zoomend moveend',fix);const a0=applyYear;applyYear=function(){const r=a0.apply(this,arguments);setTimeout(fix,0);return r};setTimeout(fix,300)}
+ setTimeout(()=>{// the address carries the view: measure, area unit, colours, dot style and church filters (never the search text)
+  const F={m:'metric',m2:'metric2',lv:'level',ramp:'ramp',dot:'wdot',d:'cf-d',s:'cf-s',y:'cf-y',z:'cf-z',sort:'csort'},DEF={};Object.entries(F).forEach(([k,id])=>DEF[k]=$('#'+id).value);
+  const qs=new URLSearchParams(location.search);let any=false;
+  Object.entries(F).forEach(([k,id])=>{const v=qs.get(k),o=$('#'+id);if(v!=null&&[...o.options].some(x=>x.value===v)&&o.value!==v){o.value=v;o.dispatchEvent(new Event('change'));any=true}});
+  const r=qs.get('r');if(r==='prot'||r==='cath'){const b=document.querySelector('#cfilt .chips button[data-r="'+r+'"]');if(b)b.click()}
+  const sync=()=>{const p=new URLSearchParams();Object.entries(F).forEach(([k,id])=>{const v=$('#'+id).value;if(v!==DEF[k]&&v!=='st')p.set(k,v)});if(CF.r)p.set('r',CF.r);const q=p.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash)};
+  document.addEventListener('change',()=>setTimeout(sync,0));document.addEventListener('click',e=>{if(e.target.closest('#cfilt,#chcard'))setTimeout(sync,0)});window._sync=sync},0);
  {const o=$('#metric2');o.innerHTML+=$('#metric').innerHTML;o.value='';o.onchange=()=>{style();legend()};$('#metric').addEventListener('change',()=>{if(o.value===$('#metric').value){o.value=''}})}
  {map.createPane('walk');map.getPane('walk').style.zIndex=410;map.getPane('walk').style.pointerEvents='none';const wr=L.svg({pane:'walk'});let WALK=null,wl=null,cur=null;
   const clear=()=>{if(wl){map.removeLayer(wl);wl=null}const n=document.getElementById('walknote');if(n)n.remove()};
@@ -422,7 +438,7 @@ function enhance(){
   const h1=document.querySelector('.brand h1');h1.insertBefore(ab,h1.querySelector('span'));
   const dg=document.createElement('dialog');dg.id='about';dg.setAttribute('aria-labelledby','abt');
   dg.innerHTML='<button class="x" type="button" aria-label="Close 关闭">×</button><h2 id="abt">About this map <span lang="zh-Hans">关于本图</span></h2><p>'+document.querySelector('#mapcol>.caveat').innerHTML+'</p>'
-   +'<ul><li>Tap an area for its figures; tap a dot for a church. <span lang="zh-Hans">点选地区查看数据，点选圆点查看教堂。</span></li><li>Search by church, district, subdistrict or metro station. <span lang="zh-Hans">可按教堂、区、街道或地铁站搜索。</span></li><li><b>Layers</b> changes the measure, colours, dot style and extra layers. <span lang="zh-Hans">「图层」可更换指标、色阶、点样式及其他图层。</span></li><li>Distances to metro stations in the list are straight-line. <span lang="zh-Hans">列表中到地铁站的距离为直线距离。</span></li></ul>'
+   +'<ul><li>Tap an area for its figures; tap a dot for a church. <span lang="zh-Hans">点选地区查看数据，点选圆点查看教堂。</span></li><li>Search by church, district, subdistrict or metro station. <span lang="zh-Hans">可按教堂、区、街道或地铁站搜索。</span></li><li><b>Layers</b> changes the measure, colours, dot style and extra layers. <span lang="zh-Hans">「图层」可更换指标、色阶、点样式及其他图层。</span></li><li>Distances to metro stations in the list are walking distances along mapped paths; where none is available the straight line is shown and marked. <span lang="zh-Hans">列表中到地铁站的距离为沿已测绘道路的步行距离；无法计算时显示直线距离并注明。</span></li></ul>'
    +'<p><a href="#method" id="abm">Method and sources <span lang="zh-Hans">方法与来源</span></a>'+(fa?' · <a href="'+fa.href+'" target="_blank" rel="noopener">Report a correction <span lang="zh-Hans">回报更正</span></a>':'')+'</p>';
   document.body.appendChild(dg);ab.onclick=()=>dg.showModal();dg.querySelector('.x').onclick=()=>dg.close();dg.addEventListener('click',e=>{if(e.target===dg)dg.close()});dg.querySelector('#abm').onclick=e=>{e.preventDefault();dg.close();show('method')}}
  map.zoomControl.setPosition('bottomright');
@@ -442,17 +458,20 @@ function enhance(){
  const list=[...D.churches].sort((a,b)=>a.d.localeCompare(b.d,'zh')||a.e.localeCompare(b.e));
  const SORT={d:(a,b)=>a.d.localeCompare(b.d,'zh')||a.e.localeCompare(b.e),e:(a,b)=>a.e.localeCompare(b.e),yr:(a,b)=>(a.yr||9999)-(b.yr||9999)||a.e.localeCompare(b.e),sm:(a,b)=>(b.sm||0)-(a.sm||0)||a.e.localeCompare(b.e),mt:(a,b)=>a._md-b._md,st:(a,b)=>a._sd-b._sd};
  D.churches.forEach(c=>{let m=null,d=1e9;D.metro.forEach(s=>{const k=KM(c.lat,c.lng,s[2],s[3]);if(k<d){d=k;m=s}});c._md=d;c._mn=m});
- const STN=[...new Map(D.metro.map(s=>[s[0],s])).values()];let nearMk=null;
+ const STN=[...new Map(D.metro.map(s=>[s[0],s])).values()];let nearMk=null,MW=null,mwReq=false;
+ const mwApply=()=>{if(!MW)return;D.churches.forEach(c=>{const w=MW.c[chBase(c)];let b=-1;if(w)w.forEach((v,i)=>{if(v!=null&&(b<0||v<w[b]))b=i});if(b>=0){c._md=w[b]/1000;c._mn=STN.find(s=>s[0]===MW.stations[b])||[MW.stations[b],''];c._mwk=true}
+   if(NEAR){const i=MW.stations.indexOf(NEAR[0]),v=w&&i>=0?w[i]:null;if(v!=null){c._sd=v/1000;c._swk=true}else{c._sd=KM(c.lat,c.lng,NEAR[2],NEAR[3]);c._swk=false}}})};
+ const mwLoad=()=>{if(MW||mwReq)return;mwReq=true;fetch('metro_walk.json').then(r=>r.json()).then(j=>{MW=j;mwApply();render()}).catch(()=>{mwReq=false})};
  const setNear=s=>{NEAR=s;if(nearMk){map.removeLayer(nearMk);nearMk=null}const o=$('#csort');let x=o.querySelector('option[value=st]');if(x)x.remove();
-  if(s){D.churches.forEach(c=>c._sd=KM(c.lat,c.lng,s[2],s[3]));x=document.createElement('option');x.value='st';x.textContent='Nearest to '+s[1]+' station 离'+s[0]+'站最近';o.appendChild(x);o.value='st';
+  if(s){D.churches.forEach(c=>{c._sd=KM(c.lat,c.lng,s[2],s[3]);c._swk=false});mwApply();mwLoad();x=document.createElement('option');x.value='st';x.textContent='Nearest to '+s[1]+' station 离'+s[0]+'站最近';o.appendChild(x);o.value='st';
    nearMk=L.circleMarker([s[2],s[3]],{radius:9,weight:3,color:css('--accent'),fillColor:css('--panel'),fillOpacity:1,interactive:false}).addTo(map);if($('#v-map').hidden)show('map');map.flyTo([s[2],s[3]],Math.max(map.getZoom(),12.5),{duration:.6})}else if(o.value==='st'||!o.value)o.value='d'};
- const render=()=>{const q=$('#cq').value.trim().toLowerCase(),sk=$('#csort').value;list.sort(SORT[sk]);
+ const render=()=>{const q=$('#cq').value.trim().toLowerCase(),sk=$('#csort').value;if(sk==='mt')mwLoad();list.sort(SORT[sk]);const HOW=w=>w?'（步行 on foot）':'（直线 straight line）';
   const sm=q.length>1?STN.filter(s=>s[0].includes(q)||s[1].toLowerCase().includes(q)).slice(0,5):[];
   $('#cst').innerHTML=sm.map(s=>`<button type="button" data-s="${s[0]}">Ⓜ ${s[1]} station <span lang="zh-Hans">${s[0]}站</span> · churches nearest to it <span lang="zh-Hans">离此站最近的教堂</span></button>`).join('');
   const AC=[];if(q)AC.push(['q','“'+$('#cq').value.trim()+'”']);if(CF.r)AC.push(['r',CF.r==='cath'?'Catholic 天主教':'Protestant 基督教']);if(CF.d)AC.push(['d',CF.d]);if(CF.s)AC.push(['s',CF.s==='reg'?'Official source 官方出处':'Church media only 仅教会媒体']);if(CF.y)AC.push(['y',{k:'Year known 年份已知',a:'Before 2000 · 2000 年前',b:'2000 or later · 2000 年及以后'}[CF.y]]);if(CF.z)AC.push(['z','Seats known 座位数已知']);if(NEAR)AC.push(['n','Near '+NEAR[1]+' 近'+NEAR[0]+'站']);
   $('#cact').innerHTML=AC.map(a=>`<button type="button" data-a="${a[0]}" aria-label="Remove filter 移除条件: ${a[1]}">${a[1]} ×</button>`).join('');const r=list.filter(c=>chFilter(c)&&(!q||(c.n+' '+c.e+' '+c.d+' '+(c.addr||'')).toLowerCase().includes(q)));
   $('#ccount').textContent=r.length+' of '+list.length+' churches · 共 '+list.length+' 间，显示 '+r.length+' 间';
-  $('#clist').innerHTML=r.map(c=>`<button type="button" role="listitem" data-k="${chKey(c)}">${c.e}<small lang="zh-Hans">${c.n} · ${c.d}${sk==='st'?' · <b>'+DST(c._sd)+'</b>（直线 straight line）':sk==='mt'&&c._mn?' · <b>'+DST(c._md)+'</b> '+c._mn[0]+'站（直线 straight line）':''}</small></button>`).join('')||'<p style="margin:8px;color:var(--muted);font-size:.84rem">No match · 没有符合的教堂</p>'};
+  $('#clist').innerHTML=r.map(c=>`<button type="button" role="listitem" data-k="${chKey(c)}">${c.e}<small lang="zh-Hans">${c.n} · ${c.d}${sk==='st'?' · <b>'+DST(c._sd)+'</b>'+HOW(c._swk):sk==='mt'&&c._mn?' · <b>'+DST(c._md)+'</b> '+c._mn[0]+'站'+HOW(c._mwk):''}</small></button>`).join('')||'<p style="margin:8px;color:var(--muted);font-size:.84rem">No match · 没有符合的教堂</p>'};
  $('#cq').oninput=render;render();
  const setF=()=>{document.querySelectorAll('#cfilt .chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===CF.r));$('#cf-d').value=CF.d;$('#cf-s').value=CF.s;$('#cf-y').value=CF.y;$('#cf-z').value=CF.z;render();applyYear()};
  $('#cf-y').onchange=e=>{CF.y=e.target.value;setF()};$('#cf-z').onchange=e=>{CF.z=e.target.value;setF()};
@@ -619,7 +638,14 @@ function method(){
  <p class="zh">沿 OSM 道路网络计算每个 100 米人口格到各教堂的步行距离，合并三项：两步移动搜寻法（高斯衰减 3 公里）、步行超过 1 公里的居民比例、到最近教堂的平均步行距离（上限 5 公里）。指数为三项在 74 个街道中的百分位平均值，数值越高表示步行可达的公开教堂建筑越少。指数不代表信仰或需要。</p>
  <h2>Expected Christians<span>预期基督徒</span></h2>
  <p>Census table 7-3 (residents by province of hukou, per subdistrict) × provincial Christian share from CFPS 2012 (Gai, R. H. and Gao, J. H. 2016, "Multiple-perspective analysis on the geological distribution of Christians in China", PEOPLE: International Journal of Social Sciences 2(1), table 1). Guangdong hukou and local residents use Guangdong's 0.68%. National benchmark: Lu Yunfeng, Wu Yue and Zhang Chunni (2019), 开放时代 2019(1), CFPS 2016 about 2.06%.</p>
- <h2>Other layers<span>其他图层</span></h2>
+ <h2>Walking ranges, station distances and comparing two measures<span>步行范围、地铁站距离及双指标比较</span></h2>
+<p>The shaded walking range of a selected church covers the paths that can be reached in 5, 10 and 20 minutes at 4.8 km/h (400, 800 and 1,600 m) along the same OpenStreetMap walking network as the index (Guangdong extract of 9 December 2026), drawn with a 40 m margin. It is a guide only: it ignores crossings, gates, slopes and opening hours, and depends on how completely paths are mapped. No range is drawn for churches whose position is approximate.</p>
+<p class="zh">所选教堂的步行范围，是以时速 4.8 公里沿 OpenStreetMap 步行路网（与指数所用相同，2026 年 12 月 9 日广东省数据）步行 5、10、20 分钟（400、800、1,600 米）可达的道路，外加 40 米边界绘成，仅供参考：未计过路设施、闸门、坡度及开放时间，亦取决于道路测绘是否完整。位置属约略的教堂不绘范围。</p>
+<p>Distances from churches to metro stations in the church list are walking distances along that network, rounded to 10 m, up to 12 km. Where no route is found the straight-line distance is shown and marked as such. Station positions come from OpenStreetMap and are station points, not individual exits.</p>
+<p class="zh">教堂列表中到地铁站的距离，为沿上述路网的步行距离（取至 10 米，上限 12 公里）；找不到路径时显示直线距离并注明。车站位置来自 OpenStreetMap，为车站点位而非个别出口。</p>
+<p>“Compare with a second measure” splits each of the two measures into thirds across the areas shown and colours each area by the pair of thirds it falls in (nine classes). It shows where two measures are high or low together; it does not show that one causes the other.</p>
+<p class="zh">「与第二指标比较」把两个指标各自按所显示地区分成三等分，再按每个地区所属的组合着色（共九类）。它显示两个指标在何处同高或同低，并不表示两者有因果关系。</p>
+<h2>Other layers<span>其他图层</span></h2>
  <ul><li>Metro and tram lines and stations, schools, border crossings and subdistrict boundaries: OpenStreetMap, retrieved 26 Nov 2026 (ODbL). School coverage is incomplete; lines under construction are not shown.</li>
  <li>Railways: OpenStreetMap, retrieved 26 Nov 2026. 11 passenger stations (4 high-speed, 3 conventional, 4 intercity); freight-only stations left out. Xili high-speed hub and other stations under construction are not shown. · 铁路取自 OSM；只列客运站，未含在建的西丽站等。</li>
  <li>Mission history: Guangdong Christian Council church histories (Basel and Rhenish missions).</li>
