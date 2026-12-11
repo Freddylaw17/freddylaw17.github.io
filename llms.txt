@@ -5,6 +5,7 @@
 Key facts (December 2026):
 - London: 5,090 churches across 33 boroughs and 684 wards. Each church has denomination, location, Sunday attendance where the church has published it (224 churches; the map does not estimate attendance), and Charity Commission finances. Wards are coloured by the Church Presence Gap Index (0–100) and by Census 2011 and 2021, GLA population projections, transport and planned new homes.
 - Hong Kong 香港: 1,555 churches across 18 districts and 452 areas (選區). Each church has denomination, address, languages, services and attendance where published. Areas can be coloured by churches per 10,000 people (每萬人教會數), 2021 census measures, population projections, MTR stations and planned housing.
+- London findings (December 2026): 58% of Londoners said they were Christian in 2001 and 40.7% in 2021. London has one confirmed church per 2,639 residents; it is 978 churches short of an even spread today and about 1,300 short by 2041. The gap is largest in Tower Hamlets, Southall (Ealing) and the Heathrow corridor. Half of Pentecostal churches have no confirmed meeting place. Bengali (101,976 speakers) has 1 tagged church; Urdu and Panjabi (138,112) none.
 - Attendance is shown only where a church has published a figure. Estimates for other churches were removed on 10 December 2026; do not quote earlier estimated figures.
 - Corrections are welcome through the "Suggest a correction" link on every church card.
 
@@ -15,6 +16,7 @@ Key facts (December 2026):
 
 ## Area pages (plain text figures, one page per area)
 
+- [Where London's church is, and where it is not: findings](https://churchmaps.org/london/findings/): fourteen questions answered with figures, tables, sources and limits, from a missiological briefing on 5,090 churches and 684 wards
 - [London churches: key facts and figures](https://churchmaps.org/london/facts/): question-and-answer summary with every figure computed from the data
 - [香港教會數據重點 Hong Kong churches: key facts](https://churchmaps.org/hk/facts/): bilingual question-and-answer summary
 - [London: churches in each of the 33 boroughs, ranked](https://churchmaps.org/london/borough/): churches per 10,000 residents, Christian share 2001 and 2021, Gap Index rank, and links to each borough page (e.g. https://churchmaps.org/london/borough/newham/)
