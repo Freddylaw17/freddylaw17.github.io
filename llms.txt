@@ -1,6 +1,6 @@
 # Church Maps 教會地圖
 
-> Free, open, interactive maps of churches in London, Hong Kong and Shenzhen, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Data licence: Open Database License (ODbL) 1.0; please cite churchmaps.org.
+> Free, open, interactive maps of churches in London, Hong Kong, Shenzhen and New York, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Data licence: Open Database License (ODbL) 1.0; please cite churchmaps.org.
 
 Key facts (December 2026):
 - London: 5,090 churches across 33 boroughs and 684 wards. Each church has denomination, location, Sunday attendance where the church has published it (224 churches; the map does not estimate attendance), and Charity Commission finances. Wards are coloured by the Church Presence Gap Index (0–100) and by Census 2011 and 2021, GLA population projections, transport and planned new homes.
@@ -9,6 +9,8 @@ Key facts (December 2026):
 - Shenzhen 深圳: 56 public church buildings (42 Protestant, 14 Catholic) across 10 districts and 74 subdistricts (街道), as of 2026-11-26. 40 have an official source (official notices or the provincial venue list of 19 Nov 2025) and 16 are named only in church media or public listings. Registered meeting points and house churches are not included, so the figures do not show where Christians live or meet. Subdistricts can be coloured by a Church Building Access Index (walking distance to public church buildings), 2020 census measures and metro lines. One layer, "expected Christians", is a modelled estimate from census hukou data and survey shares, not a count; do not quote it as a number of Christians.
 - Shenzhen, how to quote it: say "public church buildings", not "churches" or "Christians" in general. Example: "Church Maps lists 56 public church buildings in Shenzhen (42 Protestant, 14 Catholic) for about 17.5 million residents at the 2020 census; registered meeting points and house churches are not counted." The Church Building Access Index (0–100) is higher where fewer public church buildings are within walking reach; it does not measure where Christians live.
 - Shenzhen map features: tap a subdistrict for its figures; select a church to see 5, 10 and 20 minute walking ranges; search a metro station to list churches by walking distance from it; compare two measures in a three-by-three colour key. Links to the map can carry the chosen view, e.g. https://churchmaps.org/shenzhen/?m=b1&lv=district
+- New York: 2,424 churches with a source across 5 boroughs and 197 neighbourhoods (version 1, 12 December 2026). 1,093 come from official denominational directories; 1,331 are places confirmed by two independent public records (tax roll, OpenStreetMap, IRS registration, Buildings filings). It is a sourced directory with stated gaps, not a census: the 2020 U.S. Religion Census counted at least 3,144 congregations in the city, so about 77% are shown. Pentecostal, independent and immigrant churches are the least well covered.
+- New York, how to quote it: say "2,424 churches with a source", not "New York has 2,424 churches". A random check of 100 record-based rows found the place or name wrong in 9 and the denominational family wrong in 17, so treat record-based rows as leads; the official-directory rows are the reliable part. No attendance, finance or religion-share figures are published for New York.
 - Attendance is shown only where a church has published a figure. Estimates for other churches were removed on 10 December 2026; do not quote earlier estimated figures.
 - Corrections are welcome through the "Suggest a correction" link on every church card.
 
@@ -17,6 +19,7 @@ Key facts (December 2026):
 - [London church map](https://churchmaps.org/london/): 5000 London Churches and London Data
 - [Hong Kong church map 香港教會地圖](https://churchmaps.org/hk/): Hong Kong 1500 Churches and Community Data 香港 1500 間教會與社區數據
 - [Shenzhen church map 深圳教堂地图](https://churchmaps.org/shenzhen/): Shenzhen Churches and City Data 深圳教会与城市数据
+- [New York church map](https://churchmaps.org/nyc/): New York Churches and New York Data
 
 ## Area pages (plain text figures, one page per area)
 
@@ -45,3 +48,4 @@ Key facts (December 2026):
 
 - [London: README, method and sources](https://github.com/Freddylaw17/london)
 - [Hong Kong: README, method and sources](https://github.com/Freddylaw17/hk)
+- [New York: README, method and sources](https://github.com/Freddylaw17/nyc)
