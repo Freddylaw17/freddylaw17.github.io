@@ -817,7 +817,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         </div>
       </div>
       <div class="findbox"><input class="search" id="q" type="search" autocomplete="off" placeholder="Church or place" aria-label="Find a church"></div>
-      <div class="listhead"><span class="count" id="count"></span>
+      <div class="listhead"><span class="count" id="count" role="status" aria-live="polite"></span>
         <button class="xbtn" id="xcopy" title="Copy the churches in this list to paste into a spreadsheet">Copy list</button><button class="xbtn" id="xcsv" title="Download the churches in this list as a CSV file">CSV</button>
         <select id="sort" aria-label="Sort list"><option value="n">Sort: name</option><option value="b">Sort: borough</option><option value="nt">Sort: neighbourhood</option><option value="g">Sort: family</option></select>
         <span class="listkey">On each row: the church, its family and neighbourhood, and the evidence for it (an official directory, or two independent records). There is no ranking: American churches do not file public accounts.</span></div>
@@ -850,7 +850,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
     <button type="button" class="sidetog" id="sidetog" aria-expanded="true">◀ Hide panel</button>
     <div class="wlegend" id="wlegend"></div>
     <div class="mapbtns"><button class="pill" id="blegend">Hide legend ▾</button><button class="pill" id="bpts"></button></div>
-    <div class="card" id="card" hidden></div>
+    <div class="card" id="card" hidden tabindex="-1" role="region" aria-label="Details of the selected church or neighbourhood"></div>
   </main>
 </div>
 
@@ -959,19 +959,19 @@ function openCong(c,fly){S.sel=c.id;const n=ntaByName[c.nt];const nr=near(c);
   '<div class="acts">'+(c.w?'<a class="p" href="'+esc(c.w)+'" target="_blank" rel="noopener">Website</a>':'')+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">Directory page</a>':'')+(c.la!=null?'<a href="https://www.google.com/maps/dir/?api=1&destination='+c.la+','+c.lo+'" target="_blank" rel="noopener">Directions</a>':'')+'</div>'+
   '<dl><dt>Body</dt><dd>'+esc(c.dn||'not on any directory collected so far')+(c.al?'; also listed by '+esc(c.al):'')+'</dd><dt>Tradition</dt><dd>'+esc(c.t)+(c.tb=='directory'?'':' (from the '+(c.tb=='name'?'name only':esc(c.tb))+')')+'</dd><dt>Address</dt><dd>'+esc(c.a||'not given in the records')+'</dd><dt>Area</dt><dd>'+esc(c.nt||'not placed')+', '+esc(c.b)+'</dd>'+(c.L.length?'<dt>Languages</dt><dd>'+esc(c.L.join(', '))+'</dd>':'')+
   '<dt>Placed</dt><dd>'+({building:'on the church\'s own tax lot',address:'at the directory address or a neighbouring religious lot',zip:'by ZIP code only; no map point yet'}[c.p])+'</dd><dt>Evidence</dt><dd>'+(c.ti=='d'?'on the body\'s own public list; not checked on the street':'no directory collected so far lists it. Shown because independent records agree: '+esc(c.ev)+'. Name as written in '+esc(c.ns)+'. It may be a second building, or a congregation that has moved or closed')+'</dd></dl>'+
-  '<div class="acts"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform?usp=pp_url&entry.548406283='+encodeURIComponent('New York '+c.id+' '+c.n)+'" target="_blank" rel="noopener">Report a correction</a></div>'+
+  '<div class="acts"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform?usp=pp_url&entry.548406283='+encodeURIComponent('New York 紐約')+'&entry.1441570265='+encodeURIComponent(c.id)+'&entry.1167848096='+encodeURIComponent(c.n)+'" target="_blank" rel="noopener">Report a correction</a></div>'+
   (n?'<h3>Its neighbourhood: '+esc(n.n)+'</h3><dl>'+ntaRows(n)+'</dl>':'')+
   (nr.length?'<h3>Nearest churches shown</h3><ul>'+nr.map(([d,o])=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+' · '+(d<1000?Math.round(d/10)*10+' m':(d/1000).toFixed(1)+' km')+'</small></button></li>').join('')+'</ul>':'')+
   '<div class="ednote">Attendance, founding year and finances are not shown: no public source gives them for New York churches, and this map does not estimate them.</div>';
-  $('#card').hidden=false;if(S.view!='map')setView('map');if(fly&&c.la!=null)map.flyTo([c.la,c.lo],Math.max(map.getZoom(),15),{duration:.6});if(c.la!=null)S.force=true;render()}
+  $('#card').hidden=false;if(S.view!='map')setView('map');if(fly&&c.la!=null)map.flyTo([c.la,c.lo],Math.max(map.getZoom(),15),{duration:.6});if(c.la!=null)S.force=true;render();$('#card').focus({preventScroll:true})}
 function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.nt==n.n);
   $('#card').innerHTML='<button class="x" aria-label="Close">×</button><div class="tag">Neighbourhood · '+esc(n.b)+'</div><h2>'+esc(n.n)+'</h2>'+
   (n.res?'<dl><dt>Residents, 2020</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n)+'<dt>Church buildings per 10,000</dt><dd>'+fmt('lots',n.m.lots[0])+'</dd></dl>'+
    '<div class="acts"><button id="zoomnta">Zoom to this neighbourhood</button></div>'+
    '<h3>Shown here: '+here.length+' ('+here.filter(o=>o.ti=='d').length+' from official directories, '+here.filter(o=>o.ti=='s').length+' by two records)</h3>'+(n.u?'<p class="hint">'+n.u+' more place'+(n.u>1?'s':'')+' of worship appear'+(n.u>1?'':'s')+' in one record only and '+(n.u>1?'are':'is')+' not shown as '+(n.u>1?'points':'a point')+'.</p>':'')+(here.length?'<ul>'+here.map(o=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+'</small></button></li>').join('')+'</ul>':'<p class="hint">Nothing collected here yet. That does not mean there is no church.</p>')+
    '<div class="ednote">Percentages are survey estimates with a 90% margin of error (±). "Church buildings" are tax lots, not congregations.</div>':'<p>Not a residential area: a park, airport or cemetery.</p>');
-  $('#card').hidden=false;const z=$('#zoomnta');if(z)z.onclick=()=>map.fitBounds(l.getBounds(),{padding:[30,30]});render()}
-$('#card').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('x')){$('#card').hidden=true;S.sel=null;render();return}
+  $('#card').hidden=false;const z=$('#zoomnta');if(z)z.onclick=()=>map.fitBounds(l.getBounds(),{padding:[30,30]});render();$('#card').focus({preventScroll:true})}
+$('#card').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('x')){$('#card').hidden=true;S.sel=null;render();const q=$('#q');if(q)q.focus({preventScroll:true});return}
   if(b.dataset.c){const c=D.cong.find(o=>o.id==b.dataset.c);if(c)openCong(c,true)}});
 
 /* ---------- table */
