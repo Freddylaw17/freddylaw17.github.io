@@ -194,6 +194,16 @@ nav button[aria-selected="true"]{color:var(--accent-ink)}
  #mapcol>.caveat.clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;padding-bottom:0}
  #cavmore{display:block;align-self:flex-start;font:inherit;font-size:.8rem;border:0;background:transparent;color:var(--accent);padding:0;margin-top:-10px;cursor:pointer;text-decoration:underline}
 }
+@media (min-width:821px){
+ #chcard{bottom:26px;max-height:calc(100% - 84px)}
+ .leaflet-tooltip.hov{white-space:normal;width:max-content;max-width:300px}
+}
+@media (min-width:821px) and (max-width:1250px){
+ .hbtn .tx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hbtn{flex:none;min-width:40px;min-height:40px;text-align:center!important;font-size:1.05rem!important;padding:4px 8px!important}
+ header{flex-wrap:nowrap}nav{flex:0 1 auto}
+ #chcard{width:min(340px,calc(100% - 76px))}
+}
+@media (min-width:821px) and (max-width:1000px){#chcard{width:min(300px,calc(100% - 230px))}}
 </style></head><body>
 
 <a class="skip" href="#cq">Skip to church search 跳至教堂搜索</a>
@@ -415,6 +425,25 @@ function syncCh(){const on=['reg','med'].some(k=>$('#L-'+k).checked);$('#tgch').
 function touchify(){if(!matchMedia('(hover:none)').matches)return;['rail','metro','school','hist'].forEach(k=>layers[k]&&layers[k].eachLayer(l=>{if((l instanceof L.Marker||l instanceof L.CircleMarker)&&l.getTooltip&&l.getTooltip()&&!l.getPopup()){const c=l.getTooltip().getContent();l.bindPopup(typeof c==='function'?c(l):c,{maxWidth:240})}}))}
 function enhance(){
  touchify();
+ {const cardEl=$('#chcard'),mapEl=$('#map'),lg=$('#maplegend');let lgAuto=false,busy=false;
+  const hit=(a,b,g=0)=>a.left<b.right+g&&a.right>b.left-g&&a.top<b.bottom+g&&a.bottom>b.top-g;
+  const wide=()=>innerWidth>820;
+  // hover label: never on top of the open card
+  const sp=L.Tooltip.prototype._setPosition;
+  L.Tooltip.prototype._setPosition=function(pos){sp.call(this,pos);const el=this._container;if(!el)return;el.style.visibility='';
+   if(!wide()||cardEl.hidden)return;const c=cardEl.getBoundingClientRect();if(!hit(el.getBoundingClientRect(),c,6))return;
+   const d=this.options.direction;this.options.direction='left';sp.call(this,pos);this.options.direction=d;
+   const r=el.getBoundingClientRect(),m=mapEl.getBoundingClientRect();if(hit(r,c,6)||r.left<m.left)el.style.visibility='hidden'};
+  // legend folds away while it would sit under the card or fill a short map; the selected place moves clear of the card
+  const settle=()=>{if(!wide())return;const open=!cardEl.hidden;
+   if(lg){if(open&&lg.open&&hit(lg.getBoundingClientRect(),cardEl.getBoundingClientRect(),8)){lg.open=false;lgAuto=true}else if(!open&&lgAuto){lgAuto=false;if(mapEl.offsetHeight>=440)lg.open=true}}
+   if(!open||busy)return;let ll=null;if(selRing&&selRing.getLatLng)ll=selRing.getLatLng();else if(typeof sel!=='undefined'&&sel&&polyL)polyL.eachLayer(l=>{if(l.s===sel)ll=l.getBounds().getCenter()});
+   if(!ll)return;const q=map.latLngToContainerPoint(ll),m=mapEl.getBoundingClientRect(),c=cardEl.getBoundingClientRect(),cl=c.left-m.left;
+   if(cl<110||q.x<cl-24||q.y<c.top-m.top-24)return;busy=true;map.panBy([q.x-cl/2,0],{animate:true,duration:.35});setTimeout(()=>busy=false,600)};
+  const sweep=()=>{if(!wide()||cardEl.hidden)return;const c=cardEl.getBoundingClientRect();document.querySelectorAll('.leaflet-tooltip-pane .leaflet-tooltip').forEach(t=>{if(hit(t.getBoundingClientRect(),c,6))t.style.visibility='hidden'})};
+  map.on('moveend',sweep);
+  let tm;new MutationObserver(()=>{sweep();clearTimeout(tm);tm=setTimeout(settle,cardEl.hidden?0:750)}).observe(cardEl,{attributes:true,attributeFilter:['hidden'],childList:true});
+  if(lg&&wide()&&mapEl.offsetHeight<440&&!localStorage.getItem('szLegendSet'))lg.open=false}
  {const hd=document.querySelector('header');const fit=()=>{document.documentElement.style.setProperty('--hh',hd.offsetHeight+'px');setTimeout(()=>map.invalidateSize(),80)};fit();if(window.ResizeObserver)new ResizeObserver(fit).observe(hd);addEventListener('resize',fit)}
  {// district names step aside from church dots, then from each other
   const fix=()=>{if(!window.DLBL||$('#v-map').hidden)return;const mr=$('#map').getBoundingClientRect();const pts=ALLMK.filter(m=>map.hasLayer(m)).map(m=>{const q=map.latLngToContainerPoint(m.getLatLng());return[q.x+mr.left,q.y+mr.top,m.options.radius+3]});const used=[];
