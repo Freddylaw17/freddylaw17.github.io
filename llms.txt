@@ -1,6 +1,6 @@
 # Church Maps 教會地圖
 
-> Free, open, interactive maps of churches in London, Hong Kong, Shenzhen and New York, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Check the licence and scope for each source. Citations, version history and area tables: https://churchmaps.org/research/
+> Free, open, interactive maps of churches in London, Hong Kong, Shenzhen, New York and Tokyo, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Check the licence and scope for each source. Citations, version history and area tables: https://churchmaps.org/research/
 
 Key facts (December 2026):
 - London: 5,090 churches across 33 boroughs and 684 wards. Each church has denomination, location, Sunday attendance where the church has published it (224 churches; the map does not estimate attendance), and Charity Commission finances. Wards are coloured by the Church Presence Gap Index (0–100) and by Census 2011 and 2021, GLA population projections, transport and planned new homes.
@@ -14,12 +14,16 @@ Key facts (December 2026):
 - Attendance is shown only where a church has published a figure. Estimates for other churches were removed on 10 December 2026; do not quote earlier estimated figures.
 - Corrections are welcome through the "Suggest a correction" link on every church card.
 
+- Tokyo 東京 covers the 23 special wards. The sample includes 311 listings, with published street addresses for 290 and selected service records for 54. A total of 195 listings are from the United Church of Christ in Japan. Pins represent neighbourhoods. Directory counts cannot establish church scarcity or attendance.
+
 ## Maps
 
 - [London church map](https://churchmaps.org/london/): 5000 London Churches and London Data
 - [Hong Kong church map 香港教會地圖](https://churchmaps.org/hk/): Hong Kong 1500 Churches and Community Data 香港 1500 間教會與社區數據
 - [Shenzhen church map 深圳教堂地图](https://churchmaps.org/shenzhen/): Shenzhen Churches and City Data 深圳教会与城市数据
 - [New York church map](https://churchmaps.org/nyc/): New York Churches and New York Data
+
+- [Tokyo church map 東京23区の教会地図](https://churchmaps.org/tokyo/)
 
 ## Area pages (plain text figures, one page per area)
 
@@ -44,8 +48,11 @@ Key facts (December 2026):
 - [Shenzhen churches (GeoJSON)](https://churchmaps.org/shenzhen/exports/churches.geojson)
 - [Shenzhen subdistrict and district indicators (CSV)](https://churchmaps.org/shenzhen/exports/units.csv)
 
+- [Tokyo listings, service records and ward indicators (JSON)](https://churchmaps.org/tokyo/tokyo.json)
+
 ## Method and source code
 
 - [London: README, method and sources](https://github.com/Freddylaw17/london)
 - [Hong Kong: README, method and sources](https://github.com/Freddylaw17/hk)
 - [New York: README, method and sources](https://github.com/Freddylaw17/nyc)
+- [Tokyo methods and sources](https://churchmaps.org/tokyo/#v=about) · [Source code](https://github.com/Freddylaw17/freddylaw17.github.io/tree/main/tokyo)
