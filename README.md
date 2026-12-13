@@ -10,3 +10,5 @@ separate repositories served under this domain; the Shenzhen map is the `shenzhe
 
 This is the GitHub Pages user site (`freddylaw17.github.io`); its custom domain
 `churchmaps.org` (file `CNAME`) also applies to the project sites above.
+
+[Research and citations](research/README.md) covers the dated aggregate tables, how to reproduce them and how to review an archive candidate.

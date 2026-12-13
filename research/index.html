@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data &amp; citations · 數據與引用 | Church Maps</title>
+<meta name="description" content="Cite a Church Maps source revision, download area counts, check coverage and report corrections. 倫敦、香港、紐約及深圳教會地圖數據及引用方法。">
+<link rel="canonical" href="https://churchmaps.org/research/">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#f7f7fb;--panel:#fff;--ink:#17142e;--muted:#5b5875;--line:#e2e0ee;--accent:#3b2a8c;--accent-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#12101f;--panel:#1c1930;--ink:#f3f2fb;--muted:#b3afcc;--line:#2f2b48;--accent:#b9a8ff;--accent-ink:#17142e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang TC","Noto Sans TC",sans-serif}
+
+main{max-width:850px;margin:auto;padding:30px clamp(16px,4vw,36px) 50px}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header,nav,.links,.actions{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+header{justify-content:space-between;font-size:.94rem}
+h1{font-size:clamp(1.9rem,5vw,2.65rem);line-height:1.2;margin:1em 0 .35em}
+h2{margin:0;font-size:1.6rem}
+h2 span,h1 span{font-size:.7em;color:var(--muted);font-weight:500}
+p{margin:.55em 0}
+nav{gap:6px;margin:22px 0}
+nav a,button,.action{display:inline-flex;align-items:center;min-height:44px;padding:9px 13px;border-radius:9px;background:var(--panel);border:1px solid var(--line);font:inherit;font-weight:600;color:var(--accent);text-decoration:none;cursor:pointer}
+.action{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+nav a:hover,button:hover{border-color:var(--accent)}
+.action:hover{text-decoration:underline}
+section{margin:20px 0;background:var(--panel);padding:clamp(16px,4vw,28px);border-radius:16px;border:1px solid var(--line);scroll-margin-top:15px;overflow-wrap:anywhere}
+summary{cursor:pointer;padding:10px 0;color:var(--accent);font-weight:600}
+section:target{border-color:var(--accent)}
+.kicker{font-size:.93rem;font-weight:650;color:var(--accent);margin-top:4px}
+small,.secondary,footer{color:var(--muted);font-size:.94rem}
+.actions{margin:17px 0 12px;gap:9px}
+.citation{border-left:3px solid var(--accent);padding:12px 15px;margin:9px 0;background:var(--bg);font-size:.96rem;user-select:all}
+.links a{display:inline-block;padding:8px 0}
+footer{margin-top:26px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<header><a href="/">← Church Maps 教會地圖</a><a href="#guide">How to cite · 引用說明</a></header>
+<h1>Data &amp; citations <span lang="zh-Hant">數據與引用</span></h1>
+<p>Choose a city to check what was counted. Copy the citation for a fixed source revision or follow the map for current information.</p>
+<p class="secondary" lang="zh-Hant">按城市查看統計口徑，複製指定版本的引用資料，或前往地圖查看最新資料。</p>
+<nav aria-label="Cities">
+<a href="#london">London 倫敦</a>
+<a href="#hk">Hong Kong 香港</a>
+<a href="#nyc">New York 紐約</a>
+<a href="#shenzhen">Shenzhen 深圳</a>
+</nav>
+<section id="london" aria-labelledby="title-london">
+<h2 id="title-london">London <span lang="zh-Hant">倫敦</span></h2>
+<p class="kicker">5,090 directory records · 33 areas</p>
+<p>One record per directory ID, grouped by recorded borough including the City of London. A record can have an unconfirmed venue. This table does not count verified buildings or predict demand.</p>
+<p class="secondary" lang="zh-Hant">按名錄的行政區欄位統計，包含倫敦金融城。部分聚會地點尚未確認，記錄數不等於已核實的建築物數量。</p>
+<p class="secondary">Area counts · 13 Dec 2026 · <a href="https://github.com/Freddylaw17/london/blob/e1551321a5d6b8395a9e3a23176b1a83482928d2/data/LICENSE.md">ODbL 1.0</a> · <a href="https://github.com/Freddylaw17/london/blob/e1551321a5d6b8395a9e3a23176b1a83482928d2/NOTICE.md">Sources &amp; credits</a> · © OpenStreetMap contributors</p>
+<div class="actions"><a class="action" href="ChurchMaps-london-2026-12-13.csv" download>Borough counts · 分區統計 CSV</a><a href="/london/">Live map · 地圖 ↗</a></div>
+<p class="links"><a href="https://github.com/Freddylaw17/london/blob/e1551321a5d6b8395a9e3a23176b1a83482928d2/README.md#known-limits">Methods · 方法</a><a href="https://github.com/Freddylaw17/london/commits/main/">History · 版本</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform?usp=pp_url&amp;entry.548406283=London+%E5%80%AB%E6%95%A6">Report a correction · 更正</a></p>
+<details>
+<summary>Cite the area table · 引用分區表</summary>
+<p class="citation" id="table-london">Law, Freddy. (2026). ChurchMaps London — Church directory records by borough [Data table, 2026-12-13]. Church Maps. ChurchMaps-london-2026-12-13.csv. Derived from 5000 London Churches and London Data, https://github.com/Freddylaw17/london/tree/e1551321a5d6b8395a9e3a23176b1a83482928d2</p>
+<div class="actions"><button type="button" aria-label="Copy London area table citation" data-copy="table-london" hidden>Copy table citation · 複製分區表引用</button><small role="status"></small></div>
+</details>
+<p><strong>Fixed source · 指定來源版本</strong> <a href="https://github.com/Freddylaw17/london/tree/e1551321a5d6b8395a9e3a23176b1a83482928d2">e155132</a></p>
+<p class="citation" id="cite-london">Law, Freddy. (2026). 5000 London Churches and London Data [Map and data, revision e155132]. Church Maps. https://github.com/Freddylaw17/london/tree/e1551321a5d6b8395a9e3a23176b1a83482928d2</p>
+<div class="actions"><button type="button" aria-label="Copy London citation" data-copy="cite-london" hidden>Copy citation · 複製引用</button><small role="status"></small></div>
+</section>
+<section id="hk" aria-labelledby="title-hk">
+<h2 id="title-hk">Hong Kong <span lang="zh-Hant">香港</span></h2>
+<p class="kicker">1,555 congregation records · 18 districts</p>
+<p>1,510 records have a district and 45 have none. The final row keeps all 45 in the city total. Congregations sharing a building count separately.</p>
+<p class="secondary" lang="zh-Hant">1,510 筆有行政區，另有 45 筆未分區，列於表末並計入全港總數。同址堂會分開計算。</p>
+<p class="secondary">Area counts · 13 Dec 2026 · <a href="https://github.com/Freddylaw17/hk/blob/78f4d00c794853f8315806f90bf0772226b53374/data/LICENSE.md">ODbL 1.0</a> · <a href="https://github.com/Freddylaw17/hk/blob/78f4d00c794853f8315806f90bf0772226b53374/NOTICE.md">Sources &amp; credits</a> · © OpenStreetMap contributors</p>
+<div class="actions"><a class="action" href="ChurchMaps-hk-2026-12-13.csv" download>District counts · 十八區統計 CSV</a><a href="/hk/">Live map · 地圖 ↗</a></div>
+<p class="links"><a href="/hk/#method">Methods · 方法</a><a href="https://github.com/Freddylaw17/hk/commits/main/">History · 版本</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform?usp=pp_url&amp;entry.548406283=Hong+Kong+%E9%A6%99%E6%B8%AF">Report a correction · 更正</a></p>
+<details>
+<summary>Cite the area table · 引用分區表</summary>
+<p class="citation" id="table-hk">Law, Freddy. (2026). ChurchMaps Hong Kong — Congregation records by district 香港各區堂會記錄數目 [Data table, 2026-12-13]. Church Maps. ChurchMaps-hk-2026-12-13.csv. Derived from Hong Kong 1500 Churches and Community Data, https://github.com/Freddylaw17/hk/tree/78f4d00c794853f8315806f90bf0772226b53374</p>
+<div class="actions"><button type="button" aria-label="Copy Hong Kong area table citation" data-copy="table-hk" hidden>Copy table citation · 複製分區表引用</button><small role="status"></small></div>
+</details>
+<p><strong>Fixed source · 指定來源版本</strong> <a href="https://github.com/Freddylaw17/hk/tree/78f4d00c794853f8315806f90bf0772226b53374">78f4d00</a></p>
+<p class="citation" id="cite-hk">Law, Freddy. (2026). Hong Kong 1500 Churches and Community Data [Map and data, revision 78f4d00]. Church Maps. https://github.com/Freddylaw17/hk/tree/78f4d00c794853f8315806f90bf0772226b53374</p>
+<div class="actions"><button type="button" aria-label="Copy Hong Kong citation" data-copy="cite-hk" hidden>Copy citation · 複製引用</button><small role="status"></small></div>
+</section>
+<section id="nyc" aria-labelledby="title-nyc">
+<h2 id="title-nyc">New York <span lang="zh-Hant">紐約</span></h2>
+<p class="kicker">A directory with gaps · 名錄並非普查</p>
+<p>Coverage varies by neighbourhood and denomination. A community label inferred from a name cannot verify a service language. Check the card before citing. In Compare, use CSV to export your filtered list.</p>
+<p class="secondary" lang="zh-Hant">各區和宗派的收錄程度不同。名稱推斷的族群標籤無法確認崇拜語言，引用前請查看個別記錄的依據。可在比較頁下載篩選結果。</p>
+
+<div class="actions"><a class="action" href="/nyc/#v=table">Compare &amp; export · 比較及匯出</a><a href="/nyc/">Live map · 地圖 ↗</a></div>
+<p class="links"><a href="/nyc/#v=about">Methods · 方法</a><a href="https://github.com/Freddylaw17/nyc/commits/main/">History · 版本</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform?usp=pp_url&amp;entry.548406283=New+York+%E7%B4%90%E7%B4%84">Report a correction · 更正</a></p>
+<p><strong>Fixed source · 指定來源版本</strong> <a href="https://github.com/Freddylaw17/nyc/tree/a073aac61ab2d55c41987f7e4f6c36f97e8e7fb7">a073aac</a></p>
+<p class="citation" id="cite-nyc">Law, Freddy. (2026). New York Churches and New York Data [Map and data, revision a073aac]. Church Maps. https://github.com/Freddylaw17/nyc/tree/a073aac61ab2d55c41987f7e4f6c36f97e8e7fb7</p>
+<div class="actions"><button type="button" aria-label="Copy New York citation" data-copy="cite-nyc" hidden>Copy citation · 複製引用</button><small role="status"></small></div>
+</section>
+<section id="shenzhen" aria-labelledby="title-shenzhen">
+<h2 id="title-shenzhen">Shenzhen <span lang="zh-Hans">深圳</span></h2>
+<p class="kicker">Public buildings · 10 districts &amp; 74 subdistricts</p>
+<p>The map covers publicly documented church buildings. It does not measure where people worship. Use one geographic level at a time to avoid counting a building twice.</p>
+<p class="secondary" lang="zh-Hans">仅统计有公开资料的教堂建筑，不能据此推断信徒的聚会地点。请分别使用区或街道数据，避免重复计算。</p>
+
+<div class="actions"><a class="action" href="/shenzhen/exports/units.csv" download>Area indicators · 分区指标 CSV</a><a href="/shenzhen/">Live map · 地圖 ↗</a></div>
+<p class="links"><a href="/shenzhen/#method">Methods · 方法</a><a href="https://github.com/Freddylaw17/freddylaw17.github.io/commits/main/shenzhen/">History · 版本</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform?usp=pp_url&amp;entry.548406283=Shenzhen+%E6%B7%B1%E5%9C%B3">Report a correction · 更正</a></p>
+<p><strong>Fixed source · 指定來源版本</strong> <a href="https://github.com/Freddylaw17/freddylaw17.github.io/tree/51e45d14c7b735967cd1a13f379eb4166ae2144f/shenzhen">51e45d1</a></p>
+<p class="citation" id="cite-shenzhen">Law, Freddy. (2026). Shenzhen Churches and City Data [Map and data, revision 51e45d1]. Church Maps. https://github.com/Freddylaw17/freddylaw17.github.io/tree/51e45d14c7b735967cd1a13f379eb4166ae2144f/shenzhen</p>
+<div class="actions"><button type="button" aria-label="Copy Shenzhen citation" data-copy="cite-shenzhen" hidden>Copy citation · 複製引用</button><small role="status"></small></div>
+</section>
+<footer id="guide">
+<h2>How to cite <span lang="zh-Hant">引用說明</span></h2>
+<p>Use the table citation for the dated area counts. For a live map, record the URL, access date, filters, selected population and weights. Use a fixed revision only if it matches your data. The source links identify GitHub revisions. A DOI for an archived table applies only to that table.</p>
+<p lang="zh-Hant">引用分區數字時，請選用相應日期的分區表引用。引用即時地圖時，請記錄網址、查閱日期、篩選條件、人口定義和權重。請核對引用版本與資料相符。分區表的 DOI 只適用於該表。</p>
+<p>Directory coverage changes over time. Check local evidence before interpreting differences as openings or closures. Use the correction form above and avoid personal details.</p>
+<p lang="zh-Hant">名錄收錄範圍會變動，堂會數目增減的原因須另行核實。更正資料請使用上方表格，避免填寫個人資料。</p>
+<a href="https://github.com/Freddylaw17/freddylaw17.github.io/tree/main/research">Reproduce the tables · 重算分區表</a>
+</footer>
+</main>
+<script>
+for (const button of document.querySelectorAll('[data-copy]')) {
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    const text = document.getElementById(button.dataset.copy);
+    const status = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(text.textContent);
+      status.textContent = 'Copied · 已複製';
+    } catch {
+      const selection = window.getSelection();
+      if (selection) selection.selectAllChildren(text);
+      status.textContent = 'Copy the citation above · 請手動複製上方文字';
+    }
+  });
+}
+</script>
+</body>
+</html>
