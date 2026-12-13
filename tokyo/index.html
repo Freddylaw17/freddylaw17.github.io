@@ -8,23 +8,34 @@
 <meta property="og:description" content="Explore 311 listings and compare community data across Tokyo’s 23 special wards. 収録教会と地域データを地図で探せます。">
 <meta property="og:url" content="https://churchmaps.org/tokyo/">
 <meta property="og:image" content="https://churchmaps.org/tokyo/preview.png">
-<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"></head>
-<body>
-<header id="header"></header>
-<main>
-<section id="map" aria-label="Map">
-<canvas id="canvas" tabindex="0"></canvas>
-<div id="markers"></div>
-<div id="layers"></div>
-<div id="navigation"></div>
-<div id="legend"></div>
-<div id="credits"><button data-do="about">© OpenStreetMap · MLIT · Geolonia</button></div>
-<div id="scale"></div>
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="mark.svg"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+</head><body>
+<header id="head"></header>
+<main id="shell">
+ <aside id="side">
+  <nav id="tabs"></nav>
+  <div id="filters"></div>
+  <div id="find"><label id="search"></label><div id="suggest" hidden></div></div>
+  <div id="results"></div>
+ </aside>
+ <section id="workspace">
+  <div id="map">
+   <canvas id="canvas" tabindex="0"></canvas>
+   <div id="pinHint" hidden></div><div id="controls"></div>
+   <button id="fold" data-act="fold"></button>
+   <div id="legend" hidden></div><div id="credits"></div>
+   <div id="hover" hidden></div>
+  </div>
+  <div id="bar"></div>
+  <section id="details" tabindex="-1" hidden></section>
+ </section>
+ <section id="compare" hidden></section>
+ <section id="article" hidden></section>
+</main>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div>
 <div id="busy">Loading Tokyo…　読み込み中</div>
-</section>
-<aside id="aside"><button id="handle" data-do="toggle" aria-label="Expand directory"><span></span></button>
-<div id="top"></div><div id="list"></div><div id="details" hidden></div></aside>
-<section id="compare" hidden></section></main>
-<dialog id="modal"></dialog><div id="status" role="status" class="vh"></div>
 <noscript>Enable JavaScript to explore the map.</noscript>
-<script src="app.js" defer></script></body></html>
+<script src="app.js?v=2" defer></script></body></html>
