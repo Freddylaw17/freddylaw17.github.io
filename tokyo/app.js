@@ -1,5 +1,5 @@
 'use strict';
-const $=id=>document.getElementById(id), mobile=()=>matchMedia('(max-width:740px)').matches;
+const $=id=>document.getElementById(id), mobile=()=>matchMedia('(max-width:820px)').matches;
 const shapes={
 map:'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z M9 3v16 M15 5v16',
 chart:'M3 20h18 M5 16v-5h3v5z M11 16V4h3v12z M17 16V8h3v8z',
@@ -19,8 +19,11 @@ sort:'M8 20V4L4 8M16 4v16l4-4',list:'M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1
 const ic=(k,cl='')=>'<svg viewBox="0 0 24 24" aria-hidden="true" class="'+cl+'"><path d="'+shapes[k]+'"/></svg>';
 const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const n=x=>x.toLocaleString('en-US'),pct=x=>(x*100).toFixed(1)+'%',sign=x=>(x>0?'+':'')+pct(x),fmt=x=>x.toFixed(2)+'×';
-let offsetY=0;
-let ja=new URLSearchParams(location.search).get('lang')==='ja',compare=false,layer='church',query='',ward='',aff='',lang='',inperson=false,active='',group=[],sorting=[1,-1],country='all',D,W,C,S,paths={},ext=[],ctx,os={},cw=0,ch=0,base=1,z=1,cx=-875,cy=-600,hover='',anim=0,smallMap=false;
+let ja=false, layer='res',query='',ward='',aff='',lang='',inperson=false,active='',profile='',scope='',kind='',address=false,country='all',
+    D,W,C,S,geo,paths={},ctx,os={},cw=0,ch=0,base=1,z=1,cx=-875,cy=0,hover='',anim=0;
+let mode='map',panel='c',folded=false,points=false,legend=!mobile(),labels=true,roads=false,parks=false,water=true,palette='heat',
+    band=-1,table='wards',wardSort=[1,-1],churchSort=[0,1],rows=[],focusChurch='',mapDirty=true,limit=40,showMore=false;
+Object.assign(shapes,{table:'M3 5h18v14H3zM3 10h18M3 15h18M9 5v14',eye:'M2 12S5 5 12 5 22 12 22 12 19 19 12 19 2 12 2 12 M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',off:'M3 3l18 18M9 5q9-1 13 7l-3 4M6 7l-4 5q6 10 15 5M10 10q-2 5 4 4',copy:'M10 14a5 5 0 0 0 7 0l3-3a5 5 0 1 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 1 0 7 7l2-2'});
 const t=(a,b)=>ja?b:a, title=c=>ja?c.name_ja:c.name_en,other=c=>ja?c.name_en:c.name_ja,wt=w=>ja?w.ward_ja:w.ward_en,wby=k=>W.find(w=>w.code===k),cby=id=>C.find(c=>c.id===id),serv=c=>S.filter(s=>s.church_id===c.id);
 const xpix=a=>(a-139.75)*90000,ypix=a=>(35.68-a)*110900;
 const coords=[[139.754,35.687],[139.781,35.664],[139.733,35.650],[139.709,35.698],[139.746,35.719],[139.790,35.712],[139.822,35.703],[139.814,35.657],[139.726,35.616],[139.686,35.634],[139.727,35.571],[139.629,35.638],[139.691,35.667],[139.664,35.715],[139.619,35.695],[139.712,35.734],[139.739,35.765],[139.782,35.741],[139.683,35.766],[139.611,35.747],[139.799,35.778],[139.861,35.751],[139.874,35.686]];
@@ -42,304 +45,536 @@ const languages={Japanese:'日本語',English:'英語',Chinese:'中国語',Korea
 const recurr={'3rd Sunday':'第3日曜','4th Sunday':'第4日曜','Every Saturday':'毎週土曜','Every Sunday':'毎週日曜','2nd, 3rd, 4th Sundays':'第2・3・4日曜','2nd Sunday':'第2日曜',Sunday:'日曜','2nd Saturday':'第2土曜','1st Sunday':'第1日曜','2nd, 4th Sundays':'第2・4日曜','Most Sundays':'通常の日曜','Excludes 3rd Sunday':'第3日曜を除く'};
 const serviceNotes={'U128':['台湾語の表記は教区資料によります。','中国語の種類は未確認です。','台湾語礼拝との重複を要確認。'],'P001':['日本語ページは13:30、英語ページは14:30と記載。','中国語の種類は未確認です。'],'P002':['通訳なし。','日本語の同時通訳あり。','暫定休止中。'],'P003':['オンラインのみ。','大久保会堂。他の土曜は場所が変わる場合があります。'],'C001':['手話あり。','','','マリア聖堂。','','マリア聖堂。','マリア聖堂。'],'C004':['イエズス会中国センター。復活祭・聖霊降臨祭は正午から。'],'O001':['聖体礼儀。使用言語は未確認です。'],'O002':['第2日曜は代式祈祷。教会にご確認ください。']};
 const opt=(v,k,label)=>'<option value="'+esc(k)+'" '+(k===v?'selected':'')+'>'+esc(label)+'</option>';
-const button=(doit,icon,label,cls='ico')=>'<button class="'+cls+'" data-do="'+doit+'" title="'+esc(label)+'" aria-label="'+esc(label)+'">'+ic(icon)+'</button>';
 const link=(url,label)=>'<a class="ext" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+ic('link')+'</a>',src=(k,label=k)=>link(D.sources[k],label);
 const nameLang=k=>k?k.split(' / ').map(l=>ja?languages[l]:l).join(' / '):t('Language unconfirmed','言語未確認');
-const metric=()=>({church:[t('Churches','教会'),'church',null,null],res:[t('Residents','人口'),'people',w=>w.register_20260101.all,n,t('Registered residents · Jan 2026','住民基本台帳人口・2026年1月')],foreign:[t('Foreign resident share','外国人比率'),'globe',w=>w.register_20260101.foreign/w.register_20260101.all,pct,t('Share of residents · Jan 2026','外国人住民の割合・2026年1月')],day:[t('Daytime population ratio','昼夜間人口比率'),'sun',w=>w.census_2020.daytime/w.census_2020.resident,fmt,t('Daytime / resident population · 2020','昼間人口 ÷ 常住人口・2020年')],future:[t('Projected growth','人口増減予測'),'chart',w=>w.projections_202503[4].resident/w.census_2020.resident-1,sign,t('Projected resident change · 2020–45','常住人口の増減予測・2020～45年')],nation:[t('Nationality or region','国籍・地域'),'people',w=>w.foreign_20261001[country],n,t('Registered residents · Oct 2026','外国人住民・2026年10月')]}),stat=(w,key)=>{let m=metric()[key];return m[3](m[2](w))};
-function setHeader(){
- document.documentElement.lang=ja?'ja':'en';
- $('header').innerHTML='<button class="brand" data-do="home" aria-label="ChurchMaps Tokyo"><img src="mark.svg" alt="">ChurchMaps<span class="city">'+t('Tokyo<i>東京</i>','東京<i>Tokyo</i>')+'</span></button><nav>'+[['map','map',t('Map','地図')],['compare','chart',t('Compare wards','区別比較')]].map(([a,i,s],j)=>'<button class="'+(compare===!!j?'on':'')+'" data-do="'+a+'" aria-label="'+s+'" aria-pressed="'+(compare===!!j)+'">'+ic(i)+'<span class="navtext">'+s+'</span></button>').join('')+'</nav><div class="tools"><button class="quiet" data-do="about" aria-label="'+t('About the data','データについて')+'">'+ic('info')+'<span class="tooltext">'+t('About the data','データについて')+'</span></button><button class="box" data-do="locale">'+ic('globe')+t('日本語','English')+'</button></div>';
- $('map').inert=$('aside').inert=compare;$('map').ariaLabel=t('Map','地図');
- $('handle').ariaLabel=t('Expand or collapse list','一覧の開閉');$('canvas').ariaLabel=t('Tokyo map. Use arrow keys to pan, plus and minus to zoom.','東京地図。矢印キーで移動、プラス・マイナスで拡大縮小。');
-}
-function setSearch(){
- $('top').innerHTML='<div class="row titles"><div class="flex"><h1>'+t('Church directory','教会一覧')+'</h1><span id="num" class="tag count"></span></div><div class="flex">'+button('csv','download',t('Download filtered CSV','検索結果をCSVで保存'))+button('toggle',$('aside').classList.contains('open')?'down':'up',t('Toggle directory','一覧の開閉'),'ico mobonly')+'</div></div><label class="search">'+ic('search')+'<input id="query" type="search" autocomplete="off" placeholder="'+t(mobile()?'Search churches or areas':'Search churches or neighbourhoods','教会名・地域名で検索')+'" aria-label="'+t('Search churches or neighbourhoods','教会名・地域名で検索')+'" value="'+esc(query)+'"></label><div class="filters"><label><select id="ward" aria-label="'+t('Ward','区')+'">'+opt(ward,'',t('All wards','すべての区'))+[...W].sort((a,b)=>ja?0:wt(a).localeCompare(wt(b))).map(w=>opt(ward,w.code,wt(w))).join('')+'</select></label><label><select id="aff" aria-label="'+t('Church group','教派')+'">'+opt(aff,'',t('All traditions','すべての教派'))+['Protestant','Catholic','Orthodox'].map(k=>opt(aff,k,trad(k))).join('')+'<optgroup label="'+t('Protestant groups','プロテスタントの教団')+'">'+Object.keys(groups).filter(k=>!['Catholic','Orthodox'].includes(k)).map(k=>opt(aff,k,k==='Unconfirmed'?t('Unconfirmed group','所属未確認'):(!ja&&k==='Japan Baptist Convention'?'Japan Baptist Convention':groups[k][ja?1:0]))).join('')+'</optgroup></select></label>'+button('filters','filters',t('Worship filters','礼拝で絞り込み'),'ico'+(lang||inperson?' active':''))+'</div><div class="row result" id="result"></div>';
- $('query').oninput=e=>{query=e.target.value;group=[];update(true);moveForFilter()};$('query').onfocus=()=>expand(true);
- $('ward').onchange=e=>chooseWard(e.target.value);$('aff').onchange=e=>{aff=e.target.value;group=[];update(true);moveForFilter();expand(true)};
-}
+const metric=()=>({res:[t('Resident population','常住人口'),'people',w=>w.register_20260101.all,n,t('Registered residents · Jan 2026','住民基本台帳人口・2026年1月')],foreign:[t('Foreign resident share','外国人比率'),'globe',w=>w.register_20260101.foreign/w.register_20260101.all,pct,t('Share of residents · Jan 2026','外国人住民の割合・2026年1月')],day:[t('Daytime population ratio','昼夜間人口比率'),'sun',w=>w.census_2020.daytime/w.census_2020.resident,fmt,t('Daytime / resident population · 2020','昼間人口 ÷ 常住人口・2020年')],future:[t('Projected growth to 2045','2045年までの人口増減予測'),'chart',w=>w.projections_202503[4].resident/w.census_2020.resident-1,sign,t('Projected resident change · 2020–45','常住人口の増減予測・2020～45年')],nation:[t('Nationality or region','国籍・地域'),'people',w=>w.foreign_20261001[country],n,t('Registered residents · Oct 2026','外国人住民・2026年10月')]}),stat=(w,key)=>{let m=metric()[key];return m[3](m[2](w))};
 const normalize=s=>s.normalize('NFKC').normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').toLowerCase().replace(/[\s\-’'.]/g,'');
-function filtered(skipWard=false){
- let q=normalize(query);
- return C.filter(c=>(!q||c.search.includes(q))&&(skipWard||!ward||ward===c.ward_code)&&(!aff||aff===c.tradition||aff===c.affiliation)&&(!(lang||inperson)||serv(c).some(s=>s.status!=='Suspended'&&(!lang||s.language?.split(' / ').includes(lang))&&(!inperson||s.mode==='On site')))&&(!group.length||group.includes(c.id)))
-}
-function card(c){
- const g=groups[c.affiliation];
- return '<button class="entry" data-church="'+c.id+'" style="--hue:'+g[2]+';--tint:'+g[3]+'"><span class="churchicon">'+ic('church')+'</span><span class="copy"><span class="ename">'+esc(title(c))+'</span><span class="original">'+esc(other(c))+'</span><span class="where">'+ic('pin')+wt(wby(c.ward_code))+' <em>·</em> <span>'+abbr(c)+'</span></span></span>'+ic('right','end')+'</button>'
-}
-function profile(w){
- return '<div class="profile"><div class="row"><h2>'+wt(w)+(ja?'':' <small>'+w.ward_ja+'</small>')+'</h2><button data-ward="" class="textlink">'+t('All wards','全区')+'</button></div><div class="stats"><div><small>'+t('Residents · 2026','人口・2026年')+'</small><b>'+stat(w,'res')+'</b></div><div><small>'+t('Foreign share · 2026','外国人比率・2026年')+'</small><b>'+stat(w,'foreign')+'</b></div><div><small>'+t('Day / resident · 2020','昼夜比・2020年')+'</small><b>'+stat(w,'day')+'</b></div><div><small>'+t('Growth · 2020–45 est.','人口増減予測・2020～45年')+'</small><b>'+stat(w,'future')+'</b></div></div><button class="textlink" data-profile="'+w.code+'">'+t('Full ward profile','区の詳細')+' '+ic('chart')+'</button></div>'
-}
-function update(reset=false){
- let rows=filtered(),wardCount=new Set(rows.map(c=>c.ward_code)).size;$('num').textContent=rows.length;$('status').textContent=rows.length+t(' listings','件');let f=!!(ward||query||lang||aff||group.length||inperson);
- $('result').innerHTML='<span>'+(group.length?t('Selected neighbourhood','選択した町丁目'):lang?nameLang(lang)+(inperson?t(' · On site','・対面'):''):inperson?t('On-site schedules','対面礼拝'):t('Sample across ','調査対象 ')+wardCount+t(wardCount===1?' ward':' wards','区'))+'</span>'+(f?'<button class="textlink" data-do="clear">'+t('Clear filters','絞り込み解除')+'</button>':'<button class="textlink" data-do="filters">'+ic('globe')+t('Languages','言語')+'</button>');
- $('ward').classList.toggle('changed',!!ward);$('aff').classList.toggle('changed',!!aff);
- $('top').querySelector('[data-do="csv"]').disabled=!rows.length;
- $('list').innerHTML=(ward?profile(wby(ward)):'')+(rows.length?rows.map(card).join(''):'<div class="empty"><h3>'+t('No matches in this sample','該当する登録がありません')+'</h3><p>'+t('Other congregations may serve this area. Try a broader search.','未掲載の教会もあります。条件を変えて検索してください。')+'</p><button class="box" data-do="clear">'+t('Clear filters','絞り込み解除')+'</button></div>');
- if(reset)$('list').scrollTop=0;
- $('details').hidden=!active;$('aside').classList.toggle('detail',!!active);$('top').inert=!!active;$('list').inert=!!active;if(active)detail(cby(active));draw()
-}
-function detail(c){
- const w=wby(c.ward_code),s=serv(c),groupLabel=ja?(c.affiliation==='Unconfirmed'?'未確認':abbr(c)):c.affiliation==='UCCJ'?'United Church of Christ in Japan':c.affiliation;
- const url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent((c.address_ja||'東京都'+w.ward_ja)+' '+c.name_ja);
- $('details').innerHTML='<div class="row"><button data-do="back" class="back">'+ic('back')+t('Directory','一覧に戻る')+'</button><button data-profile="'+w.code+'" class="textlink">'+wt(w)+' '+ic('chart')+'</button></div><h2 class="detailTitle">'+esc(title(c))+'</h2><div class="alt">'+esc(other(c))+'</div><span class="tag">'+trad(c.tradition)+'</span> <span class="tag">'+(ja?({Church:'教会','Mission station':'伝道所',Cathedral:'大聖堂'})[c.listing]:c.listing)+'</span><div class="note"><strong>'+(c.address_ja?t('Published address','掲載住所'):t('Approximate location','町丁目の代表点'))+'</strong><p>'+esc(c.address_ja||(w.ward_ja+c.town))+(c.postcode?'　〒'+c.postcode:'')+'</p><p>'+t('The pin marks the neighbourhood. Check the current venue before travelling.','地図のピンは町丁目の代表点です。訪問前に礼拝場所をご確認ください。')+'</p><div class="links">'+link(url,t('Search Google Maps','Google マップで検索'))+link(location.pathname+(ja?'?lang=ja':'')+'#church='+c.id,t('Link to listing','個別リンク'))+'</div></div>'+facts([[t('Affiliation','所属'),groupLabel],[t('Source','出典'),src(c.source,(c.source==='NSKK'?'NSKK · 2022':c.tradition==='Catholic'?t('Parish page','教区の案内'):c.source))],...(c.listed_access?[[t('Access','アクセス'),esc(c.listed_access)]]:[])])+'<h3 class="sectionhead">'+(c.tradition==='Catholic'?t('Mass times','ミサの時間'):t('Worship services','礼拝案内'))+'</h3>'+(s.length?'<p class="small">'+t('Selected published times in Japan Standard Time. Confirm changes with the church.','掲載例は日本時間です。最新の案内は教会にご確認ください。')+'</p>'+s.map((r,i)=>'<div class="service"><div class="row"><strong>'+nameLang(r.language)+'</strong><b class="'+(r.status!=='Listed'?'warn':'')+'">'+(r.status==='Suspended'?t('Suspended','休止中'):r.time_jst||t('Time disputed','時刻要確認'))+'</b></div><small>'+(ja?recurr[r.recurrence]:r.recurrence)+' · '+(r.mode==='Online'?t('Online','オンライン'):t('In person','対面'))+'</small><p>'+esc(ja?(serviceNotes[c.id]?.[i]||''):r.note)+'</p>'+src(r.source,t('Schedule','礼拝案内'))+(r.second_source?'　'+src(r.second_source,t('Second source','別の案内')):'')+'</div>').join(''):'<p class="note">'+t('No schedule has been checked for this listing. Follow its source for further details.','礼拝時間・言語は未確認です。出典をご確認ください。')+'</p>')+'<button class="box" data-ward="'+w.code+'">'+t('Explore '+w.ward_en+' ward',w.ward_ja+'の教会を表示')+'</button>';
- $('details').scrollTop=0
-}
 const facts=arr=>'<dl class="facts">'+arr.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+b+'</dd></div>').join('')+'</dl>';
-function expand(on){$('aside').classList.toggle('open',on);$('handle').setAttribute('aria-expanded',String(on));let b=$('top').querySelector('[data-do="toggle"]');if(b)b.innerHTML=ic(on?'down':'up')}
-function moveForFilter(){if(ward)fitWard(ward);else go(-875,-600,1)}
-function chooseWard(id){active='';ward=id;group=[];compare=false;setHeader();$('compare').hidden=true;setSearch();expand(true);update(true);moveForFilter()}
-function openChurch(id){if(layer!=='church'){layer='church';controls()}active=id;let c=cby(id);expand(false);update();go(c.x,c.y+((mobile()?ch*.25:0)/(base*5)),5)}
-function clearAll(home){ward=aff=query=lang=active='';inperson=false;group=[];if(home){layer='church';country='all';compare=false;$('compare').hidden=true;setHeader();controls();expand(false)}setSearch();update(true);moveForFilter()}
-const colors=['#d8ece5','#a1d0c2','#68b3a9','#368a88','#166269'];
-let sorted=[],stretch=1,lastPaint=0;
-function nationSelect(id){return '<select aria-label="'+t('Nationality or region','国籍・地域')+'" id="'+id+'">'+Object.entries(countries).map(([k,a])=>opt(country,k,a[ja?1:0])).join('')+'</select>'}
-function controls(){
- const m=metric();
- $('layers').innerHTML='<button data-do="layers" aria-haspopup="true" aria-expanded="false">'+ic('layers')+m[layer][0]+ic('down')+'</button><div class="popup" hidden>'+Object.entries(m).map(([k,a])=>'<button data-layer="'+k+'" class="'+(k===layer?'sel':'')+'">'+ic(a[1])+a[0]+(k===layer?ic('check'):'')+'</button>').join('')+'</div>';
- $('navigation').innerHTML='<div>'+button('plus','plus',t('Zoom in','拡大'),'')+button('minus','minus',t('Zoom out','縮小'),'')+'</div><div>'+button('fit','fit',t('Fit all wards','全区を表示'),'')+'</div>';
+const file=async p=>{let res=await fetch(p);if(!res.ok)throw Error(p);return res.json()};
+function pathOf(rings){return new Path2D(rings.map(r=>'M'+r.map(p=>p.join(' ')).join(' ')+'Z').join(''))}
+function fields(){return [[t('Ward','区名'),wt,String],[t('Residents 2026','人口 2026'),w=>w.register_20260101.all,n],[t('Foreign % 2026','外国人比率 2026'),metric().foreign[2],pct],[t('Day / resident 2020','昼夜比 2020'),metric().day[2],fmt],[t('2045 projection','2045年予測'),w=>w.projections_202503[4].resident,n],[t('2020–45 change','2020～45年増減'),metric().future[2],sign],[countries[country][ja?1:0]+t(' · Oct 2026','・2026年10月'),metric().nation[2],n]]}
+
+const shades={heat:['#ffffcc','#fed976','#feb24c','#fd8d3c','#fc4e2a','#e31a1c','#bd0026','#800026'],teal:['#e9f6f1','#cfeae1','#a8dace','#79c3b9','#4eaaa3','#258787','#12646b','#053e4d'],mono:['#f4f4f6','#dedee4','#c3c4ce','#a6a7b6','#848597','#606173','#3f4154','#232537']};
+const pincolor=c=>({'UCCJ':'#3b2a8c','Catholic':'#c2448a','Japan Baptist Convention':'#0f7c86','Anglican (NSKK)':'#2f6fd1','Japan Evangelical Lutheran Church':'#2e8b3d','Orthodox':'#995a0a'})[c.affiliation]||'#434657';
+const byName=(a,b)=>a.localeCompare(b,ja?'ja':'en'), any=()=>t('Any','すべて'), optionList=(val,pairs)=>pairs.map(([k,v])=>opt(val,k,v)).join('');
+const select=(id,label,value,pairs,all=false)=>`<label class="field">${label}<select id="${id}">${all?opt(value,'',any()):''}${optionList(value,pairs)}</select></label>`;
+const check=(id,label,on)=>`<label class="check"><input id="${id}" type="checkbox" ${on?'checked':''}>${label}</label>`;
+const btn=(act,label,cls='',other='')=>`<button type="button" data-act="${act}" class="${cls}" ${other}>${label}</button>`;
+const iconbtn=(act,shape,label,cl='')=>btn(act,ic(shape),cl,`aria-label="${label}" title="${label}"`);
+const nationField=(id='country')=>select(id,t('Nationality or region','国籍・地域'),country,Object.entries(countries).map(([k,a])=>[k,a[ja?1:0]]));
+const layers=()=>Object.entries(metric()).map(([k,v])=>[k,v[0]]);
+const langList=c=>[...new Set(serv(c).filter(x=>x.status!=='Suspended'&&x.language).flatMap(x=>x.language.split(' / ')))].map(nameLang).join(', ');
+const countText=k=>ja?`${k}件`:`${n(k)} ${k===1?'listing':'listings'}`;
+const typed=c=>ja?({'Church':'教会','Mission station':'伝道所','Cathedral':'大聖堂'})[c.listing]:c.listing;
+const coverage=()=>t('Pins mark neighbourhoods. Coverage varies by denomination.','ピンは町丁目の代表点です。掲載範囲は教派により異なります。');
+function header(){
+ document.documentElement.lang=ja?'ja':'en';
+ $('head').innerHTML=`<div class="brand"><h1>${t('Tokyo Churches and <em>Tokyo Data</em>','東京23区の教会と<em>地域データ</em>')}</h1><div class="by">${t('Made by','制作')} <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform" target="_blank" rel="noopener">${t('Report a correction','修正を報告')}</a> · <button data-act="locale" lang="${ja?'en':'ja'}">${t('日本語','English')}</button></div></div>
+ <nav class="views" aria-label="${t('View','表示切替')}">${[['map','map',t('Map','地図')],['find','chart',t('Findings','分析')],['table','table',t('Compare<span> table</span>','比較')],['about','info',t('Method<span> and sources</span>','出典')]].map(([v,i,s])=>btn('page',ic(i)+s,'',`data-v="${v}" aria-pressed="${mode===v}"`)).join('')}</nav>${btn('share',ic('copy')+'<span>'+t('Copy link','リンクをコピー')+'</span>','share',`aria-label="${t('Copy link','リンクをコピー')}"`)}`;
+ $('tabs').innerHTML=[['c',t('Churches','教会')],['w',t('Areas','地域')],['x',t('Layers','レイヤー')]].map(([k,a])=>btn('panel',a,'',`data-panel="${k}" aria-pressed="${panel===k}"`)).join('');
+ $('tabs').ariaLabel=t('Side panel','表示設定');$('workspace').ariaLabel=t('Interactive map','地図');
+ $('canvas').ariaLabel=t('Tokyo wards. Use arrows to pan, plus or minus to zoom. All wards are also listed in Areas.','東京23区。矢印で移動、プラス・マイナスでズーム。地域タブで各区を選べます。');
+ const ph=t('Church or place','教会名・地名で検索');
+ $('search').innerHTML=ic('search')+`<input autocomplete="off" type="search" id="query" aria-label="${ph}" placeholder="${ph}" value="${esc(query)}" aria-controls="suggest" aria-expanded="false">`;
 }
-function makeLegend(){
- if(!D)return;
- let close=z>1.55&&layer==='church',m=metric()[layer];
- let state=[layer,ja,close,country].join();if($('legend').dataset.state===state)return;$('legend').dataset.state=state;
- if(layer==='church'){
- $('legend').innerHTML=(!close?'<div class="flex"><i class="dot"></i><strong>'+t('Sample listings by ward','区ごとの掲載例')+'</strong></div>':'<div class="key">'+[['#1c776e','Protestant'],['#b63d2a','Catholic'],['#99601a','Orthodox']].map(([col,k])=>'<span><i class="dot" style="--bg:'+col+'"></i>'+trad(k)+'</span>').join('')+'</div>')+'<small>'+(!close?t('Select a ward to explore churches','区を選んで詳しく見る'):t('Neighbourhoods only · Check venues','町丁目の代表点・会場は要確認'))+'</small>';return
+const hasFilter=()=>!!(query||ward||aff||lang||inperson||address||scope||kind);
+function filterRows(){
+ let q=normalize(query);
+ rows=C.filter(c=>(!q||c.search.includes(q))&&(!ward||ward===c.ward_code)&&(!aff||aff===c.affiliation||aff===c.tradition)&&(!scope||serv(c).length)&&(!kind||c.listing===kind)&&(!address||c.address_ja)&&(!(lang||inperson)||serv(c).some(s=>s.status!=='Suspended'&&(!lang||s.language?.split(' / ').includes(lang))&&(!inperson||s.mode==='On site'))));
+ let [col,dir]=churchSort,f=[title,c=>wt(wby(c.ward_code)),abbr,langList,c=>c.address_ja||'',c=>serv(c).length][col];
+ rows.sort((a,b)=>dir*(col===5?f(a)-f(b):byName(f(a),f(b)))||byName(title(a),title(b)));
+}
+function resetFilters(){ward=aff=lang=query=scope=kind='';inperson=address=false;if($('query'))$('query').value='';limit=40}
+function renderPanel(){
+ let html='';
+ if(mode==='table'&&table==='wards'){
+ html='<h2>'+t('Ward comparisons','区別の比較')+'</h2><p>'+t('Compare all 23 wards. Select a column to sort, then choose a row to see the ward on the map.','23区を比較できます。列名を選んで並べ替え、行を選んで地図に表示します。')+'</p>'+btn('page',t('Back to map','地図に戻る'),'outline','data-v="map"');
+ }else if(panel==='c'){
+ const af=['Protestant','Catholic','Orthodox'].map(k=>[k,trad(k)]);
+ const den=Object.keys(groups).filter(k=>!['Catholic','Orthodox'].includes(k)).map(k=>[k,k==='Unconfirmed'?t('Unconfirmed group','所属未確認'):ja?groups[k][1]:k==='Japan Evangelical Lutheran Church'?'Lutheran · JELC':k]);
+ html=`<div class="caption"><span>${t('Church directory · 311 listings','教会・伝道所 311 件')}</span>${hasFilter()?btn('clear',t('Reset','リセット'),'plain'):''}</div>
+ <div class="seg">${btn('scope',t('All churches','全教会')+' <b>'+C.length+'</b>','',`data-s="" aria-pressed="${!scope}"`)}${btn('scope',t('Service times','礼拝時間あり')+' <b>'+new Set(S.map(s=>s.church_id)).size+'</b>','',`data-s="services" aria-pressed="${!!scope}"`)}</div>
+ <div class="grid">${select('ward',t('Ward','区'),ward,W.map(w=>[w.code,wt(w)]).sort((a,b)=>byName(a[1],b[1])),true)}
+ <label class="field">${t('Denomination','教派')}<select id="aff">${opt(aff,'',any())+optionList(aff,af)}<optgroup label="${t('Protestant groups','プロテスタントの教団')}">${optionList(aff,den)}</optgroup></select></label>
+ ${select('lang',t('Language','礼拝言語'),lang,Object.keys(languages).map(l=>[l,nameLang(l)]).sort((a,b)=>byName(a[1],b[1])),true)}</div>
+ <details id="more" ${showMore?'open':''}><summary>${t('More filters and map colours','条件の追加と地図の色')}</summary>
+ ${select('kind',t('Listing type','施設の種類'),kind,['Church','Mission station','Cathedral'].map(x=>[x,typed({listing:x})]),true)}
+ ${check('address',t('Published street address','住所掲載あり'),address)}${check('inperson',t('Listed in-person worship','対面礼拝の情報あり'),inperson)}
+ ${select('metric',t('Colour wards by','区の色分け'),layer,layers())}${layer==='nation'?nationField():''}
+ <p class="hint">${t('Schedules cover 54 listings. A missing language can mean the schedule is unknown.','礼拝時間は54件の掲載例です。未確認の礼拝は言語検索に表示されません。')}</p></details>`;
+ }else if(panel==='w'){
+ html=`<h2>${t('Ward colours and figures','区別の色と統計')}</h2><p>${t('Select a measure to colour all 23 wards. Choose a ward below to see its profile.','統計項目を選んで23区を色分けし、各区の詳細を確認できます。')}</p>
+ ${select('metric',t('Colour the 23 wards by','23区を色分け'),layer,layers())}${layer==='nation'?nationField():''}
+ ${select('palette',t('Colour scale','配色'),palette,[['heat',t('Pale yellow to dark red','薄い黄から濃い赤')],['teal',t('Light to dark teal','青緑の濃淡')],['mono',t('Greyscale','グレースケール')]])}
+ <p class="hint">${metric()[layer][4]} · ${t('All wards, independent of church filters.','教会の絞り込みにかかわらず全区を表示。')}</p>${btn('table',t('Compare all wards','全区を比較'),'outline')}`;
+ }else{
+ html=`<h2>${t('Map layers','地図レイヤー')}</h2><p>${t('Show neighbourhood points, labels and local geography.','町丁目の代表点や区名、地形を選べます。')}</p>`+
+ select('basemap',t('Base map','背景地図'),roads&&parks?'detail':!roads&&!parks?'plain':'custom',[['plain',t('Plain','シンプル')],['detail',t('Streets and parks','道路と公園')],...((roads!==parks)?[['custom',t('Custom','カスタム')]]:[])])+
+ `<h3>${t('Churches','教会')}</h3>${check('points',t('Show church points','教会を表示'),points)}<p class="hint">${coverage()}</p>`+
+ [...new Set(rows.map(pincolor))].map(k=>`<div class="linekey"><i style="--col:${k}"></i>${k==='#434657'?t('Other groups','その他'):abbr(rows.find(c=>pincolor(c)===k))}</div>`).join('')+
+ `<h3>${t('Map detail','地図の詳細')}</h3>`+check('labels',t('Ward names','区名'),labels)+check('roads',t('Main roads','主要道路'),roads)+check('parks',t('Parks','公園'),parks)+check('water',t('Waterways','河川'),water)+btn('resetmap',t('Reset map layers','レイヤーをリセット'),'outline');
  }
- sorted=W.map(w=>m[2](w)).sort((a,b)=>a-b);
- $('legend').innerHTML=(layer==='nation'?nationSelect('nation')+'<br>':'')+'<strong>'+m[4]+'</strong><div class="ramp">'+colors.map(c=>'<i style="background:'+c+'"></i>').join('')+'</div><div class="rampLabels"><span>'+m[3](sorted[0])+'</span><span>'+t('Ward rank','23区内の順位')+'</span><span>'+m[3](sorted.at(-1))+'</span></div>';
- if($('nation'))$('nation').onchange=e=>{country=e.target.value;draw()}
+ $('filters').innerHTML=html;
+ if($('more'))$('more').ontoggle=()=>{if($('more'))showMore=$('more').open};
 }
-function resize(){
- let a=$('canvas'),r=$('map').getBoundingClientRect();if(!r.width||!r.height)return;cw=r.width;ch=r.height;
- let ratio=Math.min(devicePixelRatio||1,2);a.width=Math.round(cw*ratio);a.height=Math.round(ch*ratio);ctx=a.getContext('2d');ctx.setTransform(ratio,0,0,ratio,0,0);
- base=Math.min((cw-30)/32050,(ch-(mobile()?64:27))/31400);base=Math.max(.006,base);smallMap=base<.0167;
- if(active){let c=cby(active);cy=c.y+(mobile()?ch*.25/(base*z):0)}
+function churchCard(c,i){
+ const count=serv(c).length;
+ return `<button class="entry ${active===c.id?'selected':''}" data-church="${c.id}" style="--col:${pincolor(c)}"><span class="no">${i+1}</span><i></i><span class="label"><strong>${esc(title(c))}</strong><small>${esc(other(c))}</small><small>${esc(abbr(c))} · ${wt(wby(c.ward_code))}</small></span>${count?`<span class="score">${count}<small>${t(count===1?'service':'services','礼拝')}</small></span>`:''}</button>`;
+}
+function renderList(){
+ if(panel==='x'||mode==='table'){$('results').innerHTML='';return}
+ if(panel==='w'){
+ let m=metric()[layer];
+ $('results').innerHTML=`<div class="listtitle">${m[0]}</div>`+[...W].sort((a,b)=>m[2](b)-m[2](a)).map((w,i)=>`<button class="wardrow" data-profile="${w.code}"><small>${i+1}</small><i style="--col:${fillFor(w)}"></i><strong>${wt(w)}</strong><span>${stat(w,layer)}</span></button>`).join('');return
+ }
+ const sort=churchSort[0];
+ $('results').innerHTML=`<div class="listtop"><div class="caption" aria-live="polite">${hasFilter()?countText(rows.length):t('All '+n(rows.length)+' listings','全'+n(rows.length)+'件')}${hasFilter()?btn('clear',t('Clear filters','条件を解除'),'plain'):''}</div>
+ <p class="hint">${coverage()} ${t('Numbers show service records.','右の数字は掲載した礼拝の数です。')}</p>
+ <div class="actions"><select id="order" aria-label="${t('Sort','並べ替え')}">${optionList(String(sort),['Name','Ward','Group','Language','Address','Services'].map((s,i)=>[String(i),t('Sort by '+s.toLowerCase(),['教会名順','区名順','教派順','言語順','住所順','礼拝数順'][i])]))}</select>${exportButtons()}</div></div>
+ ${rows.length?rows.slice(0,limit).map(churchCard).join(''):`<div class="padded">${t('No matches in this sample. Try fewer filters.','条件に合う掲載はありません。条件を減らしてください。')}</div>`}
+ ${limit<rows.length?btn('moreRows',t('Show more','さらに表示'),'moreRows'):''}`;
+}
+function exportButtons(){let off=(mode!=='table'||table==='churches')&&!rows.length?'disabled':'';return btn('copylist',t('Copy list','リストをコピー'),'outline',off)+btn('csv','CSV','outline',off)}
+function suggest(){
+ const q=normalize(query),found=q?W.filter(w=>normalize(w.ward_en+' '+w.ward_ja).includes(q)):[];
+ $('suggest').hidden=!q;$('query').setAttribute('aria-expanded',String(!!q));
+ $('suggest').innerHTML=found.slice(0,3).map(w=>`<button data-profile="${w.code}">${ic('map')}${wt(w)} · ${t('Ward profile','区の詳細')}</button>`).join('')+rows.slice(0,5).map(c=>`<button data-church="${c.id}">${ic('pin')}<span>${esc(title(c))}<small>${wt(wby(c.ward_code))} · ${abbr(c)}</small></span></button>`).join('')+btn('match',t('View '+countText(rows.length),rows.length+'件を表示'),'plain')
+}
+function hideSuggest(){$('suggest').hidden=true;$('query')?.setAttribute('aria-expanded','false')}
+
+
+let boundaries=[],bins=new Map(),markers=[],hot='',pixel=1,originX=0,originY=0,scale=1,sea,land,hideHint=false;
+function classify(){
+ let value=metric()[layer][2],sorted=W.slice().sort((a,b)=>value(a)-value(b));
+ boundaries=Array.from({length:8},()=>[]);
+ sorted.forEach((w,i)=>{let idx=Math.floor(sorted.findIndex(x=>value(x)===value(w))*8/sorted.length);bins.set(w.code,idx);boundaries[idx].push(value(w))})
+}
+const fillFor=w=>shades[palette][bins.get(w.code)];
+const layerTitle=()=>layer==='nation'?t('Foreign residents · ','外国人人口・')+countries[country][ja?1:0]:metric()[layer][0];
+function legendControls(){
+ classify();
+ const m=metric()[layer],f=m[3],cols=shades[palette];
+ $('legend').hidden=!legend;
+ let label=i=>boundaries[i].length?f(boundaries[i][0])+' – '+f(boundaries[i].at(-1)):'';
+ $('legend').innerHTML=`<div class="row"><strong>${layerTitle()}</strong>${btn('change',t('Change','変更'),'outline')}</div><small>${m[4]}</small>
+ <p>${band===-1?t('Darker wards have higher values.','色が濃いほど値が大きくなります。'):label(band)+' · '+t('Tap again to clear','再選択で解除')}</p>
+ <div class="ramp">${cols.map((c,i)=>btn('shade','','',`style="background:${c}" data-band="${i}" aria-pressed="${i===band}" title="${label(i)}" aria-label="${label(i)}" ${boundaries[i].length?'':'disabled'}`)).join('')}</div>
+ <div class="ends"><span>${t('Lowest','最小')} · ${f(boundaries[0][0])}</span><span>${f(boundaries.flat().at(-1))} · ${t('Highest','最大')}</span></div>
+ <small>${t('Select a colour to highlight wards.','色を選んで区を強調表示。')} ${btn('method',t('Method','出典'),'plain')}</small>`;
+ $('bar').innerHTML=btn('legend',t(legend?'Hide legend':'Show legend',legend?'凡例を隠す':'凡例を表示')+ic(legend?'down':'up'),'pill',`aria-expanded="${legend}"`)+btn('points',ic(points?'eye':'off')+t(points?'Hide churches':'Show churches',points?'教会を隠す':'教会を表示'),'pill',`aria-pressed="${points}"`)+btn('export',ic('download')+'<span>'+t('Export image','画像を保存')+'</span>','pill save',`aria-label="${t('Export image','画像を保存')}" title="${t('Export image','画像を保存')}"`);
+ $('pinHint').hidden=points||hideHint||!!(active||profile)||!rows.length||z>=1.75;
+ $('pinHint').innerHTML=`<span>${t('Zoom in to see church points','拡大して教会を表示')}</span>`+btn('points',t('Show them now','今すぐ表示'),'primary');
+ $('controls').innerHTML=iconbtn('fit','fit',t('Fit all wards','全区を表示'))+iconbtn('plus','plus',t('Zoom in','拡大'))+iconbtn('minus','minus',t('Zoom out','縮小'));
+ $('fold').innerHTML=ic(folded?'right':'back')+t(folded?'Show panel':'Hide panel',folded?'パネルを表示':'パネルを隠す');
+ $('fold').setAttribute('aria-expanded',String(!folded));
+ $('credits').innerHTML=btn('method',roads||parks||water?'© OpenStreetMap · MLIT · Geolonia':'MLIT · Geolonia');
+}
+function mapSize(){
+ let width=$('map').clientWidth,height=$('map').clientHeight;if(!width||!height)return;
+ cw=width;ch=height;pixel=Math.min(2,devicePixelRatio||1);
+ let el=$('canvas');el.width=Math.round(cw*pixel);el.height=Math.round(ch*pixel);ctx=el.getContext('2d');
  draw()
 }
-function zoomAt(value,px=cw/2,py=ch/2){
- let next=Math.max(1,Math.min(value,12));let a=1/base*(1/z-1/next);
- go(cx+(px-cw/2)*a,cy+(py-ch/2)*a,next)
+function layout(){
+ let small=mobile(),dock=!!(active||profile),right=dock&&!small?Math.min(444,Math.max(cw*.56,0)):0;
+ let width=cw-right,top=small?49:54,bottom=small?24:58;
+ if(small&&!dock&&cw<580)width-=40;
+ if(dock&&small){top=13;bottom=ch*.51}
+ let height=ch-bottom-top, reserve=!small&&!dock&&legend?Math.min(84,Math.max(0,(width-700)*.32)):0;
+ originX=(width+reserve)/2;originY=top+height/2;
+ base=Math.max(.003,Math.min((width-reserve-(small?24:82))/32400,height/32400));scale=base*z;
 }
-function go(x,y,value){
- let to=Math.max(1,Math.min(value,12));if(to===1){x=-875;y=-600}
- let start=performance.now(),x0=cx,y0=cy,z0=z,dur=matchMedia('(prefers-reduced-motion: reduce)').matches?0:245;
- cancelAnimationFrame(anim);
- const step=now=>{let f=dur?Math.min(1,(now-start)/dur):1;f=1-(1-f)**3;z=z0+(to-z0)*f;cx=x0+(x-x0)*f;cy=y0+(y-y0)*f;draw();if(f<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)
-}
-function fitWard(id){
- let w=wby(id);if(!w)return;
- let rows=C.filter(c=>c.ward_code===id), xs=rows.map(c=>c.x),ys=rows.map(c=>c.y);
- let x1=Math.min(...xs),x2=Math.max(...xs),y1=Math.min(...ys),y2=Math.max(...ys);
- let target=Math.max(1.9,Math.min(4.6,(cw-85)/(x2-x1+1400)/base,(ch-130)/(y2-y1+1400)/base));
- go((x1+x2)/2,(y1+y2)/2,target)
-}
-function screen(x,y){return [(x-cx)*z*base+cw/2,(y-cy)*z*base+ch/2+offsetY]}
+const screen=(x,y)=>[originX+(x-cx)*scale,originY+(y-cy)*scale];
+const world=(x,y)=>[cx+(x-originX)/scale,cy+(y-originY)/scale];
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
 function draw(){
- if(!ctx||!D)return;makeLegend();let s=base*z;
- offsetY=mobile()&&ch<560&&ch>280&&layer!=='church'?-Math.min(23,Math.max(0,23*(2-z))):0;
- ctx.save();ctx.fillStyle='#eef0eb';ctx.fillRect(0,0,cw,ch);ctx.translate(cw/2,ch/2+offsetY);ctx.scale(s,s);ctx.translate(-cx,-cy);
- ctx.lineJoin='round';ctx.lineCap='round';
- const fill=(p,c)=>{if(!p)return;ctx.fillStyle=c;ctx.fill(p,'evenodd')},stroke=(p,c,w)=>{if(!p)return;ctx.strokeStyle=c;ctx.lineWidth=w/s;ctx.stroke(p)};
- const sea='#abd7e5';
- fill(bay,sea);
- for(let p of ext){fill(p,'#edeFea');stroke(p,'#d4dad5',.85)}
- for(let w of W)fill(paths[w.code],'#faf9f4');
- let level=Math.min(2.2,z**.47);
- fill(os.parks,'#cbe2c1');
- stroke(os.secondary,'#e5e3db',.95*level);stroke(os.secondary,'#fffefa',.48*level);
- stroke(os.main,'#dbd9cd',1.7*level);stroke(os.main,'#ffffff',1.03*level);
- fill(os.water,sea);stroke(os.water,sea,.37);
- if(layer!=='church'){
- ctx.save();ctx.globalAlpha=.81;
- for(let w of W){let v=metric()[layer][2](w);let rank=sorted.indexOf(v);fill(paths[w.code],colors[Math.floor(rank*5/23)])}ctx.restore()
+ if(!ctx||!W||mode!=='map')return;
+ layout();const m=$('canvas'),g=ctx,s=scale;
+ g.setTransform(pixel,0,0,pixel,0,0);g.fillStyle='#c9d6e6';g.fillRect(0,0,cw,ch);
+ g.save();g.translate(originX,originY);g.scale(s,s);g.translate(-cx,-cy);
+ g.lineJoin='round';g.lineCap='round';
+ const fill=(p,col)=>{if(!p)return;g.fillStyle=col;g.fill(p,'evenodd')};
+ const stroke=(p,col,v)=>{if(!p)return;g.strokeStyle=col;g.lineWidth=v/s;g.stroke(p)};
+ if(roads||parks){for(let p of land){fill(p,'#e1e6ed');stroke(p,'#c3c8d4',.8)}}
+ for(const w of W){
+   let p=paths[w.code],dim=band!==-1&&bins.get(w.code)!==band;
+   fill(p,dim?'#e2e6ef':fillFor(w));
+   if(w.code===hover)fill(p,'#ffffff47');
+   if(w.code===ward||profile===w.code)fill(p,'#ffffff2c')
  }
- if(ward)fill(paths[ward],layer==='church'?'#dc533318':'#ffffff16');
- if(hover&&hover!==ward)fill(paths[hover],'#d7483218');
- for(let w of W){
- let p=paths[w.code];
- if(layer==='church'){ctx.setLineDash([3.4,2.8].map(x=>x/s));stroke(p,'#a8b2aa',.9);ctx.setLineDash([])}else stroke(p,'#f8fffe',1.3)
+ if(parks)fill(os.parks,'#9ecb9ab5');
+ if(roads){stroke(os.secondary,'#ffffff78',.6);stroke(os.main,'#9d887088',1.85);stroke(os.main,'#ffffffdc',1.28)}
+ if(water&&(z>1.5||roads||parks))fill(os.water,'#c9d6e6');
+ for(const w of W){stroke(paths[w.code],'#5b536933',2);stroke(paths[w.code],'#ffffffdd',.83)}
+ for(const code of [ward,profile,hover])if(paths[code])stroke(paths[code],'#30226c',2.15);
+ g.restore();
+ markers=[];
+ if(points||active){
+  let members=active&& !rows.some(c=>c.id===active)?rows.concat(cby(active)):rows;
+  for(let c of members){
+   let [x,y]=screen(c.x,c.y);if(x<-10||y<-10||x>cw+10||y>ch+10)continue;
+   markers.push({c,x,y});
+   let big=c.id===active||c.id===hot;
+   g.beginPath();g.arc(x,y,big?6.5:clamp(s*145+1.55,2.6,5),0,Math.PI*2);
+   g.fillStyle=pincolor(c);g.fill();g.strokeStyle='#fff';g.lineWidth=big?2:1;g.stroke()
+  }
  }
- if(ward)stroke(paths[ward],layer==='church'?'#be4835':'#173c43',2.2);
- ctx.restore();
- function areaLabel(lon,lat,a,b,w,water=false){
- let [x,y]=screen(xpix(lon),ypix(lat));ctx.save();ctx.font=(water?'italic 500 ':'500 ')+(smallMap?12:14)+'px '+(water?'Georgia, serif':'Arial, sans-serif');ctx.textAlign='center';ctx.fillStyle=water?'#487e96':'#89968f';if('letterSpacing'in ctx)ctx.letterSpacing=smallMap?'1px':'2.4px';let label=t(a,b),half=ctx.measureText(label).width/2;if(x>half+4&&x<cw-half-4&&y>16&&y<ch-2)ctx.fillText(label,x,y);ctx.restore()
+ if(labels&&(!mobile()||z>1.4||cw>520)){
+  g.fillStyle='#25273b';g.strokeStyle='#ffffffdf';g.lineWidth=3;g.lineJoin='round';g.font='600 '+(mobile()?12:13)+'px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';let boxes=[];
+  for(let w of W){
+    let [x,y]=screen(w.x,w.y),label=wt(w),len=g.measureText(label).width/2;
+    if(x<len||x>cw-len||y<10||y>ch-10||boxes.some(b=>Math.abs(b.x-x)<len+b.len+3&&Math.abs(b.y-y)<17))continue;
+    if(points&&markers.some(a=>Math.abs(a.x-x)<len+4&&Math.abs(a.y-y)<11))continue;
+    boxes.push({x,y,len});g.strokeText(label,x,y);g.fillText(label,x,y)
+  }
  }
- areaLabel(139.846,35.574,'Tokyo Bay','東京湾',1,true);
- areaLabel(139.54,35.712,'MUSASHINO','武蔵野市');
- areaLabel(139.555,35.652,'CHOFU','調布市');
- areaLabel(139.664,35.558,'KAWASAKI','川崎市');
- areaLabel(139.948,35.714,'ICHIKAWA','市川市');
- areaLabel(139.925,35.646,'URAYASU','浦安市');
- areaLabel(139.698,35.82,'SAITAMA','埼玉県');
- markers();let size=[5000,2000,1000,500,200,100].find(v=>v*s<(mobile()?60:94))||100;$('scale').style.width=size*s+'px';$('scale').innerHTML='<span>'+(size>=1000?size/1000+' km':size+' m')+'</span>';
- $('navigation').querySelector('[data-do=minus]').disabled=z<=1.001;$('navigation').querySelector('[data-do=plus]').disabled=z>=11.99;
+ if(active||hot){
+  let c=cby(active||hot);
+  if(c){let [x,y]=screen(c.x,c.y);g.beginPath();g.arc(x,y,9,0,Math.PI*2);g.strokeStyle='#221861';g.lineWidth=2;g.stroke();g.fillStyle='#3b2a8c';g.fill();g.strokeStyle='#fff';g.beginPath();g.arc(x,y,6,0,Math.PI*2);g.stroke()}
+ }
+ $('pinHint').hidden=points||hideHint||!!(active||profile)||!rows.length||z>=1.75;
+ $('controls').querySelector('[data-act="fit"]').hidden=mobile()&&z===1&&cx===-875&&cy===0;
+ $('controls').querySelector('[data-act="minus"]').disabled=z<=1;
+ $('controls').querySelector('[data-act="plus"]').disabled=z>=14;
+ mapDirty=false
 }
-let bay=new Path2D('M-4800 30000 L-4400 16200 L-1600 12200 L-2200 7800 L-1700 2800 L-500 1600 L2500 950 L8800 -480 L14950 2900 L26000 2550 L38000 5000 L48000 50000 L-4700 40000Z');
-let lastMarkers='';
-function markers(){
- const show=filtered(),s=base*z, small=smallMap&&z<1.52;let out='',laid=[];
- const vis=(x,y)=>x>-36&&y>-50&&x<cw+38&&y<ch+32;
- const place=(x,y,r)=>'left:'+x.toFixed(1)+'px;top:'+y.toFixed(1)+'px;--sz:'+r+'px;';
- if(z<=1.55||layer!=='church'){
- let rows=[],m=metric()[layer],area=layer!=='church';
- for(let w of W){
- let [x,y]=screen(w.x,w.y);if(!vis(x,y))continue;
- let count=show.filter(c=>c.ward_code===w.code).length,tx=area?stat(w,layer):count;
- if(!area&&!count){if(!small)out+='<div class="place" style="'+place(x,y,1)+'">'+wt(w)+'</div>';continue}
- let size=small?25+Math.sqrt(count)*1.05:29+Math.sqrt(count)*3.3;
- let useval=area&&(small||s<.021)&&z<1.55?false:true;
- let label=wt(w),b=area?(useval?tx:label):tx,r=area?Math.max(42,String(b).length*7+11):size;
- rows.push({x,y,w,count,size,r,b,tx,label,showlabel:useval})
- }
- // Resolve collisions between proportional count symbols at small scales.
- for(let k=0;k<12;k++)for(let i=0;i<rows.length;i++)for(let j=i+1;j<rows.length;j++){
- const a=rows[i],b=rows[j],dx=b.x-a.x,dy=b.y-a.y,h=area?(a.showlabel?48:26):((a.size+b.size)*.5+(small?9:17)),width=area?((a.r+b.r)/2+5):((a.r+b.r)*.5+(small?4:13));
- if(Math.abs(dx)>=width||Math.abs(dy)>=h)continue;
- if(width-Math.abs(dx)<h-Math.abs(dy)){let f=Math.sign(dx||1)*(width-Math.abs(dx))*.45;a.x-=f;b.x+=f}else{let f=Math.sign(dy||1)*(h-Math.abs(dy))*.48;a.y-=f;b.y+=f}
- }
- for(let a of rows){
- const {w,count,tx,size,x,y,b,label}=a, desc=label+' · '+tx+(area?'':t(count===1?' listing':' listings','件'));
- let showlabel=a.showlabel&&(!small||z>1.2||count>=10||ward===w.code);
- if(showlabel&&small){for(let q of rows)if(a!==q&&Math.abs(q.x-x)<36&&Math.abs(q.y-y-size/2-8)<q.size/2+8)showlabel=false}
- out+='<button data-region="'+w.code+'" aria-label="'+esc(desc)+'" title="'+esc(desc)+'" class="mk '+(small?'compact ':'')+(area?'area ':'')+(ward===w.code?'sel ':'')+(hover===w.code?'hot':'')+'" style="'+place(x,y,size)+'"><b>'+b+'</b>'+(showlabel?'<span>'+label+'</span>':'')+'</button>'
- }
- }else{
- let piles=[];const selected=active?cby(active):null;
- for(let c of show){
- let [x,y]=screen(c.x,c.y);if(!vis(x,y))continue;
- let same=piles.find(p=>(p.x-x)**2+(p.y-y)**2<(z>7?28:34)**2);
- if(same){same.a.push(c);if(c===selected){same.x=x;same.y=y}}else piles.push({x,y,a:[c]})
- }
- for(let w of W){let [x,y]=screen(w.x,w.y);if(vis(x,y)&&!piles.some(p=>Math.abs(p.x-x)<60&&Math.abs(p.y-y)<36))out+='<div class="place" style="'+place(x,y,0)+'">'+wt(w)+'</div>'}
- for(let p of piles){
- let a=p.a,c=a[0],size=a.length>1?36:32,isSel=a.includes(selected),showOne=a.length===1,co=showOne?({Protestant:'#1c776e',Catholic:'#b63d2a',Orthodox:'#99601a'})[c.tradition]:'#d74832',label=isSel?title(selected):showOne?title(c):a.length+t(' listings','件');
- out+='<button data-pile="'+a.map(c=>c.id).join(',')+'" title="'+esc(label)+'" aria-label="'+esc(label)+'" class="mk '+(showOne?'pin ':'')+(isSel?'sel':'')+'" style="'+place(p.x,p.y,size)+'--hue:'+co+';z-index:'+(isSel?4:2)+'"><b>'+(showOne?ic('church'):a.length)+'</b>'+(isSel?'<span>'+esc(label)+'</span>':'')+'</button>'
- }
- }
- if(lastMarkers!==out){$('markers').innerHTML=out;lastMarkers=out}
+let frame=0;
+function requestDraw(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
+function home(){cx=-875;cy=0;z=1;$('hover').hidden=true;hover=hot=''}
+function zoom(newZ,x=originX,y=originY,auto=true){
+ let prev=z;z=clamp(newZ,1,14);
+ cx+=(x-originX)/base*(1/prev-1/z);cy+=(y-originY)/base*(1/prev-1/z);
+ if(z===1)home();
+ if(auto&&!hideHint&&!points&&z>=1.75){points=true;legendControls();if($('points'))$('points').checked=true}
+ requestDraw()
 }
-function pile(ids){
- let rows=ids.split(',').map(cby);
- if(rows.length===1){openChurch(rows[0].id);return}
- const first=rows[0],same=rows.every(c=>first.x===c.x&&first.y===c.y);
- if(!same&&z<11.5){go(rows.reduce((a,b)=>a+b.x,0)/rows.length,rows.reduce((a,b)=>a+b.y,0)/rows.length,Math.min(12,z*2.2));return}
- popup(t('Choose a church','教会を選択'),'<p>'+t('These listings have identical or nearby neighbourhood points.','同じ町丁目、または近くの代表点にある教会です。')+'</p>'+rows.map(card).join(''))
+function locate(x,y,touch=false){
+ const [wx,wy]=world(x,y);
+ let hits=markers.filter(p=>Math.hypot(p.x-x,p.y-y)<(touch?13:7)).sort((a,b)=>Math.hypot(a.x-x,a.y-y)-Math.hypot(b.x-x,b.y-y));
+ ctx.save();ctx.resetTransform();
+ const w=W.find(w=>ctx.isPointInPath(paths[w.code],wx,wy,'evenodd'));ctx.restore();
+ return {w,hits}
 }
 function gestures(){
- let host=$('map'),pts=new Map(),start=null,prev=null,drag=false;const norm=e=>{let r=$('canvas').getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};
- const avg=()=>{let [p,q]=[...pts.values()];return q?[(p[0]+q[0])/2,(p[1]+q[1])/2,Math.hypot(p[0]-q[0],p[1]-q[1])]:[...p,0]};
- function prevent(){return !$('layers').querySelector('.popup').hidden}
- host.addEventListener('pointerdown',e=>{
- if(e.button!==0||!e.target.closest('#canvas,#markers')||prevent())return;
- cancelAnimationFrame(anim);pts.set(e.pointerId,norm(e));if(pts.size===1){drag=false;start=norm(e)}else drag=true;prev=avg()
- });
- host.addEventListener('pointermove',e=>{
- if(!pts.has(e.pointerId))return;pts.set(e.pointerId,norm(e));let p=avg();
- if(!drag&&Math.hypot(p[0]-start[0],p[1]-start[1])<5)return;
- drag=true;host.setPointerCapture(e.pointerId);$('canvas').classList.add('dragging');
- let nz=prev[2]>0&&p[2]>0?Math.min(12,Math.max(1,z*p[2]/prev[2])):z;
- cx+=(prev[0]-cw/2)/(base*z)-(p[0]-cw/2)/(base*nz);cy+=(prev[1]-ch/2)/(base*z)-(p[1]-ch/2)/(base*nz);z=nz;
- cx=Math.min(16700,Math.max(-18800,cx));cy=Math.min(16200,Math.max(-15500,cy));prev=p;requestDraw()
- });
- const end=e=>{if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);if(pts.size){prev=avg();return}
- $('canvas').classList.remove('dragging');
- if(!drag&&e.target.id==='canvas'){
- let [x,y]=norm(e),wx=cx+(x-cw/2)/(base*z),wy=cy+(y-ch/2-offsetY)/(base*z);ctx.save();ctx.resetTransform();let w=W.find(w=>ctx.isPointInPath(paths[w.code],wx,wy,'evenodd'));ctx.restore();
- if(w){if(layer==='church'){if(z<=1.55)chooseWard(w.code);else if(mobile())expand(false)}else openProfile(w.code)}
- }
+ const el=$('canvas'),pointers=new Map();let prev,drag=false,start;
+ const pos=e=>{let r=el.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};
+ const avg=()=>{let [a,b]=[...pointers.values()];return b?[(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(b[0]-a[0],b[1]-a[1])]:[...a,0]};
+ el.onpointerdown=e=>{if(e.button!==0)return;el.setPointerCapture(e.pointerId);pointers.set(e.pointerId,pos(e));drag=pointers.size>1;start=prev=avg();$('hover').hidden=true;hot=hover=''};
+ el.onpointermove=e=>{
+  let [x,y]=pos(e);
+  if(!pointers.has(e.pointerId)){
+   if(e.pointerType==='touch')return;
+   let {w,hits}=locate(x,y),tip=$('hover'),c=hits[0]?.c;
+   tip.hidden=!c&&!w;
+   if(c||w){
+    tip.innerHTML=c?esc(title(c))+(hits.length>1?' +'+(hits.length-1):''):`<strong>${wt(w)}</strong><br>${layerTitle()} · ${stat(w,layer)}`;
+    tip.style.left=clamp(x+14,4,cw-tip.offsetWidth-6)+'px';tip.style.top=(y>ch-78?y-tip.offsetHeight-10:y+15)+'px'
+   }
+   el.style.cursor=c||w?'pointer':'grab';
+   if(hover!==(w?.code||'')||hot!==(c?.id||'')){hover=w?.code||'';hot=c?.id||'';requestDraw()}
+   return
+  }
+  pointers.set(e.pointerId,[x,y]);let v=avg();if(!drag&&Math.hypot(v[0]-start[0],v[1]-start[1])<5)return;
+  drag=true;el.style.cursor='grabbing';
+  cx+=(prev[0]-v[0])/(base*z);cy+=(prev[1]-v[1])/(base*z);
+  if(prev[2]&&v[2])zoom(z*v[2]/prev[2],v[0],v[1]);
+  cx=clamp(cx,-17200,15200);cy=clamp(cy,-15500,16200);prev=v;requestDraw()
  };
- host.addEventListener('pointerup',end);host.addEventListener('pointercancel',e=>{drag=true;end(e)});
- host.addEventListener('click',e=>{if(drag&&e.target.closest('#markers')){e.stopPropagation();drag=false}},true);
- host.addEventListener('wheel',e=>{if(!e.target.closest('#canvas,#markers'))return;e.preventDefault();let [x,y]=norm(e);cancelAnimationFrame(anim);let nz=Math.min(12,Math.max(1,z*Math.exp(-Math.min(220,Math.max(-220,e.deltaY))*.0027)));cx+=(x-cw/2)*(1/z-1/nz)/base;cy+=(y-ch/2)*(1/z-1/nz)/base;z=nz;if(z===1){cx=-875;cy=-600}requestDraw()},{passive:false});
- $('canvas').onkeydown=e=>{if(['+','=','-'].includes(e.key))zoomAt(z*(e.key==='-'?.64:1.6));else if(e.key.startsWith('Arrow')){e.preventDefault();cx+=({ArrowLeft:-1,ArrowRight:1}[e.key]||0)*60/base/z;cy+=({ArrowUp:-1,ArrowDown:1}[e.key]||0)*60/base/z;draw()}};
- let y0=0;$('handle').onpointerdown=e=>{y0=e.clientY;e.currentTarget.setPointerCapture(e.pointerId)};$('handle').onpointerup=e=>{if(Math.abs(y0-e.clientY)>18){$('handle').dataset.swipe='yes';if(active){active='';update()}expand(y0>e.clientY);setTimeout(()=>delete $('handle').dataset.swipe,250)}}
+ el.onpointerleave=()=>{hover=hot='';$('hover').hidden=true;requestDraw()};
+ el.onpointerup=e=>{
+  if(!pointers.delete(e.pointerId))return;
+  if(pointers.size){prev=avg();return}
+  el.style.cursor='grab';if(drag){sync();return}
+  let {w,hits}=locate(...pos(e),e.pointerType==='touch');
+  if(hits.length>1){popup(t('Choose a church','教会を選択'),'<p>'+t('Several listings share this part of the map.','この付近に複数の教会があります。')+'</p>'+hits.map((a,i)=>churchCard(a.c,i)).join(''));return}
+  if(hits.length)openChurch(hits[0].c.id);else if(w)openProfile(w.code);else closeDetails()
+ };
+ el.onpointercancel=e=>{pointers.delete(e.pointerId);drag=true;if(pointers.size)prev=avg()};
+ el.onwheel=e=>{e.preventDefault();zoom(z*Math.exp(-clamp(e.deltaY,-190,190)*.003),...pos(e));sync()}; 
+ el.onkeydown=e=>{if(['+','-','='].includes(e.key))zoom(z*(e.key==='-'?.67:1.5));else if(e.key.startsWith('Arrow')){e.preventDefault();cx+=({ArrowLeft:-1,ArrowRight:1}[e.key]||0)*60/scale;cy+=({ArrowUp:-1,ArrowDown:1}[e.key]||0)*60/scale;draw()}sync()}
 }
-function requestDraw(){if(lastPaint)return;lastPaint=requestAnimationFrame(()=>{lastPaint=0;draw()})}
+
 function popup(head,body){
- let d=$('modal');d.innerHTML='<div class="dhead row"><h2 id="dtitle">'+head+'</h2>'+button('close','close',t('Close','閉じる'))+'</div><div class="dbody">'+body+'</div>';d.setAttribute('aria-labelledby','dtitle');if(!d.open)d.showModal();d.scrollTop=0
+ let d=$('modal');d.innerHTML='<div class="dhead row"><h2 id="dtitle">'+head+'</h2>'+iconbtn('close','close',t('Close','閉じる'))+'</div><div class="dbody">'+body+'</div>';d.setAttribute('aria-labelledby','dtitle');if(!d.open)d.showModal();d.scrollTop=0
 }
-function openProfile(code){
+function wardDetails(code){
  const w=wby(code),f=w.foreign_20261001,ct=C.filter(c=>c.ward_code===code).length;
- popup(wt(w)+' <small>'+(ja?w.ward_en:w.ward_ja)+'</small>', '<div class="row"><strong>'+ct+t(' sample listings','件掲載')+'</strong><button class="primary" data-ward="'+code+'">'+t('Explore churches','教会を見る')+'</button></div><h3>'+t('Resident register · 1 Jan 2026','住民基本台帳・2026年1月1日')+'</h3>'+facts([[t('Total residents','総人口'),stat(w,'res')],[t('Foreign residents','外国人人口'),n(w.register_20260101.foreign)+' ('+stat(w,'foreign')+')']])+
+ return ('<div class="row"><strong>'+ct+t(' sample listings','件掲載')+'</strong><button class="primary" data-ward="'+code+'">'+t('Explore churches','教会を見る')+'</button></div><h3>'+t('Resident register · 1 Jan 2026','住民基本台帳・2026年1月1日')+'</h3>'+facts([[t('Total residents','総人口'),stat(w,'res')],[t('Foreign residents','外国人人口'),n(w.register_20260101.foreign)+' ('+stat(w,'foreign')+')']])+
  '<h3>'+t('Weekday population · 2020 census','2020年国勢調査')+'</h3>'+facts([[t('Usual residents','常住人口'),n(w.census_2020.resident)],[t('Daytime population','昼間人口'),n(w.census_2020.daytime)],[t('Daytime / residents','昼夜間人口比'),stat(w,'day')]])+
  '<h3>'+t('Resident projections','常住人口の予測')+'</h3><p class="mini">'+t('March 2025 model using the 2020 census. Compare growth with the census baseline.','2020年国勢調査を基にした2025年3月公表の予測。増減率は2020年比です。')+'</p>'+facts(w.projections_202503.filter(p=>p.year>=2030).map(p=>[p.year,n(p.resident)+' ('+sign(p.resident/w.census_2020.resident-1)+')']))+
  '<h3>'+t('Foreign residents · 1 Oct 2026','外国人人口・2026年10月1日')+'</h3><p class="mini">'+t('Nationality or region does not establish language or faith.','国籍・地域から言語や信仰を推定することはできません。')+'</p>'+facts([[t('Total','総数'),n(f.all)],[t('Annual change','前年同月比'),(f.change>0?'+':'')+n(f.change)],...Object.entries(countries).slice(1).sort(([a],[b])=>f[b]-f[a]).map(([k,o])=>[o[ja?1:0],n(f[k])])])+'<div class="links">'+src('registry',t('Register','人口'))+src('forecast',t('Projections','予測'))+src('foreign',t('Nationality data','外国人人口'))+'</div>')
 }
-function filterModal(){popup(t('Worship filters','礼拝で絞り込み'),'<label class="field">'+t('Service language','礼拝言語')+'<select id="language">'+opt(lang,'',t('All languages','すべての言語'))+Object.entries(languages).map(([k,a])=>opt(lang,k,ja?a:k)).join('')+'</select></label><label class="check"><input type="checkbox" id="person" '+(inperson?'checked':'')+'>'+t('Only churches with listed in-person services','対面礼拝の情報がある教会のみ')+'</label><div class="note">'+t('Worship information covers 54 churches. A missing language means we have no matching schedule on file. Suspended services are excluded.','礼拝情報は54教会の掲載例です。該当なしは未確認を含みます。休止中の礼拝は除外しています。')+'</div><div class="row act"><button class="textlink" data-do="resetw">'+t('Reset','リセット')+'</button><button class="primary" data-do="apply">'+t('Apply filters','適用')+'</button></div>')}
 function about(){
- popup(t('About ChurchMaps Tokyo','ChurchMaps 東京について'),
+ return (
  '<div class="links">'+link('https://churchmaps.org/',t('All cities','都市一覧'))+link('https://churchmaps.org/research/#tokyo',t('Cite this map','引用方法'))+link('https://linktr.ee/freddylaw',t('Contact Freddy Law','制作者に連絡'))+'</div><p>'+t('Explore a working directory of 311 churches and mission stations in Tokyo’s 23 special wards. The directory was compiled on 13 December 2026. It includes 290 published addresses. The churches have not confirmed these directly.','東京23区の教会と伝道所311件を収録した試作版です。2026年12月13日に資料をまとめました。290件に公表住所があります。各教会への直接確認は行っていません。')+'</p>'+
  '<div class="note">'+t('Coverage varies by denomination. The largest source, the United Church of Christ in Japan, accounts for 195 listings. A low count here cannot establish a shortage of churches.','日本基督教団の掲載が195件を占め、教派別の網羅率には差があります。件数の少ない区が教会の少ない地域とは限りません。')+'</div>'+
- '<h3>'+t('Reading the map','地図の見方')+'</h3><p>'+t('Select a ward to explore listings, then zoom in to see neighbourhoods. Each point is a town or chōme reference point. Multiple churches can share one point. Verify venues directly before travel. English names are descriptive search labels.','区を選び、地図を拡大すると町丁目ごとの掲載情報を確認できます。ピンは町丁目の代表点で、複数の教会が重なることがあります。訪問前に会場をご確認ください。英語名は検索用の参考表記です。')+'</p>'+
+ '<h3>'+t('Reading the map','地図の見方')+'</h3><p>'+t('Select a ward for its profile. Zoom in or select Show churches to see neighbourhood points. Each point is a town or chōme reference point. Multiple churches can share one point. Verify venues directly before travel. English names are descriptive search labels.','区を選び、地図を拡大するか「教会を表示」で町丁目ごとの掲載情報を確認できます。ピンは町丁目の代表点で、複数の教会が重なることがあります。訪問前に会場をご確認ください。英語名は検索用の参考表記です。')+'</p>'+
  '<p>'+t('Selected service times cover 54 churches. Languages are shown where reported. Times are in Japan Standard Time. The Anglican directory dates to April 2022. Individual links show the sources checked.','礼拝時間は54教会の一部のみで、日本時間です。聖公会の一覧は2022年4月時点の資料です。各詳細の出典をご参照ください。')+'</p><div class="links">'+src('UCCJ','日本基督教団')+src('JBC','日本バプテスト連盟')+src('NSKK','日本聖公会')+src('Tokyo Archdiocese','カトリック東京大司教区')+src('JELC','日本福音ルーテル教会')+src('study',t('2025 study of 677 listings','677教会を対象にした2025年の研究'))+'</div>'+
- '<h3>'+t('Ward statistics','区別の統計')+'</h3><p>'+t('Darker shades indicate higher values among the 23 wards, grouped into five ranks. Statistics cover the whole ward regardless of directory filters. Daytime population accounts for work and study travel. The 2045 projections use the 2020 census as their baseline.','色の濃さは23区を値の順に5段階で示しています。統計は教会の絞り込みにかかわらず区全体が対象です。昼間人口は通勤・通学を考慮した数値です。2045年予測の基準は2020年国勢調査です。')+'</p><div class="links">'+src('registry',t('January register','1月の人口'))+src('foreign',t('October register','10月の外国人人口'))+src('forecast',t('Tokyo report 76','東京都・推計人口資料第76号'))+'</div>'+
+ '<h3>'+t('Ward statistics','区別の統計')+'</h3><p>'+t('Darker shades indicate higher values among the 23 wards, grouped into eight groups by rank. Statistics cover the whole ward regardless of directory filters. Daytime population accounts for work and study travel. The 2045 projections use the 2020 census as their baseline.','色の濃さは23区を値の順に8段階で示しています。統計は教会の絞り込みにかかわらず区全体が対象です。昼間人口は通勤・通学を考慮した数値です。2045年予測の基準は2020年国勢調査です。')+'</p><div class="links">'+src('registry',t('January register','1月の人口'))+src('foreign',t('October register','10月の外国人人口'))+src('forecast',t('Tokyo report 76','東京都・推計人口資料第76号'))+'</div>'+
  '<h3>'+t('Map credits and downloads','地図の出典とダウンロード')+'</h3><p class="mini">'+t('Roads, parks and water are simplified. Selected layers from hwcharlton/geo-data v1.3.0 were reprojected and filtered.','道路・公園・水域は簡略表示です。hwcharlton/geo-data v1.3.0の一部を抽出し、座標変換しました。')+' '+link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+link('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0')+'</p><div class="links">'+src('context','geo-data')+link('context.json',t('Map data (ODbL)','背景地図データ (ODbL)'))+'</div><p class="mini">'+t('Ward boundaries adapted from MLIT N03 (2020) via JapanCityGeoJson. Location references matched to Geolonia’s Japanese Addresses based on MLIT data.','行政界は国土交通省の国土数値情報（行政区域、2020年）をJapanCityGeoJson経由で加工。町丁目の座標は国土交通省の位置参照情報を基にしたGeolonia住所データを照合。')+'</p><div class="links">'+src('boundaries','JapanCityGeoJson')+src('Geolonia','Geolonia')+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'</div><div class="links">'+link('tokyo.json',t('Open data (JSON)','掲載データを開く (JSON)'))+'<a class="ext" href="tokyo-site.zip" download="ChurchMaps-Tokyo-site.zip">'+ic('download')+t('Website files (ZIP)','サイト一式 (ZIP)')+'</a>'+link('https://github.com/Freddylaw17/freddylaw17.github.io/tree/main/tokyo',t('Source on GitHub','ソースコード'))+'</div>')
 }
-function fields(){return [[t('Ward','区名'),wt,String],[t('Residents 2026','人口 2026'),w=>w.register_20260101.all,n],[t('Foreign % 2026','外国人比率 2026'),metric().foreign[2],pct],[t('Day / resident 2020','昼夜比 2020'),metric().day[2],fmt],[t('2045 projection','2045年予測'),w=>w.projections_202503[4].resident,n],[t('2020–45 change','2020～45年増減'),metric().future[2],sign],[countries[country][ja?1:0]+t(' · Oct 2026','・2026年10月'),metric().nation[2],n]]}
-function showCompare(){
- compare=true;setHeader();$('compare').hidden=false;let f=fields(),[id,dir]=sorting,key=f[id][1],arr=[...W].sort((a,b)=>dir*(id?key(a)-key(b):key(a).localeCompare(key(b))));
- $('compare').innerHTML='<div class="bound"><div class="row"><h1>'+t('Compare Tokyo’s 23 wards','東京23区を比較')+'</h1><button data-do="map" class="box">'+ic('map')+t('Map','地図')+'</button></div><p class="intro">'+t('Compare resident populations, daytime activity and projected change. Select a ward to see its full profile.','居住人口・昼間人口・将来の変化を比較できます。区名を選ぶと詳細が表示されます。')+'</p><div class="row comparetools"><label>'+t('Nationality or region','国籍・地域')+nationSelect('ccountry')+'</label>'+button('csvward','download',t('Download ward CSV','区別CSVを保存'))+'</div><div class="tablewrap"><table><thead><tr>'+f.map(([a],i)=>'<th aria-sort="'+(i===id?(dir>0?'ascending':'descending'):'none')+'"><button data-sort="'+i+'">'+a+ic(i===id?(dir>0?'up':'down'):'sort')+'</button></th>').join('')+'</tr></thead><tbody>'+arr.map(w=>'<tr><td><button data-profile="'+w.code+'">'+wt(w)+' <span class="small">'+(ja?w.ward_en:w.ward_ja)+'</span></button></td>'+f.slice(1).map(([,fun,pr])=>'<td>'+pr(fun(w))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="foot">'+t('January 2026 register for residents and foreign share. Nationality counts are from October 2026. Daytime ratios and growth projections use the 2020 census.','人口と外国人比率は2026年1月、国籍別人口は同年10月時点。昼夜比と将来の増減予測は2020年国勢調査に基づきます。')+' <button data-do="about" class="textlink">'+t('Sources','出典')+'</button></p></div>';
- $('ccountry').onchange=e=>{country=e.target.value;sorting=[6,-1];showCompare();draw()}
+
+function showDetails(){
+ const el=$('details');el.hidden=!active&&!profile;
+ $('workspace').classList.toggle('open',!el.hidden);
+ if(el.hidden){el.innerHTML='';return}
+ const c=cby(active),w=wby(profile||c?.ward_code);
+ let core='',head=wt(w),sub=ja?w.ward_en:w.ward_ja;
+ if(c){
+   head=title(c);sub=other(c);
+   let times=serv(c),url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent((c.address_ja||'東京都'+w.ward_ja)+' '+c.name_ja);
+   const group=c.affiliation==='Unconfirmed'?t('Unconfirmed','未確認'):ja?abbr(c):c.affiliation==='UCCJ'?'United Church of Christ in Japan':c.affiliation;
+   core=`<div class="block">${facts([[t('Where','所在地'),esc(c.address_ja||w.ward_ja+c.town)+(c.postcode?'　〒'+c.postcode:'')],[t('Ward','区'),`<button class="plain" data-profile="${w.code}">${wt(w)}</button>`],[t('Affiliation','所属'),esc(group)],...(langList(c)?[[t('Language','礼拝言語'),langList(c)]]:[]),...(c.listed_access?[[t('Access','アクセス'),esc(c.listed_access)]]:[])])}
+   <div class="links">${src(c.source,c.source==='NSKK'?'NSKK · 2022':t('Published source','掲載元'))}${link(url,t('Google Maps','Google マップ'))}</div></div>
+   <p class="note">${t('The pin marks the neighbourhood. Check the current venue before travelling.','ピンは町丁目の代表点です。訪問前に礼拝場所をご確認ください。')}</p>
+   <h3>${c.tradition==='Catholic'?t('Mass times','ミサ時間'):t('Worship services','礼拝案内')}</h3>
+   ${times.length?`<p class="hint">${t('Selected times in Japan Standard Time. Confirm with the church.','日本時間での掲載例です。詳しくは教会へご確認ください。')}</p>`+times.map((r,i)=>`<div class="service"><div class="row"><strong>${nameLang(r.language)}</strong><b class="${r.status!=='Listed'?'warn':''}">${r.status==='Suspended'?t('Suspended','休止中'):r.time_jst||t('Time disputed','時刻要確認')}</b></div><small>${ja?recurr[r.recurrence]||r.recurrence:r.recurrence} · ${r.mode==='Online'?t('Online','オンライン'):t('In person','対面')}</small><p>${esc(ja?(serviceNotes[c.id]?.[i]||''):r.note)}</p>${src(r.source,t('Schedule','礼拝案内'))} ${r.second_source?src(r.second_source,t('Second source','別の案内')):''}</div>`).join(''):`<p>${t('We have no verified schedule for this listing. Check the published source for current times.','礼拝時間は未確認です。掲載元をご覧ください。')}</p>`}
+   <button class="outline" data-ward="${w.code}">${t('Explore '+w.ward_en+' churches',w.ward_ja+'の教会を見る')}</button>`
+ }else core=wardDetails(w.code);
+ el.innerHTML=`<div class="row"><div class="badge"><i style="--col:${c?pincolor(c):fillFor(w)}"></i>${c?typed(c)+' · '+trad(c.tradition):t('Ward profile','区の詳細')}</div>${btn('share',t('Copy link','リンクをコピー'),'plain')}${iconbtn('back','close',t('Close details','閉じる'),'circle')}</div><h2>${esc(head)}</h2><small>${esc(sub)}</small>${core}`;
+ el.scrollTop=0
 }
-function download(isW){
- let list=isW?[['ward_code','ward_en','ward_ja','residents_2026_01','foreign_2026_01','resident_2020','daytime_2020','projected_residents_2045',...Object.keys(countries).map(a=>'foreign_2026_10_'+a)],...W.map(w=>[w.code,w.ward_en,w.ward_ja,w.register_20260101.all,w.register_20260101.foreign,w.census_2020.resident,w.census_2020.daytime,w.projections_202503[4].resident,...Object.keys(countries).map(a=>w.foreign_20261001[a])])]:[['id','name_ja','english_search_label','ward','tradition','affiliation','published_address_ja','town_reference_only','lat_approx','lng_approx','source','review_date','geocoding_credit'],...filtered().map(c=>[c.id,c.name_ja,c.name_en,wt(wby(c.ward_code)),c.tradition,c.affiliation,c.address_ja||'',c.town,c.lat,c.lng,D.sources[c.source],D.review_date,'Geolonia Japanese Addresses / MLIT (CC BY 4.0) https://github.com/geolonia/japanese-addresses'])];
- let blob=new Blob(['\uFEFF'+list.map(row=>row.map(k=>'"'+String(k).replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ChurchMaps-Tokyo-'+(isW?'wards':'sample')+'.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+function openChurch(id){
+ if(!cby(id))return;
+ active=id;profile='';let c=cby(id);
+ cx=c.x;cy=c.y;z=4.3;points=true;openOnMap()
 }
-function hideLayers(){
- let pop=$('layers').querySelector('.popup');if(!pop)return;pop.hidden=true;$('layers').firstChild.setAttribute('aria-expanded','false')
+function openProfile(code){
+ if(!wby(code))return;
+ profile=code;active='';let w=wby(code);cx=w.x;cy=w.y;z=2.8;openOnMap()
+}
+let returnView=null;
+function openOnMap(){
+ if($('details').hidden&&!returnView)returnView=lastView||[-875,0,1];
+ if($('modal').open)$('modal').close();
+ mode='map';hover=hot='';$('hover').hidden=true;hideSuggest();paint();
+ window.scrollTo(0,0);$('details').focus({preventScroll:true})
+}
+function closeDetails(){
+ if(!active&&!profile)return;active=profile='';[cx,cy,z]=returnView||[-875,0,1];returnView=null;paint();$('canvas').focus({preventScroll:true})
+}
+function areaFilter(code){
+ resetFilters();ward=code;mode='map';panel='c';folded=false;active=profile='';returnView=null;points=true;hideHint=false;
+ let w=wby(code);cx=w.x;cy=w.y;z=2.5;paint(true);window.scrollTo(0,0)
+}
+function findings(){
+ const entries=['res','foreign','day','future','nation'];
+ let stories=entries.map(k=>{
+ const m=metric()[k],val=k==='nation'?w=>w.foreign_20261001.all:m[2],w=W.slice().sort((a,b)=>val(b)-val(a))[0],v=m[3](val(w)),f=w.foreign_20261001;
+ const [name,desc]=({
+ res:[t(`${w.ward_en} has the largest resident population`,`${wt(w)}の人口が23区で最多`),t(`The January 2026 register lists ${v} residents in ${w.ward_en}. Compare population size with nearby wards when planning local outreach.`,`2026年1月の住民基本台帳によると、${wt(w)}の人口は${v}人です。近隣の区と比較できます。`)],
+ foreign:[t(`${v} of ${w.ward_en} residents are foreign nationals`,`${wt(w)}の外国人住民の割合は${v}`),t(`The January 2026 register counts ${n(w.register_20260101.foreign)} foreign residents out of ${n(w.register_20260101.all)}. A nationality alone cannot tell us a resident’s language or faith.`,`2026年1月の住民${n(w.register_20260101.all)}人のうち外国人住民は${n(w.register_20260101.foreign)}人です。国籍だけでは言語や信仰は分かりません。`)],
+ day:[t(`The daytime population in ${w.ward_en} is ${v} its resident population`,`${wt(w)}の昼間人口は夜間人口の${v.replace('×','倍')}`),t(`The 2020 census counted ${n(w.census_2020.daytime)} people during the day and ${n(w.census_2020.resident)} residents. Weekday activities may reach a very different mix of people from Sunday services.`,`2020年国勢調査では昼間人口は${n(w.census_2020.daytime)}人、常住人口は${n(w.census_2020.resident)}人でした。平日と日曜では地域で出会う人々が異なる可能性があります。`)],
+ future:[t(`${w.ward_en} has the highest projected growth through 2045`,`${wt(w)}の2045年までの人口増加率が最大の見込み`),t(`Tokyo’s March 2025 projections put ${w.ward_en} at ${n(w.projections_202503[4].resident)} residents by 2045, a change of ${v} from the 2020 census. This is a forecast.`,`東京都の2025年3月の推計では、${wt(w)}の2045年人口は${n(w.projections_202503[4].resident)}人で、2020年比${v}の見込みです。`)],
+ nation:[t(`${w.ward_en} has the most registered foreign residents`,`${wt(w)}の外国人住民数が最多`),t(`In October 2026, ${v} foreign residents were registered in ${w.ward_en}, compared with ${n(f.prior_oct)} a year earlier. Switch between nationalities and regions in Areas to see how the pattern changes.`,`2026年10月の${wt(w)}の外国人住民は${v}人、前年同月は${n(f.prior_oct)}人です。地域タブで国籍・地域別の分布を確認できます。`)]
+ })[k];
+ return `<section class="story"><h3>${name}</h3><p>${desc}</p>${btn('story',t('Show on map','地図で見る'),'outline',`data-layer="${k}"`)} <button class="plain" data-profile="${w.code}">${wt(w)} · ${t('Profile','詳細')}</button></section>`
+ });
+ return `<h2>${t('What the data shows','データから分かること')}</h2><p>${t('Five findings from Tokyo’s 23 wards. Each opens the map behind it. Population comparisons use all wards and are independent of church filters.','東京23区のデータから読み取れる5つの特徴です。教会の検索条件にかかわらず、全区の数値を比較しています。')}</p>`+stories.join('')
+}
+function wardRows(){
+ let [idx,dir]=wardSort,field=fields()[idx][1];return W.slice().sort((a,b)=>dir*(idx?field(a)-field(b):byName(field(a),field(b))))
+}
+function compareTable(){
+ const isW=table==='wards',arr=isW?wardRows():rows;
+ const [idx,dir]=isW?wardSort:churchSort;
+ let headings=isW?fields().map(x=>x[0]):[t('Church','教会名'),t('Ward','区'),t('Denomination','教派'),t('Language','言語'),t('Published address','掲載住所'),t('Services','礼拝情報')];
+ let head=headings.map((h,i)=>`<th scope="col" aria-sort="${idx===i?(dir>0?'ascending':'descending'):'none'}">${btn('sort',h+(idx===i?(dir>0?' ▲':' ▼'):' ↕'),'',`data-sort="${i}"`)}</th>`).join('');
+ $('compare').innerHTML=`<div class="seg">${[['churches',t('Churches','教会')],['wards',t('Wards (23)','23区')]].map(([k,a])=>btn('tab',a,'',`data-table="${k}" aria-pressed="${table===k}"`)).join('')}</div>
+ <div class="row"><h2>${isW?t('Compare Tokyo’s 23 wards','東京23区の比較'):countText(rows.length)}</h2><div class="actions">${exportButtons()}</div></div>
+ <p>${isW?t('Whole-ward figures. Select a column to sort or a ward to open its profile.','区全体の統計です。列名で並べ替え、区名で詳細を表示します。'):t('Search and filters apply here too. Select a column to sort or a listing to open its profile.','検索と絞り込みが反映されます。列名で並べ替え、教会名で詳細を表示します。')}</p>
+ ${isW?nationField('countryTable'):''}
+ <div class="tablewrap"><table><thead><tr>${head}</tr></thead><tbody>${arr.map(item=>isW?`<tr data-profile="${item.code}"><td><button data-profile="${item.code}">${wt(item)} <small>${ja?item.ward_en:item.ward_ja}</small></button></td>${fields().slice(1).map(([_,val,fmt])=>'<td>'+fmt(val(item))+'</td>').join('')}</tr>`:`<tr data-church="${item.id}"><td><button data-church="${item.id}">${esc(title(item))}</button></td><td>${wt(wby(item.ward_code))}</td><td>${abbr(item)}</td><td>${esc(langList(item)||'—')}</td><td>${esc(item.address_ja||'—')}</td><td>${serv(item).length||'—'}</td></tr>`).join('')}</tbody></table>${arr.length?'':`<p>${t('No matches. Try fewer filters.','該当なし。条件を減らしてください。')}</p>`}</div>
+ <small>${isW?t('Resident totals and foreign shares use the January 2026 register. The last column uses October 2026. Growth projections use the 2020 census baseline.','総人口と外国人比率は2026年1月、最終列は同年10月。将来推計の基準は2020年です。'):t('A dash means no data recorded. Service records include status notes.','「—」は未掲載です。礼拝情報には休止・要確認を含みます。')}</small>`;
+}
+
+
+function exportRows(){
+ let isW=mode==='table'&&table==='wards';
+ let list=isW?[['ward_code','ward_en','ward_ja','residents_2026_01','foreign_2026_01','resident_2020','daytime_2020','projected_residents_2045',...Object.keys(countries).map(a=>'foreign_2026_10_'+a)],...wardRows().map(w=>[w.code,w.ward_en,w.ward_ja,w.register_20260101.all,w.register_20260101.foreign,w.census_2020.resident,w.census_2020.daytime,w.projections_202503[4].resident,...Object.keys(countries).map(a=>w.foreign_20261001[a])])]:[['id','name_ja','english_search_label','ward','tradition','affiliation','published_address_ja','town_reference_only','lat_approx','lng_approx','source','review_date','geocoding_credit','service_languages','service_records'],...rows.map(c=>[c.id,c.name_ja,c.name_en,wt(wby(c.ward_code)),c.tradition,c.affiliation,c.address_ja||'',c.town,c.lat,c.lng,D.sources[c.source],D.review_date,'Geolonia Japanese Addresses / MLIT (CC BY 4.0) https://github.com/geolonia/japanese-addresses',langList(c),serv(c).length])];
+ return list;
+}
+
+let timer,lastView;
+function notify(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,2400)}
+async function copy(value){
+ try{await navigator.clipboard.writeText(value);notify(t('Copied','コピーしました'))}
+ catch{popup(t('Copy the text below','コピーしてください'),`<textarea readonly>${esc(value)}</textarea>`);$('modal').querySelector('textarea').select()}
+}
+function save(blob,filename){
+ if(!blob){notify(t('Export unavailable','保存できません'));return}
+ let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ChurchMaps-Tokyo-'+filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+}
+function csv(){
+ let text=exportRows().map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ save(new Blob(['\uFEFF'+text],{type:'text/csv;charset=utf-8'}),mode==='table'&&table==='wards'?'wards.csv':'churches.csv')
+}
+function picture(){
+ hover=hot='';draw();
+ let out=document.createElement('canvas'),g=out.getContext('2d'),w=Math.max(730,cw),h=Math.round(ch*w/cw);
+ out.width=w*2;out.height=(h+206)*2;g.scale(2,2);
+ g.fillStyle='#fbfbfd';g.fillRect(0,0,w,h+206);g.drawImage($('canvas'),0,72,w,h);
+ function line(s,x,y,sz=15,weight=500,col='#17192a',limit=w-44){g.font=weight+' '+sz+'px system-ui,sans-serif';g.fillStyle=col;g.fillText(s,x,y,limit)}
+ line(t('Tokyo Churches · ','東京23区の教会 · ')+layerTitle(),22,32,23,750);
+ line(metric()[layer][4]+'   ·   '+(points?countText(rows.length)+' · '+coverage():t('Church points hidden','教会の位置は非表示')),22,57,15);
+ let top=h+91,len=w-44;
+ shades[palette].forEach((c,i)=>{g.fillStyle=c;g.fillRect(22+len*i/8,top,len/8+.5,15)});
+ let format=metric()[layer][3];
+ line(format(boundaries.flat()[0]),22,top+35,14,650);
+ g.textAlign='right';line(format(boundaries.flat().at(-1)),w-22,top+35,14,650);g.textAlign='center';line(t('Wards grouped by rank','区別の順位による色分け')+(band>=0?' · '+t('Highlighted group ','強調グループ ')+(band+1):''),w/2,top+35,14,500,'#515773');g.textAlign='left';
+ line('ChurchMaps · '+D.review_date+' · '+t('Tokyo Metropolitan Government','東京都')+' · © OpenStreetMap · MLIT · Geolonia',22,top+66,14);
+ line(location.href,22,top+91,13,500,'#3b2a8c');
+ out.toBlob(b=>save(b,'map.png'),'image/png')
+}
+function sync(){
+ if(!D)return;
+ if(!profile&&!active&&mode==='map')lastView=[cx,cy,z];
+ let u=new URL(location.href);if(ja)u.searchParams.set('lang','ja');else u.searchParams.delete('lang');
+ let values={v:mode==='map'?'':mode,p:panel==='c'?'':panel,layer:layer==='res'?'':layer,nation:country==='all'?'':country,ward,aff,lang,q:query,kind,scope,person:+inperson,addr:+address,
+ church:active,area:profile,basemap:palette==='heat'?'':palette,group:band+1,points:points?1:hideHint?'off':'',roads:+roads,parks:+parks,water:water?'':'off',names:labels?'':'off',hide:+folded,legend:legend===!mobile()?'':legend?'yes':'no',
+ table:table==='churches'?'churches':'',order:churchSort.join()!=='0,1'?churchSort.join():'',sort:wardSort.join()!=='1,-1'?wardSort.join():'',pos:z!==1||cy!==0||cx!==-875?[Math.round(cx),Math.round(cy),z.toFixed(2)].join(','):''};
+ let params=new URLSearchParams();for(const [k,v] of Object.entries(values))if(v)params.set(k,v);
+ u.hash=params.toString();if(location.href!==u.href)history.replaceState(null,'',u)
+}
+function restore(){
+ let p=new URLSearchParams(location.hash.slice(1)),get=k=>p.get(k)||'',pick=(key,allowed,def='')=>allowed.includes(get(key))?get(key):def;
+ ja=new URLSearchParams(location.search).get('lang')==='ja';
+ mode=pick('v',['table','find','about'],'map');panel=pick('p',['w','x'],'c');
+ layer=pick('layer',Object.keys(metric()),'res');country=pick('nation',Object.keys(countries),'all');palette=pick('basemap',Object.keys(shades),'heat');
+ ward=pick('ward',W.map(w=>w.code));aff=pick('aff',[...Object.keys(groups),'Protestant']);lang=pick('lang',Object.keys(languages));kind=pick('kind',['Church','Mission station','Cathedral']);query=get('q').slice(0,120);
+ scope=pick('scope',['services']);address=get('addr')==='1';inperson=get('person')==='1';band=+pick('group',['1','2','3','4','5','6','7','8'],'0')-1;
+ roads=get('roads')==='1';parks=get('parks')==='1';water=get('water')!=='off';labels=get('names')!=='off';folded=get('hide')==='1';legend=get('legend')?get('legend')==='yes':!mobile();
+ table=pick('table',['churches'],'wards');points=get('points')==='1';hideHint=get('points')==='off';
+ churchSort=/^[0-5],-?1$/.test(get('order'))?get('order').split(',').map(Number):[0,1];wardSort=/^[0-6],-?1$/.test(get('sort'))?get('sort').split(',').map(Number):[1,-1];
+ active=profile='';home();returnView=lastView=null;
+ const place=get('pos').split(',').map(Number);
+ const c=cby(get('church')),w=wby(get('area'));
+ if(mode==='map'&&(c||w)){if(c){active=c.id;points=true}else profile=w.code;cx=(c||w).x;cy=(c||w).y;z=c?4.3:2.8}
+ if(place.length===3&&place.every(Number.isFinite)){cx=clamp(place[0],-20000,20000);cy=clamp(place[1],-20000,20000);z=clamp(place[2],1,14)}
+ paint(true)
+}
+function paint(reset=false){
+ if(mode==='table')panel=table==='churches'?'c':'w';
+ let side=$('side'),article=$('article'),reading=['about','find'].includes(mode);
+ document.body.dataset.view=mode;document.body.dataset.panel=panel;document.body.classList.toggle('folded',folded&&mode==='map');
+ $('workspace').hidden=mode!=='map';$('compare').hidden=mode!=='table';article.hidden=!reading;side.hidden=reading;
+ header();hideSuggest();filterRows();classify();renderPanel();renderList();legendControls();showDetails();
+ if(mode==='table')compareTable();
+ if(reading)article.innerHTML=`<article>${mode==='find'?findings():`<h2>${t('Tokyo Churches and Tokyo Data','東京23区の教会と地域データ')}</h2>${about()}`}</article>`;
+ if(reset){side.scrollTop=0;article.scrollTop=0;$('compare').scrollTop=0}
+ if(mode==='map')mapSize();sync()
+}
+function navigate(v){
+ if(active||profile){[cx,cy,z]=returnView||[-875,0,1];active=profile='';returnView=null}
+ if(v==='table'){if(panel==='w')table='wards';else if(panel==='c'&&hasFilter())table='churches'}mode=v;paint(true);window.scrollTo(0,0)
+}
+function filteredChange(){
+ limit=40;active=profile='';returnView=null;hot=hover='';if(hasFilter()){points=true;hideHint=false}
+ if(ward){let w=wby(ward);cx=w.x;cy=w.y;z=2.1}else home();
+ paint();if(mobile())scrollTo(0,0)
+}
+function switchLayer(k,reset=false){
+ if(mode==='table'){mode='map';panel='w'}
+ layer=k;band=-1;active=profile='';returnView=null;
+ if(reset){legend=!mobile();mode='map';country='all';panel='w';folded=false;points=false;hideHint=false}
+ home();paint(true);scrollTo(0,0)
+}
+function setPanel(p){
+ if(mode==='table'){if(p==='x'){panel=p;folded=false;navigate('map');if(mobile())$('tabs').scrollIntoView({block:'start'});return}table=p==='c'?'churches':'wards'}
+ panel=p;folded=false;
+ if(mode==='table'){paint(true);window.scrollTo(0,0);return}
+ if(active||profile){active=profile='';returnView=null;home()}
+ paint(true);if(mobile())$('tabs').scrollIntoView({block:'start'})
 }
 function action(e){
- const b=e.target.closest('button');if(!b||!D)return;
- const {do:act,ward:target,church,profile,layer:l,sort,pile:ids,region}=b.dataset;
- if(act!=='layers')hideLayers();
- if(church){$('modal').close();openChurch(church);return}
- if(profile){openProfile(profile);return}
- if(region){if(layer!=='church')openProfile(region);else chooseWard(region);return}
- if(target!==undefined){$('modal').close();layer='church';controls();chooseWard(target);return}
- if(ids){pile(ids);return}
- if(sort!==undefined){let box=$('compare').querySelector('.tablewrap'),left=box.scrollLeft;sorting=[+sort,+sort===sorting[0]?-sorting[1]:+sort===0?1:-1];showCompare();$('compare').querySelector('.tablewrap').scrollLeft=left;return}
- if(l){layer=l;active='';if(l!=='church'){go(-875,-600,1);expand(false)}else moveForFilter();controls();update();return}
+ const el=e.target.closest('button,[data-profile],[data-church]');if(!el)return;
+ const {act,church,profile:code,ward:wc}=el.dataset,d=el.dataset;
+ if(church)return openChurch(church);if(code)return openProfile(code);if(wc)return areaFilter(wc);
  switch(act){
- case 'home':clearAll(true);break;
- case 'map':compare=false;$('compare').hidden=true;setHeader();resize();break;
- case 'compare':showCompare();break;
- case 'about':about();break;
- case 'locale':ja=!ja;setHeader();setSearch();controls();update();if(compare)showCompare();break;
- case 'csv':download(false);break;case 'csvward':download(true);break;
- case 'filters':filterModal();break;
- case 'resetw':$('language').value='';$('person').checked=false;break;
- case 'apply':lang=$('language').value;inperson=$('person').checked;$('modal').close();setSearch();expand(true);moveForFilter();update(true);break;
- case 'clear':clearAll(false);break;
- case 'layers':{let popup=$('layers').querySelector('.popup');popup.hidden=!popup.hidden;b.setAttribute('aria-expanded',String(!popup.hidden));break}
- case 'plus':zoomAt(z*1.65);break;
- case 'minus':zoomAt(z/1.65);break;
- case 'fit':active='';expand(false);update();go(-875,-600,1);break;
- case 'close':$('modal').close();break;
- case 'back':active='';expand(true);update();moveForFilter();break;
- case 'toggle':if($('handle').dataset.swipe)return;if(active){active='';update();expand(false)}else expand(!$('aside').classList.contains('open'));break
+  case 'page':navigate(d.v);break;
+  case 'locale':ja=!ja;paint();break;
+  case 'share':sync();copy(location.href);break;
+  case 'panel':setPanel(d.panel);break;
+  case 'scope':scope=d.s;filteredChange();break;
+  case 'clear':resetFilters();points=hideHint=false;filteredChange();break;
+  case 'match':hideSuggest();$('query').blur();if(rows.length===1)openChurch(rows[0].id);else $(mode==='table'?'compare':'results').scrollIntoView({block:'start'});break;
+  case 'moreRows':limit+=60;renderList();break;
+  case 'copylist':copy(exportRows().map(a=>a.join('\t')).join('\n'));break;
+  case 'csv':csv();break;
+  case 'sort':{let box=$('compare').querySelector('.tablewrap'),left=box.scrollLeft;
+   let idx=+d.sort,isW=table==='wards',s=isW?wardSort:churchSort;s[1]=s[0]===idx?-s[1]:isW&&idx||!isW&&idx===5?-1:1;s[0]=idx;
+   filterRows();renderList();compareTable();$('compare').querySelector('.tablewrap').scrollLeft=left;sync();break}
+  case 'tab':table=d.table;panel=table==='wards'?'w':'c';paint(true);break;
+  case 'method':navigate('about');break;
+  case 'story':switchLayer(d.layer,true);break;
+  case 'table':table='wards';wardSort=[{res:1,foreign:2,day:3,future:5,nation:6}[layer],-1];navigate('table');break;
+  case 'back':closeDetails();break;
+  case 'close':$('modal').close();break;
+  case 'change':setPanel('w');if(!mobile())$('metric')?.focus();break;
+  case 'shade':band=band===+d.band?-1:+d.band;legendControls();draw();sync();break;
+  case 'fold':folded=!folded;paint();break;
+  case 'points':points=!points;hideHint=!points;if(!points&&active)closeDetails();legendControls();draw();if($('points'))$('points').checked=points;sync();break;
+  case 'legend':legend=!legend;legendControls();draw();sync();break;
+  case 'export':picture();break;
+  case 'plus':zoom(z*1.55);sync();break;
+  case 'minus':zoom(z/1.55);sync();break;
+  case 'fit':active=profile='';returnView=null;home();paint();break;
+  case 'resetmap':active=profile='';returnView=null;roads=parks=points=hideHint=false;water=labels=true;palette='heat';band=-1;home();paint();break;
  }
 }
-const file=async p=>{let res=await fetch(p);if(!res.ok)throw Error(p);return res.json()};
-function pathOf(rings){return new Path2D(rings.map(r=>'M'+r.map(p=>p.join(' ')).join(' ')+'Z').join(''))}
+function change(e){
+ let v=e.target.value,on=e.target.checked;
+ switch(e.target.id){
+ case 'ward':ward=v;return filteredChange();
+ case 'aff':aff=v;return filteredChange();
+ case 'lang':lang=v;return filteredChange();
+ case 'address':address=on;return filteredChange();
+ case 'inperson':inperson=on;return filteredChange();
+ case 'kind':kind=v;return filteredChange();
+ case 'order':churchSort=[+v,v==='5'?-1:1];filterRows();renderList();if(mode==='table')compareTable();sync();return;
+ case 'metric':return switchLayer(v);
+ case 'palette':palette=v;break;
+ case 'countryTable':case 'country':country=v;band=-1;if(mode==='table'){wardSort=[6,-1];layer='nation'}break;
+ case 'basemap':roads=parks=v==='detail';break;
+ case 'points':points=on;hideHint=!on;if(!points&&active)closeDetails();break;
+ case 'labels':labels=on;break;
+ case 'parks':parks=on;break;
+ case 'roads':roads=on;break;
+ case 'water':water=on;break;
+ default:return
+ }
+ paint();if(mobile()&&mode==='map')window.scrollTo(0,0)
+}
+function attach(){
+ document.addEventListener('click',action);document.addEventListener('change',change);
+ document.addEventListener('input',e=>{
+  if(e.target.id!=='query')return;query=e.target.value;limit=40;
+  if(active||profile){active=profile='';returnView=null;showDetails()}
+  if(query){points=true;hideHint=false}
+  home();filterRows();if(panel!=='c'){panel='c';document.body.dataset.panel=panel;renderPanel();document.querySelectorAll('[data-act="panel"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.panel===panel)))}renderList();suggest();if(mode==='table')compareTable();legendControls();draw();sync()
+ });
+ document.addEventListener('pointerdown',e=>{if(!e.target.closest('#find'))hideSuggest()});
+ document.addEventListener('focusin',e=>{if(!e.target.closest('#find'))hideSuggest();else if(e.target.id==='query'&&query)suggest()});
+ document.addEventListener('keydown',e=>{
+  if($('modal').open)return;
+  if(e.key==='Escape'){if(!$('suggest').hidden){hideSuggest();$('query').blur()}else if(active||profile)closeDetails();else if(mode!=='map')navigate('map')}
+  if(e.target.id==='query'&&e.key==='Enter'){e.preventDefault();const first=$('suggest').querySelector('button');if(first)first.click()}
+  if(e.target.closest('#find')&&!$('suggest').hidden&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();let items=[$('query'),...$('suggest').querySelectorAll('button')],idx=items.indexOf(e.target);items[(idx+(e.key==='ArrowUp'?-1:1)+items.length)%items.length].focus()}
+ });
+ $('results').onmouseover=e=>{if(mobile())return;let el=e.target.closest('[data-church],[data-profile]');hot=el?.dataset.church||'';hover=el?.dataset.profile||'';requestDraw()};
+ $('results').onmouseleave=()=>{hot=hover='';requestDraw()};
+ $('modal').onclick=e=>{if(e.target===$('modal')){let r=$('modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('modal').close()}};
+ gestures();new ResizeObserver(mapSize).observe($('map'));
+ matchMedia('(max-width:820px)').addEventListener('change',()=>{legend=!mobile();paint()});window.addEventListener('hashchange',restore)
+}
+
 async function start(){
  let [d,geo,outer]=await Promise.all(['tokyo.json','wards.json','surroundings.json'].map(file));
  D=d;W=D.wards;C=D.churches;S=D.services;
  W.forEach((w,i)=>{w.x=xpix(coords[i][0]);w.y=ypix(coords[i][1]);paths[w.code]=pathOf(geo[w.code])});
- ext=Object.values(outer).map(pathOf);
+ land=Object.values(outer).map(pathOf);
  C.forEach(c=>{c.x=xpix(c.lng);c.y=ypix(c.lat);let w=wby(c.ward_code);c.search=normalize([c.name_en,c.name_ja,c.neighbourhood_ja,c.town,c.address_ja,c.tradition,trad(c.tradition),w.ward_en,w.ward_ja,c.affiliation,...groups[c.affiliation].slice(0,2),c.postcode,c.listed_access,c.id==='O001'?'Nikolai Do ニコライ堂':c.id==='C001'?'Kojimachi 麹町 聖イグナチオ':c.id==='P002'?'Korean':c.id==='P003'?'Okubo':''].join('|'))});
- const featured=['C001','I001','L008','P002','U128','O001','I002','C026','C045','P003','P001','C004','C003','C002','O002'];
- const rank=c=>featured.includes(c.id)?featured.indexOf(c.id):100;
- C.sort((a,b)=>rank(a)-rank(b)||a.name_en.localeCompare(b.name_en));
- setHeader();controls();setSearch();resize();update();$('busy').hidden=true;
- document.addEventListener('click',action);document.addEventListener('pointerdown',e=>{if(!e.target.closest('#layers'))hideLayers()});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').open){hideLayers();if(active){active='';update();moveForFilter()}else expand(false)}});
- $('modal').addEventListener('click',e=>{if(e.target===$('modal')){let r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}});
- $('list').onmouseover=e=>{let id=e.target.closest('[data-church]')?.dataset.church;let k=id?cby(id).ward_code:'';if(k!==hover&&!mobile()){hover=k;requestDraw()}};
- $('list').onmouseleave=()=>{hover='';requestDraw()};
- gestures();new ResizeObserver(resize).observe($('map'));
- if(location.hash==='#v=table')showCompare();
- if(location.hash==='#v=about')about();
- if(location.hash.startsWith('#church=')&&cby(location.hash.slice(8)))openChurch(location.hash.slice(8));
- let context=await file('context.json');for(let key of ['main','secondary','water','parks'])os[key]=new Path2D(context[key]);draw()
+ restore();attach();$('busy').hidden=true;
+ let context;try{context=await file('context.json')}catch{notify(t('Street and park layers unavailable','道路と公園の読み込みに失敗しました'));return}for(let key of ['main','secondary','water','parks'])os[key]=new Path2D(context[key]);draw();
 }
 start().catch(e=>{console.error(e);$('busy').hidden=false;$('busy').innerHTML='<button class="box" onclick="location.reload()">Reload map · 再読み込み</button>'})
