@@ -14,7 +14,7 @@ Key facts (December 2026):
 - Attendance is shown only where a church has published a figure. Estimates for other churches were removed on 10 December 2026; do not quote earlier estimated figures.
 - Corrections are welcome through the "Suggest a correction" link on every church card.
 
-- Tokyo 東京 covers the 23 special wards. The sample includes 311 listings, with published street addresses for 290 and selected service records for 54. A total of 195 listings are from the United Church of Christ in Japan. Pins represent neighbourhoods. Directory counts cannot establish church scarcity or attendance.
+- Tokyo 東京 covers the 23 special wards. The sample includes 311 listings, with published street addresses for 290 and selected service records for 92. The original research baseline covers 54. A total of 195 listings are from the United Church of Christ in Japan. Pins represent neighbourhoods. Directory counts cannot establish church scarcity or attendance.
 
 ## Maps
 
@@ -55,4 +55,5 @@ Key facts (December 2026):
 - [London: README, method and sources](https://github.com/Freddylaw17/london)
 - [Hong Kong: README, method and sources](https://github.com/Freddylaw17/hk)
 - [New York: README, method and sources](https://github.com/Freddylaw17/nyc)
+- [Tokyo research review, Shinjuku and Setagaya, 13 Dec 2026](https://churchmaps.org/tokyo/research/) · [Leader briefs PDF](https://churchmaps.org/tokyo/research/Tokyo-Leaders.pdf) · [Research data ZIP](https://churchmaps.org/tokyo/research/Tokyo-Data.zip)
 - [Tokyo methods and sources](https://churchmaps.org/tokyo/#v=about) · [Source code](https://github.com/Freddylaw17/freddylaw17.github.io/tree/main/tokyo)
