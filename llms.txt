@@ -1,6 +1,6 @@
 # Church Maps 教會地圖
 
-> Free, open, interactive maps of churches in London, Hong Kong, Shenzhen and New York, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Data licence: Open Database License (ODbL) 1.0; please cite churchmaps.org.
+> Free, open, interactive maps of churches in London, Hong Kong, Shenzhen and New York, combined with census and community data. Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Check the licence and scope for each source. Citations, version history and area tables: https://churchmaps.org/research/
 
 Key facts (December 2026):
 - London: 5,090 churches across 33 boroughs and 684 wards. Each church has denomination, location, Sunday attendance where the church has published it (224 churches; the map does not estimate attendance), and Charity Commission finances. Wards are coloured by the Church Presence Gap Index (0–100) and by Census 2011 and 2021, GLA population projections, transport and planned new homes.
