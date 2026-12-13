@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="Explore a sample of churches, worship languages and community statistics across Tokyo's 23 special wards.">
+<title>ChurchMaps Tokyo · 東京23区の教会地図</title>
+<link rel="canonical" href="https://churchmaps.org/tokyo/">
+<link rel="alternate" hreflang="ja" href="https://churchmaps.org/tokyo/?lang=ja">
+<meta property="og:title" content="ChurchMaps Tokyo · 東京23区の教会地図">
+<meta property="og:description" content="Explore 311 listings and compare community data across Tokyo’s 23 special wards. 収録教会と地域データを地図で探せます。">
+<meta property="og:url" content="https://churchmaps.org/tokyo/">
+<meta property="og:image" content="https://churchmaps.org/tokyo/preview.png">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header id="header"></header>
+<main>
+<section id="map" aria-label="Map">
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="markers"></div>
+<div id="layers"></div>
+<div id="navigation"></div>
+<div id="legend"></div>
+<div id="credits"><button data-do="about">© OpenStreetMap · MLIT · Geolonia</button></div>
+<div id="scale"></div>
+<div id="busy">Loading Tokyo…　読み込み中</div>
+</section>
+<aside id="aside"><button id="handle" data-do="toggle" aria-label="Expand directory"><span></span></button>
+<div id="top"></div><div id="list"></div><div id="details" hidden></div></aside>
+<section id="compare" hidden></section></main>
+<dialog id="modal"></dialog><div id="status" role="status" class="vh"></div>
+<noscript>Enable JavaScript to explore the map.</noscript>
+<script src="app.js" defer></script></body></html>
