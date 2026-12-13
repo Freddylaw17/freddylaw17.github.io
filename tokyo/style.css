@@ -61,7 +61,9 @@ body.folded #side{display:none}
 .seg button{flex:1;font-size:var(--fs1);min-height:39px;padding:6px}
 .seg button b{font-variant-numeric:tabular-nums}
 .seg button[aria-pressed=true]{background:var(--ink);color:white}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.grid .denomination{grid-column:1/-1}
+.grid select{padding-inline:7px 21px;background-position:right 5px center}
 .field{display:flex;min-width:0;flex-direction:column;gap:4px;font-size:var(--fs1);color:var(--muted);font-weight:600;letter-spacing:-.01em}
 select{width:100%;font-size:var(--fs2);font-weight:500;appearance:none;-webkit-appearance:none;color:var(--ink);border:1px solid var(--line);border-radius:9px;min-height:38px;padding:6px 26px 6px 9px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='m3 5 4 4 4-4' stroke='%235d6278' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round' fill='none'/%3E%3C/svg%3E") no-repeat right 8px center}
 select:hover{border-color:#b1a8d1}

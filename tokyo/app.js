@@ -24,7 +24,8 @@ let ja=false, layer='res',query='',ward='',aff='',lang='',inperson=false,active=
 let mode='map',panel='c',folded=false,points=false,legend=!mobile(),labels=true,roads=false,parks=false,water=true,palette='heat',
     band=-1,table='wards',wardSort=[1,-1],churchSort=[0,1],rows=[],focusChurch='',mapDirty=true,limit=40,showMore=false;
 Object.assign(shapes,{table:'M3 5h18v14H3zM3 10h18M3 15h18M9 5v14',eye:'M2 12S5 5 12 5 22 12 22 12 19 19 12 19 2 12 2 12 M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',off:'M3 3l18 18M9 5q9-1 13 7l-3 4M6 7l-4 5q6 10 15 5M10 10q-2 5 4 4',copy:'M10 14a5 5 0 0 0 7 0l3-3a5 5 0 1 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 1 0 7 7l2-2'});
-const t=(a,b)=>ja?b:a, title=c=>ja?c.name_ja:c.name_en,other=c=>ja?c.name_en:c.name_ja,wt=w=>ja?w.ward_ja:w.ward_en,wby=k=>W.find(w=>w.code===k),cby=id=>C.find(c=>c.id===id),serv=c=>S.filter(s=>s.church_id===c.id);
+const servicesByChurch=new Map();
+const t=(a,b)=>ja?b:a, title=c=>ja?c.name_ja:c.name_en,other=c=>ja?c.name_en:c.name_ja,wt=w=>ja?w.ward_ja:w.ward_en,wby=k=>W.find(w=>w.code===k),cby=id=>C.find(c=>c.id===id),serv=c=>servicesByChurch.get(c.id);
 const xpix=a=>(a-139.75)*90000,ypix=a=>(35.68-a)*110900;
 const coords=[[139.754,35.687],[139.781,35.664],[139.733,35.650],[139.709,35.698],[139.746,35.719],[139.790,35.712],[139.822,35.703],[139.814,35.657],[139.726,35.616],[139.686,35.634],[139.727,35.571],[139.629,35.638],[139.691,35.667],[139.664,35.715],[139.619,35.695],[139.712,35.734],[139.739,35.765],[139.782,35.741],[139.683,35.766],[139.611,35.747],[139.799,35.778],[139.861,35.751],[139.874,35.686]];
 const groups={
@@ -57,7 +58,7 @@ function fields(){return [[t('Ward','区名'),wt,String],[t('Residents 2026','�
 const shades={heat:['#ffffcc','#fed976','#feb24c','#fd8d3c','#fc4e2a','#e31a1c','#bd0026','#800026'],teal:['#e9f6f1','#cfeae1','#a8dace','#79c3b9','#4eaaa3','#258787','#12646b','#053e4d'],mono:['#f4f4f6','#dedee4','#c3c4ce','#a6a7b6','#848597','#606173','#3f4154','#232537']};
 const pincolor=c=>({'UCCJ':'#3b2a8c','Catholic':'#c2448a','Japan Baptist Convention':'#0f7c86','Anglican (NSKK)':'#2f6fd1','Japan Evangelical Lutheran Church':'#2e8b3d','Orthodox':'#995a0a'})[c.affiliation]||'#434657';
 const byName=(a,b)=>a.localeCompare(b,ja?'ja':'en'), any=()=>t('Any','すべて'), optionList=(val,pairs)=>pairs.map(([k,v])=>opt(val,k,v)).join('');
-const select=(id,label,value,pairs,all=false)=>`<label class="field">${label}<select id="${id}">${all?opt(value,'',any()):''}${optionList(value,pairs)}</select></label>`;
+const select=(id,label,value,pairs)=>`<label class="field">${label}<select id="${id}">${optionList(value,pairs)}</select></label>`;
 const check=(id,label,on)=>`<label class="check"><input id="${id}" type="checkbox" ${on?'checked':''}>${label}</label>`;
 const btn=(act,label,cls='',other='')=>`<button type="button" data-act="${act}" class="${cls}" ${other}>${label}</button>`;
 const iconbtn=(act,shape,label,cl='')=>btn(act,ic(shape),cl,`aria-label="${label}" title="${label}"`);
@@ -78,9 +79,25 @@ function header(){
  $('search').innerHTML=ic('search')+`<input autocomplete="off" type="search" id="query" aria-label="${ph}" placeholder="${ph}" value="${esc(query)}" aria-controls="suggest" aria-expanded="false">`;
 }
 const hasFilter=()=>!!(query||ward||aff||lang||inperson||address||scope||kind);
+const churchFilters=()=>({q:normalize(query),ward,aff,scope,kind,address,lang,inperson});
+function matchesChurch(c,f){
+ return (!f.q||c.search.includes(f.q)) &&
+  (!f.ward||f.ward===c.ward_code) &&
+  (!f.aff||f.aff===c.affiliation||f.aff===c.tradition) &&
+  (!f.scope||serv(c).length>0) &&
+  (!f.kind||f.kind===c.listing) &&
+  (!f.address||!!c.address_ja) &&
+  (!(f.lang||f.inperson)||serv(c).some(s=>s.status!=='Suspended'&&
+   (!f.lang||s.language?.split(' / ').includes(f.lang))&&(!f.inperson||s.mode==='On site')));
+}
+// Each option replaces just its own filter. A listing with several services still counts once.
+function optionCount(filters,key,value){
+ const next={...filters,[key]:value};
+ return C.reduce((total,c)=>total+Number(matchesChurch(c,next)),0);
+}
 function filterRows(){
- let q=normalize(query);
- rows=C.filter(c=>(!q||c.search.includes(q))&&(!ward||ward===c.ward_code)&&(!aff||aff===c.affiliation||aff===c.tradition)&&(!scope||serv(c).length)&&(!kind||c.listing===kind)&&(!address||c.address_ja)&&(!(lang||inperson)||serv(c).some(s=>s.status!=='Suspended'&&(!lang||s.language?.split(' / ').includes(lang))&&(!inperson||s.mode==='On site'))));
+ const filters=churchFilters();
+ rows=C.filter(c=>matchesChurch(c,filters));
  let [col,dir]=churchSort,f=[title,c=>wt(wby(c.ward_code)),abbr,langList,c=>c.address_ja||'',c=>serv(c).length][col];
  rows.sort((a,b)=>dir*(col===5?f(a)-f(b):byName(f(a),f(b)))||byName(title(a),title(b)));
 }
@@ -90,16 +107,21 @@ function renderPanel(){
  if(mode==='table'&&table==='wards'){
  html='<h2>'+t('Ward comparisons','区別の比較')+'</h2><p>'+t('Compare all 23 wards. Select a column to sort, then choose a row to see the ward on the map.','23区を比較できます。列名を選んで並べ替え、行を選んで地図に表示します。')+'</p>'+btn('page',t('Back to map','地図に戻る'),'outline','data-v="map"');
  }else if(panel==='c'){
+ const filters=churchFilters();
+ const count=(key,value)=>'('+n(optionCount(filters,key,value))+')';
+ const counted=(key,pairs,addAny=true)=>(addAny?[['',any()],...pairs]:pairs).map(([v,label])=>[v,label+' '+count(key,v)]);
+ const dropdown=(key,label,pairs)=>select(key,label,filters[key],counted(key,pairs));
  const af=['Protestant','Catholic','Orthodox'].map(k=>[k,trad(k)]);
  const den=Object.keys(groups).filter(k=>!['Catholic','Orthodox'].includes(k)).map(k=>[k,k==='Unconfirmed'?t('Unconfirmed group','所属未確認'):ja?groups[k][1]:k==='Japan Evangelical Lutheran Church'?'Lutheran · JELC':k]);
  html=`<div class="caption"><span>${t('Church directory · 311 listings','教会・伝道所 311 件')}</span>${hasFilter()?btn('clear',t('Reset','リセット'),'plain'):''}</div>
- <div class="seg">${btn('scope',t('All churches','全教会')+' <b>'+C.length+'</b>','',`data-s="" aria-pressed="${!scope}"`)}${btn('scope',t('Service times','礼拝時間あり')+' <b>'+new Set(S.map(s=>s.church_id)).size+'</b>','',`data-s="services" aria-pressed="${!!scope}"`)}</div>
- <div class="grid">${select('ward',t('Ward','区'),ward,W.map(w=>[w.code,wt(w)]).sort((a,b)=>byName(a[1],b[1])),true)}
- <label class="field">${t('Denomination','教派')}<select id="aff">${opt(aff,'',any())+optionList(aff,af)}<optgroup label="${t('Protestant groups','プロテスタントの教団')}">${optionList(aff,den)}</optgroup></select></label>
- ${select('lang',t('Language','礼拝言語'),lang,Object.keys(languages).map(l=>[l,nameLang(l)]).sort((a,b)=>byName(a[1],b[1])),true)}</div>
+ <div class="seg">${btn('scope',t('All churches','全教会')+' <b>'+count('scope','')+'</b>','',`data-s="" aria-pressed="${!scope}"`)}${btn('scope',t('Service times','礼拝時間あり')+' <b>'+count('scope','services')+'</b>','',`data-s="services" aria-pressed="${!!scope}"`)}</div>
+ <div class="grid">
+ <label class="field denomination">${t('Denomination','教派')}<select id="aff">${optionList(aff,counted('aff',af))}<optgroup label="${t('Protestant groups','プロテスタントの教団')}">${optionList(aff,counted('aff',den,false))}</optgroup></select></label>
+ ${dropdown('ward',t('Ward','区'),W.map(w=>[w.code,wt(w)]).sort((a,b)=>byName(a[1],b[1])))}
+ ${dropdown('lang',t('Language','礼拝言語'),Object.keys(languages).map(l=>[l,nameLang(l)]).sort((a,b)=>byName(a[1],b[1])))}</div>
  <details id="more" ${showMore?'open':''}><summary>${t('More filters and map colours','条件の追加と地図の色')}</summary>
- ${select('kind',t('Listing type','施設の種類'),kind,['Church','Mission station','Cathedral'].map(x=>[x,typed({listing:x})]),true)}
- ${check('address',t('Published street address','住所掲載あり'),address)}${check('inperson',t('Listed in-person worship','対面礼拝の情報あり'),inperson)}
+ ${dropdown('kind',t('Listing type','施設の種類'),['Church','Mission station','Cathedral'].map(x=>[x,typed({listing:x})]))}
+ ${check('address',t('Published street address','住所掲載あり')+' '+count('address',true),address)}${check('inperson',t('Listed in-person worship','対面礼拝の情報あり')+' '+count('inperson',true),inperson)}
  ${select('metric',t('Colour wards by','区の色分け'),layer,layers())}${layer==='nation'?nationField():''}
  <p class="hint">${t('Schedules cover 54 listings. A missing language can mean the schedule is unknown.','礼拝時間は54件の掲載例です。未確認の礼拝は言語検索に表示されません。')}</p></details>`;
  }else if(panel==='w'){
@@ -551,7 +573,7 @@ function attach(){
   if(e.target.id!=='query')return;query=e.target.value;limit=40;
   if(active||profile){active=profile='';returnView=null;showDetails()}
   if(query){points=true;hideHint=false}
-  home();filterRows();if(panel!=='c'){panel='c';document.body.dataset.panel=panel;renderPanel();document.querySelectorAll('[data-act="panel"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.panel===panel)))}renderList();suggest();if(mode==='table')compareTable();legendControls();draw();sync()
+  home();filterRows();if(panel!=='c'){panel='c';document.body.dataset.panel=panel;document.querySelectorAll('[data-act="panel"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.panel===panel)))}renderPanel();renderList();suggest();if(mode==='table')compareTable();legendControls();draw();sync()
  });
  document.addEventListener('pointerdown',e=>{if(!e.target.closest('#find'))hideSuggest()});
  document.addEventListener('focusin',e=>{if(!e.target.closest('#find'))hideSuggest();else if(e.target.id==='query'&&query)suggest()});
@@ -571,6 +593,8 @@ function attach(){
 async function start(){
  let [d,geo,outer]=await Promise.all(['tokyo.json','wards.json','surroundings.json'].map(file));
  D=d;W=D.wards;C=D.churches;S=D.services;
+ for(const c of C)servicesByChurch.set(c.id,[]);
+ for(const s of S)servicesByChurch.get(s.church_id)?.push(s);
  W.forEach((w,i)=>{w.x=xpix(coords[i][0]);w.y=ypix(coords[i][1]);paths[w.code]=pathOf(geo[w.code])});
  land=Object.values(outer).map(pathOf);
  C.forEach(c=>{c.x=xpix(c.lng);c.y=ypix(c.lat);let w=wby(c.ward_code);c.search=normalize([c.name_en,c.name_ja,c.neighbourhood_ja,c.town,c.address_ja,c.tradition,trad(c.tradition),w.ward_en,w.ward_ja,c.affiliation,...groups[c.affiliation].slice(0,2),c.postcode,c.listed_access,c.id==='O001'?'Nikolai Do ニコライ堂':c.id==='C001'?'Kojimachi 麹町 聖イグナチオ':c.id==='P002'?'Korean':c.id==='P003'?'Okubo':''].join('|'))});
