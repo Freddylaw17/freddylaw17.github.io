@@ -39,6 +39,16 @@ const groups={
  Orthodox:['Orthodox','正教会','#99601a','#fff0d7'],
  'Wesleyan Holiness':['Wesleyan Holiness','ウェスレアン・ホーリネス教団','#1c776e','#e4f3ee'],
  'Korean Christian Church in Japan':['Korean Christian','在日大韓基督教会','#1c776e','#e4f3ee'],
+ 'Japan Alliance Christ Church':['Domei','日本同盟基督教団','#1c776e','#e4f3ee'],
+ 'Church of Christ in Japan':['Church of Christ in Japan','日本キリスト教会','#1c776e','#e4f3ee'],
+ 'Japan Holiness Church':['Holiness','日本ホーリネス教団','#1c776e','#e4f3ee'],
+ 'Church of the Nazarene':['Nazarene','日本ナザレン教団','#1c776e','#e4f3ee'],
+ 'Presbyterian Church in Japan':['Presbyterian','日本長老教会','#1c776e','#e4f3ee'],
+ 'Reformed Church in Japan':['Reformed','日本キリスト改革派教会','#1c776e','#e4f3ee'],
+ 'Japan Assemblies of God':['Assemblies of God','日本アッセンブリーズ・オブ・ゴッド教団','#1c776e','#e4f3ee'],
+ 'Japan Lutheran Church':['Lutheran · JLC','日本ルーテル教団','#375690','#e7edf9'],
+ 'Independent':['Independent','単立','#434657','#ececf1'],
+ 'Other Protestant bodies':['Other bodies','その他の教団','#434657','#ececf1'],
  'Unconfirmed':['Protestant','プロテスタント','#1c776e','#e4f3ee']};
 const abbr=c=>groups[c.affiliation][ja?1:0],trad=k=>ja?({Protestant:'プロテスタント',Catholic:'カトリック',Orthodox:'正教会'})[k]:k;
 const countries={all:['All nationalities','外国人総数'],CN:['China','中国'],KR:['South Korea','韓国'],NP:['Nepal','ネパール'],VN:['Vietnam','ベトナム'],MM:['Myanmar','ミャンマー'],PH:['Philippines','フィリピン'],TW:['Taiwan','台湾'],US:['United States','米国'],IN:['India','インド'],ID:['Indonesia','インドネシア'],other:['Other','その他']};
@@ -66,7 +76,8 @@ const nationField=(id='country')=>select(id,t('Nationality or region','国籍・
 const layers=()=>Object.entries(metric()).map(([k,v])=>[k,v[0]]);
 const langList=c=>[...new Set(serv(c).filter(x=>x.status!=='Suspended'&&x.language).flatMap(x=>x.language.split(' / ')))].map(nameLang).join(', ');
 const countText=k=>ja?`${k}件`:`${n(k)} ${k===1?'listing':'listings'}`;
-const typed=c=>ja?({'Church':'教会','Mission station':'伝道所','Cathedral':'大聖堂'})[c.listing]:c.listing;
+const typed=c=>ja?({'Church':'教会','Mission station':'伝道所','Cathedral':'大聖堂','Chapel':'礼拝堂'})[c.listing]:c.listing;
+const nServ=()=>C.filter(c=>serv(c).length).length,nAddr=()=>C.filter(c=>c.address_ja).length,nAff=k=>C.filter(c=>c.affiliation===k).length,nReg=()=>C.filter(c=>c.source==='legal').length;
 const coverage=()=>t('Pins mark neighbourhoods. Coverage varies by denomination.','ピンは町丁目の代表点です。掲載範囲は教派により異なります。');
 function header(){
  document.documentElement.lang=ja?'ja':'en';
@@ -113,17 +124,17 @@ function renderPanel(){
  const dropdown=(key,label,pairs)=>select(key,label,filters[key],counted(key,pairs));
  const af=['Protestant','Catholic','Orthodox'].map(k=>[k,trad(k)]);
  const den=Object.keys(groups).filter(k=>!['Catholic','Orthodox'].includes(k)).map(k=>[k,k==='Unconfirmed'?t('Unconfirmed group','所属未確認'):ja?groups[k][1]:k==='Japan Evangelical Lutheran Church'?'Lutheran · JELC':k]);
- html=`<div class="caption"><span>${t('Church directory · 311 listings','教会・伝道所 311 件')}</span>${hasFilter()?btn('clear',t('Reset','リセット'),'plain'):''}</div>
+ html=`<div class="caption"><span>${t('Church directory · '+C.length+' listings','教会・伝道所 '+C.length+' 件')}</span>${btn('index',ic('info')+t('About this index','収録範囲'),'plain idx')}${hasFilter()?btn('clear',t('Reset','リセット'),'plain'):''}</div>
  <div class="seg">${btn('scope',t('All churches','全教会')+' <b>'+count('scope','')+'</b>','',`data-s="" aria-pressed="${!scope}"`)}${btn('scope',t('Service times','礼拝時間あり')+' <b>'+count('scope','services')+'</b>','',`data-s="services" aria-pressed="${!!scope}"`)}</div>
  <div class="grid">
  <label class="field denomination">${t('Denomination','教派')}<select id="aff">${optionList(aff,counted('aff',af))}<optgroup label="${t('Protestant groups','プロテスタントの教団')}">${optionList(aff,counted('aff',den,false))}</optgroup></select></label>
  ${dropdown('ward',t('Ward','区'),W.map(w=>[w.code,wb(w)]).sort((a,b)=>byName(a[1],b[1])))}
  ${dropdown('lang',t('Language','礼拝言語'),Object.keys(languages).map(l=>[l,nameLang(l)]).sort((a,b)=>byName(a[1],b[1])))}</div>
  <details id="more" ${showMore?'open':''}><summary>${t('More filters and map colours','条件の追加と地図の色')}</summary>
- ${dropdown('kind',t('Listing type','施設の種類'),['Church','Mission station','Cathedral'].map(x=>[x,typed({listing:x})]))}
+ ${dropdown('kind',t('Listing type','施設の種類'),['Church','Mission station','Cathedral','Chapel'].map(x=>[x,typed({listing:x})]))}
  ${check('address',t('Published street address','住所掲載あり')+' '+count('address',true),address)}${check('inperson',t('Listed in-person worship','対面礼拝の情報あり')+' '+count('inperson',true),inperson)}
  ${select('metric',t('Colour wards by','区の色分け'),layer,layers())}${layer==='nation'?nationField():''}
- <p class="hint">${t('92 listings have service records. Unconfirmed languages and formats are excluded from the corresponding filters.','92件に礼拝情報があります。言語や形式が未確認の場合、該当の絞り込みには含まれません。')}</p></details>`;
+ <p class="hint">${t(nServ()+' listings have service records. Unconfirmed languages and formats are excluded from the corresponding filters.',nServ()+'件に礼拝情報があります。言語や形式が未確認の場合、該当の絞り込みには含まれません。')}</p></details>`;
  }else if(panel==='w'){
  html=`<h2>${t('Ward colours and figures','区別の色と統計')}</h2><p>${t('Select a measure to colour all 23 wards. Choose a ward below to see its profile.','統計項目を選んで23区を色分けし、各区の詳細を確認できます。')}</p>
  ${select('metric',t('Colour the 23 wards by','23区を色分け'),layer,layers())}${layer==='nation'?nationField():''}
@@ -217,6 +228,7 @@ function draw(){
  g.lineJoin='round';g.lineCap='round';
  const fill=(p,col)=>{if(!p)return;g.fillStyle=col;g.fill(p,'evenodd')};
  const stroke=(p,col,v)=>{if(!p)return;g.strokeStyle=col;g.lineWidth=v/s;g.stroke(p)};
+ if((roads||parks)&&!ctxState)loadContext();
  if(roads||parks){for(let p of land){fill(p,'#e1e6ed');stroke(p,'#c3c8d4',.8)}}
  for(const w of W){
    let p=paths[w.code],dim=band!==-1&&bins.get(w.code)!==band;
@@ -322,7 +334,7 @@ function popup(head,body){
 }
 function wardDetails(code){
  const w=wby(code),f=w.foreign_20261001,ct=C.filter(c=>c.ward_code===code).length;
- return ('<div class="row"><strong>'+ct+t(' sample listings','件掲載')+'</strong><button class="primary" data-ward="'+code+'">'+t('Explore churches','教会を見る')+'</button></div><h3>'+t('Resident register · 1 Jan 2026','住民基本台帳・2026年1月1日')+'</h3>'+facts([[t('Total residents','総人口'),stat(w,'res')],[t('Foreign residents','外国人人口'),n(w.register_20260101.foreign)+' ('+stat(w,'foreign')+')']])+
+ return ('<div class="row"><strong>'+ct+t(' listings','件掲載')+'</strong><button class="primary" data-ward="'+code+'">'+t('Explore churches','教会を見る')+'</button></div><p class="mini">'+t('Not a full count: coverage differs by denomination, so do not compare wards by this number alone. ','全数ではありません。教派により網羅率が異なるため、この件数だけで区を比較しないでください。')+btn('index',t('About this index','収録範囲'),'plain')+'</p><h3>'+t('Resident register · 1 Jan 2026','住民基本台帳・2026年1月1日')+'</h3>'+facts([[t('Total residents','総人口'),stat(w,'res')],[t('Foreign residents','外国人人口'),n(w.register_20260101.foreign)+' ('+stat(w,'foreign')+')']])+
  '<h3>'+t('One-person households','単身世帯')+'</h3>'+facts([2015,2020].map(y=>{const h=w['households_'+y];return [y,n(h.single)+' / '+n(h.general)+' ('+pct(h.single/h.general)+')']}))+'<p class="mini">'+t('Share of general households in each census. Household size alone cannot tell us who feels lonely.','各年の国勢調査における一般世帯に占める割合です。世帯人数だけで孤独感を判断することはできません。')+'</p><div class="links">'+src('hhAll',t('Census table','国勢調査の比較表'))+'</div>'+community(code)+
  '<h3>'+t('Weekday population · 2020 census','2020年国勢調査')+'</h3>'+facts([[t('Usual residents','常住人口'),n(w.census_2020.resident)],[t('Daytime population','昼間人口'),n(w.census_2020.daytime)],[t('Daytime / residents','昼夜間人口比'),stat(w,'day')]])+
  '<h3>'+t('Resident projections','常住人口の予測')+'</h3><p class="mini">'+t('March 2025 model using the 2020 census. Compare growth with the census baseline.','2020年国勢調査を基にした2025年3月公表の予測。増減率は2020年比です。')+'</p>'+facts(w.projections_202503.filter(p=>p.year>=2030).map(p=>[p.year,n(p.resident)+' ('+sign(p.resident/w.census_2020.resident-1)+')']))+
@@ -338,10 +350,10 @@ function community(code){
 function researchIntro(){return '<section class="story"><h3>'+t('Shinjuku and Setagaya review','新宿区・世田谷区の調査')+'</h3><p>'+t('We reviewed 65 listings and added 38 published Sunday times to the map. Three other times remain unresolved. The report separately lists 17 possible additional congregations. Check the date and venue before visiting.','掲載65件を調べ、日曜の礼拝時刻38件を追加しました。時刻3件は確認中です。新たな候補17件は報告書に別記し、地図の集計には含めていません。訪問前に日時と場所をご確認ください。')+'</p>'+researchLinks()+'</section>'}
 function about(){
  return (
- '<div class="links">'+link('https://churchmaps.org/',t('All cities','都市一覧'))+link('https://churchmaps.org/research/#tokyo',t('Cite this map','引用方法'))+link('https://linktr.ee/freddylaw',t('Contact Freddy Law','制作者に連絡'))+'</div><p>'+t('Explore a working directory of 311 churches and mission stations in Tokyo’s 23 special wards. The directory was compiled on 13 December 2026. It includes 290 published addresses. The churches have not confirmed these directly.','東京23区の教会と伝道所311件を収録した試作版です。2026年12月13日に資料をまとめました。290件に公表住所があります。各教会への直接確認は行っていません。')+'</p>'+
- researchIntro()+'<div class="note">'+t('Coverage varies by denomination. The largest source, the United Church of Christ in Japan, accounts for 195 listings. A low count here cannot establish a shortage of churches.','日本基督教団の掲載が195件を占め、教派別の網羅率には差があります。件数の少ない区が教会の少ない地域とは限りません。')+'</div>'+
+ '<div class="links">'+link('https://churchmaps.org/',t('All cities','都市一覧'))+link('https://churchmaps.org/research/#tokyo',t('Cite this map','引用方法'))+link('https://linktr.ee/freddylaw',t('Contact Freddy Law','制作者に連絡'))+'</div><p>'+t('Explore a working directory of '+C.length+' churches and mission stations in Tokyo’s 23 special wards. The directory was last revised on 15 December 2026. It includes '+nAddr()+' published addresses. The churches have not confirmed these directly.','東京23区の教会と伝道所'+C.length+'件を収録した試作版です。2026年12月15日に改訂しました。'+nAddr()+'件に公表住所があります。各教会への直接確認は行っていません。')+'</p>'+
+ researchIntro()+'<div class="note">'+t('Coverage varies by denomination. The United Church of Christ in Japan accounts for '+nAff('UCCJ')+' of '+C.length+' listings. A low count here cannot establish a shortage of churches.','日本基督教団の掲載が'+C.length+'件中'+nAff('UCCJ')+'件を占め、教派別の網羅率には差があります。件数の少ない区が教会の少ない地域とは限りません。')+' '+btn('index',t('About this index','収録範囲を見る'),'plain')+'</div>'+'<h3>'+t('Register of religious corporations','宗教法人名簿')+'</h3><p>'+t(nReg()+' listings come from Tokyo’s register of religious corporations of 31 December 2025, for bodies the denominational directories did not supply. A registered office is not always where a congregation meets, and the register has no service times. Officers’ names and telephone numbers were not copied.',nReg()+'件は、教派の名簿にない団体を東京都宗教法人名簿（2025年12月31日現在）から補ったものです。事務所所在地が礼拝場所とは限らず、礼拝時間の記載はありません。代表役員名と電話番号は転載していません。')+'</p><div class="links">'+src('legal',t('Tokyo register · Dec 2025','東京都宗教法人名簿'))+'</div>'+
  '<h3>'+t('Reading the map','地図の見方')+'</h3><p>'+t('Select a ward for its profile. Zoom in or select Show churches to see neighbourhood points. Each point is a town or chōme reference point. Multiple churches can share one point. Verify venues directly before travel. English names are descriptive search labels.','区を選び、地図を拡大するか「教会を表示」で町丁目ごとの掲載情報を確認できます。ピンは町丁目の代表点で、複数の教会が重なることがあります。訪問前に会場をご確認ください。英語名は検索用の参考表記です。')+'</p>'+
- '<p>'+t('92 listings have service records, including 38 Sunday examples added for Shinjuku and Setagaya. Language filters exclude interpretation. Confirm times and venue with each church. Times are in Japan Standard Time. The Anglican directory dates to April 2022. Individual links show the sources checked.','掲載92件に礼拝情報があり、このうち38件は新宿区・世田谷区で追加した日曜の例です。時刻は日本時間で、通訳言語は礼拝言語の絞り込みに含みません。聖公会の一覧は2022年4月時点の資料です。各詳細の出典をご参照ください。')+'</p><div class="links">'+src('UCCJ','日本基督教団')+src('JBC','日本バプテスト連盟')+src('NSKK','日本聖公会')+src('Tokyo Archdiocese','カトリック東京大司教区')+src('JELC','日本福音ルーテル教会')+src('study',t('2025 study of 677 listings','677教会を対象にした2025年の研究'))+'</div>'+
+ '<p>'+t(nServ()+' listings have service records, including 38 Sunday examples added for Shinjuku and Setagaya. Language filters exclude interpretation. Confirm times and venue with each church. Times are in Japan Standard Time. The Anglican listings were checked against the diocese’s directory in December 2026. Individual links show the sources checked.','掲載'+nServ()+'件に礼拝情報があり、このうち38件は新宿区・世田谷区で追加した日曜の例です。時刻は日本時間で、通訳言語は礼拝言語の絞り込みに含みません。聖公会の掲載は2026年12月に東京教区の一覧と照合しました。各詳細の出典をご参照ください。')+'</p><div class="links">'+src('UCCJ','日本基督教団')+src('JBC','日本バプテスト連盟')+src('NSKK','日本聖公会')+src('Tokyo Archdiocese','カトリック東京大司教区')+src('JELC','日本福音ルーテル教会')+src('study',t('2025 study of 677 listings','677教会を対象にした2025年の研究'))+'</div>'+
  '<h3>'+t('Ward statistics','区別の統計')+'</h3><p>'+t('Darker shades indicate higher values among the 23 wards, grouped into eight groups by rank. Statistics cover the whole ward regardless of directory filters. Daytime population accounts for work and study travel. The 2045 projections use the 2020 census as their baseline.','色の濃さは23区を値の順に8段階で示しています。統計は教会の絞り込みにかかわらず区全体が対象です。昼間人口は通勤・通学を考慮した数値です。2045年予測の基準は2020年国勢調査です。')+'</p><div class="links">'+src('hhAll',t('Households · 2015 and 2020','2015年・2020年の世帯'))+src('registry',t('January register','1月の人口'))+src('foreign',t('October register','10月の外国人人口'))+src('forecast',t('Tokyo report 76','東京都・推計人口資料第76号'))+'</div>'+
  '<h3>'+t('Map credits and downloads','地図の出典とダウンロード')+'</h3><p class="mini">'+t('Roads, parks and water are simplified. Selected layers from hwcharlton/geo-data v1.3.0 were reprojected and filtered.','道路・公園・水域は簡略表示です。hwcharlton/geo-data v1.3.0の一部を抽出し、座標変換しました。')+' '+link('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+' · '+link('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0')+'</p><div class="links">'+src('context','geo-data')+link('context.json',t('Map data (ODbL)','背景地図データ (ODbL)'))+'</div><p class="mini">'+t('Ward boundaries adapted from MLIT N03 (2020) via JapanCityGeoJson. Location references matched to Geolonia’s Japanese Addresses based on MLIT data.','行政界は国土交通省の国土数値情報（行政区域、2020年）をJapanCityGeoJson経由で加工。町丁目の座標は国土交通省の位置参照情報を基にしたGeolonia住所データを照合。')+'</p><div class="links">'+src('boundaries','JapanCityGeoJson')+src('Geolonia','Geolonia')+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'</div><div class="links">'+link('tokyo.json',t('Open data (JSON)','掲載データを開く (JSON)'))+'<a class="ext" href="tokyo-site.zip" download="ChurchMaps-Tokyo-site.zip">'+ic('download')+t('Website files (ZIP)','サイト一式 (ZIP)')+'</a>'+link('https://github.com/Freddylaw17/freddylaw17.github.io/tree/main/tokyo',t('Source on GitHub','ソースコード'))+'</div>')
 }
@@ -356,9 +368,9 @@ function showDetails(){
    head=title(c);sub=other(c);
    let times=serv(c),url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent((c.address_ja||'東京都'+w.ward_ja)+' '+c.name_ja);
    const group=c.affiliation==='Unconfirmed'?t('Unconfirmed','未確認'):ja?abbr(c):c.affiliation==='UCCJ'?'United Church of Christ in Japan':c.affiliation;
-   core=`<div class="block">${facts([[t('Where','所在地'),esc(c.address_ja||w.ward_ja+c.town)+(c.postcode?'　〒'+c.postcode:'')],[t('Ward','区'),`<button class="plain" data-profile="${w.code}">${wh(w)}</button>`],[t('Affiliation','所属'),esc(group)],...(langList(c)?[[t('Language','礼拝言語'),langList(c)]]:[]),...(c.listed_access?[[t('Access','アクセス'),esc(c.listed_access)]]:[])])}
-   <div class="links">${src(c.source,c.source==='NSKK'?'NSKK · 2022':t('Published source','掲載元'))}${link(url,t('Google Maps','Google マップ'))}</div></div>
-   <p class="note">${t('The pin marks the neighbourhood. Check the current venue before travelling.','ピンは町丁目の代表点です。訪問前に礼拝場所をご確認ください。')}</p>
+   core=`<div class="block">${facts([[t('Where','所在地'),esc(c.address_ja||w.ward_ja+c.town)+(c.postcode?'　〒'+c.postcode:'')],[t('Ward','区'),`<button class="plain" data-profile="${w.code}">${wh(w)}</button>`],[t('Affiliation','所属'),esc(group)],...(langList(c)?[[t('Language','礼拝言語'),langList(c)]]:[]),...(c.listed_access?[[t('Access','アクセス'),esc(c.listed_access)]]:[]),...(c.body_ja?[[t('Registered under','包括団体'),'<span lang="ja">'+esc(c.body_ja)+'</span>']]:[])])}
+   <div class="links">${src(c.source,c.source==='NSKK'?t('NSKK · Dec 2026','聖公会・2026年12月'):c.source==='legal'?t('Tokyo register · Dec 2025','東京都宗教法人名簿'):t('Published source','掲載元'))}${link(url,t('Google Maps','Google マップ'))}</div></div>
+   <p class="note">${c.source==='legal'?t('From Tokyo’s register of religious corporations. The address is the registered office, which may not be where the congregation meets. ','東京都宗教法人名簿による掲載です。住所は事務所所在地で、礼拝場所と異なる場合があります。'):''}${t('The pin marks the neighbourhood. Check the current venue before travelling.','ピンは町丁目の代表点です。訪問前に礼拝場所をご確認ください。')}</p>
    <h3>${c.tradition==='Catholic'?t('Mass times','ミサ時間'):t('Worship services','礼拝案内')}</h3>
    ${times.length?`<p class="hint">${t('Selected times in Japan Standard Time. Confirm with the church.','日本時間での掲載例です。詳しくは教会へご確認ください。')}</p>`+times.map((r,i)=>`<div class="service"><div class="row"><strong>${nameLang(r.language)}</strong><b class="${r.status!=='Listed'?'warn':''}">${r.status==='Suspended'?t('Suspended','休止中'):r.time_jst||t('Time disputed','時刻要確認')}</b></div><small>${ja?recurr[r.recurrence]||r.recurrence:r.recurrence} · ${r.mode==='Online'?t('Online','オンライン'):r.mode==='On site'?t('In person','対面'):t('Confirm venue and format','会場・形式は要確認')}</small><p>${esc(ja?(serviceNotes[c.id]?.[i]||''):r.note)}</p>${src(r.source,t('Schedule','礼拝案内'))} ${r.second_source?src(r.second_source,t('Second source','別の案内')):''}</div>`).join(''):`<p>${t('We have no verified schedule for this listing. Check the published source for current times.','礼拝時間は未確認です。掲載元をご覧ください。')}</p>`}
    <button class="outline" data-ward="${w.code}">${t('Explore '+w.ward_en+' churches',w.ward_ja+'の教会を見る')}</button>`
@@ -389,6 +401,45 @@ function areaFilter(code){
  resetFilters();ward=code;mode='map';panel='c';folded=false;active=profile='';returnView=null;points=true;hideHint=false;
  let w=wby(code);cx=w.x;cy=w.y;z=2.5;paint(true);window.scrollTo(0,0)
 }
+function contrasts(){
+ const cnt={};for(const c of C)cnt[c.ward_code]=(cnt[c.ward_code]||0)+1;
+ const k=w=>cnt[w.code]||0,per=(a,b)=>(a/b*1e5).toFixed(1),sum=f=>W.reduce((a,w)=>a+f(w),0);
+ const tbl=(head,body)=>`<div class="tablewrap cmp"><table><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${body.map(r=>'<tr>'+r.map((x,i)=>i?`<td>${x}</td>`:`<th scope="row">${x}</th>`).join('')+'</tr>').join('')}</tbody></table></div>`;
+ const and=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a.join('');
+ const lim=x=>`<p class="mini"><b>${t('Limits','限界')}</b> · ${x}</p>`;
+ // 1 daytime population
+ const dr=w=>w.census_2020.daytime/w.census_2020.resident,byDay=W.slice().sort((a,b)=>dr(b)-dr(a)),core=byDay.filter(w=>dr(w)>=4);
+ const cL=core.reduce((a,w)=>a+k(w),0),cR=core.reduce((a,w)=>a+w.census_2020.resident,0),cD=core.reduce((a,w)=>a+w.census_2020.daytime,0);
+ const dayRows=[...byDay.slice(0,5),...byDay.slice(-5)].map(w=>[wh(w),fmt(dr(w)),k(w),per(k(w),w.census_2020.resident),per(k(w),w.census_2020.daytime)]);
+ dayRows.splice(5,0,['…','','','','']);dayRows.push([t('All 23 wards','23区合計'),fmt(sum(w=>w.census_2020.daytime)/sum(w=>w.census_2020.resident)),C.length,per(C.length,sum(w=>w.census_2020.resident)),per(C.length,sum(w=>w.census_2020.daytime))]);
+ const one=`<section class="story"><h3>${t('1 · Where people are by day, and where churches are listed','1 · 昼間の人口と教会の掲載場所')}</h3>
+ <p>${t(`In ${and(core.map(w=>w.ward_en))} the daytime population is at least four times the resident population. Together they have ${cL} listings for ${n(cR)} residents, but ${n(cD)} people by day: ${per(cL,cR)} listings per 100,000 residents and ${per(cL,cD)} per 100,000 daytime people. Across all 23 wards the figures are ${per(C.length,sum(w=>w.census_2020.resident))} and ${per(C.length,sum(w=>w.census_2020.daytime))}.`,`${core.map(w=>w.ward_ja).join('・')}は昼間人口が常住人口の4倍以上です。${core.length}区合計の掲載は${cL}件で、常住人口${n(cR)}人に対し昼間人口は${n(cD)}人。人口10万人あたりの掲載数は常住人口で${per(cL,cR)}件、昼間人口で${per(cL,cD)}件です。23区全体ではそれぞれ${per(C.length,sum(w=>w.census_2020.resident))}件、${per(C.length,sum(w=>w.census_2020.daytime))}件です。`)}</p>
+ ${tbl([t('Ward','区'),t('Day ÷ residents','昼夜比'),t('Listings','掲載数'),t('Per 100,000 residents','常住10万人あたり'),t('Per 100,000 by day','昼間10万人あたり')],dayRows)}
+ ${lim(t('Listings are not a full count and coverage differs by denomination. Pins are town reference points. Daytime population is from the 2020 census and counts work and study travel on weekdays, not Sundays.','掲載は全数ではなく、教派により網羅率が異なります。ピンは町丁目の代表点です。昼間人口は2020年国勢調査の平日の通勤・通学を反映し、日曜の状況ではありません。'))}
+ <div class="links">${src('census',t('2020 census','2020年国勢調査'))}${btn('story',t('Show daytime ratio on map','昼夜比を地図で見る'),'outline','data-layer="day"')}</div></section>`;
+ // 2 nationality and worship language
+ const L={};for(const x of S){if(x.status==='Suspended'||!x.language)continue;for(const l of x.language.split(' / '))(L[l]=L[l]||new Set).add(x.church_id)}
+ const ln=l=>L[l]?L[l].size:0,tot=key=>sum(w=>w.foreign_20261001[key]);
+ const pairs=[['CN',['Chinese','Taiwanese']],['KR',['Korean']],['NP',['Nepali']],['VN',['Vietnamese']],['MM',['Burmese']],['PH',['Tagalog','English']],['TW',['Chinese','Taiwanese']],['US',['English']],['IN',['Hindi','English']],['ID',['Indonesian']]];
+ const lname=l=>ja?(languages[l]||({Nepali:'ネパール語',Burmese:'ミャンマー語',Hindi:'ヒンディー語'})[l]):l;
+ const natRows=pairs.map(([c,ls])=>[countries[c][ja?1:0],n(tot(c)),ls.map(l=>lname(l)+' '+ln(l)).join(' · ')]);
+ const zero=pairs.filter(([c,ls])=>ls.length===1&&ln(ls[0])===0);
+ const two=`<section class="story"><h3>${t('2 · Foreign residents by nationality, and worship languages on record','2 · 外国人住民の国籍と記録された礼拝言語')}</h3>
+ <p>${t(`${n(tot('all'))} foreign residents were registered in the 23 wards in October 2026. ${nServ()} of ${C.length} listings have a service record. Among them, ${ln('English')} list a service in English, ${ln('Chinese')} in Chinese and ${ln('Korean')} in Korean. No listing records a service in ${zero.map(([c,ls])=>ls[0]).join(' or ')}; residents with ${and(zero.map(([c])=>countries[c][0]+' nationality number '+n(tot(c))))}.`,`2026年10月の23区の外国人住民は${n(tot('all'))}人です。掲載${C.length}件のうち礼拝情報があるのは${nServ()}件で、英語礼拝の記録は${ln('English')}件、中国語${ln('Chinese')}件、韓国語${ln('Korean')}件です。${zero.map(([c,ls])=>lname(ls[0])).join('・')}の礼拝を記録した掲載はありません（${zero.map(([c])=>countries[c][1]+'籍 '+n(tot(c))+'人').join('、')}）。`)}</p>
+ ${tbl([t('Nationality or region','国籍・地域'),t('Residents · Oct 2026','住民数・2026年10月'),t('Listings with a service in','礼拝言語の記録がある掲載数')],natRows)}
+ ${lim(t('Nationality does not tell us a person’s language or faith. Service records are examples for a minority of listings, and fellowships meeting in rented rooms are not in this index, so a zero means “none recorded here”, not “none exists”.','国籍から言語や信仰は分かりません。礼拝情報は一部の掲載の例にとどまり、貸会場で集まる集会は収録していません。0件は「本索引に記録がない」という意味で、「存在しない」という意味ではありません。'))}
+ <div class="links">${src('foreign',t('October register','10月の外国人人口'))}${btn('story',t('Show nationality on map','国籍別を地図で見る'),'outline','data-layer="nation"')}</div></section>`;
+ // 3 projections
+ const gr=w=>w.projections_202503[4].resident/w.census_2020.resident-1,byG=W.slice().sort((a,b)=>gr(b)-gr(a));
+ const prRows=[...byG.slice(0,4),...byG.slice(-4)].map(w=>[wh(w),sign(gr(w)),k(w),per(k(w),w.census_2020.resident),per(k(w),w.projections_202503[4].resident)]);prRows.splice(4,0,['…','','','','']);
+ const g0=byG[0],gz=byG[byG.length-1],up=W.filter(w=>gr(w)>0).length;
+ const three=`<section class="story"><h3>${t('3 · Projected population in 2045, and today’s listings','3 · 2045年の推計人口と現在の掲載数')}</h3>
+ <p>${t(`Tokyo’s projection has ${up} of 23 wards larger in 2045 than in 2020. ${g0.ward_en} grows most (${sign(gr(g0))}): with today’s ${k(g0)} listings it would go from ${per(k(g0),g0.census_2020.resident)} to ${per(k(g0),g0.projections_202503[4].resident)} listings per 100,000 residents. ${gz.ward_en} shrinks most (${sign(gr(gz))}).`,`東京都の推計では、23区のうち${up}区で2045年の人口が2020年を上回ります。増加率が最も高いのは${g0.ward_ja}（${sign(gr(g0))}）で、現在の掲載${k(g0)}件のままなら人口10万人あたり${per(k(g0),g0.census_2020.resident)}件から${per(k(g0),g0.projections_202503[4].resident)}件になります。減少率が最も大きいのは${gz.ward_ja}（${sign(gr(gz))}）です。`)}</p>
+ ${tbl([t('Ward','区'),t('Change 2020–45','2020～45年増減'),t('Listings','掲載数'),t('Per 100,000 · 2020','10万人あたり・2020年'),t('Per 100,000 · 2045','10万人あたり・2045年')],prRows)}
+ ${lim(t('The 2045 figures are a forecast published in March 2025 from the 2020 census. The listing count is held at today’s number, which is itself incomplete; churches will open and close.','2045年の数値は2020年国勢調査を基に2025年3月に公表された推計です。掲載数は現在の不完全な件数を固定したもので、教会の新設・閉鎖は考慮していません。'))}
+ <div class="links">${src('forecast',t('Tokyo report 76','東京都・推計人口資料第76号'))}${btn('story',t('Show projected growth on map','増減予測を地図で見る'),'outline','data-layer="future"')}</div></section>`;
+ return `<h2>${t('Three comparisons with the church listings','教会の掲載と地域データの3つの対照')}</h2><p>${t('Each sets a ward statistic beside the listings in this index, with its source and its limits.','区の統計と本索引の掲載を並べ、出典と限界を添えています。')} ${btn('index',t('About this index','収録範囲'),'plain')}</p>`+one+two+three
+}
 function findings(){
  const entries=['res','single','foreign','day','future','nation'];
  let stories=entries.map(k=>{
@@ -403,10 +454,26 @@ function findings(){
  })[k];
  return `<section class="story"><h3>${name}</h3><p>${desc}</p>${btn('story',t('Show on map','地図で見る'),'outline',`data-layer="${k}"`)} <button class="plain" data-profile="${w.code}">${wh(w)} · ${t('Profile','詳細')}</button></section>`
  });
- return `<h2>${t('What the data shows','データから分かること')}</h2><p>${t('Six findings from Tokyo’s 23 wards. Each opens the map behind it. Population comparisons use all wards and are independent of church filters.','東京23区のデータから読み取れる6つの特徴です。教会の検索条件にかかわらず、全区の数値を比較しています。')}</p>`+researchIntro()+stories.join('')
+ return `<h2>${t('What the data shows','データから分かること')}</h2><p>${t('Six findings from Tokyo’s 23 wards. Each opens the map behind it. Population comparisons use all wards and are independent of church filters.','東京23区のデータから読み取れる6つの特徴です。教会の検索条件にかかわらず、全区の数値を比較しています。')}</p>`+researchIntro()+stories.join('')+contrasts()
 }
 function wardRows(){
  let [idx,dir]=wardSort,field=fields()[idx][1];return W.slice().sort((a,b)=>dir*(idx?field(a)-field(b):byName(field(a),field(b))))
+}
+function indexInfo(){
+ const cv=D.coverage,reg=cv.register_by_body,by={};
+ for(const c of C)by[c.affiliation]=(by[c.affiliation]||0)+1;
+ const regOf={'UCCJ':'日本基督教団','Japan Baptist Convention':'日本バプテスト連盟','Japan Evangelical Lutheran Church':'日本福音ルーテル教会','Japan Alliance Christ Church':'日本同盟基督教団','Church of Christ in Japan':'日本キリスト教会','Japan Holiness Church':'日本ホーリネス教団','Church of the Nazarene':'日本ナザレン教団','Presbyterian Church in Japan':'日本長老教会','Reformed Church in Japan':'日本キリスト改革派教会','Korean Christian Church in Japan':'在日大韓基督教会','Wesleyan Holiness':'ウェスレアン・ホーリネス教団','Japan Assemblies of God':'日本アッセンブリーズ・オブ・ゴッド教団','Japan Lutheran Church':'日本ルーテル教団','Independent':'単立・キリスト教系'};
+ const basis=k=>['UCCJ','Japan Baptist Convention','Japan Evangelical Lutheran Church','Anglican (NSKK)','Catholic'].includes(k)?t('Denominational directory','教派の名簿'):['Orthodox','Tokyo Baptist Church','Interdenominational','Unconfirmed'].includes(k)?t('Church websites','各教会のサイト'):t('Register only','法人名簿のみ');
+ const rowsHtml=Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<tr><td>${esc(ja?groups[k][1]:k==='UCCJ'?'United Church of Christ in Japan':k)}</td><td>${v}</td><td>${regOf[k]&&reg[regOf[k]]!=null?reg[regOf[k]]:'—'}</td><td>${basis(k)}</td></tr>`).join('');
+ const lo=cv.left_out;
+ popup(t('About this index','収録範囲について'),`<p>${t(`This map lists ${C.length} churches, mission stations and chapels in the 23 wards. It is a working index, not a census of churches.`,`東京23区の教会・伝道所・礼拝堂${C.length}件を収録しています。全数調査ではなく、作業中の索引です。`)}</p>
+ <div class="tablewrap cov"><table><thead><tr><th scope="col">${t('Body','教団・教派')}</th><th scope="col">${t('Listed here','掲載数')}</th><th scope="col">${t('In Tokyo register','法人名簿')}</th><th scope="col">${t('Based on','主な出典')}</th></tr></thead><tbody>${rowsHtml}</tbody></table></div>
+ <p class="mini">${t(`“In Tokyo register” counts corporations in the 23 wards under the Governor of Tokyo on 31 December 2025 (${cv.register_christian_23wards} in the Christian section). A dash means the body’s churches are not registered singly: Catholic parishes and Anglican churches belong to diocesan corporations.`,`「法人名簿」は2025年12月31日現在の東京都知事所轄法人（23区内、キリスト教系${cv.register_christian_23wards}法人）の数です。「—」は個別の法人登記がないことを示します（カトリック小教区・聖公会の教会は教区法人に属します）。`)}</p>
+ <h3>${t('Covered well','比較的そろっているもの')}</h3><p>${t('United Church of Christ in Japan, Japan Baptist Convention, Japan Evangelical Lutheran Church, Anglican (checked December 2026) and Catholic parishes, each from its own directory.','日本基督教団、日本バプテスト連盟、日本福音ルーテル教会、日本聖公会（2026年12月照合）、カトリック小教区。いずれも各教派の名簿によります。')}</p>
+ <h3>${t('Covered only in part','一部のみ収録')}</h3><p>${t('Evangelical, Holiness, Pentecostal, Reformed and independent churches appear only when they hold their own corporation under the Governor of Tokyo. Their directories have not been read, so many congregations are missing.','福音派・ホーリネス・ペンテコステ・改革派・単立の教会は、東京都知事所轄の法人格を持つ場合のみ掲載しています。各教団の名簿は未参照のため、多くの教会が含まれていません。')}</p>
+ <h3>${t('Not covered','収録していないもの')}</h3><ul><li>${t('Congregations without their own corporation: house churches, church plants, and international or language fellowships meeting in rented rooms.','法人格のない集まり（家の教会、開拓教会、貸会場で集まる国際・外国語の集会）。')}</li><li>${t('Corporations under the national minister rather than the Governor.','文部科学大臣所轄の法人。')}</li><li>${t(`${lo.not_a_congregation.length} registered bodies that are mission agencies, religious orders or offices, not congregations.`,`宣教団体・修道会・事務所など、会衆ではない${lo.not_a_congregation.length}法人。`)}</li><li>${t(`${lo.outside_protestant_catholic_orthodox.length} bodies the register files under Christianity but which fall outside the Protestant, Catholic and Orthodox groupings this map uses.`,`名簿上はキリスト教系だが、本地図のプロテスタント・カトリック・正教会の区分に当てはまらない${lo.outside_protestant_catholic_orthodox.length}法人。`)}</li><li>${t(`${lo.address_no_longer_exists.length} register entries whose address uses a town name that no longer exists.`,`現存しない町名で登記されている${lo.address_no_longer_exists.length}法人。`)}</li></ul>
+ <div class="note">${t('Because coverage is uneven, the number of listings in a ward says more about our sources than about the ward. Use it to find churches, not to rank wards.','網羅率に差があるため、区ごとの掲載件数は地域の実態よりも出典の偏りを反映します。教会を探す手がかりとして使い、区の順位付けには使わないでください。')}</div>
+ <div class="links">${src('legal',t('Tokyo register · Dec 2025','東京都宗教法人名簿'))}<a class="ext" href="facts/">${t('Key facts page','要点ページ')}</a></div>`)
 }
 function compareTable(){
  const isW=table==='wards',arr=isW?wardRows():rows;
@@ -415,7 +482,7 @@ function compareTable(){
  let head=headings.map((h,i)=>`<th scope="col" aria-sort="${idx===i?(dir>0?'ascending':'descending'):'none'}">${btn('sort',h+(idx===i?(dir>0?' ▲':' ▼'):' ↕'),'',`data-sort="${i}"`)}</th>`).join('');
  $('compare').innerHTML=`<div class="seg">${[['churches',t('Churches','教会')],['wards',t('Wards (23)','23区')]].map(([k,a])=>btn('tab',a,'',`data-table="${k}" aria-pressed="${table===k}"`)).join('')}</div>
  <div class="row"><h2>${isW?t('Compare Tokyo’s 23 wards','東京23区の比較'):countText(rows.length)}</h2><div class="actions">${exportButtons()}</div></div>
- <p>${isW?t('Whole-ward figures. Select a column to sort or a ward to open its profile.','区全体の統計です。列名で並べ替え、区名で詳細を表示します。'):t('Search and filters apply here too. Select a column to sort or a listing to open its profile.','検索と絞り込みが反映されます。列名で並べ替え、教会名で詳細を表示します。')}</p>
+ <p>${isW?t('Whole-ward figures. Select a column to sort or a ward to open its profile.','区全体の統計です。列名で並べ替え、区名で詳細を表示します。'):t('Search and filters apply here too. Select a column to sort or a listing to open its profile.','検索と絞り込みが反映されます。列名で並べ替え、教会名で詳細を表示します。')+' '+t('Not a full count.','全数ではありません。')+' '+btn('index',t('About this index','収録範囲'),'plain')}</p>
  ${isW?nationField('countryTable'):''}
  <div class="tablewrap"><table><thead><tr>${head}</tr></thead><tbody>${arr.map(item=>isW?`<tr data-profile="${item.code}"><td><button data-profile="${item.code}">${wt(item)} <small>${ja?item.ward_en:item.ward_ja}</small></button></td>${fields().slice(1).map(([_,val,fmt])=>'<td>'+fmt(val(item))+'</td>').join('')}</tr>`:`<tr data-church="${item.id}"><td><button data-church="${item.id}">${esc(title(item))}</button></td><td>${wh(wby(item.ward_code))}</td><td>${abbr(item)}</td><td>${esc(langList(item)||'—')}</td><td>${esc(item.address_ja||'—')}</td><td>${serv(item).length||'—'}</td></tr>`).join('')}</tbody></table>${arr.length?'':`<p>${t('No matches. Try fewer filters.','該当なし。条件を減らしてください。')}</p>`}</div>
  <small>${isW?t('Resident totals and foreign shares use the January 2026 register. Nationality counts use October 2026. One-person shares use general households from the 2020 census. Growth projections use the 2020 census baseline.','総人口と外国人比率は2026年1月、国籍別人口は同年10月。単身世帯率は2020年国勢調査の一般世帯に占める割合です。将来推計の基準は2020年です。'):t('A dash means no data recorded. Service records include status notes.','「—」は未掲載です。礼拝情報には休止・要確認を含みます。')}</small>`;
@@ -474,7 +541,7 @@ function restore(){
  ja=new URLSearchParams(location.search).get('lang')==='ja';
  mode=pick('v',['table','find','about'],'map');panel=pick('p',['w','x'],'c');
  layer=pick('layer',Object.keys(metric()),'res');country=pick('nation',Object.keys(countries),'all');palette=pick('basemap',Object.keys(shades),'heat');
- ward=pick('ward',W.map(w=>w.code));aff=pick('aff',[...Object.keys(groups),'Protestant']);lang=pick('lang',Object.keys(languages));kind=pick('kind',['Church','Mission station','Cathedral']);query=get('q').slice(0,120);
+ ward=pick('ward',W.map(w=>w.code));aff=pick('aff',[...Object.keys(groups),'Protestant']);lang=pick('lang',Object.keys(languages));kind=pick('kind',['Church','Mission station','Cathedral','Chapel']);query=get('q').slice(0,120);
  scope=pick('scope',['services']);address=get('addr')==='1';inperson=get('person')==='1';band=+pick('group',['1','2','3','4','5','6','7','8'],'0')-1;
  roads=get('roads')==='1';parks=get('parks')==='1';water=get('water')!=='off';labels=get('names')!=='off';folded=get('hide')==='1';legend=get('legend')?get('legend')==='yes':!mobile();
  table=pick('table',['churches'],'wards');points=get('points')==='1';hideHint=get('points')==='off';
@@ -539,6 +606,7 @@ function action(e){
    filterRows();renderList();compareTable();$('compare').querySelector('.tablewrap').scrollLeft=left;sync();break}
   case 'tab':table=d.table;panel=table==='wards'?'w':'c';paint(true);break;
   case 'method':navigate('about');break;
+  case 'index':indexInfo();break;
   case 'story':switchLayer(d.layer,true);break;
   case 'table':table='wards';wardSort=[{res:1,foreign:2,day:3,future:5,nation:6,single:7}[layer],-1];navigate('table');break;
   case 'back':closeDetails();break;
@@ -601,8 +669,14 @@ function attach(){
  matchMedia('(max-width:820px)').addEventListener('change',()=>{legend=!mobile();paint()});window.addEventListener('hashchange',restore)
 }
 
+let ctxState=0;
+async function loadContext(){
+ if(ctxState)return;ctxState=1;
+ try{const c=await file('context.json');for(let key of ['main','secondary','parks'])os[key]=new Path2D(c[key]);ctxState=2;draw()}
+ catch{ctxState=0;roads=parks=false;notify(t('Street and park layers unavailable','道路と公園の読み込みに失敗しました'));paint()}
+}
 async function start(){
- let [d,geo,outer]=await Promise.all(['tokyo.json?v=4','wards.json','surroundings.json'].map(file));
+ let [d,geo,outer]=await Promise.all(['tokyo.json?v=5','wards.json','surroundings.json'].map(file));
  D=d;W=D.wards;C=D.churches;S=D.services;
  for(const c of C)servicesByChurch.set(c.id,[]);
  for(const s of S)servicesByChurch.get(s.church_id)?.push(s);
@@ -610,6 +684,7 @@ async function start(){
  land=Object.values(outer).map(pathOf);
  C.forEach(c=>{c.x=xpix(c.lng);c.y=ypix(c.lat);let w=wby(c.ward_code);c.search=normalize([c.id,c.name_en,c.name_ja,c.neighbourhood_ja,c.town,c.address_ja,c.tradition,trad(c.tradition),w.ward_en,w.ward_ja,c.affiliation,...groups[c.affiliation].slice(0,2),c.postcode,c.listed_access,c.id==='O001'?'Nikolai Do ニコライ堂':c.id==='C001'?'Kojimachi 麹町 聖イグナチオ':c.id==='P002'?'Korean':c.id==='P003'?'Okubo':''].join('|'))});
  restore();attach();$('busy').hidden=true;
- let context;try{context=await file('context.json')}catch{notify(t('Street and park layers unavailable','道路と公園の読み込みに失敗しました'));return}for(let key of ['main','secondary','water','parks'])os[key]=new Path2D(context[key]);draw();
+ file('water.json').then(c=>{os.water=new Path2D(c.water);draw()}).catch(()=>{});
+ if(roads||parks)loadContext();
 }
 start().catch(e=>{console.error(e);$('busy').hidden=false;$('busy').innerHTML='<button class="box" onclick="location.reload()">Reload map · 再読み込み</button>'})

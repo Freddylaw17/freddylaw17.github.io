@@ -358,3 +358,10 @@ tbody tr:hover,tbody tr:hover td:first-child{background:var(--accent-soft)}
 }
 
 .jn{font-weight:500;opacity:.72;margin-left:.2em;white-space:nowrap}
+.cmp,.cov{margin:8px 0;min-height:0;flex:none}.cmp table,.cov table{width:100%;border-collapse:collapse;font-size:var(--fs1)}.cmp th,.cmp td,.cov th,.cov td{padding:6px 9px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}.cmp th:first-child,.cov th:first-child,.cov td:first-child,.cov td:last-child,.cov th:last-child{text-align:left;white-space:normal}.cmp tbody th{font-weight:600}
+.idx{font-size:var(--fs1);gap:4px;min-height:32px}.idx svg{width:15px;height:15px}
+#pinHint button,#legend .outline,.plain{min-height:32px}.ramp button{height:32px}
+#fold{min-width:32px;justify-content:center}#credits button{min-height:32px;display:inline-flex;align-items:center;background:#ffffffcd}
+.by button{min-height:32px;padding:0 9px;border:1px solid var(--line);border-radius:8px;text-decoration:none;margin-left:2px;background:var(--bg)}
+#legend{min-width:min(292px,calc(100% - 24px))}.idx{white-space:nowrap;flex-shrink:0}
+@media(min-width:821px) and (max-height:720px){#legend{left:46px}}

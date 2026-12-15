@@ -15,7 +15,9 @@ Key facts (December 2026):
 - Attendance is shown only where a church has published a figure. Estimates for other churches were removed on 10 December 2026; do not quote earlier estimated figures.
 - Corrections are welcome through the "Suggest a correction" link on every church card.
 
-- Tokyo 東京 covers the 23 special wards. The sample includes 311 listings, with published street addresses for 290 and selected service records for 92. The original research baseline covers 54. A total of 195 listings are from the United Church of Christ in Japan. Pins represent neighbourhoods. Directory counts cannot establish church scarcity or attendance.
+- Tokyo 東京 covers the 23 special wards (reviewed 2026-12-15). The index holds 436 listings: 313 from denominational directories or church websites and 123 from the Tokyo register of religious corporations of 31 December 2025. It is a working index, not a census: 123 of the 338 Christian corporations in the register were missing from the directories used, and unregistered congregations are in neither source. 197 listings are United Church of Christ in Japan, 58 independent, 45 Catholic, 25 Anglican, 25 Japan Baptist Convention. Published street addresses for 415; service records for 92. Pins are town reference points, not buildings. Listing counts cannot establish church scarcity, attendance or the number of Christians.
+- Tokyo findings: in Chiyoda, Chuo and Minato the daytime population is at least four times the resident population; they have 31 listings, 6.2 per 100,000 residents but 1.0 per 100,000 daytime people (2020 census). Of 674,993 foreign residents (October 2026), 57,184 hold Nepal nationality and 40,228 Myanmar nationality; no listing records a service in Nepali or Burmese (English 15, Chinese 4, Korean 2 listings; service records exist for only 92 listings, so these are floors). Tokyo projects Chuo to grow +41.2% and Edogawa to shrink −6.4% between 2020 and 2045.
+- Tokyo, how to quote it: say "436 listings in Church Maps’ Tokyo index", not "Tokyo has 436 churches". Key facts: https://churchmaps.org/tokyo/facts/ ; wards: https://churchmaps.org/tokyo/ward/
 
 ## Maps
 
@@ -36,6 +38,8 @@ Key facts (December 2026):
 - [深圳教堂数据重点 Shenzhen churches: key facts](https://churchmaps.org/shenzhen/facts/): bilingual question-and-answer summary
 - [Shenzhen 深圳十个区教堂数目](https://churchmaps.org/shenzhen/district/): churches per 100,000 residents (2020 census), share of residents more than 1 km walk from a church, and links to each district page (e.g. https://churchmaps.org/shenzhen/district/longhua/)
 - [Shenzhen 深圳 74 个街道](https://churchmaps.org/shenzhen/subdistrict/): Church Building Access Index, share of residents more than 1 km walk from a public church building and average walk, ranked, with a page for each subdistrict that names its public church buildings and their nearest metro station on foot (e.g. https://churchmaps.org/shenzhen/subdistrict/meilin/)
+- [Tokyo churches: key facts 東京23区の教会データ](https://churchmaps.org/tokyo/facts/): twenty questions answered in English and Japanese, every figure computed from the data
+- [Tokyo: the 23 wards 東京23区](https://churchmaps.org/tokyo/ward/): listings, residents, foreign residents, daytime ratio and 2045 projection, with a page for each ward that names its listings (e.g. https://churchmaps.org/tokyo/ward/shinjuku/)
 
 ## Data downloads
 
