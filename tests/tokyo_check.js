@@ -51,6 +51,7 @@ for(const [w,h] of SIZES){const tag=w+'x'+h;
  const f=await p.evaluate(()=>({n:document.querySelectorAll('.cmp table').length,scroll:document.documentElement.scrollWidth-innerWidth,src:[...document.querySelectorAll('.story')].slice(-3).every(s=>s.querySelector('a.ext')&&/Limits/.test(s.innerText))}));
  ok(f.n===3,tag+' three comparisons on Findings ('+f.n+')');ok(f.scroll<=0,tag+' Findings sideways scroll');ok(f.src,tag+' each comparison has a source link and limits');
  await p.goto(BASE+'/tokyo/?lang=ja#v=find',{waitUntil:'networkidle'});
+ ok(await p.evaluate(()=>document.querySelector('link[rel=canonical]').href.endsWith('?lang=ja')&&/東京/.test(document.title)),tag+' Japanese map canonical and title');
  ok(await p.evaluate(()=>document.documentElement.lang==='ja'&&document.querySelectorAll('.cmp table').length===3&&/限界/.test(document.body.innerText)),tag+' Japanese Findings');
  ok(!errs.length,tag+' script errors '+errs.join(' | '));
  await ctx.close()}
@@ -61,10 +62,24 @@ for(const [w,h] of SIZES){const tag=w+'x'+h;
 // 5 text pages
 {const p=await b.newPage({javaScriptEnabled:false});await p.route('**/*',r=>new URL(r.request().url()).host===host?r.continue():r.abort());
  await p.goto(BASE+'/tokyo/');const t=await p.evaluate(()=>document.body.innerText);ok(/436|listings/.test(t)&&t.length>600,'no-script summary present ('+t.length+' chars)');
- const sm=fs.readFileSync(path.join(ROOT,'sitemap.xml'),'utf8').match(/https:\/\/churchmaps\.org\/tokyo\/[^<]*/g);ok(sm.length===27,'sitemap Tokyo URLs '+sm.length);
+ const sm=fs.readFileSync(path.join(ROOT,'sitemap.xml'),'utf8').match(/https:\/\/churchmaps\.org\/tokyo\/[^<]*/g);ok(sm.length===52,'sitemap Tokyo URLs '+sm.length);
+ // hreflang pairs, one canonical, structured data that parses, analytics tag
+ {const info={};for(const u of sm){const f=u.replace('https://churchmaps.org/','');const file=path.join(ROOT,f.endsWith('/')?f+'index.html':f);if(!file.endsWith('.html'))continue;const h=fs.readFileSync(file,'utf8');
+   const canon=[...h.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map(m=>m[1]),alt={};for(const m of h.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g))alt[m[1]]=m[2];
+   let ld=true;for(const m of h.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)){try{JSON.parse(m[1])}catch(e){ld=false}}
+   info[u]={canon,alt,ld,lang:(h.match(/<html lang="([^"]+)"/)||[])[1],tag:h.includes('G-SY36GE11P8'),crumb:h.includes('BreadcrumbList'),title:(h.match(/<title>([^<]*)/)||[])[1]}}
+  let bad=0;const titles=new Set;for(const [u,i] of Object.entries(info)){if(u.includes('/research/'))continue;const say=m=>{bad++;console.log('  '+u+': '+m)};
+   if(i.canon.length!==1||i.canon[0]!==u)say('canonical '+i.canon.join(','));if(!i.ld)say('structured data does not parse');if(!i.tag)say('no analytics tag');
+   if(titles.has(i.title))say('duplicate title');titles.add(i.title);
+   if(u==='https://churchmaps.org/tokyo/'){if(!i.alt.en||!i.alt.ja||!i.alt['x-default'])say('map hreflang incomplete');continue}
+   if(!i.crumb)say('no breadcrumb data');const ja=u.includes('/tokyo/ja/');if(i.lang!==(ja?'ja':'en'))say('html lang '+i.lang);
+   if(i.alt[ja?'ja':'en']!==u)say('hreflang does not name itself');const twin=i.alt[ja?'en':'ja'];if(!info[twin])say('twin missing '+twin);else if(info[twin].alt[ja?'ja':'en']!==u)say('twin does not point back');
+   if(i.alt['x-default']!==i.alt.en)say('x-default')}
+  ok(!bad,'hreflang, canonical, structured data or analytics problems: '+bad)}
  let dead=0,links=0,faq=0;for(const u of sm){const r=await p.goto(u.replace('https://churchmaps.org',BASE));if(!r||r.status()!==200){dead++;console.log('dead',u);continue}
   if(u.endsWith('/facts/'))faq=await p.evaluate(()=>{const j=JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent);return j['@graph'].find(x=>x['@type']==='FAQPage').mainEntity.length});
   for(const h of await p.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>a.href))){if(!h.startsWith(BASE)&&!h.startsWith('https://churchmaps.org/tokyo'))continue;links++;
    const f=h.replace(BASE,'').replace('https://churchmaps.org','').split('#')[0].split('?')[0];const file=path.join(ROOT,f.endsWith('/')?f+'index.html':f);if(!process.env.BASE&&!fs.existsSync(file)){dead++;console.log('dead link',h,'on',u)}}}
+ for(const [f,need] of [['index.html',['/tokyo/facts/','/tokyo/ward/','/tokyo/ja/facts/','/tokyo/ja/ward/']],['research/index.html',['/tokyo/facts/','/tokyo/ward/']]]){const h=fs.readFileSync(path.join(ROOT,f),'utf8');for(const x of need)ok(h.includes('href="'+x+'"'),f+' links to '+x)}
  ok(!dead,'dead pages or links '+dead+' of '+links);ok(faq===20,'FAQ structured data questions '+faq);await p.close()}
 await b.close();if(server)server.close();console.log(fail?fail+' FAILED':'PASS tokyo_check: '+SIZES.length+' window sizes');process.exit(fail?1:0)})()

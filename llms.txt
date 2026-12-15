@@ -38,8 +38,8 @@ Key facts (December 2026):
 - [深圳教堂数据重点 Shenzhen churches: key facts](https://churchmaps.org/shenzhen/facts/): bilingual question-and-answer summary
 - [Shenzhen 深圳十个区教堂数目](https://churchmaps.org/shenzhen/district/): churches per 100,000 residents (2020 census), share of residents more than 1 km walk from a church, and links to each district page (e.g. https://churchmaps.org/shenzhen/district/longhua/)
 - [Shenzhen 深圳 74 个街道](https://churchmaps.org/shenzhen/subdistrict/): Church Building Access Index, share of residents more than 1 km walk from a public church building and average walk, ranked, with a page for each subdistrict that names its public church buildings and their nearest metro station on foot (e.g. https://churchmaps.org/shenzhen/subdistrict/meilin/)
-- [Tokyo churches: key facts 東京23区の教会データ](https://churchmaps.org/tokyo/facts/): twenty questions answered in English and Japanese, every figure computed from the data
-- [Tokyo: the 23 wards 東京23区](https://churchmaps.org/tokyo/ward/): listings, residents, foreign residents, daytime ratio and 2045 projection, with a page for each ward that names its listings (e.g. https://churchmaps.org/tokyo/ward/shinjuku/)
+- [Tokyo churches: key facts 東京23区の教会データ](https://churchmaps.org/tokyo/facts/): twenty questions and answers, every figure computed from the data; Japanese version 日本語版: https://churchmaps.org/tokyo/ja/facts/
+- [Tokyo: the 23 wards 東京23区](https://churchmaps.org/tokyo/ward/): listings, residents, foreign residents, daytime ratio and 2045 projection, with a page for each ward that names its listings (e.g. https://churchmaps.org/tokyo/ward/shinjuku/); Japanese version 日本語版: https://churchmaps.org/tokyo/ja/ward/ (e.g. https://churchmaps.org/tokyo/ja/ward/shinjuku/)
 
 ## Data downloads
 

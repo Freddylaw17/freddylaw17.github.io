@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Build the plain-text pages for the Tokyo map from tokyo.json.
 
-Writes  tokyo/facts/index.html          20 questions and answers (English and Japanese)
-        tokyo/ward/index.html           the 23 wards ranked
-        tokyo/ward/<slug>/index.html    one page per ward
+Writes, in English under tokyo/ and again in Japanese under tokyo/ja/,
+        facts/index.html          20 questions and answers
+        ward/index.html           the 23 wards ranked
+        ward/<slug>/index.html    one page per ward
+Each page names its other-language twin with hreflang.
 and refreshes the no-script summary and structured data in tokyo/index.html,
 the Tokyo lines of /sitemap.xml and /llms.txt.
 
@@ -103,38 +105,63 @@ COVER_JA = (f'本索引は全数調査ではありません。東京都の宗教
             '教派により網羅率も異なるため、掲載数が少ない区に教会が少ないとは言えません。')
 
 # ---------- page shell ----------
+L = 'en'                       # language of the page being built
+T = lambda en, ja: ja if L == 'ja' else en
+P = lambda: 'ja/' if L == 'ja' else ''
+Q = lambda: '?lang=ja' if L == 'ja' else ''
+wn = lambda w: w['ward_ja'] if L == 'ja' else w['ward_en']
+an = lambda k_: AFF[k_][1 if L == 'ja' else 0]
+nn = lambda c: NAT[c][1 if L == 'ja' else 0]
+lang_name = lambda l: {'Nepali': 'ネパール語', 'Burmese': 'ミャンマー語', **LANG}.get(l, l) if L == 'ja' else l
+GTAG = ("<!-- Google tag --><script async src=\"https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8\"></script><script>window.dataLayer=window.dataLayer||[];"
+        "function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script>")
+FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform'
 CSS = """:root{--ink:#17192a;--muted:#555a70;--line:#dfe1ea;--accent:#3b2a8c;--bg:#f6f6fa}
-*{box-sizing:border-box}body{margin:0;font:16px/1.65 "Public Sans",system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff}
-main{max-width:860px;margin:0 auto;padding:20px 18px 60px}a{color:var(--accent)}h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .2em}
-h2{font-size:1.15rem;margin:1.7em 0 .3em;line-height:1.35}h2 span,h1 span{display:block;font-weight:500;color:var(--muted);font-size:.85em}
-.crumb{font-size:.9rem;color:var(--muted)}.crumb a{display:inline-block;padding:6px 0}.note{background:#efeafa;border-radius:10px;padding:12px 14px;font-size:.95rem}
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 "Public Sans",system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff}
+main{max-width:860px;margin:0 auto;padding:14px 18px 60px}a{color:var(--accent)}h1{font-size:1.7rem;line-height:1.3;margin:.4em 0 .3em}
+h2{font-size:1.15rem;margin:1.7em 0 .3em;line-height:1.35}.top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.crumb{font-size:.9rem;color:var(--muted);margin:0}.crumb a{display:inline-block;padding:6px 0}.alt{display:inline-block;font-weight:600;font-size:.92rem;padding:6px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none}
+.note{background:#efeafa;border-radius:10px;padding:12px 14px;font-size:.95rem}
 .tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:.92rem}
 th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;vertical-align:top}
-th:first-child,td:first-child,td.l,th.l{text-align:left}thead th{background:var(--bg);font-weight:600}tr:last-child>*{border-bottom:0}
+th:first-child,td:first-child{text-align:left}thead th{background:var(--bg);font-weight:600}tr:last-child>*{border-bottom:0}
 .small{font-size:.88rem;color:var(--muted)}.btn{display:inline-block;padding:9px 14px;border:1px solid var(--accent);border-radius:9px;text-decoration:none;font-weight:600;margin:4px 6px 4px 0}
-ul.cols{columns:2;padding-left:1.1em}@media(max-width:560px){ul.cols{columns:1}h1{font-size:1.4rem}}dl dt{font-weight:600;margin-top:.8em}dl dd{margin:0}"""
+dl dt{font-weight:600;margin-top:1.1em}dl dd{margin:0}@media(max-width:560px){h1{font-size:1.4rem}}"""
 
-def page(path, title, desc, body, ld, langs_=('en', 'ja')):
-    url = BASE + path
-    graph = [{'@type': 'WebPage', 'url': url, 'name': title, 'description': desc, 'inLanguage': list(langs_), 'dateModified': TODAY,
+def crumbs(items):
+    """items: [(name, path or None)] below the Tokyo map; returns html and a BreadcrumbList."""
+    chain = [('Church Maps', 'https://churchmaps.org/'), (T('Tokyo map', '東京の地図'), BASE + Q())] + [(nm, BASE + P() + pth if pth is not None else None) for nm, pth in items]
+    h = ' › '.join(f'<a href="{u}">{e(nm)}</a>' if u else e(nm) for nm, u in chain)
+    ld = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': nm, **({'item': u} if u else {})} for i, (nm, u) in enumerate(chain, 1)]}
+    return h, ld
+
+def page(path, title, desc, body, ld, trail):
+    url, en_url, ja_url = BASE + P() + path, BASE + path, BASE + 'ja/' + path
+    ch, bl = crumbs(trail)
+    graph = [{'@type': 'WebPage', 'url': url, 'name': title, 'description': desc, 'inLanguage': L, 'dateModified': TODAY,
               'isPartOf': {'@type': 'WebSite', 'name': 'Church Maps 教會地圖', 'url': 'https://churchmaps.org/'},
-              'author': {'@type': 'Person', 'name': 'Freddy Law', 'url': 'https://linktr.ee/freddylaw'}}] + ld
+              'author': {'@type': 'Person', 'name': 'Freddy Law', 'url': 'https://linktr.ee/freddylaw'}}, bl] + ld
+    alt = f'<a class="alt" href="{en_url}" lang="en" hreflang="en">English</a>' if L == 'ja' else f'<a class="alt" href="{ja_url}" lang="ja" hreflang="ja">日本語</a>'
+    foot = (f'{T("Source data", "データ")}: <a href="{BASE}tokyo.json">tokyo.json</a> · ' + T(f'reviewed {REVIEW} · page built {TODAY}', f'{REVIEW} 確認・{TODAY} 作成')
+            + f' · <a href="{BASE}{Q()}#v=about">{T("Method and sources", "出典と方法")}</a> · <a href="{FORM}">{T("Report a correction", "修正を報告")}</a> · {T("Made by", "制作")} <a href="https://linktr.ee/freddylaw">Freddy Law</a>')
     out = f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{GTAG}
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps 教會地圖">
+<link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="ja" href="{ja_url}"><link rel="alternate" hreflang="x-default" href="{en_url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps 教會地圖"><meta property="og:locale" content="{T('en_GB', 'ja_JP')}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}preview.png">
 <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="{BASE}mark.svg">
 <script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body><main>
+<div class="top"><p class="crumb">{ch}</p>{alt}</div>
 {body}
-<hr><p class="small">Source data: <a href="{BASE}tokyo.json">tokyo.json</a> · reviewed {REVIEW} · page built {TODAY} · <a href="{BASE}#v=about">Method and sources 出典</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform">Report a correction 修正を報告</a> · Made by <a href="https://linktr.ee/freddylaw">Freddy Law</a></p>
+<hr><p class="small">{foot}</p>
 </main></body></html>
 """
-    full = os.path.join(TOKYO, path, 'index.html')
+    full = os.path.join(TOKYO, P() + path, 'index.html')
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, 'w', encoding='utf8').write(out)
     return url
@@ -213,101 +240,117 @@ QA = [
   f'「東京の教会は{N}件」ではなく「Church Maps 東京索引の掲載{N}件」と記してください。例：「Church Maps は東京23区の教会・伝道所・礼拝堂{N}件を掲載（{REVIEW}）。全数調査ではなく、法人格も名簿掲載もない集会は含まれない。」'),
  ('Where can I get the data or report a mistake?', 'データの入手や誤りの報告はどこからできますか。',
   f'The full data file is {BASE}tokyo.json (listings, service records and ward statistics). Each ward has a text page under {BASE}ward/. Use the “Report a correction” link on any page to send a correction.',
-  f'データは {BASE}tokyo.json（掲載・礼拝情報・区の統計）で公開しています。各区のテキストページは {BASE}ward/ にあります。誤りは各ページの「修正を報告」からお知らせください。'),
+  f'データは {BASE}tokyo.json（掲載・礼拝情報・区の統計）で公開しています。各区のテキストページは {BASE}ja/ward/ にあります。誤りは各ページの「修正を報告」からお知らせください。'),
 ]
 assert len(QA) == 20
 
 def build_facts():
-    body = f'''<p class="crumb"><a href="https://churchmaps.org/">Church Maps</a> › <a href="{BASE}">Tokyo map 東京の地図</a> › Key facts</p>
-<h1>Tokyo churches: key facts <span lang="ja">東京23区の教会：データの要点</span></h1>
-<p class="note">{e(COVER_EN)}<br><span lang="ja">{e(COVER_JA)}</span></p>
-<p><a class="btn" href="{BASE}">Open the map 地図を開く</a><a class="btn" href="{BASE}ward/">23 wards 23区</a><a class="btn" href="{BASE}#v=find">Findings 分析</a></p>
-<dl>''' + ''.join(f'<dt id="q{i}">{i}. {e(q)}<br><span lang="ja">{e(qj)}</span></dt><dd><p>{e(a)}</p><p lang="ja">{e(aj)}</p></dd>' for i, (q, qj, a, aj) in enumerate(QA, 1)) + '</dl>'
-    body += '<h2 id="coverage">Coverage by body <span lang="ja">教派別の収録状況</span></h2>' + table(
-        ['Body 教派', 'Listed 掲載'], [[f'{AFF[a][0]} <span lang="ja">{AFF[a][1]}</span>', c] for a, c in aff.most_common()])
-    body += f'''<h2>Sources <span lang="ja">出典</span></h2><ul>
-<li><a href="{D["sources"]["registry"]}">Basic Resident Register, 1 January 2026 住民基本台帳人口</a></li>
-<li><a href="{D["sources"]["foreign"]}">Foreign residents by nationality, October 2026 外国人人口</a></li>
-<li><a href="{D["sources"]["census"]}">Population census 2020 国勢調査</a></li>
-<li><a href="{D["sources"]["forecast"]}">Tokyo population projections, report 76, March 2025 東京都の人口予測</a></li>
-<li><a href="{D["sources"]["legal"]}">Tokyo register of religious corporations, {REG_DATE} 東京都宗教法人名簿</a></li>
-<li><a href="{D["sources"]["UCCJ"]}">UCCJ</a> · <a href="{D["sources"]["JBC"]}">Japan Baptist Convention</a> · <a href="{D["sources"]["NSKK"]}">NSKK Tokyo</a> · <a href="{D["sources"]["JELC"]}">JELC</a> · <a href="{D["sources"]["Tokyo Archdiocese"]}">Catholic Archdiocese of Tokyo</a></li></ul>'''
-    faq = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': f'{q} {qj}', 'acceptedAnswer': {'@type': 'Answer', 'text': f'{a} {aj}'}} for q, qj, a, aj in QA]}
-    ds = {'@type': 'Dataset', 'name': 'Church Maps Tokyo: church listings and ward statistics', 'url': BASE + 'tokyo.json',
-          'description': f'{N} church listings in Tokyo’s 23 special wards with service records and ward statistics. A working index, not a census.',
+    body = f'<h1>{T("Tokyo churches: key facts", "東京23区のキリスト教会：データの要点")}</h1>\n<p class="note">{e(T(COVER_EN, COVER_JA))}</p>\n'
+    body += (f'<p><a class="btn" href="{BASE}{Q()}">{T("Open the map", "地図を開く")}</a><a class="btn" href="{BASE}{P()}ward/">{T("The 23 wards", "23区の一覧")}</a>'
+             f'<a class="btn" href="{BASE}{Q()}#v=find">{T("Findings", "分析")}</a></p>\n<dl>')
+    body += ''.join(f'<dt id="q{i}">{i}. {e(T(q, qj))}</dt><dd><p>{e(T(a, aj))}</p></dd>' for i, (q, qj, a, aj) in enumerate(QA, 1)) + '</dl>'
+    body += f'<h2 id="coverage">{T("Listings by body", "教派別の掲載数")}</h2>' + table([T('Body', '教団・教派'), T('Listed', '掲載数')], [[an(a), c] for a, c in aff.most_common()])
+    src = D['sources']
+    items = [(src['registry'], T('Basic Resident Register, 1 January 2026', '住民基本台帳による人口（2026年1月1日）')),
+             (src['foreign'], T('Foreign residents by nationality, October 2026', '外国人人口（2026年10月）')),
+             (src['census'], T('Population census 2020', '2020年国勢調査')),
+             (src['forecast'], T('Tokyo population projections, report 76, March 2025', '東京都の人口予測（2025年3月）')),
+             (src['legal'], T(f'Tokyo register of religious corporations, {REG_DATE}', '東京都宗教法人名簿（2025年12月31日現在）')),
+             (src['UCCJ'], T('United Church of Christ in Japan', '日本基督教団')), (src['JBC'], T('Japan Baptist Convention', '日本バプテスト連盟')),
+             (src['NSKK'], T('Anglican Diocese of Tokyo', '日本聖公会東京教区')), (src['JELC'], T('Japan Evangelical Lutheran Church', '日本福音ルーテル教会')),
+             (src['Tokyo Archdiocese'], T('Catholic Archdiocese of Tokyo', 'カトリック東京大司教区'))]
+    body += f'<h2>{T("Sources", "出典")}</h2><ul>' + ''.join(f'<li><a href="{e(u)}">{x}</a></li>' for u, x in items) + '</ul>'
+    faq = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': T(q, qj), 'acceptedAnswer': {'@type': 'Answer', 'text': T(a, aj)}} for q, qj, a, aj in QA]}
+    ds = {'@type': 'Dataset', 'name': T('Church Maps Tokyo: church listings and ward statistics', 'Church Maps 東京：教会の掲載と区別統計'), 'url': BASE + 'tokyo.json',
+          'description': T(f'{N} church listings in Tokyo’s 23 special wards with service records and ward statistics. A working index, not a census.', f'東京23区の教会{N}件の掲載、礼拝情報、区別統計。全数調査ではありません。'),
           'dateModified': REVIEW, 'spatialCoverage': 'Tokyo 23 special wards, Japan', 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
           'distribution': {'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE + 'tokyo.json'}}
-    return page('facts/', f'Tokyo churches: key facts 東京23区の教会データ ({REVIEW}) | Church Maps',
-                f'{N} listings in Tokyo’s 23 wards, not a full count; coverage, languages, daytime population and 2045 projections. 東京23区の教会{N}件の掲載と地域データの要点。', body, [faq, ds])
+    return page('facts/', T(f'Tokyo churches: key facts and figures ({REVIEW}) | Church Maps', f'東京23区のキリスト教会：データの要点（{REVIEW}）｜Church Maps'),
+                T(f'{N} church listings in Tokyo’s 23 wards, not a full count: coverage, worship languages, daytime population and 2045 projections in 20 questions.',
+                  f'東京23区のキリスト教会{N}件の掲載について、収録範囲・礼拝言語・昼間人口・2045年推計を20の質問で解説。全数調査ではありません。'), body, [faq, ds], [(T('Key facts', 'データの要点'), None)])
 
 def ward_page(w):
-    L = sorted([c for c in C if c['ward_code'] == w['code']], key=lambda c: (c['affiliation'], c['name_ja']))
+    Lw = sorted([c for c in C if c['ward_code'] == w['code']], key=lambda c: (c['affiliation'], c['name_ja']))
     r, f, cs = w['register_20260101'], w['foreign_20261001'], w['census_2020']
-    a = collections.Counter(c['affiliation'] for c in L)
-    reg = sum(1 for c in L if c['source'] == 'legal')
+    a = collections.Counter(c['affiliation'] for c in Lw)
+    reg = sum(1 for c in Lw if c['source'] == 'legal')
     rk = byN.index(w) + 1
     sv = collections.defaultdict(list)
     for s in S:
         sv[s['church_id']].append(s)
     nat = sorted(((c, f[c]) for c in NAT), key=lambda x: -x[1])[:5]
     en, ja = w['ward_en'], w['ward_ja']
-    sum_en = (f'{en} ({ja}) has {len(L)} listings in the Church Maps Tokyo index ({len(L) - reg} from directories or church websites, {reg} from the Tokyo register), '
-              f'{rate(w):.1f} per 100,000 of its {n(r["all"])} registered residents (1 January 2026); it ranks {rk} of 23 wards by number of listings. '
-              f'{n(r["foreign"])} residents ({pct(r["foreign"], r["all"])}) are foreign nationals. The daytime population is {dr(w):.2f} times the resident population (2020 census), '
-              f'and the population is projected to change by {sign(gr(w))} between 2020 and 2045.')
-    sum_ja = (f'{ja}の掲載は{len(L)}件です（教派名簿・公式サイト{len(L) - reg}件、東京都宗教法人名簿{reg}件）。住民基本台帳人口{n(r["all"])}人（2026年1月1日）に対し10万人あたり{rate(w):.1f}件で、'
-              f'掲載数は23区中{rk}位です。外国人住民は{n(r["foreign"])}人（{pct(r["foreign"], r["all"])}）。昼間人口は常住人口の{dr(w):.2f}倍（2020年国勢調査）、'
-              f'2020年から2045年の人口増減は{sign(gr(w))}と推計されています。')
+    summ = T(f'{en} ({ja}) has {len(Lw)} listings in the Church Maps Tokyo index ({len(Lw) - reg} from directories or church websites, {reg} from the Tokyo register), '
+             f'{rate(w):.1f} per 100,000 of its {n(r["all"])} registered residents (1 January 2026); it ranks {rk} of 23 wards by number of listings. '
+             f'{n(r["foreign"])} residents ({pct(r["foreign"], r["all"])}) are foreign nationals. The daytime population is {dr(w):.2f} times the resident population (2020 census), '
+             f'and the population is projected to change by {sign(gr(w))} between 2020 and 2045.',
+             f'{ja}（{en}）のキリスト教会の掲載は{len(Lw)}件です（教派名簿・公式サイト{len(Lw) - reg}件、東京都宗教法人名簿{reg}件）。住民基本台帳人口{n(r["all"])}人（2026年1月1日）に対し10万人あたり{rate(w):.1f}件で、'
+             f'掲載数は23区中{rk}位です。外国人住民は{n(r["foreign"])}人（{pct(r["foreign"], r["all"])}）。昼間人口は常住人口の{dr(w):.2f}倍（2020年国勢調査）、'
+             f'2020年から2045年の人口増減は{sign(gr(w))}と推計されています。')
+    def services(c):
+        out = set()
+        for x in sv.get(c['id'], []):
+            if x['status'] == 'Suspended' or not x.get('language'):
+                continue
+            out.add((T(' / ', '・').join(lang_name(y) for y in x['language'].split(' / ')) + ' ' + (x['time_jst'] or '')).strip())
+        return T('; ', '、').join(sorted(out)) or '—'
     def row(c):
-        s = sv.get(c['id'], [])
-        srv = '; '.join(sorted({f'{x["language"]} {x["time_jst"] or ""}'.strip() for x in s if x['status'] != 'Suspended' and x.get('language')})) or '—'
-        src_ = 'Register 名簿' if c['source'] == 'legal' else 'Directory 名簿・公式'
-        return [f'<span lang="ja">{e(c["name_ja"])}</span><br><span class="small">{e(c["name_en"])}</span>', f'{AFF[c["affiliation"]][0]}<br><span class="small" lang="ja">{AFF[c["affiliation"]][1]}</span>',
-                f'<span lang="ja">{e(c.get("town") or c.get("neighbourhood_ja") or "")}</span>', e(srv), src_]
-    body = f'''<p class="crumb"><a href="https://churchmaps.org/">Church Maps</a> › <a href="{BASE}">Tokyo map</a> › <a href="{BASE}ward/">23 wards</a> › {en}</p>
-<h1>Churches in {en}, Tokyo <span lang="ja">{ja}の教会と地域データ</span></h1>
-<p>{e(sum_en)}</p><p lang="ja">{e(sum_ja)}</p>
-<p class="note">{e(COVER_EN)}<br><span lang="ja">{e(COVER_JA)}</span> <a href="{BASE}facts/#q2">About this index 収録範囲</a></p>
-<p><a class="btn" href="{BASE}#area={w["code"]}">Open {en} on the map 地図で{ja}を開く</a></p>
-<h2>Figures <span lang="ja">主な数値</span></h2>''' + table(['Measure 指標', 'Value 値'], [
-        ['Registered residents, 1 Jan 2026 <span lang="ja">住民基本台帳人口</span>', n(r['all'])],
-        ['Foreign residents, 1 Jan 2026 <span lang="ja">外国人住民</span>', f'{n(r["foreign"])} ({pct(r["foreign"], r["all"])})'],
-        ['Foreign residents, Oct 2026 <span lang="ja">外国人人口（10月）</span>', n(f['all'])],
-        ['Largest nationalities <span lang="ja">多い国籍</span>', '; '.join(f'{NAT[c][0]} <span lang="ja">{NAT[c][1]}</span> {n(v)}' for c, v in nat)],
-        ['Residents, 2020 census <span lang="ja">常住人口</span>', n(cs['resident'])],
-        ['Daytime population, 2020 census <span lang="ja">昼間人口</span>', f'{n(cs["daytime"])} ({dr(w):.2f}×)'],
-        ['Projected residents, 2045 <span lang="ja">2045年推計人口</span>', f'{n(p45(w))} ({sign(gr(w))})'],
-        ['One-person households, 2020 <span lang="ja">単独世帯の割合</span>', f'{single(w) * 100:.1f}%'],
-        ['Listings in this index <span lang="ja">掲載数</span>', f'{len(L)} (rank {rk} of 23)'],
-        ['Listings per 100,000 residents <span lang="ja">10万人あたり掲載数</span>', f'{rate(w):.1f} (23 wards: {per(N, RES26)})'],
-        ['Listings per 100,000 daytime people <span lang="ja">昼間人口10万人あたり</span>', per(len(L), cs['daytime'])],
-        ['Listings with a service record <span lang="ja">礼拝情報のある掲載</span>', sum(1 for c in L if c['id'] in served)]])
-    body += '<h2>Listings by body <span lang="ja">教派別</span></h2><p>' + '; '.join(f'{AFF[x][0]} <span lang="ja">{AFF[x][1]}</span> {v}' for x, v in a.most_common()) + '.</p>'
-    body += f'<h2>The {len(L)} listings <span lang="ja">掲載一覧</span></h2><p class="small">Places are towns (chome), not buildings. Service times are examples from church websites; check before travelling. 場所は町丁目です。礼拝時間は公式サイトの例で、お出かけ前にご確認ください。</p>' + table(
-        ['Name 名称', 'Body 教派', 'Town 町丁目', 'Services recorded 礼拝', 'Source 出典'], [row(c) for c in L])
+        nm = T(f'{e(c["name_en"])}<br><span class="small" lang="ja">{e(c["name_ja"])}</span>', f'{e(c["name_ja"])}<br><span class="small" lang="en">{e(c["name_en"])}</span>')
+        return [nm, an(c['affiliation']), f'<span lang="ja">{e(c.get("town") or c.get("neighbourhood_ja") or "")}</span>', e(services(c)),
+                T('Register', '法人名簿') if c['source'] == 'legal' else T('Directory', '教派名簿・公式')]
+    body = f'<h1>{T(f"Churches in {en}, Tokyo", f"{ja}のキリスト教会一覧と地域データ")}</h1>\n<p>{e(summ)}</p>\n'
+    body += f'<p class="note">{e(T(COVER_EN, COVER_JA))} <a href="{BASE}{P()}facts/#q2">{T("About this index", "収録範囲について")}</a></p>\n'
+    body += f'<p><a class="btn" href="{BASE}{Q()}#area={w["code"]}">{T(f"Open {en} on the map", f"{ja}を地図で開く")}</a></p>\n<h2>{T("Figures", "主な数値")}</h2>'
+    body += table([T('Measure', '指標'), T('Value', '値')], [
+        [T('Registered residents, 1 Jan 2026', '住民基本台帳人口（2026年1月1日）'), n(r['all'])],
+        [T('Foreign residents, 1 Jan 2026', '外国人住民（2026年1月1日）'), f'{n(r["foreign"])} ({pct(r["foreign"], r["all"])})'],
+        [T('Foreign residents, Oct 2026', '外国人人口（2026年10月）'), n(f['all'])],
+        [T('Largest nationalities', '多い国籍'), T('; ', '、').join(f'{nn(c)} {n(v)}' for c, v in nat)],
+        [T('Residents, 2020 census', '常住人口（2020年国勢調査）'), n(cs['resident'])],
+        [T('Daytime population, 2020 census', '昼間人口（2020年国勢調査）'), f'{n(cs["daytime"])} ({dr(w):.2f}{T("×", "倍")})'],
+        [T('Projected residents, 2045', '2045年推計人口'), f'{n(p45(w))} ({sign(gr(w))})'],
+        [T('One-person households, 2020', '単独世帯の割合（2020年）'), f'{single(w) * 100:.1f}%'],
+        [T('Listings in this index', '掲載数'), T(f'{len(Lw)} (rank {rk} of 23)', f'{len(Lw)}件（23区中{rk}位）')],
+        [T('Listings per 100,000 residents', '人口10万人あたり掲載数'), T(f'{rate(w):.1f} (23 wards: {per(N, RES26)})', f'{rate(w):.1f}件（23区全体 {per(N, RES26)}件）')],
+        [T('Listings per 100,000 daytime people', '昼間人口10万人あたり掲載数'), per(len(Lw), cs['daytime'])],
+        [T('Listings with a service record', '礼拝情報のある掲載'), sum(1 for c in Lw if c['id'] in served)]])
+    body += f'<h2>{T("Listings by body", "教派別の掲載数")}</h2><p>' + T('; ', '、').join(f'{an(x)} {v}' for x, v in a.most_common()) + T('.', '。') + '</p>'
+    hint = T('Places are towns (chome), not buildings. Service times are examples from church websites; check before travelling.',
+             '場所は町丁目で、建物の位置ではありません。礼拝時間は公式サイトの例です。お出かけ前に各教会の案内をご確認ください。')
+    body += f'<h2>{T(f"The {len(Lw)} listings", f"掲載一覧（{len(Lw)}件）")}</h2><p class="small">{hint}</p>' + table(
+        [T('Name', '名称'), T('Body', '教団・教派'), T('Town', '町丁目'), T('Services recorded', '礼拝情報'), T('Source', '出典')], [row(c) for c in Lw])
     i = W.index(w)
-    body += f'<p><a href="{BASE}ward/{slug(W[i - 1])}/">← {W[i - 1]["ward_en"]} {W[i - 1]["ward_ja"]}</a> · <a href="{BASE}ward/">All 23 wards</a> · <a href="{BASE}ward/{slug(W[(i + 1) % 23])}/">{W[(i + 1) % 23]["ward_en"]} {W[(i + 1) % 23]["ward_ja"]} →</a></p>'
-    place = {'@type': 'AdministrativeArea', 'name': f'{en} {ja}', 'containedInPlace': {'@type': 'City', 'name': 'Tokyo 東京'}}
-    il = {'@type': 'ItemList', 'name': f'Church listings in {en}', 'numberOfItems': len(L),
-          'itemListElement': [{'@type': 'ListItem', 'position': j, 'item': {'@type': 'Church', 'name': c['name_en'], 'alternateName': c['name_ja'],
-                               'address': {'@type': 'PostalAddress', 'addressLocality': f'{en}, Tokyo', 'addressCountry': 'JP', **({'postalCode': c['postcode']} if c.get('postcode') else {})}}}
-                              for j, c in enumerate(L, 1)]}
-    return page(f'ward/{slug(w)}/', f'Churches in {en}, Tokyo {ja}の教会 | Church Maps',
-                f'{len(L)} church listings in {en} ({ja}), {rate(w):.1f} per 100,000 residents; not a full count. {ja}の教会掲載{len(L)}件と人口・外国人・昼間人口・2045年推計。', body, [place, il])
+    pv, nx = W[i - 1], W[(i + 1) % 23]
+    body += (f'<p><a href="{BASE}{P()}ward/{slug(pv)}/">← {wn(pv)}</a> · <a href="{BASE}{P()}ward/">{T("All 23 wards", "23区の一覧")}</a> · '
+             f'<a href="{BASE}{P()}ward/{slug(nx)}/">{wn(nx)} →</a> · <a href="{BASE}{P()}facts/">{T("Key facts", "データの要点")}</a></p>')
+    place = {'@type': 'AdministrativeArea', 'name': T(en, ja), 'alternateName': T(ja, en), 'containedInPlace': {'@type': 'City', 'name': T('Tokyo', '東京都')}}
+    il = {'@type': 'ItemList', 'name': T(f'Church listings in {en}', f'{ja}の教会掲載一覧'), 'numberOfItems': len(Lw),
+          'itemListElement': [{'@type': 'ListItem', 'position': j, 'item': {'@type': 'Church', 'name': T(c['name_en'], c['name_ja']), 'alternateName': T(c['name_ja'], c['name_en']),
+                               'address': {'@type': 'PostalAddress', 'addressLocality': T(f'{en}, Tokyo', f'東京都{ja}'), 'addressCountry': 'JP', **({'postalCode': c['postcode']} if c.get('postcode') else {})}}}
+                              for j, c in enumerate(Lw, 1)]}
+    return page(f'ward/{slug(w)}/', T(f'Churches in {en}, Tokyo: {len(Lw)} listings and ward data | Church Maps', f'{ja}のキリスト教会一覧（{len(Lw)}件）と地域データ｜Church Maps 東京'),
+                T(f'{len(Lw)} church listings in {en} ({ja}), {rate(w):.1f} per 100,000 residents; not a full count. Residents, foreign residents, daytime population and 2045 projection.',
+                  f'{ja}のキリスト教会{len(Lw)}件（教派・町丁目・礼拝情報）と、人口・外国人住民・昼間人口・2045年推計。全数調査ではありません。'), body, [place, il],
+                [(T('23 wards', '23区'), 'ward/'), (wn(w), None)])
 
 def build_ward_index():
-    rows = [[f'<a href="{BASE}ward/{slug(w)}/">{w["ward_en"]} <span lang="ja">{w["ward_ja"]}</span></a>', k(w), n(w['register_20260101']['all']), f'{rate(w):.1f}',
-             pct(w['register_20260101']['foreign'], w['register_20260101']['all']), f'{dr(w):.2f}×', sign(gr(w))] for w in byN]
-    rows.append(['23 wards <span lang="ja">23区合計</span>', N, n(RES26), per(N, RES26), pct(FOR26, RES26), f'{DAY20 / RES20:.2f}×', sign(tot(p45) / RES20 - 1)])
-    body = f'''<p class="crumb"><a href="https://churchmaps.org/">Church Maps</a> › <a href="{BASE}">Tokyo map</a> › 23 wards</p>
-<h1>Tokyo’s 23 wards: church listings and community data <span lang="ja">東京23区：教会の掲載数と地域データ</span></h1>
-<p class="note">{e(COVER_EN)}<br><span lang="ja">{e(COVER_JA)}</span> <a href="{BASE}facts/#q2">About this index 収録範囲</a></p>''' + table(
-        ['Ward 区', 'Listings 掲載数', 'Residents 2026 人口', 'Per 100,000 10万人あたり', 'Foreign 外国人', 'Day ÷ residents 昼夜比', 'Change 2020–45 増減'], rows)
-    body += f'<p class="small">Residents: Basic Resident Register, 1 January 2026. Daytime ratio: 2020 census. Change: Tokyo projection, March 2025. 人口は2026年1月1日の住民基本台帳、昼夜比は2020年国勢調査、増減は東京都の推計（2025年3月）。</p><p><a class="btn" href="{BASE}facts/">Key facts 要点</a><a class="btn" href="{BASE}">Open the map 地図を開く</a></p>'
-    il = {'@type': 'ItemList', 'name': 'Tokyo’s 23 special wards', 'numberOfItems': 23,
-          'itemListElement': [{'@type': 'ListItem', 'position': j, 'name': f'{w["ward_en"]} {w["ward_ja"]}', 'url': f'{BASE}ward/{slug(w)}/'} for j, w in enumerate(byN, 1)]}
-    return page('ward/', 'Tokyo’s 23 wards: church listings and community data 東京23区の教会と地域データ | Church Maps',
-                f'Church listings, residents, foreign residents, daytime ratio and 2045 projection for each of Tokyo’s 23 wards. {N} listings; not a full count. 23区別の掲載数と地域データ。', body, [il])
+    def lk(w):
+        return (f'<a href="{BASE}{P()}ward/{slug(w)}/">{T(w["ward_en"], w["ward_ja"])}</a> '
+                f'<span class="small" lang="{T("ja", "en")}">{T(w["ward_ja"], w["ward_en"])}</span>')
+    rows = [[lk(w), k(w), n(w['register_20260101']['all']), f'{rate(w):.1f}', pct(w['register_20260101']['foreign'], w['register_20260101']['all']), f'{dr(w):.2f}', sign(gr(w))] for w in byN]
+    rows.append([T('23 wards', '23区合計'), N, n(RES26), per(N, RES26), pct(FOR26, RES26), f'{DAY20 / RES20:.2f}', sign(tot(p45) / RES20 - 1)])
+    body = f'<h1>{T("Tokyo’s 23 wards: church listings and community data", "東京23区別：キリスト教会の掲載数と地域データ")}</h1>\n'
+    body += f'<p class="note">{e(T(COVER_EN, COVER_JA))} <a href="{BASE}{P()}facts/#q2">{T("About this index", "収録範囲について")}</a></p>'
+    body += table([T('Ward', '区'), T('Listings', '掲載数'), T('Residents 2026', '人口（2026年）'), T('Per 100,000', '10万人あたり'), T('Foreign residents', '外国人比率'),
+                   T('Day ÷ residents', '昼夜比'), T('Change 2020–45', '2020～45年増減')], rows)
+    note = T('Residents: Basic Resident Register, 1 January 2026. Daytime ratio: 2020 census. Change: Tokyo projection, March 2025.',
+             '人口は2026年1月1日の住民基本台帳、昼夜比は2020年国勢調査、増減は東京都の推計（2025年3月）によります。')
+    body += f'<p class="small">{note}</p><p><a class="btn" href="{BASE}{P()}facts/">{T("Key facts", "データの要点")}</a><a class="btn" href="{BASE}{Q()}">{T("Open the map", "地図を開く")}</a></p>'
+    il = {'@type': 'ItemList', 'name': T('Tokyo’s 23 special wards', '東京23区'), 'numberOfItems': 23,
+          'itemListElement': [{'@type': 'ListItem', 'position': j, 'name': wn(w), 'url': f'{BASE}{P()}ward/{slug(w)}/'} for j, w in enumerate(byN, 1)]}
+    return page('ward/', T('Tokyo’s 23 wards: church listings and community data | Church Maps', '東京23区別のキリスト教会掲載数と地域データ｜Church Maps 東京'),
+                T(f'Church listings, residents, foreign residents, daytime ratio and 2045 projection for each of Tokyo’s 23 wards. {N} listings; not a full count.',
+                  f'東京23区それぞれのキリスト教会掲載数、人口、外国人比率、昼夜比、2045年推計の一覧。掲載{N}件、全数調査ではありません。'), body, [il], [(T('23 wards', '23区'), None)])
 
 def patch_shell():
     p = os.path.join(TOKYO, 'index.html')
@@ -317,14 +360,15 @@ def patch_shell():
 <p>{e(QA[0][2])}</p><p>{e(COVER_EN)}</p>
 <p lang="ja">{e(QA[0][3])}</p><p lang="ja">{e(COVER_JA)}</p>
 <p>The interactive map needs JavaScript. The same figures are on these text pages: 地図の表示には JavaScript が必要です。同じ数値は次のページでご覧いただけます。</p>
-<ul><li><a href="facts/">Key facts: 20 questions and answers 要点（20の質問）</a></li><li><a href="ward/">The 23 wards 23区の一覧</a>: {' · '.join(f'<a href="ward/{slug(w)}/">{w["ward_en"]} {w["ward_ja"]}</a>' for w in W)}</li>
+<ul><li><a href="facts/">Key facts: 20 questions and answers</a></li><li><a href="ward/">The 23 wards</a>: {' · '.join(f'<a href="ward/{slug(w)}/">{w["ward_en"]}</a>' for w in W)}</li>
+<li lang="ja"><a href="ja/facts/">データの要点（20の質問）</a></li><li lang="ja"><a href="ja/ward/">23区の一覧</a>：{'・'.join(f'<a href="ja/ward/{slug(w)}/">{w["ward_ja"]}</a>' for w in W)}</li>
 <li><a href="research/">Research review 研究報告</a></li><li><a href="tokyo.json">Data file (JSON) データ</a></li></ul></div></noscript>'''
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebApplication', 'name': 'ChurchMaps Tokyo · 東京23区の教会地図', 'url': BASE, 'applicationCategory': 'Map', 'operatingSystem': 'Any', 'inLanguage': ['en', 'ja'],
          'description': f'Interactive map of {N} church listings and community statistics for Tokyo’s 23 special wards. A working index, not a census of churches.',
          'dateModified': TODAY, 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'JPY'},
          'author': {'@type': 'Person', 'name': 'Freddy Law', 'url': 'https://linktr.ee/freddylaw'}, 'isPartOf': {'@type': 'WebSite', 'name': 'Church Maps 教會地圖', 'url': 'https://churchmaps.org/'},
-         'hasPart': [{'@type': 'WebPage', 'url': BASE + 'facts/', 'name': 'Key facts'}, {'@type': 'WebPage', 'url': BASE + 'ward/', 'name': 'The 23 wards'}]},
+         'hasPart': [{'@type': 'WebPage', 'url': BASE + 'facts/', 'name': 'Key facts'}, {'@type': 'WebPage', 'url': BASE + 'ward/', 'name': 'The 23 wards'}, {'@type': 'WebPage', 'url': BASE + 'ja/facts/', 'name': 'データの要点', 'inLanguage': 'ja'}, {'@type': 'WebPage', 'url': BASE + 'ja/ward/', 'name': '23区の一覧', 'inLanguage': 'ja'}]},
         {'@type': 'Dataset', 'name': 'Church Maps Tokyo: church listings and ward statistics', 'url': BASE + 'tokyo.json', 'dateModified': REVIEW,
          'description': f'{N} listings ({DIR} from directories or church websites, {REG} from the Tokyo register of religious corporations of {REG_DATE}), {len(S)} service records and statistics for 23 wards. Not a full count of churches.',
          'spatialCoverage': 'Tokyo 23 special wards, Japan', 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
@@ -333,6 +377,9 @@ def patch_shell():
     tag = '<script type="application/ld+json" id="ld">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     s = re.sub(r'<script type="application/ld\+json" id="ld">.*?</script>\n?', '', s, flags=re.S)
     s = s.replace('</head>', tag + '\n</head>', 1)
+    s = re.sub(r'(<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?)+', '<link rel="alternate" hreflang="en" href="' + BASE + '"><link rel="alternate" hreflang="ja" href="' + BASE + '?lang=ja"><link rel="alternate" hreflang="x-default" href="' + BASE + '">\n', s, count=1)
+    if 'googletagmanager' not in s:
+        s = s.replace('<meta name="theme-color"', GTAG + '\n<meta name="theme-color"', 1)
     desc = f'Explore {N} church listings, worship languages and community statistics across Tokyo’s 23 special wards. A working index, not a full count.'
     s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(desc)}">', s, count=1)
     s = re.sub(r'Explore \d+ listings', f'Explore {N} listings', s)
@@ -356,14 +403,17 @@ def patch_site(urls):
             f'Tokyo projects {g0["ward_en"]} to grow {sign(gr(g0))} and {gz["ward_en"]} to shrink {sign(gr(gz))} between 2020 and 2045.\n'
             f'- Tokyo, how to quote it: say "{N} listings in Church Maps’ Tokyo index", not "Tokyo has {N} churches". Key facts: {BASE}facts/ ; wards: {BASE}ward/\n')
     s = re.sub(r'- Tokyo 東京 covers the 23 special wards.*?\n(- Tokyo findings:.*?\n)?(- Tokyo, how to quote it:.*?\n)?', lambda m: fact, s, count=1, flags=re.S)
-    area = (f'- [Tokyo churches: key facts 東京23区の教会データ]({BASE}facts/): twenty questions answered in English and Japanese, every figure computed from the data\n'
-            f'- [Tokyo: the 23 wards 東京23区]({BASE}ward/): listings, residents, foreign residents, daytime ratio and 2045 projection, with a page for each ward that names its listings (e.g. {BASE}ward/shinjuku/)\n')
+    area = (f'- [Tokyo churches: key facts 東京23区の教会データ]({BASE}facts/): twenty questions and answers, every figure computed from the data; Japanese version 日本語版: {BASE}ja/facts/\n'
+            f'- [Tokyo: the 23 wards 東京23区]({BASE}ward/): listings, residents, foreign residents, daytime ratio and 2045 projection, with a page for each ward that names its listings (e.g. {BASE}ward/shinjuku/); Japanese version 日本語版: {BASE}ja/ward/ (e.g. {BASE}ja/ward/shinjuku/)\n')
     s = re.sub(r'- \[Tokyo churches: key facts[^\n]*\n- \[Tokyo: the 23 wards[^\n]*\n', '', s)
     s = s.replace('\n## Data downloads', area + '\n## Data downloads', 1) if '\n\n## Data downloads' not in s else s.replace('\n\n## Data downloads', '\n' + area + '\n## Data downloads', 1)
     open(p, 'w', encoding='utf8').write(s)
 
 if __name__ == '__main__':
-    urls = [build_facts(), build_ward_index()] + [ward_page(w) for w in W]
+    urls = []
+    for L in ('en', 'ja'):
+        urls += [build_facts(), build_ward_index()] + [ward_page(w) for w in W]
+    L = 'en'
     patch_shell()
     patch_site(urls)
     print(f'{len(urls)} pages; {N} listings ({DIR} directory, {REG} register); addresses {ADDR}; service listings {len(served)}')
