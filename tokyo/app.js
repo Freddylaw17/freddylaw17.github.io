@@ -25,7 +25,7 @@ let mode='map',panel='c',folded=false,points=false,legend=!mobile(),labels=true,
     band=-1,table='wards',wardSort=[1,-1],churchSort=[0,1],rows=[],focusChurch='',mapDirty=true,limit=40,showMore=false;
 Object.assign(shapes,{table:'M3 5h18v14H3zM3 10h18M3 15h18M9 5v14',eye:'M2 12S5 5 12 5 22 12 22 12 19 19 12 19 2 12 2 12 M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',off:'M3 3l18 18M9 5q9-1 13 7l-3 4M6 7l-4 5q6 10 15 5M10 10q-2 5 4 4',copy:'M10 14a5 5 0 0 0 7 0l3-3a5 5 0 1 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 1 0 7 7l2-2'});
 const servicesByChurch=new Map();
-const t=(a,b)=>ja?b:a, title=c=>ja?c.name_ja:c.name_en,other=c=>ja?c.name_en:c.name_ja,wt=w=>ja?w.ward_ja:w.ward_en,wby=k=>W.find(w=>w.code===k),cby=id=>C.find(c=>c.id===id),serv=c=>servicesByChurch.get(c.id);
+const t=(a,b)=>ja?b:a, title=c=>ja?c.name_ja:c.name_en,other=c=>ja?c.name_en:c.name_ja,wt=w=>ja?w.ward_ja:w.ward_en,wb=w=>ja?w.ward_ja:w.ward_en+' '+w.ward_ja,wh=w=>ja?w.ward_ja:w.ward_en+' <span class="jn" lang="ja">'+w.ward_ja+'</span>',wby=k=>W.find(w=>w.code===k),cby=id=>C.find(c=>c.id===id),serv=c=>servicesByChurch.get(c.id);
 const xpix=a=>(a-139.75)*90000,ypix=a=>(35.68-a)*110900;
 const coords=[[139.754,35.687],[139.781,35.664],[139.733,35.650],[139.709,35.698],[139.746,35.719],[139.790,35.712],[139.822,35.703],[139.814,35.657],[139.726,35.616],[139.686,35.634],[139.727,35.571],[139.629,35.638],[139.691,35.667],[139.664,35.715],[139.619,35.695],[139.712,35.734],[139.739,35.765],[139.782,35.741],[139.683,35.766],[139.611,35.747],[139.799,35.778],[139.861,35.751],[139.874,35.686]];
 const groups={
@@ -117,7 +117,7 @@ function renderPanel(){
  <div class="seg">${btn('scope',t('All churches','全教会')+' <b>'+count('scope','')+'</b>','',`data-s="" aria-pressed="${!scope}"`)}${btn('scope',t('Service times','礼拝時間あり')+' <b>'+count('scope','services')+'</b>','',`data-s="services" aria-pressed="${!!scope}"`)}</div>
  <div class="grid">
  <label class="field denomination">${t('Denomination','教派')}<select id="aff">${optionList(aff,counted('aff',af))}<optgroup label="${t('Protestant groups','プロテスタントの教団')}">${optionList(aff,counted('aff',den,false))}</optgroup></select></label>
- ${dropdown('ward',t('Ward','区'),W.map(w=>[w.code,wt(w)]).sort((a,b)=>byName(a[1],b[1])))}
+ ${dropdown('ward',t('Ward','区'),W.map(w=>[w.code,wb(w)]).sort((a,b)=>byName(a[1],b[1])))}
  ${dropdown('lang',t('Language','礼拝言語'),Object.keys(languages).map(l=>[l,nameLang(l)]).sort((a,b)=>byName(a[1],b[1])))}</div>
  <details id="more" ${showMore?'open':''}><summary>${t('More filters and map colours','条件の追加と地図の色')}</summary>
  ${dropdown('kind',t('Listing type','施設の種類'),['Church','Mission station','Cathedral'].map(x=>[x,typed({listing:x})]))}
@@ -141,13 +141,13 @@ function renderPanel(){
 }
 function churchCard(c,i){
  const count=serv(c).length;
- return `<button class="entry ${active===c.id?'selected':''}" data-church="${c.id}" style="--col:${pincolor(c)}"><span class="no">${i+1}</span><i></i><span class="label"><strong>${esc(title(c))}</strong><small>${esc(other(c))}</small><small>${esc(abbr(c))} · ${wt(wby(c.ward_code))}</small></span>${count?`<span class="score">${count}<small>${t(count===1?'service':'services','礼拝')}</small></span>`:''}</button>`;
+ return `<button class="entry ${active===c.id?'selected':''}" data-church="${c.id}" style="--col:${pincolor(c)}"><span class="no">${i+1}</span><i></i><span class="label"><strong>${esc(title(c))}</strong><small>${esc(other(c))}</small><small>${esc(abbr(c))} · ${wh(wby(c.ward_code))}</small></span>${count?`<span class="score">${count}<small>${t(count===1?'service':'services','礼拝')}</small></span>`:''}</button>`;
 }
 function renderList(){
  if(panel==='x'||mode==='table'){$('results').innerHTML='';return}
  if(panel==='w'){
  let m=metric()[layer];
- $('results').innerHTML=`<div class="listtitle">${m[0]}</div>`+[...W].sort((a,b)=>m[2](b)-m[2](a)).map((w,i)=>`<button class="wardrow" data-profile="${w.code}"><small>${i+1}</small><i style="--col:${fillFor(w)}"></i><strong>${wt(w)}</strong><span>${stat(w,layer)}</span></button>`).join('');return
+ $('results').innerHTML=`<div class="listtitle">${m[0]}</div>`+[...W].sort((a,b)=>m[2](b)-m[2](a)).map((w,i)=>`<button class="wardrow" data-profile="${w.code}"><small>${i+1}</small><i style="--col:${fillFor(w)}"></i><strong>${wh(w)}</strong><span>${stat(w,layer)}</span></button>`).join('');return
  }
  const sort=churchSort[0];
  $('results').innerHTML=`<div class="listtop"><div class="caption" aria-live="polite">${hasFilter()?countText(rows.length):t('All '+n(rows.length)+' listings','全'+n(rows.length)+'件')}${hasFilter()?btn('clear',t('Clear filters','条件を解除'),'plain'):''}</div>
@@ -160,7 +160,7 @@ function exportButtons(){let off=(mode!=='table'||table==='churches')&&!rows.len
 function suggest(){
  const q=normalize(query),found=q?W.filter(w=>normalize(w.ward_en+' '+w.ward_ja).includes(q)):[];
  $('suggest').hidden=!q;$('query').setAttribute('aria-expanded',String(!!q));
- $('suggest').innerHTML=found.slice(0,3).map(w=>`<button data-profile="${w.code}">${ic('map')}${wt(w)} · ${t('Ward profile','区の詳細')}</button>`).join('')+rows.slice(0,5).map(c=>`<button data-church="${c.id}">${ic('pin')}<span>${esc(title(c))}<small>${wt(wby(c.ward_code))} · ${abbr(c)}</small></span></button>`).join('')+btn('match',t('View '+countText(rows.length),rows.length+'件を表示'),'plain')
+ $('suggest').innerHTML=found.slice(0,3).map(w=>`<button data-profile="${w.code}">${ic('map')}${wh(w)} · ${t('Ward profile','区の詳細')}</button>`).join('')+rows.slice(0,5).map(c=>`<button data-church="${c.id}">${ic('pin')}<span>${esc(title(c))}<small>${wh(wby(c.ward_code))} · ${abbr(c)}</small></span></button>`).join('')+btn('match',t('View '+countText(rows.length),rows.length+'件を表示'),'plain')
 }
 function hideSuggest(){$('suggest').hidden=true;$('query')?.setAttribute('aria-expanded','false')}
 
@@ -244,10 +244,11 @@ function draw(){
  if(labels&&(!mobile()||z>1.4||cw>520)){
   g.fillStyle='#25273b';g.strokeStyle='#ffffffdf';g.lineWidth=3;g.lineJoin='round';g.font='600 '+(mobile()?12:13)+'px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';let boxes=[];
   for(let w of W){
-    let [x,y]=screen(w.x,w.y),label=wt(w),len=g.measureText(label).width/2;
-    if(x<len||x>cw-len||y<10||y>ch-10||boxes.some(b=>Math.abs(b.x-x)<len+b.len+3&&Math.abs(b.y-y)<17))continue;
+    let [x,y]=screen(w.x,w.y),label=wt(w),two=!ja,hh=two?26:17,len=g.measureText(label).width/2;
+    if(x<len||x>cw-len||y<10||y>ch-(two?24:10)||boxes.some(b=>Math.abs(b.x-x)<len+b.len+3&&Math.abs(b.y-y)<hh))continue;
     if(points&&markers.some(a=>Math.abs(a.x-x)<len+4&&Math.abs(a.y-y)<11))continue;
-    boxes.push({x,y,len});g.strokeText(label,x,y);g.fillText(label,x,y)
+    boxes.push({x,y,len});g.strokeText(label,x,y);g.fillText(label,x,y);
+    if(two){const f=g.font;g.font='500 '+(mobile()?10.5:11.5)+'px "Public Sans","Hiragino Sans","Noto Sans JP",system-ui,sans-serif';g.strokeText(w.ward_ja,x,y+14);g.fillText(w.ward_ja,x,y+14);g.font=f}
   }
  }
  if(active||hot){
@@ -289,7 +290,7 @@ function gestures(){
    let {w,hits}=locate(x,y),tip=$('hover'),c=hits[0]?.c;
    tip.hidden=!c&&!w;
    if(c||w){
-    tip.innerHTML=c?esc(title(c))+(hits.length>1?' +'+(hits.length-1):''):`<strong>${wt(w)}</strong><br>${layerTitle()} · ${stat(w,layer)}`;
+    tip.innerHTML=c?esc(title(c))+(hits.length>1?' +'+(hits.length-1):''):`<strong>${wh(w)}</strong><br>${layerTitle()} · ${stat(w,layer)}`;
     tip.style.left=clamp(x+14,4,cw-tip.offsetWidth-6)+'px';tip.style.top=(y>ch-78?y-tip.offsetHeight-10:y+15)+'px'
    }
    el.style.cursor=c||w?'pointer':'grab';
@@ -355,7 +356,7 @@ function showDetails(){
    head=title(c);sub=other(c);
    let times=serv(c),url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent((c.address_ja||'東京都'+w.ward_ja)+' '+c.name_ja);
    const group=c.affiliation==='Unconfirmed'?t('Unconfirmed','未確認'):ja?abbr(c):c.affiliation==='UCCJ'?'United Church of Christ in Japan':c.affiliation;
-   core=`<div class="block">${facts([[t('Where','所在地'),esc(c.address_ja||w.ward_ja+c.town)+(c.postcode?'　〒'+c.postcode:'')],[t('Ward','区'),`<button class="plain" data-profile="${w.code}">${wt(w)}</button>`],[t('Affiliation','所属'),esc(group)],...(langList(c)?[[t('Language','礼拝言語'),langList(c)]]:[]),...(c.listed_access?[[t('Access','アクセス'),esc(c.listed_access)]]:[])])}
+   core=`<div class="block">${facts([[t('Where','所在地'),esc(c.address_ja||w.ward_ja+c.town)+(c.postcode?'　〒'+c.postcode:'')],[t('Ward','区'),`<button class="plain" data-profile="${w.code}">${wh(w)}</button>`],[t('Affiliation','所属'),esc(group)],...(langList(c)?[[t('Language','礼拝言語'),langList(c)]]:[]),...(c.listed_access?[[t('Access','アクセス'),esc(c.listed_access)]]:[])])}
    <div class="links">${src(c.source,c.source==='NSKK'?'NSKK · 2022':t('Published source','掲載元'))}${link(url,t('Google Maps','Google マップ'))}</div></div>
    <p class="note">${t('The pin marks the neighbourhood. Check the current venue before travelling.','ピンは町丁目の代表点です。訪問前に礼拝場所をご確認ください。')}</p>
    <h3>${c.tradition==='Catholic'?t('Mass times','ミサ時間'):t('Worship services','礼拝案内')}</h3>
@@ -400,7 +401,7 @@ function findings(){
  future:[t(`${w.ward_en} has the highest projected growth through 2045`,`${wt(w)}の2045年までの人口増加率が最大の見込み`),t(`Tokyo’s March 2025 projections put ${w.ward_en} at ${n(w.projections_202503[4].resident)} residents by 2045, a change of ${v} from the 2020 census. This is a forecast.`,`東京都の2025年3月の推計では、${wt(w)}の2045年人口は${n(w.projections_202503[4].resident)}人で、2020年比${v}の見込みです。`)],
  nation:[t(`${w.ward_en} has the most registered foreign residents`,`${wt(w)}の外国人住民数が最多`),t(`In October 2026, ${v} foreign residents were registered in ${w.ward_en}, compared with ${n(f.prior_oct)} a year earlier. Switch between nationalities and regions in Areas to see how the pattern changes.`,`2026年10月の${wt(w)}の外国人住民は${v}人、前年同月は${n(f.prior_oct)}人です。地域タブで国籍・地域別の分布を確認できます。`)]
  })[k];
- return `<section class="story"><h3>${name}</h3><p>${desc}</p>${btn('story',t('Show on map','地図で見る'),'outline',`data-layer="${k}"`)} <button class="plain" data-profile="${w.code}">${wt(w)} · ${t('Profile','詳細')}</button></section>`
+ return `<section class="story"><h3>${name}</h3><p>${desc}</p>${btn('story',t('Show on map','地図で見る'),'outline',`data-layer="${k}"`)} <button class="plain" data-profile="${w.code}">${wh(w)} · ${t('Profile','詳細')}</button></section>`
  });
  return `<h2>${t('What the data shows','データから分かること')}</h2><p>${t('Six findings from Tokyo’s 23 wards. Each opens the map behind it. Population comparisons use all wards and are independent of church filters.','東京23区のデータから読み取れる6つの特徴です。教会の検索条件にかかわらず、全区の数値を比較しています。')}</p>`+researchIntro()+stories.join('')
 }
@@ -416,7 +417,7 @@ function compareTable(){
  <div class="row"><h2>${isW?t('Compare Tokyo’s 23 wards','東京23区の比較'):countText(rows.length)}</h2><div class="actions">${exportButtons()}</div></div>
  <p>${isW?t('Whole-ward figures. Select a column to sort or a ward to open its profile.','区全体の統計です。列名で並べ替え、区名で詳細を表示します。'):t('Search and filters apply here too. Select a column to sort or a listing to open its profile.','検索と絞り込みが反映されます。列名で並べ替え、教会名で詳細を表示します。')}</p>
  ${isW?nationField('countryTable'):''}
- <div class="tablewrap"><table><thead><tr>${head}</tr></thead><tbody>${arr.map(item=>isW?`<tr data-profile="${item.code}"><td><button data-profile="${item.code}">${wt(item)} <small>${ja?item.ward_en:item.ward_ja}</small></button></td>${fields().slice(1).map(([_,val,fmt])=>'<td>'+fmt(val(item))+'</td>').join('')}</tr>`:`<tr data-church="${item.id}"><td><button data-church="${item.id}">${esc(title(item))}</button></td><td>${wt(wby(item.ward_code))}</td><td>${abbr(item)}</td><td>${esc(langList(item)||'—')}</td><td>${esc(item.address_ja||'—')}</td><td>${serv(item).length||'—'}</td></tr>`).join('')}</tbody></table>${arr.length?'':`<p>${t('No matches. Try fewer filters.','該当なし。条件を減らしてください。')}</p>`}</div>
+ <div class="tablewrap"><table><thead><tr>${head}</tr></thead><tbody>${arr.map(item=>isW?`<tr data-profile="${item.code}"><td><button data-profile="${item.code}">${wt(item)} <small>${ja?item.ward_en:item.ward_ja}</small></button></td>${fields().slice(1).map(([_,val,fmt])=>'<td>'+fmt(val(item))+'</td>').join('')}</tr>`:`<tr data-church="${item.id}"><td><button data-church="${item.id}">${esc(title(item))}</button></td><td>${wh(wby(item.ward_code))}</td><td>${abbr(item)}</td><td>${esc(langList(item)||'—')}</td><td>${esc(item.address_ja||'—')}</td><td>${serv(item).length||'—'}</td></tr>`).join('')}</tbody></table>${arr.length?'':`<p>${t('No matches. Try fewer filters.','該当なし。条件を減らしてください。')}</p>`}</div>
  <small>${isW?t('Resident totals and foreign shares use the January 2026 register. Nationality counts use October 2026. One-person shares use general households from the 2020 census. Growth projections use the 2020 census baseline.','総人口と外国人比率は2026年1月、国籍別人口は同年10月。単身世帯率は2020年国勢調査の一般世帯に占める割合です。将来推計の基準は2020年です。'):t('A dash means no data recorded. Service records include status notes.','「—」は未掲載です。礼拝情報には休止・要確認を含みます。')}</small>`;
 }
 
