@@ -356,3 +356,5 @@ tbody tr:hover,tbody tr:hover td:first-child{background:var(--accent-soft)}
 @media(min-width:1031px) and (max-width:1170px){
  #bar .pill{font-size:12px}
 }
+
+.jn{font-weight:500;opacity:.72;margin-left:.2em;white-space:nowrap}
