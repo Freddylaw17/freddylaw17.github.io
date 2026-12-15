@@ -55,6 +55,11 @@ Key facts (December 2026):
 
 - [Tokyo listings, service records and ward indicators (JSON)](https://churchmaps.org/tokyo/tokyo.json)
 
+## How to cite
+
+- London: Freddy Law, 5000 London Churches and London Data, version 1.0.1 (2026). https://doi.org/10.5281/zenodo.25258058
+- Hong Kong: Freddy Law, Hong Kong 1500 Churches and Community Data, version 1.0.1 (2026). https://doi.org/10.5281/zenodo.25258060
+
 ## Method and source code
 
 - [London: README, method and sources](https://github.com/Freddylaw17/london)
