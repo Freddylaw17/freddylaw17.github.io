@@ -26,11 +26,17 @@ def page_text(url, cache):
     if not os.path.exists(p) or os.path.getsize(p) < 300:
         return None
     raw = open(p, 'rb').read()
-    m = re.search(rb'charset=["\']?([\w-]+)', raw[:4000])
+    if b'One moment, please...' in raw[:1500]:      # the site answered with a visitor check, not the page
+        os.remove(p)
+        return None
     try:
-        s = raw.decode(m.group(1).decode() if m else 'utf8', errors='replace')
-    except LookupError:
-        s = raw.decode('utf8', errors='replace')
+        s = raw.decode('utf8')          # some pages declare Shift_JIS but are UTF-8
+    except UnicodeDecodeError:
+        m = re.search(rb'charset=["\']?([\w-]+)', raw[:4000])
+        try:
+            s = raw.decode(m.group(1).decode() if m else 'cp932', errors='replace')
+        except LookupError:
+            s = raw.decode('cp932', errors='replace')
     s = re.sub(r'<!--.*?-->', '', s, flags=re.S)
     s = re.sub(r'<script.*?</script>|<style.*?</style>', '', s, flags=re.S | re.I)
     return nz(html.unescape(re.sub(r'<[^>]+>', ' ', s)))
@@ -52,7 +58,7 @@ def check(cache):
     for r in R:
         if r['status'] != 'found':
             continue
-        t = page_text(r['schedule_url'], cache)
+        t = page_text(r.get('verify_url') or r['schedule_url'], cache)
         if t is None:
             print(r['id'], 'UNREACHABLE', r['schedule_url']); bad += 1; continue
         miss = [q for q in r['quote_ja'] if nz(q) not in t]

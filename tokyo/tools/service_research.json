@@ -1,0 +1,1643 @@
+[
+ {
+  "id": "A014",
+  "status": "found",
+  "website": "http://www.mejiroseikokai.com/",
+  "schedule_url": "https://www.nskk.org/tokyo/churchs/mejiro",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "日曜日の礼拝は聖餐式が中心です。",
+   "１０時半の礼拝では説教の手話通訳の奉仕があり",
+   "7:30～",
+   "10:30～",
+   "聖餐式",
+   "毎月第1水曜日",
+   "逝去者記念聖餐式",
+   "又は10:30～"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "07:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Holy Eucharist.",
+    "note_ja": "聖餐式。"
+   },
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Holy Eucharist; the sermon is interpreted in Japanese sign language.",
+    "note_ja": "聖餐式。説教に手話通訳があります。"
+   },
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "1st Wednesday",
+    "mode": "On site",
+    "note": "Memorial Eucharist.",
+    "note_ja": "逝去者記念聖餐式。"
+   }
+  ],
+  "note": "Times taken from the Tokyo Diocese (NSKK) page for this church, not the church's own site: the own site (www.mejiroseikokai.com, linked from the diocese page) is blocked by this session's network allowlist and was not opened. The times sit in separate table cells (day / time / service), so the quotes are cell-level strings. Page also lists Eucharist on public holidays at '7:30～ 又は10:30～' (either time, not recorded as a service) and mentions a Sunday evening service ('夕の礼拝') without a time. Page shows no update date; mode 'On site' is assumed (page says nothing about streaming).",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "A032",
+  "status": "found",
+  "website": "https://www.rikkyo.ac.jp/about/introduction/chapel/overview.html",
+  "schedule_url": "https://www.rikkyo.ac.jp/about/introduction/chapel/overview.html",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "no date on page; lists worship-music tables for academic year 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "立教学院諸聖徒礼拝堂（池袋チャペル）",
+   "【早朝聖餐式】原則として月～金曜日7:00～（大学一斉休暇中をのぞく）",
+   "【朝の祈り】月～土曜日8:20～8:40（授業期間中）",
+   "【昼の祈り】毎週月・水・木曜日12:50～13:10（授業期間中）",
+   "【夕の祈り】毎週金曜日17:45～18:45（授業期間中）",
+   "【主日礼拝】毎週日曜日",
+   "7:00～ 聖餐式",
+   "10:00～ 聖餐式",
+   "信徒であるかないかにかかわらず、学生・教職員・一般の方、どなたでもご参加いただけます。",
+   "〒171-8501 東京都豊島区西池袋3-34-1"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "07:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Holy Eucharist.",
+    "note_ja": "聖餐式。"
+   },
+   {
+    "language": null,
+    "time_jst": "10:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Holy Eucharist.",
+    "note_ja": "聖餐式。"
+   },
+   {
+    "language": null,
+    "time_jst": "07:00",
+    "recurrence": "Monday to Friday",
+    "mode": "On site",
+    "note": "Early-morning Eucharist; not during university holidays.",
+    "note_ja": "早朝聖餐式。大学の休業期間は行われません。"
+   }
+  ],
+  "note": "Daily offices in term time (Morning, Midday and Friday Evening Prayer) are on the page but not recorded here.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "B057",
+  "status": "not found",
+  "website": "",
+  "schedule_url": "",
+  "source_type": "official",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No working church site. The candidate tokyoi.org (https) now serves an unrelated advertising-infrastructure notice page, not the church. The Japan Baptist Convention candidate URL on bapren.jp returns 404 and a site search there for the church name listed no church entry. No services recorded."
+ },
+ {
+  "id": "B065",
+  "status": "found",
+  "website": "https://shinozaki-baptist.jp/",
+  "schedule_url": "https://shinozaki-baptist.jp/shukai/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "†主日礼拝†",
+   "毎週日曜日午前10時半より",
+   "Worship Sunday Service from 10:30AM"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "Page footer shows updated 2026-08-24. Third-party directories (church-info.jp, Homemate) still list 11:00; official page says 10:30.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "L001",
+  "status": "site but no schedule",
+  "website": "http://www.lutheran-koiwachurch.or.jp/",
+  "schedule_url": "https://jelc-higashi.org/facility/%E5%B0%8F%E5%B2%A9%E6%95%99%E4%BC%9A/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Church's own site is http-only (no HTTPS) and could not be fetched through this session's HTTPS-only proxy, so its worship times were not read. The JELC East District page (schedule_url) and jelc.or.jp/all_churchs/ confirm the address and link to the own site but print no worship times. Unverified third-party listing (biblestudy.jp, seen only in a search snippet) says Sunday 10:30."
+ },
+ {
+  "id": "L006",
+  "status": "found",
+  "website": "https://jelc-ikebukuro.org/",
+  "schedule_url": "https://jelc-ikebukuro.org/meeting",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "footer © 2018; top page lists sermons dated 2026-12-06",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎週日曜日 午前10時半より",
+   "〒171-0014 東京都豊島区池袋3-7-1"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "Top page also prints the same time. Bible classes on the page were not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "L007",
+  "status": "found",
+  "website": "https://jelc-ichigaya.org/",
+  "schedule_url": "https://jelc-ichigaya.org/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "2026-12 (next service 20 Dec 2026 listed); footer © 2013",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "次回の主日礼拝",
+   "12月20日（日）午前10時30分より",
+   "12/27 Sun.10:30-11:30",
+   "1/3 Sun.10:30-11:30",
+   "礼拝にはオンライン（ライブ配信のご視聴）でもご参加いただけます。",
+   "東京都新宿区市谷砂土原町1-1"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Streamed on YouTube. Time taken from the dated notices for the coming Sundays.",
+    "note_ja": "YouTubeで配信。時刻は直近の礼拝案内によります。"
+   }
+  ],
+  "note": "Site prints no explicit 'every Sunday' line; the time is taken from the home page 'next Sunday service' block and the listed following Sundays (20 Dec, 27 Dec, 3 Jan all 10:30). Postcode is not printed on the site; street address matches the input.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R005",
+  "status": "found",
+  "website": "https://rcj.gr.jp/tokyo/",
+  "schedule_url": "https://rcj.gr.jp/tokyo/activity/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "2026-12-13 (latest news item on home page); schedule page itself undated",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "日曜朝の礼拝",
+   "毎週日曜日",
+   "10時30分～12時00分",
+   "日曜夕方の礼拝",
+   "16時00分～17時00分",
+   "東京都新宿区四谷坂町6-10"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "An evening service is also listed, but the church says the next one is not yet scheduled.",
+    "note_ja": "夕礼拝の記載もありますが、次回は未定とされています。"
+   }
+  ],
+  "note": "The 集会案内 page lists a weekly Sunday 16:00 evening service, but the home page says the next evening service date is not yet decided, so the evening service may not be held every week.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R006",
+  "status": "found",
+  "website": "https://kashiwagi-church.jp/",
+  "schedule_url": "https://kashiwagi-church.jp/assemblies/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "2026-12-13 (latest notice on home page)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎週日曜日",
+   "10:00から",
+   "〒169-0074 東京都新宿区北新宿3-1-18"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "Site menu has a '礼拝YouTube' link but the page does not say the service is live-streamed, so mode is On site.",
+  "checked": "copy saved when the page was read (the site later answered with a visitor check)"
+ },
+ {
+  "id": "R007",
+  "status": "not readable",
+  "website": "http://www.8008amen.com/",
+  "schedule_url": "",
+  "source_type": "official",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Candidate site is http only; the https form failed (connection reset). Not read; no services recorded."
+ },
+ {
+  "id": "R008",
+  "status": "found",
+  "website": "https://www.ne.jp/asahi/noch/jhc/",
+  "schedule_url": "https://www.ne.jp/asahi/noch/jhc/program.html",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "undated",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主礼拝",
+   "曜日　午前11:00～12:20",
+   "(同時刻にYouTubeでライブ配信しています）",
+   "161-0031 東京都新宿区西落合4-15-21"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "11:00",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "The page says the service is also streamed on YouTube; the page is undated.",
+    "note_ja": "YouTube同時配信の記載あり。ページに更新日がありません。"
+   }
+  ],
+  "note": "Page is undated, so mode is Unconfirmed; it does state the service is streamed on YouTube at the same time (on site and online if still current).",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R009",
+  "status": "not readable",
+  "website": "https://kiyome-christ-church.org/",
+  "schedule_url": "",
+  "source_type": "official",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "https connection to kiyome-christ-church.org was reset on both candidate pages; not read; no services recorded."
+ },
+ {
+  "id": "R010",
+  "status": "site but no schedule",
+  "website": "https://www.tokyoshinaichurch.com/",
+  "schedule_url": "https://www.tokyoshinaichurch.com/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "undated",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Site shows only a 'homepage under renewal' placeholder with the address (no postcode); the candidate /worship and /access pages return 404. No worship times published at present."
+ },
+ {
+  "id": "R011",
+  "status": "found",
+  "website": "https://www.tokyowakabachristianchurch.com/",
+  "schedule_url": "https://www.tokyowakabachristianchurch.com/%E9%9B%86%E4%BC%9A%E3%81%AE%E6%A1%88%E5%86%85",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "undated",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "日曜礼拝",
+   "毎週日曜日 10:30～",
+   "〒160-0011 東京都新区若葉1-16"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "Footer address on the schedule page is printed with a typo (新区 for 新宿区); the site's access page prints 〒160-0011東京都新宿区若葉1-16. Page undated.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R012",
+  "status": "found",
+  "website": "https://ushigomechurch.or.jp/",
+  "schedule_url": "https://ushigomechurch.or.jp/worship.html",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "© 2008 (footer); home page notice confirming 10:45 is marked 2022-03",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "●聖日礼拝",
+   "日曜10:45～11:45",
+   "〒162-0052　東京都新宿区戸山1-7-11"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:45",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "The page is old; check with the church.",
+    "note_ja": "ページが古いため、教会にご確認ください。"
+   }
+  ],
+  "note": "Schedule page carries only a 2008 copyright; the home page repeats the 10:45 time in a notice marked 2022 3 and links 2026 material, so the site is still maintained.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R013",
+  "status": "found",
+  "website": "https://www.fgtc.jp/",
+  "schedule_url": "https://www.fgtc.jp/churchtime/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "undated (footer has no year)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "説教言語",
+   "07：30",
+   "09：00",
+   "11：00",
+   "12：40",
+   "ヨイドLIVE",
+   "中国語礼拝",
+   "中国語逐次通訳",
+   "14：40",
+   "青年部礼拝",
+   "ヨイドVIDEO",
+   "17：00",
+   "17：30",
+   "賛美礼拝",
+   "19：00",
+   "水曜礼拝",
+   "19：30",
+   "金曜礼拝",
+   "20：30",
+   "韓国語",
+   "日本語"
+  ],
+  "services": [
+   {
+    "language": "Korean",
+    "time_jst": "07:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Japanese and Chinese interpretation.",
+    "note_ja": "日本語・中国語の通訳あり。"
+   },
+   {
+    "language": "Japanese",
+    "time_jst": "09:00",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Korean and Chinese interpretation.",
+    "note_ja": "韓国語・中国語の通訳あり。"
+   },
+   {
+    "language": "Korean",
+    "time_jst": "11:00",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Japanese and Chinese interpretation.",
+    "note_ja": "日本語・中国語の通訳あり。"
+   },
+   {
+    "language": "Korean",
+    "time_jst": "17:00",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Video sermon; Japanese interpretation.",
+    "note_ja": "映像による説教。日本語通訳あり。"
+   },
+   {
+    "language": "Japanese",
+    "time_jst": "17:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Praise service.",
+    "note_ja": "賛美礼拝。"
+   },
+   {
+    "language": "Korean",
+    "time_jst": "19:00",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Video sermon; Japanese interpretation.",
+    "note_ja": "映像による説教。日本語通訳あり。"
+   },
+   {
+    "language": "Korean",
+    "time_jst": "11:00",
+    "recurrence": "Every Wednesday",
+    "mode": "Unconfirmed",
+    "note": "Japanese and Chinese interpretation.",
+    "note_ja": "日本語・中国語の通訳あり。"
+   },
+   {
+    "language": "Japanese",
+    "time_jst": "19:30",
+    "recurrence": "Every Wednesday",
+    "mode": "Unconfirmed",
+    "note": "Korean interpretation.",
+    "note_ja": "韓国語通訳あり。"
+   },
+   {
+    "language": "Korean",
+    "time_jst": "20:30",
+    "recurrence": "Every Friday",
+    "mode": "Unconfirmed",
+    "note": "Japanese interpretation.",
+    "note_ja": "日本語通訳あり。"
+   }
+  ],
+  "note": "The page prints two Sunday tables that disagree on the early-afternoon times (12:40 and 14:40 against 13:00 and 15:00); those services are left out.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R014",
+  "status": "not readable",
+  "website": "https://www.grapevine-ch.com/",
+  "schedule_url": "https://www.grapevine-ch.com/",
+  "source_type": "official",
+  "address_confirmed": false,
+  "page_date": "2026-12 (monthly schedule on home page)",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Identity not confirmed, so no services recorded: the home page prints no address, and the /access and /kyokaiannai pages are behind a browser-verification checkpoint (HTTP 403, three attempts). The home page does print a weekly Sunday service time and a December 2026 schedule marked 教会・Zoom・YouTube; these can be recorded once the address is confirmed in a browser."
+ },
+ {
+  "id": "R015",
+  "status": "found",
+  "website": "https://www.cgloria.org/",
+  "schedule_url": "https://www.cgloria.org/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "undated",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "礼拝時間表",
+   "早朝礼拝",
+   "午前5:40 ~ 06:30",
+   "主日1部礼拝(日本語)",
+   "午前8:50 ~ 10:00",
+   "主日2部礼拝(韓国語-日本語通訳対応)",
+   "午前10:40 ~ 12:00",
+   "〒169-0074 東京都新宿区",
+   "北新宿3丁目10-5"
+  ],
+  "services": [
+   {
+    "language": "Japanese",
+    "time_jst": "08:50",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   },
+   {
+    "language": "Korean",
+    "time_jst": "10:40",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Japanese interpretation.",
+    "note_ja": "日本語通訳あり。"
+   }
+  ],
+  "note": "Times read from the text carried in the site's script file; the page itself is drawn by script. An early-morning daily meeting is not recorded.",
+  "verify_url": "https://www.cgloria.org/assets/index-ChhCEx6J.js",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R016",
+  "status": "not readable",
+  "website": "http://www.onnuri.jp/",
+  "schedule_url": "",
+  "source_type": "official",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Candidate pages are http only; the https form of www.onnuri.jp presents a self-signed certificate and onnuri.jp is not reachable from this session. Not read; no services recorded."
+ },
+ {
+  "id": "R088",
+  "status": "not readable",
+  "website": "http://toshimakitachurch.com/",
+  "schedule_url": "",
+  "source_type": "official",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Own site is http-only; the https form did not respond. The denomination list (nikki-church.org) was also unreadable over https. Nothing recorded."
+ },
+ {
+  "id": "R089",
+  "status": "not found",
+  "website": "",
+  "schedule_url": "",
+  "source_type": "official",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No own website among the candidates (only a Facebook page, not reachable, and third-party directories, not used). The denomination list (nikki-church.org) was unreadable over https."
+ },
+ {
+  "id": "R090",
+  "status": "found",
+  "website": "https://shiinamachichurch.jimdofree.com/",
+  "schedule_url": "https://shiinamachichurch.jimdofree.com/%E9%9B%86%E4%BC%9A%E6%A1%88%E5%86%85-%E6%95%99%E4%BC%9A%E7%B4%B9%E4%BB%8B/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "header says updated 2015-06-03, but top page announces services for December 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝(大人向けですが､子どもも大歓迎です)",
+   "毎週日曜日 11時"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "11:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "Address is printed on the top page (not on the schedule page). Top page gives the next Sunday service as 11:00-12:30. Church school 9:30 and Wednesday Bible/prayer meeting not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R091",
+  "status": "site but no schedule",
+  "website": "https://zoshigaya.ac.jp/kyokai/",
+  "schedule_url": "https://zoshigaya.ac.jp/kyokai/events/1485/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "post dated 2026-12-07",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Site posts a monthly list of Sunday worship dates and preachers (some Sundays and all of August are off; a Taizé service on some 4th Sundays), but the top page, events list and the December, October and April 2026 posts print no regular start time. Only a one-off time (14:30 candlelight service on 20 Dec) appears - not recorded."
+ },
+ {
+  "id": "R110",
+  "status": "site but no schedule",
+  "website": "https://www.kccj.jp/",
+  "schedule_url": "https://www.kccj.jp/church_list.php",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "The Korean Christian Church in Japan church list confirms the church (西新井教会, 西新井本町4-5-1) but prints no worship times and no church website. No own site identified. (nishiarai-church.org is the different UCCJ church U029.)"
+ },
+ {
+  "id": "R111",
+  "status": "found",
+  "website": "https://zenrin.sakura.ne.jp/",
+  "schedule_url": "https://zenrin.sakura.ne.jp/service.html",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "Copyright(c) 2014 (site's 新着 page carries December 2026 notices)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "善隣キリスト教会",
+   "東京都足立区千住桜木2-8-5",
+   "主日礼拝",
+   "毎週日曜日午前10時〜"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "No postcode printed on the site; street address agrees. Wednesday prayer meetings (10:00 and 19:00), church school, adult class and the monthly prayer group are not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R112",
+  "status": "not found",
+  "website": "",
+  "schedule_url": "",
+  "source_type": "",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No official or denominational site identified in the earlier pass; only third-party directory listings, which are not used."
+ },
+ {
+  "id": "R113",
+  "status": "not found",
+  "website": "",
+  "schedule_url": "",
+  "source_type": "",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No official or denominational site identified; only third-party directory listings, which are not used. Not the same church as U028 足立梅田教会 (adachiumeda.church, 梅田5-28-9)."
+ },
+ {
+  "id": "R114",
+  "status": "found",
+  "website": "https://kamearichurch.com/",
+  "schedule_url": "https://kamearichurch.com/guide/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "dateModified 2026-11-06 (page metadata)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "亀有キリスト福音教会",
+   "東京都足立区東和1-17-20",
+   "日曜礼拝",
+   "10:30-11:45",
+   "オンライン配信も行っています。",
+   "夕礼拝",
+   "19:00-19:45",
+   "必要に応じて、英語・中国語などの同時通訳があります。"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Also streamed online.",
+    "note_ja": "オンライン配信もあります。"
+   },
+   {
+    "language": null,
+    "time_jst": "19:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Evening worship.",
+    "note_ja": "夕礼拝。"
+   }
+  ],
+  "note": "Sunday Kids, junior class, adult class, Wednesday prayer meetings and home meetings not recorded. The site's top page returned a bot-check page; the guide page was readable.",
+  "checked": "copy saved when the page was read (the site later answered with a visitor check)"
+ },
+ {
+  "id": "R115",
+  "status": "not found",
+  "website": "",
+  "schedule_url": "",
+  "source_type": "",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No official or denominational site identified; only third-party directory listings, which are not used. kitasenju1949.org is the different UCCJ church U027."
+ },
+ {
+  "id": "R116",
+  "status": "found",
+  "website": "https://www.at7church.org/",
+  "schedule_url": "https://www.at7church.org/worship",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "©2025",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "プロテスタント綾瀬東部教会",
+   "毎週日曜日",
+   "韓国語礼拝     10:30 - 11:30",
+   "日本語礼拝     11:45 - 13:00",
+   "※韓国語礼拝と日本語礼拝は、YouTubeでも配信しています。"
+  ],
+  "services": [
+   {
+    "language": "Korean",
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Streamed on YouTube.",
+    "note_ja": "YouTubeで配信。"
+   },
+   {
+    "language": "Japanese",
+    "time_jst": "11:45",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Streamed on YouTube.",
+    "note_ja": "YouTubeで配信。"
+   }
+  ],
+  "note": "The address is not in the visible page text; it appears only in the page's embedded site metadata (business location: 〒120-0004 東京都足立区東綾瀬１丁目２３−９), which agrees with the input. Children's worship (10:30), youth/student gatherings (14:00) not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R117",
+  "status": "not found",
+  "website": "",
+  "schedule_url": "",
+  "source_type": "",
+  "address_confirmed": false,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No official or denominational site identified; only third-party map listings, which are not used."
+ },
+ {
+  "id": "R122",
+  "status": "found",
+  "website": "https://koiwanazarene.jimdofree.com/",
+  "schedule_url": "https://koiwanazarene.jimdofree.com/%E9%9B%86%E4%BC%9A%E6%A1%88%E5%86%85/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "◯毎週 日曜日",
+   "〈主日礼拝〉　午前１０時３０分〜１１時４５分",
+   "聖餐式は、毎月第１日曜日に行っています。"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Communion on the 1st Sunday.",
+    "note_ja": "第1日曜は聖餐式があります。"
+   }
+  ],
+  "note": "Address is printed on the site footer in two lines (〒133-0056 / 東京都江戸川区南小岩5-9-20). Denomination page https://www.nazarene.or.jp/cm/koiwa.html agrees: '聖日礼拝　日曜日　午前10:30～11:45'. Children's meeting こいわワーシップタイム skipped. Site calls itself 小岩キリスト教会.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "R123",
+  "status": "not recorded",
+  "website": "",
+  "schedule_url": "https://church-info.jp/search/detail.php?key=019000286",
+  "source_type": "third-party",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Only a third-party directory printed a time, with no day of the week; not recorded."
+ },
+ {
+  "id": "U027",
+  "status": "found",
+  "website": "https://www.kitasenju1949.org/",
+  "schedule_url": "https://www.kitasenju1949.org/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "更新日 2026年12月12日",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "日曜日の礼拝",
+   "【午前の礼拝】",
+   "10:30からの礼拝もどなたでも参加できます。",
+   "2026年12月27日　10:30- 11:15",
+   "礼拝や説教のライブ配信や録画動画の公開はしていません。",
+   "外国語の礼拝、お祈りの会は準備中です。"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "The page gives the time for each coming Sunday.",
+    "note_ja": "時刻は各日曜の礼拝案内によります。"
+   }
+  ],
+  "note": "Own site also lists a short children's morning service (2nd/4th Sundays 7:30 and 9:30) - not recorded. Conflict: the district page https://uccj-tokyo-higashi.org/kitasenju (dated 2023.11.09) lists 主日礼拝 毎週日曜日 10:30- plus an evening service 第一日曜日 18:30-; the own site does not mention any evening service, so it is not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U028",
+  "status": "found",
+  "website": "https://www.adachiumeda.church/",
+  "schedule_url": "https://www.adachiumeda.church/p/access.html",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "2026 (monthly schedule posts through 2026年12月)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "日本基督教団足立梅田教会（東京都足立区梅田5-28-9）",
+   "主日礼拝　毎週日曜　午前10時30分より"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "District page https://uccj-tokyo-higashi.org/adachi-umeda agrees (主日礼拝 毎週日曜日 10:30～). Prayer meeting and church school not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U029",
+  "status": "found",
+  "website": "https://nishiarai-church.org/",
+  "schedule_url": "https://nishiarai-church.org/EvenntEtc.htm",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "2026 (notice for 12月20日 onward)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "※YouTube Live での礼拝配信をしています。",
+   "主日礼拝：午前１０時３０分　主日夕礼拝：休会",
+   "主日礼拝　午前１０時３０分　於　礼拝堂",
+   "＊主日子ども礼拝、夕礼拝は休会します。10：30の礼拝に合流してください。"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Streamed on YouTube.",
+    "note_ja": "YouTubeで配信。"
+   }
+  ],
+  "note": "Address is printed on the site's top page and Map.htm, not on the schedule page. Sunday evening worship (主日夕礼拝) is shown as 休会 on every Sunday listed on the own site and no time is printed there, so it is not recorded; the district page https://uccj-tokyo-higashi.org/nishiarai (dated 2023.11.09) lists 主日夕礼拝 日曜日 午後7時. Children's worship and Wednesday Bible study/prayer meeting (休会中) not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U030",
+  "status": "found",
+  "website": "https://uccj-tokyo-higashi.org/ayase/",
+  "schedule_url": "https://uccj-tokyo-higashi.org/ayase/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "2023.11.09",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "綾瀬教会",
+   "〒120-0005",
+   "足立区綾瀬２－５－１６",
+   "聖日礼拝",
+   "毎週日曜日",
+   "午前10時半"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "From the district page dated November 2023.",
+    "note_ja": "支区のページ（2023年11月付）によります。"
+   }
+  ],
+  "note": "Listed as 綾瀬教会 (not 伝道所) on the district site; postcode and 綾瀬2丁目 agree with the input. The district page names an own homepage (www.ayase-church.com, http only) which was not fetched (host not available in this session).",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U031",
+  "status": "found",
+  "website": "https://seiwayouchien.or.jp/church/",
+  "schedule_url": "https://seiwayouchien.or.jp/church/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "2026 (current notices dated into 2027/01)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "日本基督教団聖和教会",
+   "東京都足立区柳原1-26-1",
+   "第2礼拝（主日礼拝）",
+   "日曜日　午前10時30分",
+   "第3礼拝（夕）",
+   "当分お休みいたします"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "第1礼拝（教会学校） Sunday 9:00 is the church-school service - not recorded. 第3礼拝（夕） evening service is marked suspended for the time being - not recorded. District page https://uccj-tokyo-higashi.org/seiwa agrees on 10:30.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U037",
+  "status": "site but no schedule",
+  "website": "https://uccj-tokyo-higashi.org/nishiarakawa",
+  "schedule_url": "https://uccj-tokyo-higashi.org/nishiarakawa",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No own website found (3 searches). The UCCJ Tokyo East sub-district page lists address/phone only, no meeting times. Unverified third-party listing (church-info.jp, search snippet only) says 10:30."
+ },
+ {
+  "id": "U038",
+  "status": "found",
+  "website": "https://www.komatsugawa-ch.com/",
+  "schedule_url": "https://www.komatsugawa-ch.com/meetings.html",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "早天礼拝",
+   "午前6時00分～7時00分",
+   "主日礼拝",
+   "午前10時30分～11時45分",
+   "夕礼拝",
+   "第1日曜日",
+   "午後5時00分～6時00分"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "06:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Early-morning worship, 6:00 to 7:00.",
+    "note_ja": "早天礼拝（6:00〜7:00）。"
+   },
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Sign-language interpretation; streamed on YouTube.",
+    "note_ja": "手話通訳あり。YouTubeで配信。"
+   },
+   {
+    "language": null,
+    "time_jst": "17:00",
+    "recurrence": "1st Sunday",
+    "mode": "On site",
+    "note": "Evening worship with Communion.",
+    "note_ja": "夕礼拝（聖餐式あり）。"
+   }
+  ],
+  "note": "Skipped 親と子の礼拝 (9:00) and ジュニア礼拝 (children/youth services). Online mode is from the home page text: '10:30からの「主日礼拝」は、小松川教会牧師のYouTubeでライブ配信しております'. Each table cell holds day and time on separate lines, so quotes are given as separate fragments. Copyright 2016-2026.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U039",
+  "status": "found",
+  "website": "https://uccj-tokyo-higashi.org/edogawa-matsue",
+  "schedule_url": "https://uccj-tokyo-higashi.org/edogawa-matsue",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10：30より",
+   "夕礼拝",
+   "休会中"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "No own website found; times from UCCJ Tokyo East sub-district page. Evening service (夕礼拝) is listed as 休会中 (suspended) and not recorded; Homemate still lists a 19:00 evening service. Page not dated (site footer © 2024).",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U040",
+  "status": "site but no schedule",
+  "website": "https://uccj-tokyo-higashi.org/koiwa-aisen",
+  "schedule_url": "https://uccj-tokyo-higashi.org/koiwa-aisen",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "No own website found (3 searches). Sub-district page lists address/phone only. Unverified third-party listing (Homemate, search snippet only) says Sunday 10:30."
+ },
+ {
+  "id": "U041",
+  "status": "found",
+  "website": "https://uccj-tokyo-higashi.org/kouwakita",
+  "schedule_url": "https://uccj-tokyo-higashi.org/kouwakita",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10：30より"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "No own website found; times from UCCJ Tokyo East sub-district page, which prints a full street address although the input has town only (postcode and 北小岩7丁目 agree). Page not dated (site footer © 2024).",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U042",
+  "status": "found",
+  "website": "https://koiwa-church.org/",
+  "schedule_url": "https://koiwa-church.org/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "礼拝：日曜　AM 10：30〜12：00",
+   "主日礼拝：　毎週日曜日　午前10時30分",
+   "礼拝をFacebookで配信中"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Streamed on Facebook.",
+    "note_ja": "Facebookで配信。"
+   }
+  ],
+  "note": "This is the UCCJ 小岩教会 at 東小岩3-7-6 (not the Lutheran, Nazarene or Catholic Koiwa churches). Site has news dated 2026-12-13. Sub-district page agrees (公同礼拝 日曜日 10:30～).",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U043",
+  "status": "found",
+  "website": "https://www.edogawa-ch.org/",
+  "schedule_url": "https://www.edogawa-ch.org/assemblies/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "聖日礼拝",
+   "毎週日曜日　10:30から（約1時間）",
+   "毎月第１日曜日には聖餐式をいたします。"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Communion on the 1st Sunday.",
+    "note_ja": "第1日曜は聖餐式があります。"
+   }
+  ],
+  "note": "",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U044",
+  "status": "site but no schedule",
+  "website": "https://tokyosion.jimdosite.com/",
+  "schedule_url": "https://uccj-tokyo-higashi.org/tokyo-sion",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "Sub-district page confirms the address and links the church's own site tokyosion.jimdosite.com, but prints no times; the own site's host is not allowed in this session (and the sub-district page's link preview shows a Cloudflare challenge), so it was not read. Unverified third-party listing (Homemate, search snippet only; it prints a different address 江戸川1-28-8) says Sunday 10:30 and evening 18:00. Not to be confused with 東京錫安(シオン)教会 in Kita ward."
+ },
+ {
+  "id": "U119",
+  "status": "found",
+  "website": "https://chiyoda-church.jimdosite.com/",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/chiyoda/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "© 2026 (district site footer)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:30",
+   "〒 160-0002 新宿区四谷坂町 4-34"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "Own site (chiyoda-church.jimdosite.com) returned HTTP 403 and was not readable; times are from the UCCJ Tokyo north sub-district page. The church blog linked from that page (chiyodakyoukai.blogspot.com, prints no address) posts weekly orders of service at 10:30, latest for 20 Dec 2026, consistent with the district page.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U120",
+  "status": "found",
+  "website": "http://www.shinanomachi-c.jp/",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/shinanomachi/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "© 2026 (district site footer; entry itself undated)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:20",
+   "〒 160-0016 新宿区信濃町30"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:20",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "From the district page; the entry is undated.",
+    "note_ja": "支区のページによります（更新日なし）。"
+   }
+  ],
+  "note": "Own site not readable in this session (https connection reset; http not available through the proxy). Times from the UCCJ Tokyo north sub-district page, whose church entry carries no date.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U123",
+  "status": "found",
+  "website": "https://ephphatha.web.fc2.com/",
+  "schedule_url": "https://ephphatha.web.fc2.com/service.html",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "undated (home page shows an order of service dated 3 Sep 2023)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "日曜（主日）礼拝",
+   "毎週日曜日／午前11：00よりエパタ教会にて",
+   "〒162-0805 東京都新宿区矢来町25"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "11:00",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "The district page adds: no service on 5th Sundays, and in August only on the 1st Sunday.",
+    "note_ja": "支区のページによると、第5日曜は礼拝がなく、8月は第1日曜のみです。"
+   }
+  ],
+  "note": "Own site says every Sunday 11:00. The UCCJ north sub-district page (https://kita-shiku.com/inori-no-majiwari/epata/) gives the same time but adds that since June 2023 there is no service on 5th Sundays and in August only on the 1st Sunday; own-site wording recorded, recurrence conflict noted. Own site looks unmaintained since 2023.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U125",
+  "status": "found",
+  "website": "https://church.ne.jp/siloam/",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/siloam/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "© 2026 (district site footer; entry itself undated)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:30",
+   "〒 169-0072 新宿区大久保 3-10-1-203"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "Own site host (church.ne.jp) is not reachable from this session, so it was not read. Times from the UCCJ Tokyo north sub-district page. Input has only postcode and 大久保三丁目; both agree with the page.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U126",
+  "status": "found",
+  "website": "",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/ohkubo/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "© 2026 (district site footer; entry itself undated)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:30",
+   "〒 169-0073 新宿区百人町 2-23-5 矯風会館B1"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "Meets in a rented hall; check the venue with the church.",
+    "note_ja": "借用会場での礼拝です。会場は教会にご確認ください。"
+   }
+  ],
+  "note": "No own website known; times from the UCCJ Tokyo north sub-district page.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U127",
+  "status": "found",
+  "website": "http://hyakunincho-church.com/",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/hyakunincho/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "© 2026 (district site footer; entry content appears to date from the COVID period)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:30",
+   "（ネット礼拝、毎月状況を見直し、翌月の予定を決めている）",
+   "〒 169-0075 新宿区高田馬場 1-34-13"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": "The district page says worship is held online and reviewed each month; the wording looks old. Check with the church.",
+    "note_ja": "支区のページにはオンライン礼拝（毎月見直し）とありますが、古い記載の可能性があります。教会にご確認ください。"
+   }
+  ],
+  "note": "Own site not readable (https certificate is self-signed; http not available through the proxy). District page gives the building as 東京家政専門学校 2階 where the input has 愛染堂ビル2階; postcode and street number agree. Whether the service is currently in person, online or both is unclear.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U131",
+  "status": "found",
+  "website": "https://www.mejiro-kyoukai.net/",
+  "schedule_url": "https://www.mejiro-kyoukai.net/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "2026-11-26 (site renewal notice)",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "日曜日 10:30",
+   "礼拝ライブ",
+   "Youtubeで見る",
+   "〒161-0033 東京都新宿区下落合3-14-25"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "Streamed on YouTube.",
+    "note_ja": "YouTubeで配信。"
+   }
+  ],
+  "note": "Times from the home page; the detailed /assemblies/ page returned a browser-verification interstitial and was not read. District page agrees (10:30).",
+  "checked": "copy saved when the page was read (the site later answered with a visitor check)"
+ },
+ {
+  "id": "U141",
+  "status": "not recorded",
+  "website": "",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/higashinagasaki-wesley/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "undated; site footer © 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [],
+  "services": [],
+  "note": "The district page says worship has continued since March 2020 with the two people able to attend and others at home; not recorded as a public service time."
+ },
+ {
+  "id": "U142",
+  "status": "found",
+  "website": "https://www.komagome-kyoukai.org/",
+  "schedule_url": "https://www.komagome-kyoukai.org/index.php",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "top page announces sermon for 2026-12-20",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝：日曜日10時15分より",
+   "〒170-0003 東京都豊島区駒込2-3-8"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:15",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   }
+  ],
+  "note": "Candidate URL was http; https://www form worked. Page is Shift_JIS. District page agrees (10:15). Sunday school 9:00 not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U143",
+  "status": "found",
+  "website": "http://sugamo-tokiwa.org/",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/sugamo-tokiwa/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "undated; text refers to fiscal 2023; site footer © 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:30",
+   "〒 170-0002 豊島区巣鴨 3-3-16"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "District page is undated (site-wide footer © 2026 only), so mode is Unconfirmed. Own site (sugamo-tokiwa.org) is http-only and could not be read over https, so the district page was used. Children's church and Bible study/prayer meetings not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U144",
+  "status": "found",
+  "website": "http://blog.sugamo-church.com",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/sugamo/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "undated; text refers to the COVID period; site footer © 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:15",
+   "〒 170-0005 豊島区南大塚 1-13-8"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:15",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "District page is undated (site-wide footer © 2026 only), so mode is Unconfirmed. Own site (blog.sugamo-church.com) could not be read over https, so the district page was used. Sunday school 9:00 not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U145",
+  "status": "found",
+  "website": "https://www.ikebukuro-taiwan-church.com/",
+  "schedule_url": "https://www.ikebukuro-taiwan-church.com/worship",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "footer © 2015; no update date",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "日本時間 每周日上午11時〜１２時",
+   "直播請看"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "11:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site and online",
+    "note": "The page says the service is streamed; it carries no update date.",
+    "note_ja": "配信の記載あり。ページに更新日がありません。"
+   }
+  ],
+  "note": "Own site does not print the address in visible text; it appears only in the site's embedded business-location metadata (3-62-9, 豊島区池袋, 1710014) and on the district page (kita-shiku.com/inori-no-majiwari/ikebukuro-taiwan/), which links to this site and gives the same 11:00 time. Site is in Chinese with a Japanese page; the service language is not stated on the page (district page lists a Taiwanese-language hymnal), so language is null. Site is undated (© 2015) - currency doubtful.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U146",
+  "status": "found",
+  "website": "https://ikenishichurch.sakura.ne.jp/",
+  "schedule_url": "https://ikenishichurch.sakura.ne.jp/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "news items dated 2026-11-26",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "公同礼拝",
+   "10:30～ (約１時間)",
+   "＊聖餐式：第一日曜",
+   "夕礼拝",
+   "18:30～ (約１時間)",
+   "＊第一、三週は公同礼拝と同じ内容",
+   "公 同 礼 拝 日曜日 10:30",
+   "夕 礼 拝 日曜日 18:30",
+   "171-0014 東京都豊島区池袋4-2-10"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Communion on the 1st Sunday.",
+    "note_ja": "第1日曜は聖餐式があります。"
+   },
+   {
+    "language": null,
+    "time_jst": "18:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Evening worship.",
+    "note_ja": "夕礼拝。"
+   }
+  ],
+  "note": "District page agrees (10:30, 18:30). Children's worship 9:15 not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U147",
+  "status": "found",
+  "website": "http://ikebukuro-church.com",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/tokyo-ikebukuro/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "undated; site footer © 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝（朝）",
+   "毎日曜日",
+   "10:30",
+   "〒 171-0021 豊島区西池袋 3-5-18"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "District page is undated (site-wide footer © 2026 only), so mode is Unconfirmed. Own site (ikebukuro-church.com) is http-only and could not be read over https, so the district page was used. This is the UCCJ church at 西池袋3-5-18, not the Lutheran L006. Children's church, seekers' and prayer meetings not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U148",
+  "status": "found",
+  "website": "http://mjrmchur.web.fc2.com",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/mejiromachi/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "undated; site footer © 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "主日礼拝",
+   "毎日曜日",
+   "10:30",
+   "子どもも一緒に礼拝を捧げています",
+   "〒 171-0031 豊島区目白 2-20-3"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "District page is undated (site-wide footer © 2026 only), so mode is Unconfirmed. Own site (fc2) redirects https to http and could not be read, so the district page was used. District page mentions a YouTube channel but does not say the service is streamed.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U149",
+  "status": "found",
+  "website": "https://www.musashino-church.jp/",
+  "schedule_url": "https://www.musashino-church.jp/syukai/",
+  "source_type": "official",
+  "address_confirmed": true,
+  "page_date": "footer 2021–2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "朝の礼拝",
+   "毎週日曜日 午前10時（所要時間：約1時間10分）",
+   "夕の礼拝",
+   "毎週日曜日 午後6時30分（所要時間：約50分）"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:00",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": ""
+   },
+   {
+    "language": null,
+    "time_jst": "18:30",
+    "recurrence": "Every Sunday",
+    "mode": "On site",
+    "note": "Evening worship.",
+    "note_ja": "夕礼拝。"
+   }
+  ],
+  "note": "Own site prints no address in visible text; the Google map embedded on its access page is pinned to 〒171-0031 目白5丁目16-3 武蔵野教会, and the district page (which links to this site) prints the same address and the same worship times. Sunday-school worship (own site 9:00; district page says 11:30) and Thursday prayer meetings not recorded.",
+  "checked": "fresh download by a separate script"
+ },
+ {
+  "id": "U150",
+  "status": "found",
+  "website": "",
+  "schedule_url": "https://kita-shiku.com/inori-no-majiwari/kanamecho/",
+  "source_type": "denomination",
+  "address_confirmed": true,
+  "page_date": "undated; site footer © 2026",
+  "accessed": "2026-12-16",
+  "quote_ja": [
+   "聖日礼拝",
+   "毎日曜日",
+   "10:30",
+   "〒 171-0043 豊島区要町 1-43-15"
+  ],
+  "services": [
+   {
+    "language": null,
+    "time_jst": "10:30",
+    "recurrence": "Every Sunday",
+    "mode": "Unconfirmed",
+    "note": ""
+   }
+  ],
+  "note": "District page is undated (site-wide footer © 2026 only), so mode is Unconfirmed. No own website found. Church school 10:00 not recorded.",
+  "checked": "fresh download by a separate script"
+ }
+]
