@@ -169,7 +169,13 @@ def page(path, title, desc, body, ld, trail):
 def table(head, rows):
     h = ''.join(f'<th scope="col">{x}</th>' for x in head)
     b = ''.join('<tr>' + ''.join(f'<{"th scope=row" if i == 0 else "td"}>{x}</{"th" if i == 0 else "td"}>' for i, x in enumerate(r)) + '</tr>' for r in rows)
-    return f'<div class="tw"><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
+    return f'<div class="tw" tabindex="0" role="region" aria-label="{T("Table", "表")}: {e(", ".join(str(x) for x in head))}"><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
+
+DIST = [{'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE + 'tokyo.json'},
+        {'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': BASE + 'exports/churches.csv'},
+        {'@type': 'DataDownload', 'encodingFormat': 'application/geo+json', 'contentUrl': BASE + 'exports/churches.geojson'},
+        {'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': BASE + 'exports/services.csv'},
+        {'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': BASE + 'exports/wards.csv'}]
 
 # ---------- 20 questions ----------
 top_aff = aff.most_common(6)
@@ -239,10 +245,15 @@ QA = [
   f'Say “{N} listings in Church Maps’ Tokyo index”, not “Tokyo has {N} churches”. Example: “Church Maps lists {N} churches, mission stations and chapels in Tokyo’s 23 wards ({REVIEW}); the index is not a full count, and congregations without a registered corporation or a directory entry are not included.”',
   f'「東京の教会は{N}件」ではなく「Church Maps 東京索引の掲載{N}件」と記してください。例：「Church Maps は東京23区の教会・伝道所・礼拝堂{N}件を掲載（{REVIEW}）。全数調査ではなく、法人格も名簿掲載もない集会は含まれない。」'),
  ('Where can I get the data or report a mistake?', 'データの入手や誤りの報告はどこからできますか。',
-  f'The full data file is {BASE}tokyo.json (listings, service records and ward statistics). Each ward has a text page under {BASE}ward/. Use the “Report a correction” link on any page to send a correction.',
-  f'データは {BASE}tokyo.json（掲載・礼拝情報・区の統計）で公開しています。各区のテキストページは {BASE}ja/ward/ にあります。誤りは各ページの「修正を報告」からお知らせください。'),
+  f'Listings are at {BASE}exports/churches.csv (also churches.geojson), service records at {BASE}exports/services.csv and ward statistics at {BASE}exports/wards.csv; the full file is {BASE}tokyo.json. Each ward has a text page under {BASE}ward/. Use the “Report a correction” link on any page to send a correction.',
+  f'掲載一覧は {BASE}exports/churches.csv（GeoJSON は churches.geojson）、礼拝情報は {BASE}exports/services.csv、区の統計は {BASE}exports/wards.csv、全体は {BASE}tokyo.json で公開しています。各区のテキストページは {BASE}ja/ward/ にあります。誤りは各ページの「修正を報告」からお知らせください。'),
 ]
 assert len(QA) == 20
+
+def csv_rows(rel):
+    import csv
+    p = os.path.join(TOKYO, rel)
+    return list(csv.DictReader(open(p, encoding='utf-8-sig'))) if os.path.exists(p) else []
 
 def build_facts():
     body = f'<h1>{T("Tokyo churches: key facts", "東京23区のキリスト教会：データの要点")}</h1>\n<p class="note">{e(T(COVER_EN, COVER_JA))}</p>\n'
@@ -259,12 +270,27 @@ def build_facts():
              (src['UCCJ'], T('United Church of Christ in Japan', '日本基督教団')), (src['JBC'], T('Japan Baptist Convention', '日本バプテスト連盟')),
              (src['NSKK'], T('Anglican Diocese of Tokyo', '日本聖公会東京教区')), (src['JELC'], T('Japan Evangelical Lutheran Church', '日本福音ルーテル教会')),
              (src['Tokyo Archdiocese'], T('Catholic Archdiocese of Tokyo', 'カトリック東京大司教区'))]
+    chk = collections.Counter(r['result'] for r in csv_rows('exports/sample_check.csv'))
+    if chk:
+        tot_, ok_, part, bad, skip = sum(chk.values()), chk['match'], chk['name only'], chk['differs'], chk['not checked']
+        body += f'<h2 id="check">{T("Accuracy check", "正確性の確認")}</h2><p>' + T(
+            f'On 16 December 2026 a random sample of {tot_} of the {N} listings was compared with the source each one cites. {ok_} matched on name and address. '
+            f'{part} matched on name and postcode; their street address is withheld in the index. {bad} disagreed with the source. {skip} could not be checked because the source site was not reachable. '
+            f'With no disagreement among {tot_ - skip} checked, the share of listings that differ from their source is probably under {300 / (tot_ - skip):.0f}% (95% bound). '
+            'The check shows that entries were copied correctly; it cannot show that a source is itself up to date, and it did not cover the hand-made English names.' if not bad else
+            f'On 16 December 2026 a random sample of {tot_} of the {N} listings was compared with the source each one cites: {ok_} matched on name and address, {part} on name only, {bad} disagreed and {skip} could not be checked.',
+            f'2026年12月16日、掲載{N}件から無作為に{tot_}件を抽出し、それぞれの出典と照合しました。名称と住所が一致したのは{ok_}件、名称と郵便番号が一致し住所を非掲載としているものが{part}件、出典と相違したものは{bad}件、出典サイトに接続できず確認できなかったものが{skip}件です。'
+            + (f'確認できた{tot_ - skip}件に相違がなかったことから、出典と異なる掲載の割合はおおむね{300 / (tot_ - skip):.0f}%未満と推定されます（95%上限）。' if not bad else '')
+            + 'この確認は転記の正確さを示すもので、出典自体が最新かどうかは分かりません。手作業で付けた英語名は対象外です。') + f' <a href="{BASE}exports/sample_check.csv">{T("Results, CSV", "照合結果 CSV")}</a></p>'
+    body += (f'<h2 id="data">{T("Download the data", "データのダウンロード")}</h2><ul><li><a href="{BASE}exports/churches.csv">{T(f"Listings ({N}), CSV", f"掲載一覧（{N}件）CSV")}</a> · <a href="{BASE}exports/churches.geojson">GeoJSON</a></li>'
+             f'<li><a href="{BASE}exports/services.csv">{T(f"Service records ({len(S)}), CSV", f"礼拝情報（{len(S)}件）CSV")}</a></li><li><a href="{BASE}exports/wards.csv">{T("Ward statistics (23), CSV", "区別統計（23区）CSV")}</a></li>'
+             f'<li><a href="{BASE}tokyo.json">{T("Everything, JSON", "全データ JSON")}</a></li></ul><p class="small">{T("Points are town reference points, not buildings. Not a full count. Keep the source and review date when reusing.", "位置は町丁目の代表点で、建物の位置ではありません。全数ではありません。再利用の際は出典と確認日を明記してください。")}</p>')
     body += f'<h2>{T("Sources", "出典")}</h2><ul>' + ''.join(f'<li><a href="{e(u)}">{x}</a></li>' for u, x in items) + '</ul>'
     faq = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': T(q, qj), 'acceptedAnswer': {'@type': 'Answer', 'text': T(a, aj)}} for q, qj, a, aj in QA]}
     ds = {'@type': 'Dataset', 'name': T('Church Maps Tokyo: church listings and ward statistics', 'Church Maps 東京：教会の掲載と区別統計'), 'url': BASE + 'tokyo.json',
           'description': T(f'{N} church listings in Tokyo’s 23 special wards with service records and ward statistics. A working index, not a census.', f'東京23区の教会{N}件の掲載、礼拝情報、区別統計。全数調査ではありません。'),
           'dateModified': REVIEW, 'spatialCoverage': 'Tokyo 23 special wards, Japan', 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
-          'distribution': {'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE + 'tokyo.json'}}
+          'distribution': DIST}
     return page('facts/', T(f'Tokyo churches: key facts and figures ({REVIEW}) | Church Maps', f'東京23区のキリスト教会：データの要点（{REVIEW}）｜Church Maps'),
                 T(f'{N} church listings in Tokyo’s 23 wards, not a full count: coverage, worship languages, daytime population and 2045 projections in 20 questions.',
                   f'東京23区のキリスト教会{N}件の掲載について、収録範囲・礼拝言語・昼間人口・2045年推計を20の質問で解説。全数調査ではありません。'), body, [faq, ds], [(T('Key facts', 'データの要点'), None)])
@@ -372,7 +398,7 @@ def patch_shell():
         {'@type': 'Dataset', 'name': 'Church Maps Tokyo: church listings and ward statistics', 'url': BASE + 'tokyo.json', 'dateModified': REVIEW,
          'description': f'{N} listings ({DIR} from directories or church websites, {REG} from the Tokyo register of religious corporations of {REG_DATE}), {len(S)} service records and statistics for 23 wards. Not a full count of churches.',
          'spatialCoverage': 'Tokyo 23 special wards, Japan', 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
-         'distribution': {'@type': 'DataDownload', 'encodingFormat': 'application/json', 'contentUrl': BASE + 'tokyo.json'}}]}
+         'distribution': DIST}]}
     s = re.sub(r'<noscript>.*?</noscript>', lambda m: ns, s, count=1, flags=re.S)
     tag = '<script type="application/ld+json" id="ld">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     s = re.sub(r'<script type="application/ld\+json" id="ld">.*?</script>\n?', '', s, flags=re.S)
@@ -407,13 +433,60 @@ def patch_site(urls):
             f'- [Tokyo: the 23 wards 東京23区]({BASE}ward/): listings, residents, foreign residents, daytime ratio and 2045 projection, with a page for each ward that names its listings (e.g. {BASE}ward/shinjuku/); Japanese version 日本語版: {BASE}ja/ward/ (e.g. {BASE}ja/ward/shinjuku/)\n')
     s = re.sub(r'- \[Tokyo churches: key facts[^\n]*\n- \[Tokyo: the 23 wards[^\n]*\n', '', s)
     s = s.replace('\n## Data downloads', area + '\n## Data downloads', 1) if '\n\n## Data downloads' not in s else s.replace('\n\n## Data downloads', '\n' + area + '\n## Data downloads', 1)
+    dl = (f'- [Tokyo listings (CSV)]({BASE}exports/churches.csv) · [GeoJSON]({BASE}exports/churches.geojson)\n'
+          f'- [Tokyo service records (CSV)]({BASE}exports/services.csv)\n- [Tokyo ward indicators (CSV)]({BASE}exports/wards.csv)\n')
+    s = re.sub(r'- \[Tokyo listings \(CSV\)\][^\n]*\n- \[Tokyo service records[^\n]*\n- \[Tokyo ward indicators[^\n]*\n', '', s)
+    s = s.replace('- [Tokyo listings, service records and ward indicators (JSON)]', dl + '- [Tokyo listings, service records and ward indicators (JSON)]', 1)
     open(p, 'w', encoding='utf8').write(s)
+
+def build_exports():
+    """CSV and GeoJSON copies of tokyo.json for people who do not read JSON."""
+    import csv
+    out = os.path.join(TOKYO, 'exports')
+    os.makedirs(out, exist_ok=True)
+    wby = {w['code']: w for w in W}
+    sv = collections.defaultdict(list)
+    for s in S:
+        sv[s['church_id']].append(s)
+    def langs_of(c):
+        return ' / '.join(sorted({l for s in sv.get(c['id'], []) if s['status'] != 'Suspended' and s.get('language') for l in s['language'].split(' / ')}))
+    cols = ['id', 'name_ja', 'name_en', 'listing', 'tradition', 'affiliation', 'affiliation_ja', 'ward_code', 'ward_en', 'ward_ja', 'town_ja', 'postcode', 'address_ja',
+            'lat', 'lng', 'position', 'source', 'evidence', 'registered_body_ja', 'service_records', 'service_languages']
+    rows = []
+    for c in sorted(C, key=lambda c: c['id']):
+        w = wby[c['ward_code']]
+        rows.append([c['id'], c['name_ja'], c['name_en'], c['listing'], c['tradition'], AFF[c['affiliation']][0], AFF[c['affiliation']][1], c['ward_code'], w['ward_en'], w['ward_ja'],
+                     c.get('town') or c.get('neighbourhood_ja') or '', c.get('postcode') or '', c.get('address_ja') or '', c['lat'], c['lng'], c['quality'],
+                     'Tokyo register of religious corporations' if c['source'] == 'legal' else 'Directory or church website: ' + c['source'], c.get('evidence') or '', c.get('body_ja') or '',
+                     len(sv.get(c['id'], [])), langs_of(c)])
+    with open(os.path.join(out, 'churches.csv'), 'w', encoding='utf-8-sig', newline='') as f:
+        csv.writer(f).writerows([cols] + rows)
+    gj = {'type': 'FeatureCollection', 'name': 'Church Maps Tokyo listings', 'description': f'{N} listings, reviewed {REVIEW}. Not a full count. Points are town (chome) reference points, not buildings.',
+          'features': [{'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': [r[14], r[13]]}, 'properties': {k_: v for k_, v in zip(cols, r) if k_ not in ('lat', 'lng')}} for r in rows]}
+    json.dump(gj, open(os.path.join(out, 'churches.geojson'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    with open(os.path.join(out, 'services.csv'), 'w', encoding='utf-8-sig', newline='') as f:
+        cw = csv.writer(f)
+        cw.writerow(['church_id', 'language', 'time_jst', 'recurrence', 'mode', 'status', 'note', 'source_url'])
+        for s in S:
+            cw.writerow([s['church_id'], s.get('language') or '', s.get('time_jst') or '', s.get('recurrence') or '', s.get('mode') or '', s['status'], s.get('note') or '', D['sources'].get(s.get('source') or '', '')])
+    with open(os.path.join(out, 'wards.csv'), 'w', encoding='utf-8-sig', newline='') as f:
+        cw = csv.writer(f)
+        cw.writerow(['ward_code', 'ward_en', 'ward_ja', 'listings', 'listings_from_register', 'listings_with_service_record', 'residents_2026_01_01', 'foreign_residents_2026_01_01',
+                     'listings_per_100000_residents', 'foreign_residents_2026_10'] + ['foreign_' + c for c in NAT] + ['residents_2020_census', 'daytime_population_2020', 'day_to_resident_ratio',
+                     'projected_residents_2045', 'change_2020_2045_pct', 'one_person_household_pct_2020'])
+        for w in W:
+            mine = [c for c in C if c['ward_code'] == w['code']]
+            cw.writerow([w['code'], w['ward_en'], w['ward_ja'], len(mine), sum(1 for c in mine if c['source'] == 'legal'), sum(1 for c in mine if c['id'] in served),
+                         w['register_20260101']['all'], w['register_20260101']['foreign'], f'{rate(w):.2f}', w['foreign_20261001']['all']] + [w['foreign_20261001'][c] for c in NAT] +
+                        [w['census_2020']['resident'], w['census_2020']['daytime'], f'{dr(w):.3f}', p45(w), f'{gr(w) * 100:.1f}', f'{single(w) * 100:.1f}'])
+    return ['exports/churches.csv', 'exports/churches.geojson', 'exports/services.csv', 'exports/wards.csv']
 
 if __name__ == '__main__':
     urls = []
     for L in ('en', 'ja'):
         urls += [build_facts(), build_ward_index()] + [ward_page(w) for w in W]
     L = 'en'
+    build_exports()
     patch_shell()
     patch_site(urls)
     print(f'{len(urls)} pages; {N} listings ({DIR} directory, {REG} register); addresses {ADDR}; service listings {len(served)}')
