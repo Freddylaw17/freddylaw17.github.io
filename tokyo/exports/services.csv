@@ -1,0 +1,148 @@
+﻿church_id,language,time_jst,recurrence,mode,status,note,source_url
+U128,Taiwanese,10:30,Every Sunday,On site,Listed,Source uses 台湾語.,https://kita-shiku.com/inori-no-majiwari/takadanobaba-taiwan/
+U128,Chinese,12:00,"2nd, 3rd, 4th Sundays",On site,Listed,Chinese variety unspecified.,https://kita-shiku.com/inori-no-majiwari/takadanobaba-taiwan/
+U128,Japanese,10:30,2nd Sunday,On site,Listed,Confirm overlap with Taiwanese worship.,https://kita-shiku.com/inori-no-majiwari/takadanobaba-taiwan/
+P001,English,,Every Sunday,On site,Conflict,"Japanese page gives 13:30, English page gives 14:30.",https://yodobashi-church.com/guide/international/
+P001,Chinese,14:30,Every Sunday,On site,Listed,Chinese variety unspecified.,https://yodobashi-church.com/forign_language/chinese/
+P002,Japanese,10:00,Every Sunday,On site,Listed,No interpretation listed for this service.,https://www.tokyochurch.com/japan/intro/worship1/view.php
+P002,Korean,11:30,Every Sunday,On site,Listed,Simultaneous interpretation into Japanese.,https://www.tokyochurch.com/japan/intro/worship1/view.php
+P002,Korean,09:00,Sunday,On site,Suspended,Temporarily suspended. Exclude from results.,https://www.tokyochurch.com/japan/intro/worship1/view.php
+P003,English,11:00,Every Sunday,Online,Listed,Keep separate from in-person results.,https://shinjuku-shalom.com/services
+P003,Japanese / Chinese,16:30,2nd Saturday,On site,Listed,Okubo venue. Other Saturdays may vary.,https://shinjuku-shalom.com/services
+C001,Japanese,10:00,Every Sunday,On site,Listed,Includes sign language.,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kojimachi/
+C001,English,12:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kojimachi/
+C001,Spanish,13:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kojimachi/
+C001,Portuguese,13:30,1st Sunday,On site,Listed,Marian chapel.,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kojimachi/
+C001,Vietnamese,15:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kojimachi/
+C001,Indonesian,16:30,"2nd, 4th Sundays",On site,Listed,Marian chapel.,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kojimachi/
+C001,Polish,16:00,1st Sunday,On site,Listed,Marian chapel.,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kojimachi/
+C002,English,16:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kasai/
+C003,English,14:30,3rd Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/asakusa/
+C004,Chinese,13:30,Most Sundays,On site,Listed,Jesuit China Center. Easter and Pentecost at noon.,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/ueno/
+O001,,10:00,Every Sunday,On site,Listed,Divine Liturgy. Language unspecified.,https://www.orthodoxjapan.jp/annai/t-tokyo.html
+O002,,10:00,Excludes 3rd Sunday,On site,Listed,2nd Sunday uses a different rite. Confirm locally.,https://www.orthodoxjapan.jp/annai/t-yamate.html
+C005,,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/akabane/
+C005,,09:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/akabane/
+C005,,17:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/akabane/
+C006,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/akatsutsumi/
+C007,,09:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/adachi/
+C008,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/itabashi/
+C009,,11:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/umeda/
+C011,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/ogikubo/
+C012,,09:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kamata/
+C013,,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kaminoge/
+C013,,08:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kaminoge/
+C013,,10:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kaminoge/
+C014,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kameari/
+C016,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kanda/
+C017,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/kitamachi/
+C018,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/koiwa/
+C019,,07:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/koenji/
+C019,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/koenji/
+C020,,08:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/sangenjaya/
+C020,,10:30,Every Sunday,On site,Listed,Sign language interpretation on the second and fourth Sundays at 10:30 only.,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/sangenjaya/
+C021,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shiomi/
+C022,,08:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shibuya/
+C022,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shibuya/
+C023,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shimura/
+C024,,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shimoigusa/
+C024,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shimoigusa/
+C024,,18:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shimoigusa/
+C025,,08:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/seijo/
+C025,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/seijo/
+C027,,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/sekimachi/
+C027,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/sekimachi/
+C028,,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/seta/
+C028,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/seta/
+C029,,11:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/setagaya/
+C030,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/senzoku/
+C031,,08:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/takanawa/
+C031,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/takanawa/
+C032,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/tsukiji/
+C033,,07:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/denenchofu/
+C033,,09:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/denenchofu/
+C033,,11:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/denenchofu/
+C034,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/tokuden/
+C035,,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/toshima/
+C036,,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/himonya/
+C036,,10:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/himonya/
+C036,,18:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/himonya/
+C037,,08:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/hatsudai/
+C037,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/hatsudai/
+C038,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/hongo/
+C039,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/honjyo/
+C040,,09:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/machiya/
+C041,,08:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/matsubara/
+C041,,11:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/matsubara/
+C042,,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/mikawashima/
+C042,,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/mikawashima/
+C042,,19:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/mikawashima/
+C009,English,14:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/umeda/
+C010,Japanese,09:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/omori/
+C010,English,14:00,3rd Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/omori/
+C015,Korean,12:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/korean/
+C018,Tagalog,14:00,2nd Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/koiwa/
+C018,English,14:00,4th Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/koiwa/
+C023,English,11:00,4th Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shimura/
+C026,Japanese,08:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/sekiguchi/
+C026,Japanese,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/sekiguchi/
+C035,English,12:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/toshima/
+C043,Japanese,07:30,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/meguro/
+C043,Japanese,10:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/meguro/
+C043,Japanese,17:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/meguro/
+C043,English,12:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/meguro/
+C043,English,14:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/meguro/
+C043,Indonesian,17:00,Every Saturday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/meguro/
+C043,Tagalog,19:30,Every Saturday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/meguro/
+C045,Japanese,07:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/roppongi/
+C045,English,09:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/roppongi/
+C045,English,11:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/roppongi/
+C045,English,17:00,Every Sunday,On site,Listed,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/roppongi/
+L008,English,10:00,Every Sunday,On site,Listed,,https://jelctokyo.org/
+L008,Japanese,11:00,Every Sunday,On site,Listed,,https://jelctokyo.org/
+L010,,10:30,Every Sunday,On site,Listed,,https://www.suomikyoukai.org/
+I001,English,08:30,Every Sunday,On site,Listed,,https://www.tokyounion.org/
+I001,English,11:00,Every Sunday,On site,Listed,,https://www.tokyounion.org/
+I002,English,09:00,Every Sunday,On site,Listed,,https://www.tokyobaptist.org/
+I002,English,11:00,Every Sunday,On site,Listed,,https://www.tokyobaptist.org/
+I002,English,15:00,Every Sunday,On site,Listed,,https://www.tokyobaptist.org/
+I002,English,17:00,Every Sunday,On site,Listed,,https://www.tokyobaptist.org/
+I002,English,19:00,Every Saturday,On site,Listed,,https://www.tokyobaptist.org/
+B058,,09:00,Sunday,On site,Listed,"09:00 is at Shin-Okubo Chapel, 2F. The 11:00 service uses a different venue. Check the church page for the correct entrance.",https://tokyojiguchon.org/%EA%B5%90%ED%9A%8C%EC%86%8C%EA%B0%9C/%EC%98%88%EB%B0%B0%EC%95%88%EB%82%B4/
+B059,,11:00,Sunday,Unconfirmed,Listed,,https://mejirogaoka-church.com/service
+B076,,11:00,Sunday,On site,Listed,,https://okubo-bap.org/worship-2/
+U118,,10:30,Sunday,Unconfirmed,Listed,Confirm the entrance with the church before visiting.,https://yotsuyashinsei.jp/worship/
+U121,,10:30,Sunday,On site,Listed,,https://haraikatamachi-church.com/assemblies/
+U122,,10:30,Sunday,Unconfirmed,Listed,,https://toyama-tokyo.com/church/activity/
+U124,,10:30,Sunday,Unconfirmed,Listed,,https://shinjukunishi-ch.holy.jp/
+U129,,11:00,Sunday,On site,Listed,,https://waseda.chu.jp/service_activity/service.html
+U130,,10:30,Sunday,Unconfirmed,Listed,,https://www.shimoochiai.jp/
+A017,,10:30,Sunday,Unconfirmed,Listed,An additional 08:30 Eucharist is listed for the first Sunday.,https://www.nskk.org/tokyo/churchs/trinity-2
+A018,,10:30,Sunday,Unconfirmed,Listed,,https://www.nskk.org/tokyo/churchs/seijuji
+A019,,10:30,Sunday,Unconfirmed,Listed,"The additional 08:00 Eucharist is held on the second, third and fifth Sundays.",https://www.nskk.org/tokyo/churchs/seiai
+B101,,11:00,Sunday,Unconfirmed,Listed,,https://shunoai.com/shukai/
+B102,,10:30,Sunday,Unconfirmed,Listed,,https://kyodo-baptist.com/gathering.html
+L011,,10:30,Sunday,Unconfirmed,Listed,,https://jelc-tonan.org/
+U051,,11:00,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-10.html
+U052,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-14.html
+U053,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/umegaoka/reihai.html
+U054,,10:30,Sunday,Unconfirmed,Listed,,https://tokyo-citizenschurch.com/
+U055,,10:30,Sunday,Unconfirmed,Listed,,https://www.shoei-ch.org/
+U056,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-20.html
+U057,,10:50,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-06.html
+U059,,10:15,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-03.html
+U060,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-16.html
+U061,,10:30,Sunday,Unconfirmed,Listed,,https://km-church.or.jp/access/
+U062,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-22.html
+U063,,10:10,Sunday,Unconfirmed,Listed,,https://matsuzawa.church/assemblies/
+U064,,10:30,Sunday,On site,Listed,,https://sanchurch.jp/wp/%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80/
+U065,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-17.html
+U066,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-12.html
+U067,,10:30,Sunday,On site,Listed,,https://www.yoga-church.net/
+U068,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-15.html
+U069,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-07.html
+U071,,10:45,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-13.html
+U072,,10:30,Sunday,Unconfirmed,Listed,,https://church.ne.jp/seinan/seinan-siku-church/setagaya-church-02.html
+U104,,10:30,Sunday,On site,Listed,,https://www.jiyugaoka-church.com/
+U115,,11:00,Sunday,Unconfirmed,Listed,,https://church.ne.jp/tokyo-minami/churches/fukasawa.html
+U117,,10:30,Sunday,On site,Listed,,https://tamahei.org/

@@ -53,6 +53,9 @@ Key facts (December 2026):
 - [Shenzhen churches (GeoJSON)](https://churchmaps.org/shenzhen/exports/churches.geojson)
 - [Shenzhen subdistrict and district indicators (CSV)](https://churchmaps.org/shenzhen/exports/units.csv)
 
+- [Tokyo listings (CSV)](https://churchmaps.org/tokyo/exports/churches.csv) · [GeoJSON](https://churchmaps.org/tokyo/exports/churches.geojson)
+- [Tokyo service records (CSV)](https://churchmaps.org/tokyo/exports/services.csv)
+- [Tokyo ward indicators (CSV)](https://churchmaps.org/tokyo/exports/wards.csv)
 - [Tokyo listings, service records and ward indicators (JSON)](https://churchmaps.org/tokyo/tokyo.json)
 
 ## How to cite

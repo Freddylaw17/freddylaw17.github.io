@@ -1,0 +1,41 @@
+name: Tokyo map checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tokyo/**'
+      - 'tests/tokyo_*.js'
+      - '.github/workflows/check-tokyo.yml'
+  pull_request:
+    paths:
+      - 'tokyo/**'
+      - 'tests/tokyo_*.js'
+      - '.github/workflows/check-tokyo.yml'
+permissions:
+  contents: read
+jobs:
+  tokyo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Text pages and downloads match the data
+        run: |
+          (cd tokyo && python tools/build_pages.py)
+          git diff --exit-code -- tokyo sitemap.xml llms.txt
+      - name: Install browser and test libraries
+        run: |
+          npm install --no-save playwright@1 axe-core@4
+          npx playwright install --with-deps chromium
+      - name: Layout, overlap, tap size, loading, links and language tags
+        run: node tests/tokyo_check.js
+      - name: Accessibility rules and keyboard walk-through
+        run: node tests/tokyo_a11y.js

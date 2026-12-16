@@ -1,0 +1,51 @@
+﻿id,name_ja,affiliation,source_kind,result,note,source_url
+A023,神田キリスト教会,Anglican (NSKK),Directory or church website,match,,https://www.nskk.org/tokyo/churchs
+B052,常盤台バプテスト教会,Japan Baptist Convention,Directory or church website,match,,https://bapren.jp/church/
+B054,東京韓日バプテスト教会,Japan Baptist Convention,Directory or church website,match,,https://bapren.jp/church/
+B058,東京ジグチョン教会,Japan Baptist Convention,Directory or church website,match,,https://bapren.jp/church/
+B077,中野バプテスト教会,Japan Baptist Convention,Directory or church website,match,,https://bapren.jp/church/
+C007,カトリック足立教会,Catholic,Directory or church website,match,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/adachi/
+C018,カトリック小岩教会,Catholic,Directory or church website,match,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/koiwa/
+C021,カトリック潮見教会,Catholic,Directory or church website,match,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/shiomi/
+C026,カトリック関口教会（東京カテドラル聖マリア大聖堂）,Catholic,Directory or church website,match,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/sekiguchi/
+C032,カトリック築地教会,Catholic,Directory or church website,match,,https://tokyo.catholic.jp/archdiocese/parishes/tokyo/tsukiji/
+L002,日本福音ルーテル聖パウロ教会,Japan Evangelical Lutheran Church,Directory or church website,not checked,source not reachable from the checking machine,https://jelc.or.jp/all_churchs/
+L008,日本福音ルーテル東京教会,Japan Evangelical Lutheran Church,Directory or church website,not checked,source not reachable from the checking machine,https://jelctokyo.org/
+R011,東京若葉キリスト教会,Independent,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R040,蒲田御園教会,Church of Christ in Japan,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R043,東京告白教会,Church of Christ in Japan,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R059,東京恩寵教会,Reformed Church in Japan,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R093,十條基督教会,Japan Assemblies of God,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R096,東京福音教会,Independent,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R103,石神井福音教会,Japan Alliance Christ Church,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R106,基督聖協団練馬教会,Other Protestant bodies,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R107,練馬神の教会,Other Protestant bodies,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+R120,亀有教会,Independent,Tokyo register,match,,https://www.seikatubunka.metro.tokyo.lg.jp/documents/d/seikatubunka/houjinmeibo_20251231-1-
+U003,九段教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U008,下谷教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U014,浅草北部教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U017,曳舟教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U030,綾瀬伝道所,UCCJ,Directory or church website,name only,address withheld in the index; postcode found in source,https://uccj.org/diocese
+U039,江戸川松江教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U042,小岩教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U049,赤坂教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U054,東京都民教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U055,頌栄教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U069,桜新町教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U070,聖ヨハネ教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U075,聖徒教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U081,中渋谷教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U088,代々木教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U096,城南伝道所,UCCJ,Directory or church website,name only,address withheld in the index; postcode found in source,https://uccj.org/diocese
+U102,碑文谷教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U115,深沢教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U126,大久保教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U131,目白教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U144,巣鴨教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U146,池袋西教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U150,要町教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U157,南板橋伝道所,UCCJ,Directory or church website,name only,address withheld in the index; postcode found in source,https://uccj.org/diocese
+U166,十貫坂教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U182,成宗教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U184,東京台湾教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
+U195,桜ヶ丘教会,UCCJ,Directory or church website,match,,https://uccj.org/diocese
