@@ -870,7 +870,7 @@ X00664644,completed 2021-2025,2023,new building,1818 Prospect Avenue,Bronx,BX060
 X00706485,completed 2021-2025,2025,new building,1962 Anthony Avenue,Bronx,BX0502,44,7,11,40.85047,-73.90243
 X00732047,completed 2021-2025,2024,alteration,3537 Bainbridge Avenue,Bronx,BX0703,44,4,0,40.88222,-73.87839
 X00930842,completed 2021-2025,2025,new building,233 East 202 Street,Bronx,BX0702,44,8,8,40.87318,-73.8856
-X01048391,completed 2021-2025,2025,alteration,544 East 171 Street,Bronx,BX0302,44,4,10,40.83658,-73.90114
+X01048391,completed 2021-2025,2025,alteration,544 East 171 Street,Bronx,BX0302,44,4,9,40.83658,-73.90114
 123381312,completed 2021-2025,2021,new building,161 East 28 Street,Manhattan,MN0603,43,22,8,40.74226,-73.98116
 123480125,completed 2021-2025,2022,new building,165 Lexington Avenue,Manhattan,MN0603,43,11,8,40.74403,-73.98112
 210179224,completed 2021-2025,2024,new building,3230 3 Avenue,Bronx,BX0301,43,7,11,40.82352,-73.90864
@@ -896,7 +896,7 @@ X00499929,completed 2021-2025,2024,new building,3418 Third Avenue,Bronx,BX0301,4
 421962479,completed 2021-2025,2023,new building,44-15 College Point Boulevard,Queens,QN0707,42,7,3,40.75341,-73.83244
 B00681814,completed 2021-2025,2025,new building,3914 15 Avenue,Brooklyn,BK1202,42,7,2,40.63773,-73.98255
 Q00651672,completed 2021-2025,2025,new building,143-26 84 Road,Queens,QN0805,42,7,4,40.71258,-73.81309
-Q08029074,completed 2021-2025,2024,new building,40-46 24 Street,Queens,QN0105,42,6,4,40.75295,-73.93995
+Q08029074,completed 2021-2025,2024,new building,40-46 24 Street,Queens,QN0105,42,6,3,40.75295,-73.93995
 X00480196,completed 2021-2025,2022,new building,3020 Valentine Avenue,Bronx,BX0702,42,8,8,40.8731,-73.88507
 X00687107,completed 2021-2025,2024,new building,3103 Sedgwick Avenue,Bronx,BX0801,42,7,4,40.8769,-73.89966
 X00746868,completed 2021-2025,2025,new building,256 Mt Hope Place,Bronx,BX0502,42,8,14,40.84786,-73.90419
@@ -930,11 +930,11 @@ X00947326,completed 2021-2025,2025,new building,1119 Boston Road,Bronx,BX0301,40
 220607467,completed 2021-2025,2023,new building,3436 Kingsbridge Avenue,Bronx,BX0802,39,6,3,40.88321,-73.90296
 321193846,completed 2021-2025,2022,new building,825 Dekalb Avenue,Brooklyn,BK0301,39,7,12,40.69255,-73.9433
 321588643,completed 2021-2025,2023,new building,15 West End Avenue,Brooklyn,BK1503,39,8,0,40.5811,-73.95344
-321595582,completed 2021-2025,2023,new building,17 Somers Street,Brooklyn,BK1601,39,7,9,40.67874,-73.91287
+321595582,completed 2021-2025,2023,new building,17 Somers Street,Brooklyn,BK1601,39,7,8,40.67874,-73.91287
 321595608,completed 2021-2025,2022,new building,58 Union Avenue,Brooklyn,BK0103,39,9,1,40.7013,-73.94999
 321598142,completed 2021-2025,2022,new building,378 Weirfield Street,Brooklyn,BK0402,39,5,4,40.69576,-73.90625
 321627842,completed 2021-2025,2021,new building,380 Grove Street,Brooklyn,BK0401,39,5,6,40.70033,-73.91342
-421081634,completed 2021-2025,2023,new building,103-14 Northern Boulevard,Queens,QN0303,39,7,18,40.75738,-73.86519
+421081634,completed 2021-2025,2023,new building,103-14 Northern Boulevard,Queens,QN0303,39,7,17,40.75738,-73.86519
 421082642,completed 2021-2025,2023,new building,42-80 Main Street,Queens,QN0707,39,7,4,40.75293,-73.82754
 B00580210,completed 2021-2025,2023,new building,450 Grand Avenue,Brooklyn,BK0204,39,7,14,40.68287,-73.962
 X00594578,completed 2021-2025,2025,new building,1550 White Plains Road,Bronx,BX0904,39,6,2,40.83934,-73.86347
@@ -1001,7 +1001,7 @@ X00487406,completed 2021-2025,2023,new building,1677 Townsend Avenue,Bronx,BX050
 321596000,completed 2021-2025,2023,new building,1001 Bushwick Avenue,Brooklyn,BK0402,34,7,12,40.69192,-73.92185
 322012674,completed 2021-2025,2022,new building,1730 Ocean Avenue,Brooklyn,BK1403,34,7,0,40.61978,-73.95567
 322084882,completed 2021-2025,2023,new building,350 Butler Street,Brooklyn,BK0602,34,12,6,40.67966,-73.98106
-421573997,completed 2021-2025,2022,new building,32-58 105 Street,Queens,QN0302,34,7,16,40.75797,-73.86399
+421573997,completed 2021-2025,2022,new building,32-58 105 Street,Queens,QN0302,34,7,15,40.75797,-73.86399
 421606202,completed 2021-2025,2021,new building,146-17 Northern Boulevard,Queens,QN0704,34,7,10,40.76542,-73.82007
 421641897,completed 2021-2025,2022,new building,27-19 Thomson Avenue,Queens,QN0201,34,9,2,40.74647,-73.94223
 421721916,completed 2021-2025,2024,new building,143-16 41 Avenue,Queens,QN0707,34,8,11,40.75984,-73.82306
@@ -1059,7 +1059,7 @@ X08021316,completed 2021-2025,2025,new building,2164 Hughes Avenue,Bronx,BX0602,
 320515206,completed 2021-2025,2021,alteration,28 Roebling Street,Brooklyn,BK0102,31,6,4,40.71786,-73.95377
 321078374,completed 2021-2025,2024,alteration,524 Halsey Street,Brooklyn,BK0302,31,4,11,40.68347,-73.93333
 321383551,completed 2021-2025,2022,new building,215 North 10 Street,Brooklyn,BK0102,31,6,4,40.71827,-73.95359
-321592549,completed 2021-2025,2024,new building,1367 Eastern Parkway,Brooklyn,BK0802,31,7,10,40.66882,-73.92303
+321592549,completed 2021-2025,2024,new building,1367 Eastern Parkway,Brooklyn,BK0802,31,7,9,40.66882,-73.92303
 420952320,completed 2021-2025,2021,new building,87-65 171 Street,Queens,QN1201,31,8,4,40.71117,-73.79062
 421249615,completed 2021-2025,2023,new building,9-24 Main Avenue,Queens,QN0102,31,7,2,40.77188,-73.93293
 421698675,completed 2021-2025,2021,new building,25-22 30 Drive,Queens,QN0103,31,7,9,40.76621,-73.92535
@@ -1081,7 +1081,7 @@ X00672165,completed 2021-2025,2025,new building,779 Burke Avenue,Bronx,BX1201,31
 321592059,completed 2021-2025,2024,new building,65 4 Avenue,Brooklyn,BK0602,30,10,5,40.68216,-73.97947
 420663302,completed 2021-2025,2022,new building,132-27 41 Road,Queens,QN0707,30,8,7,40.75615,-73.83281
 420663366,completed 2021-2025,2021,new building,11-16 Main Avenue,Queens,QN0102,30,7,2,40.77182,-73.9312
-420667335,completed 2021-2025,2023,new building,104-10 Northern Boulevard,Queens,QN0303,30,7,17,40.75748,-73.86419
+420667335,completed 2021-2025,2023,new building,104-10 Northern Boulevard,Queens,QN0303,30,7,16,40.75748,-73.86419
 421250620,completed 2021-2025,2022,new building,35-20 146 Street,Queens,QN0704,30,6,8,40.7655,-73.821
 421393511,completed 2021-2025,2021,new building,87-12 58 Avenue,Queens,QN0401,30,5,2,40.73264,-73.8733
 421611223,completed 2021-2025,2022,alteration,47-33 5 Street,Queens,QN0201,30,4,4,40.74497,-73.95556
@@ -1104,7 +1104,7 @@ X00748800,completed 2021-2025,2025,alteration,652 East 223 Street,Bronx,BX1201,3
 340806239,completed 2021-2025,2024,new building,673 Hart Street,Brooklyn,BK0401,29,5,8,40.6989,-73.9261
 420659139,completed 2021-2025,2023,new building,131-19 Fowler Avenue,Queens,QN0707,29,8,1,40.75175,-73.83443
 420667736,completed 2021-2025,2024,new building,31-27 Crescent Street,Queens,QN0103,29,7,10,40.7648,-73.92665
-421091936,completed 2021-2025,2022,new building,41-21 23 Street,Queens,QN0105,29,9,2,40.75237,-73.94095
+421091936,completed 2021-2025,2022,new building,41-21 23 Street,Queens,QN0105,29,9,1,40.75237,-73.94095
 421133295,completed 2021-2025,2024,new building,11-32 31 Avenue,Queens,QN0102,29,8,3,40.76883,-73.93433
 421203655,completed 2021-2025,2023,new building,73-02 Woodside Avenue,Queens,QN0401,29,5,15,40.74278,-73.89146
 421544662,completed 2021-2025,2024,new building,83-61 116 Street,Queens,QN0901,29,8,1,40.70483,-73.8357
@@ -1245,7 +1245,7 @@ X00960081,completed 2021-2025,2025,new building,2267 Andrews Avenue North,Bronx,
 440615568,completed 2021-2025,2025,new building,20-08 Steinway Street,Queens,QN0101,24,4,3,40.77633,-73.90224
 B00531676,completed 2021-2025,2025,new building,89 Throop Avenue,Brooklyn,BK0103,24,5,2,40.70163,-73.94523
 M00645064,completed 2021-2025,2024,new building,1638 Park Avenue,Manhattan,MN1102,24,9,9,40.79962,-73.9435
-Q00657682,completed 2021-2025,2024,new building,32-53 101 Street,Queens,QN0302,24,5,18,40.75771,-73.86728
+Q00657682,completed 2021-2025,2024,new building,32-53 101 Street,Queens,QN0302,24,5,17,40.75771,-73.86728
 Q08005225,completed 2021-2025,2025,new building,33-25 Junction Boulevard,Queens,QN0303,24,7,12,40.75608,-73.87286
 X00694314,completed 2021-2025,2023,new building,3002 Perry Avenue,Bronx,BX0702,24,6,8,40.87081,-73.88254
 X00738444,completed 2021-2025,2024,new building,2071 Ryer Avenue,Bronx,BX0502,24,8,8,40.85261,-73.90123
@@ -1332,7 +1332,7 @@ X00748864,completed 2021-2025,2025,alteration,304 East Tremont Avenue,Bronx,BX05
 123362477,completed 2021-2025,2021,new building,45 East 7 Street,Manhattan,MN0303,21,7,13,40.72825,-73.98833
 123545262,completed 2021-2025,2022,new building,333 East 82 Street,Manhattan,MN0803,21,8,5,40.77492,-73.95219
 123847392,completed 2021-2025,2023,alteration,1295 Madison Avenue,Manhattan,MN0802,21,11,9,40.78478,-73.95567
-210180659,completed 2021-2025,2021,alteration,1734 Webster Avenue,Bronx,BX0302,21,4,16,40.84422,-73.90249
+210180659,completed 2021-2025,2021,alteration,1734 Webster Avenue,Bronx,BX0302,21,4,15,40.84422,-73.90249
 220482779,completed 2021-2025,2021,new building,2120 Daly Avenue,Bronx,BX0601,21,7,3,40.84501,-73.88111
 220708321,completed 2021-2025,2023,new building,1182 Ogden Avenue,Bronx,BX0402,21,7,6,40.83734,-73.92664
 220715313,completed 2021-2025,2022,new building,1329 Morris Avenue,Bronx,BX0403,21,7,7,40.83649,-73.91251
@@ -1343,7 +1343,7 @@ X00748864,completed 2021-2025,2025,alteration,304 East Tremont Avenue,Bronx,BX05
 321387361,completed 2021-2025,2025,new building,643 5 Avenue,Brooklyn,BK0702,21,7,6,40.66269,-73.99171
 321591755,completed 2021-2025,2023,new building,493 Myrtle Avenue,Brooklyn,BK0204,21,8,3,40.69374,-73.96541
 321593806,completed 2021-2025,2024,new building,171 Calyer Street,Brooklyn,BK0101,21,6,8,40.72814,-73.95399
-321692673,completed 2021-2025,2022,new building,1470 Eastern Parkway,Brooklyn,BK1601,21,7,11,40.66939,-73.91949
+321692673,completed 2021-2025,2022,new building,1470 Eastern Parkway,Brooklyn,BK1601,21,7,10,40.66939,-73.91949
 321847221,completed 2021-2025,2023,new building,1173 Rogers Avenue,Brooklyn,BK1701,21,7,9,40.64136,-73.9512
 321946481,completed 2021-2025,2023,new building,35 Kingston Avenue,Brooklyn,BK0302,21,8,6,40.6787,-73.94105
 421247341,completed 2021-2025,2021,new building,25-51 38 Street,Queens,QN0104,21,5,2,40.76695,-73.91337
@@ -1382,7 +1382,7 @@ X00684456,completed 2021-2025,2024,new building,2758 Creston Avenue,Bronx,BX0702
 420662759,completed 2021-2025,2021,new building,91-03 Whitney Avenue,Queens,QN0401,20,8,5,40.7469,-73.87501
 420663785,completed 2021-2025,2022,new building,30-38 29 Street,Queens,QN0103,20,7,9,40.76682,-73.92397
 420839409,completed 2021-2025,2022,new building,31-25 Newtown Avenue,Queens,QN0103,20,7,7,40.76705,-73.92015
-420993731,completed 2021-2025,2021,new building,34-17 103 Street,Queens,QN0303,20,4,14,40.75527,-73.86478
+420993731,completed 2021-2025,2021,new building,34-17 103 Street,Queens,QN0303,20,4,13,40.75527,-73.86478
 421133909,completed 2021-2025,2025,new building,31-19 29 Street,Queens,QN0103,20,6,9,40.76448,-73.92529
 421251594,completed 2021-2025,2021,new building,21-59 44 Drive,Queens,QN0201,20,6,2,40.74797,-73.94518
 421265311,completed 2021-2025,2025,new building,40-09 29 Street,Queens,QN0105,20,5,3,40.75186,-73.93565
@@ -1646,7 +1646,7 @@ X01342626,"permitted, not complete",2026,new building,2786 Webster Avenue,Bronx,
 X01220923,"permitted, not complete",2025,new building,852 East 176 Street,Bronx,BX0602,98,7,5,40.84105,-73.8883
 B00706931,"permitted, not complete",2022,new building,545 Coney Island Avenue,Brooklyn,BK1402,97,7,1,40.64434,-73.96999
 B01271705,"permitted, not complete",2026,new building,331 Maple Street,Brooklyn,BK0902,97,12,9,40.66125,-73.94996
-B01268421,"permitted, not complete",2025,alteration,2102 Union Street,Brooklyn,BK1602,96,11,9,40.66495,-73.92152
+B01268421,"permitted, not complete",2025,alteration,2102 Union Street,Brooklyn,BK1602,96,11,8,40.66495,-73.92152
 X00552335,"permitted, not complete",2026,new building,1220 Spofford Avenue,Bronx,BX0201,96,6,3,40.81358,-73.88981
 X01133320,"permitted, not complete",2025,new building,2055 Ryer Avenue,Bronx,BX0502,95,13,8,40.85215,-73.90148
 421693233,"permitted, not complete",2022,new building,43-21 64 Street,Queens,QN0203,94,6,5,40.7415,-73.90094
@@ -1752,7 +1752,7 @@ Q01261189,"permitted, not complete",2025,new building,224 Beach 28 Street,Queens
 322085417,"permitted, not complete",2024,new building,99 Granite Street,Brooklyn,BK0402,59,6,5,40.68457,-73.90621
 B01204032,"permitted, not complete",2025,new building,460 Bushwick Avenue,Brooklyn,BK0401,59,8,2,40.7016,-73.93724
 X00870226,"permitted, not complete",2024,alteration,3305 Third Avenue,Bronx,BX0301,59,5,13,40.82589,-73.90833
-X01112903,"permitted, not complete",2025,new building,304 East 173 Street,Bronx,BX0403,59,7,9,40.84342,-73.90646
+X01112903,"permitted, not complete",2025,new building,304 East 173 Street,Bronx,BX0403,59,7,8,40.84342,-73.90646
 421793456,"permitted, not complete",2021,alteration,86-20 116 Street,Queens,QN0902,58,4,6,40.69968,-73.83383
 M00651526,"permitted, not complete",2024,new building,1861 Amsterdam Avenue,Manhattan,MN0903,58,6,12,40.82971,-73.94393
 M00771039,"permitted, not complete",2023,new building,489 9 Avenue,Manhattan,MN0401,58,11,5,40.75558,-73.99515
@@ -1947,7 +1947,7 @@ X01204834,"permitted, not complete",2025,new building,2731 Kingsbridge Terrace,B
 321588091,"permitted, not complete",2024,new building,680 Lorimer Street,Brooklyn,BK0102,28,9,3,40.7173,-73.94961
 321590319,"permitted, not complete",2025,new building,584 Gates Avenue,Brooklyn,BK0301,28,6,12,40.68698,-73.94198
 B00887657,"permitted, not complete",2024,new building,125 Ditmas Avenue,Brooklyn,BK1203,28,8,2,40.63588,-73.97727
-B01138895,"permitted, not complete",2025,new building,556 Howard Avenue,Brooklyn,BK1601,28,4,13,40.66873,-73.9205
+B01138895,"permitted, not complete",2025,new building,556 Howard Avenue,Brooklyn,BK1601,28,4,12,40.66873,-73.9205
 Q00554634,"permitted, not complete",2024,new building,166-13 91 Avenue,Queens,QN1201,28,13,7,40.70687,-73.79408
 Q01003169,"permitted, not complete",2024,new building,28-08 21 Street,Queens,QN0102,28,8,5,40.77102,-73.92732
 X00685476,"permitted, not complete",2022,new building,3831 Putnam Avenue West,Bronx,BX0802,28,7,0,40.88529,-73.89863
