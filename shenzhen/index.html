@@ -183,6 +183,9 @@ nav button[aria-selected="true"]{color:var(--accent-ink)}
 
 .bivg{display:grid;grid-template-columns:repeat(3,22px);grid-auto-rows:22px;gap:1px;margin:6px 0 2px 16px}
 .bivx{font-size:.74rem;line-height:1.35;margin:2px 0}
+.bivhead{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px}
+.bivclr{flex:none;font:inherit;font-size:.82rem;line-height:1;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);cursor:pointer;padding:0}
+.bivclr:hover,.bivclr:focus-visible{color:var(--ink);border-color:var(--ink)}
 #walknote{font-size:.76rem;color:var(--muted);margin:8px 0 0}
 @media (min-width:821px){
  header{position:static}
@@ -306,7 +309,7 @@ const BIV=[['#e8e8e8','#ace4e4','#5ac8c8'],['#dfb0d6','#a5add3','#5698b9'],['#be
 function m2(){const o=document.getElementById('metric2'),k=o&&o.value;return k&&k!==metric().k?METRICS.find(x=>x.k===k):null}
 function bivFn(m,lv){const b=m2();if(!b)return null;const T=k=>{const q=breaks(rows(lv).map(s=>s[k]),3),lo=q[0],hi=q.length>1?q[1]:q[0];return v=>v==null?null:v>=hi?2:v>=lo?1:0},ta=T(m.k),tb=T(b.k);return s=>{const x=ta(s[m.k]),y=tb(s[b.k]);return x==null||y==null?css('--land'):BIV[y][x]}}
 function bivLegend(m){const b=m2();let g='';for(let y=2;y>=0;y--)for(let x=0;x<3;x++)g+=`<i style="background:${BIV[y][x]}"></i>`;
- return `<div style="font-size:.82rem;margin-bottom:4px"><b>Two measures compared</b><br><span style="color:var(--muted)">两个指标比较</span></div><div class="bivx"><b>↑ Up:</b> ${b.en}<br><span lang="zh-Hans">向上：${b.zh}</span></div><div class="bivg" role="img" aria-label="Three by three colour key: right is higher on the first measure, up is higher on the second">${g}</div><div class="bivx"><b>→ Right:</b> ${m.en}<br><span lang="zh-Hans">向右：${m.zh}</span></div><div class="bivx" style="color:var(--muted)">Each measure is split into thirds. Top right (dark blue) = high on both; bottom left (grey) = low on both. <span lang="zh-Hans">每个指标分三等分；右上（深蓝）两者皆高，左下（灰）两者皆低。</span></div>`}
+ return `<div class="bivhead" style="font-size:.82rem"><div><b>Two measures compared</b><br><span style="color:var(--muted)">两个指标比较</span></div><button type="button" class="bivclr" aria-label="Clear second measure 清除第二指标" title="Clear second measure 清除第二指标">×</button></div><div class="bivx"><b>↑ Up:</b> ${b.en}<br><span lang="zh-Hans">向上：${b.zh}</span></div><div class="bivg" role="img" aria-label="Three by three colour key: right is higher on the first measure, up is higher on the second">${g}</div><div class="bivx"><b>→ Right:</b> ${m.en}<br><span lang="zh-Hans">向右：${m.zh}</span></div><div class="bivx" style="color:var(--muted)">Each measure is split into thirds. Top right (dark blue) = high on both; bottom left (grey) = low on both. <span lang="zh-Hans">每个指标分三等分；右上（深蓝）两者皆高，左下（灰）两者皆低。</span></div>`}
 const RK=sc=>{const o=document.getElementById('ramp');return o&&o.value==='mono'?'mono':sc};
 const RAMP={mono:['#f0edf9','#d7cfee','#b5a6de','#8d78c8','#6249a8','#3b2a8c'],warm:['#fff3c4','#fed98e','#fdae61','#f46d43','#d73027','#a50026'],cool:['#e3f1ee','#bfe0d9','#8cc8bc','#57a99b','#2c8577','#0e5f55']};
 let ALLMK=[],D,G,HK,map,polyL,layers={},sel=null;
@@ -460,7 +463,7 @@ function enhance(){
   const r=qs.get('r');if(r==='prot'||r==='cath'){const b=document.querySelector('#cfilt .chips button[data-r="'+r+'"]');if(b)b.click()}
   const sync=()=>{const p=new URLSearchParams();Object.entries(F).forEach(([k,id])=>{const v=$('#'+id).value;if(v!==DEF[k]&&v!=='st')p.set(k,v)});if(CF.r)p.set('r',CF.r);const q=p.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash)};
   document.addEventListener('change',()=>setTimeout(sync,0));document.addEventListener('click',e=>{if(e.target.closest('#cfilt,#chcard'))setTimeout(sync,0)});window._sync=sync},0);
- {const o=$('#metric2');o.innerHTML+=$('#metric').innerHTML;o.value='';o.onchange=()=>{style();legend()};$('#metric').addEventListener('change',()=>{if(o.value===$('#metric').value){o.value=''}})}
+ {const o=$('#metric2');o.innerHTML+=$('#metric').innerHTML;o.value='';o.onchange=()=>{style();legend()};$('#metric').addEventListener('change',()=>{if(o.value===$('#metric').value){o.value=''}});document.addEventListener('click',e=>{if(!e.target.closest('.bivclr'))return;if(!o.value)return;o.value='';o.dispatchEvent(new Event('change',{bubbles:true}));const p=$('#p-metric2');if(p)p.value=''})}
  {map.createPane('walk');map.getPane('walk').style.zIndex=410;map.getPane('walk').style.pointerEvents='none';const wr=L.svg({pane:'walk'});let WALK=null,wl=null,cur=null;
   const clear=()=>{if(wl){map.removeLayer(wl);wl=null}const n=document.getElementById('walknote');if(n)n.remove()};
   const draw=()=>{clear();const c=cur;if(!c||!$('#L-walk').checked||!WALK)return;const p=WALK.p[chBase(c)];const card=$('#chcard');
