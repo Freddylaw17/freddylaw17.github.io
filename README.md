@@ -21,10 +21,18 @@ This is the GitHub Pages user site (`freddylaw17.github.io`); its custom domain
 Every city on the home page gets one card in the London / New York style, and the cards are
 ordered by **churches per 10,000 residents, highest first**. When a new map is added, its card must have:
 
-1. A 1200 × 630 preview image in `previews/<city>.png`, drawn like London's: "ChurchMaps", the city
-   name, the number of areas, "N mapped", the legend title with a Lower–Higher ramp, the map's own
-   area colours and church points, and a one-line source credit. `tools/make_home_previews.js`
-   draws it from the live map page for any map built on the London/NYC template (add the city to its list).
+1. A thumbnail made specially for the home page, never a screenshot of the map: a 1200 × 630 PNG in
+   `previews/<city>.png`, drawn exactly like London's and New York's. Recipe:
+   - background `#eef0f5`; on the left at x = 45 px: "ChurchMaps" (30 px bold), the city name
+     (92 px bold, `#3b2a8c`, smaller only if it does not fit), the number of areas (37 px, `#4a4e69`),
+     a purple dot with "N mapped" (31 px), the legend title (29 px), the eight-step
+     `#ffffcc`→`#800026` ramp and "Lower / Higher" (23 px), and a one-line source credit at the bottom (16 px);
+   - on the right: the map's default area colours with white borders, grey for areas with few or no
+     residents, and the church points as purple dots with a white rim. No tiles, buttons or panels.
+   - For any map built on the London/NYC page template, add the city to `CITIES` in
+     `tools/make_home_previews.js` and run it (instructions at the top of the file): it reads the
+     colours and counts from the live page, so nothing is typed by hand. Tokyo has its own
+     `tokyo/tools/make_preview.js` in the same style.
 2. `<h2>` city name and the listings count; `N residents · source` on the next line.
 3. The rate block worded exactly as London's: the figure, "churches per 10,000 residents",
    and a basis line that starts "Based on N …" saying what was counted.
@@ -32,8 +40,11 @@ ordered by **churches per 10,000 residents, highest first**. When a new map is a
 
 The figure is worked out the same way for every city: the count in the basis line ÷ the residents
 on the card × 10,000, shown to two decimals (two significant figures below 0.1). Then insert the
-card in rank order and update the "Explore N free maps" count. The front page is English only.
+card in rank order. The front page is English only, and it never says how many cities or maps there
+are (in the intro, the notes or the meta descriptions) or lists the cities in a description, because
+new cities keep arriving.
 
 `tests/home_cards_check.js` (run by `.github/workflows/check-home.yml`) fails if any card breaks
-this layout, if a figure does not match its count and population, or if the order is wrong:
+this layout, if a figure does not match its count and population, if the order is wrong, or if the page
+states a number of cities or maps:
 `node tests/home_cards_check.js`.
