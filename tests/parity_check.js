@@ -61,7 +61,7 @@ const CITIES={
   return {p,errs}},
  async seoul(b,base){return seoulCheck(b,base,'/seoul/','강남구',/교회 [\d,]+곳 모두를 셉니다/,/필터의 영향을 받지 않습니다/,/서울 중간 행정동/,/순위 범위/)},
  async seoul_en(b,base){return seoulCheck(b,base,'/seoul/en/','Gangnam-gu',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle Seoul dong/,/Rank range/)},
- async paris(b,base){const {p,errs}=await open(b,base,'/paris/');
+ async paris_fr(b,base){const {p,errs}=await open(b,base,'/paris/fr/');
   ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
   await setSel(p,'#wm2','pov');ok(/Comparé avec/.test(await text(p,'#wlegend')),'legend names the second measure');
   await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
@@ -78,7 +78,7 @@ const CITIES={
   await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
   await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
   return {p,errs}},
- async paris_en(b,base){const {p,errs}=await open(b,base,'/paris/en/');
+ async paris(b,base){const {p,errs}=await open(b,base,'/paris/');
   ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
   await setSel(p,'#wm2','pov');ok(/Comparing with/.test(await text(p,'#wlegend')),'legend names the second measure');
   await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
