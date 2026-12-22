@@ -690,7 +690,7 @@ a{color:var(--accent)}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;padding:10px 18px;background:var(--panel);border-bottom:1px solid var(--line);z-index:900;position:relative}
 .title{font-family:var(--f-display);font-weight:800;font-size:var(--fs-4);line-height:1.05;letter-spacing:-.02em;margin:0}
 .title em{font-style:normal;color:var(--accent)}
-.title .pv{font:600 11px var(--f-body);letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:5px;padding:3px 7px;vertical-align:middle;margin-left:8px}
+.title .pv{white-space:nowrap;font:600 11px var(--f-body);letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:5px;padding:3px 7px;vertical-align:middle;margin-left:8px}
 .byline{font-size:var(--fs-1);color:var(--muted);margin-top:3px}.byline a{color:var(--muted)}
 .uxhdr{display:flex;gap:10px;align-items:center}
 .views{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;gap:2px}
@@ -760,7 +760,7 @@ select{width:100%;border:1px solid var(--line);background:var(--panel);border-ra
 .leaflet-bottom.leaflet-right{max-width:calc(100% - 480px)}.leaflet-control-attribution{text-align:right}
 .mapbtns{position:absolute;left:14px;bottom:14px;z-index:500;display:flex;gap:8px;flex-wrap:wrap}
 .pill{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;cursor:pointer;box-shadow:var(--shadow)}
-.card{position:absolute;top:12px;right:12px;bottom:12px;width:min(400px,calc(100% - 24px));z-index:700;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:auto;padding:18px 20px}
+.card{position:absolute;top:12px;right:12px;bottom:12px;width:min(400px,calc(100% - 24px));z-index:700;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:auto;padding:18px 20px} .card{z-index:1100}
 .card .x{position:sticky;top:0;float:right;border:1px solid var(--line);background:var(--panel);border-radius:999px;width:34px;height:34px;cursor:pointer;font-size:18px;line-height:1}
 .card .tag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:6px}
 .card .tag i{width:9px;height:9px;border-radius:50%}
@@ -800,7 +800,9 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
  .leaflet-bottom.leaflet-right{max-width:none}.sidetog{display:none}.wlegend{bottom:86px;left:8px}.mapbtns{left:8px;bottom:40px}.leaflet-control-attribution{font-size:9px}.zoomhint{top:8px;font-size:13px}.list{max-height:60vh}
  .card{inset:auto 0 0 0;width:auto;max-height:80%;border-radius:16px 16px 0 0}.fgrid{grid-template-columns:repeat(2,1fr)}
  .notice{padding:7px 12px}
-}
+.mapbtns{flex-wrap:nowrap;gap:6px}.mapbtns .pill{padding:7px 11px;font-size:13px}.wlegend{bottom:84px;max-height:calc(100% - 150px);overflow:auto} .sitelab{font-size:12px} }
+.sitelab{background:var(--panel);border:1.5px solid var(--ink);border-radius:999px;padding:3px 9px;font-weight:700;font-size:13px;box-shadow:var(--shadow);cursor:pointer;white-space:nowrap}.sitelab:before{display:none}
+.pick{list-style:none;margin:0;padding:0;min-width:200px}.pick button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:8px 2px;font-weight:600;color:var(--accent);cursor:pointer;font-size:14px}.pick small{display:block;color:var(--muted);font-weight:400}
 </style>
 <!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script>
 <body>
@@ -917,7 +919,7 @@ const BV={};BORO.forEach(b=>{BV[b]={};Object.keys(MEAS).forEach(k=>{if(k=='none'
 
 /* ---------- map */
 const SGB=[[24.93,54.98],[25.36,55.62]];
-const map=L.map('map',{zoomControl:false,minZoom:10,maxZoom:18,zoomSnap:.25,attributionControl:true,maxBounds:[[24.3,54.5],[25.8,56.6]]});
+const map=L.map('map',{zoomControl:false,minZoom:9,maxZoom:18,zoomSnap:.25,attributionControl:true,maxBounds:[[24.3,54.5],[25.8,56.6]]});
 L.control.zoom({position:'bottomright'}).addTo(map);map.attributionControl.setPrefix('');
 map.attributionControl.addAttribution('Data: Dubai Statistics Center (via citypopulation.de), Dubai Municipality community divisions, church websites, © OpenStreetMap contributors (ODbL)');
 ['psat','pnta','pbor','ppts'].forEach((p,i)=>{map.createPane(p).style.zIndex=300+i*20});map.createPane('plyr').style.zIndex=350;map.getPane('pbor').style.pointerEvents='none';
@@ -953,7 +955,17 @@ borLayer.eachLayer(l=>{const n=l.feature.properties.n,c=l.feature.properties.c||
 function labZ(){if(!$('#xlab').checked)return;const z=map.getZoom()>=12;if(z&&!map.hasLayer(labLayer))labLayer.addTo(map);if(!z&&map.hasLayer(labLayer))map.removeLayer(labLayer)}labZ();
 const PLACED={building:'at the church building, as mapped on OpenStreetMap.',compound:'approximate: inside its church compound, not at its own hall. Dots in a compound are spread a few metres apart so each can be tapped.',none:'not placed: its site is not confirmed in an open source.'};
 const ptLayer=L.layerGroup();
-D.cong.forEach(c=>{if(c.la==null)return;c.mk=L.circleMarker([c.la,c.lo],{pane:'ppts'});c.mk.bindTooltip(esc(c.n),{direction:'top',offset:[0,-4]});c.mk.on('click',e=>{L.DomEvent.stopPropagation(e);openCong(c)})});
+D.cong.forEach(c=>{if(c.la==null)return;c.mk=L.circleMarker([c.la,c.lo],{pane:'ppts'});c.mk.bindTooltip(esc(c.n),{direction:'top',offset:[0,-4]});c.mk.on('click',e=>{L.DomEvent.stopPropagation(e);pickCong(c)})});
+function pickCong(c){const P=map.latLngToContainerPoint([c.la,c.lo]);const near=F.filter(x=>x.mk&&map.hasLayer(x.mk)&&map.latLngToContainerPoint([x.la,x.lo]).distanceTo(P)<=16);
+ map.eachLayer(l=>{if(l.getTooltip&&l.getTooltip()&&!l.getTooltip().options.permanent)l.closeTooltip()});
+ if(near.length<2){openCong(c);return}
+ const ul=document.createElement('ul');ul.className='pick';near.forEach(x=>{const li=document.createElement('li'),b=document.createElement('button');b.innerHTML=esc(x.n)+'<small>'+esc(x.fm)+' · '+(x.ti=='d'?'building':'congregation')+'</small>';b.onclick=()=>{map.closePopup();openCong(x)};li.appendChild(b);ul.appendChild(li)});
+ L.popup({maxWidth:280,autoPanPadding:[20,20]}).setLatLng([c.la,c.lo]).setContent(ul).openOn(map)}
+const SITES=[['Oud Metha compound',25.2398,55.3164,'Oud Metha church compound','left'],['Jebel Ali Churches Complex',25.02625,55.114,'Jebel Ali Churches Complex','right']];
+const siteLayer=L.layerGroup(SITES.map(t=>{const n=D.cong.filter(c=>c.site==t[3]).length;const m=L.circleMarker([t[1],t[2]],{radius:0,opacity:0,fillOpacity:0,interactive:false});
+ m.bindTooltip(esc(t[0])+' · '+n,{permanent:true,direction:t[4],offset:[t[4]=='left'?-10:10,0],className:'sitelab',interactive:true});
+ m.on('add',()=>{const el=m.getTooltip().getElement();if(el){el.style.pointerEvents='auto';el.onclick=ev=>{ev.stopPropagation();map.setView([t[1],t[2]],17)}}});return m}));
+function siteZ(){if(map.getZoom()<15){if(!map.hasLayer(siteLayer))siteLayer.addTo(map)}else if(map.hasLayer(siteLayer))map.removeLayer(siteLayer)}
 const LY=D.lay;
 const subLayer=L.layerGroup(LY.lines.map(x=>L.polyline(x.g.map(q=>q.map(p=>[p[1],p[0]])),{pane:'plyr',color:x.c,weight:2.6,opacity:.95,interactive:false})));
 const stLayer=L.layerGroup();
@@ -991,8 +1003,8 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString()+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/dubai · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='dubai_church_map.png';a.click()},'image/png')}
-const SMALL=matchMedia('(max-width:860px)').matches;
-function fit(){map.fitBounds(SGB,{paddingTopLeft:[SMALL?8:230,8],paddingBottomRight:[8,SMALL?40:8]})}fit();
+const SMALL=matchMedia('(max-width:860px)').matches;setTimeout(siteZ,0);
+function fit(){map.fitBounds(SMALL?[[24.99,55.06],[25.31,55.45]]:SGB,{paddingTopLeft:[SMALL?8:230,8],paddingBottomRight:[8,SMALL?40:8]})}fit();
 
 /* ---------- filters */
 function pass(c){if(S.den&&c.g!=S.den)return false;if(S.tier&&c.ti!=S.tier)return false;if(S.bor&&c.b!=S.bor)return false;if(S.prec&&c.p!=S.prec)return false;if(S.lang&&!c.L.includes(S.lang))return false;
@@ -1003,7 +1015,7 @@ const CHM=new Set(['ch','chu']);
 function scopeNote(){if(S.m=='none'||!anyFilter())return '';return '<div class="scope" role="note">'+(CHM.has(S.m)?'Area colours still count all '+D.cong.length.toLocaleString()+' churches, not only the '+F.length.toLocaleString()+' in your list.':'Area colours come from public data and are not affected by your filters.')+' Filters change the list and the dots only.</div>'}
 const MED={};function medOf(k){if(k in MED)return MED[k];const v=NT.map(n=>nv(n,k)).filter(x=>x!=null).sort((a,b)=>a-b);return MED[k]=v.length?(v.length%2?v[(v.length-1)/2]:(v[v.length/2-1]+v[v.length/2])/2):null}
 function sorted(){const k=S.sort;return F.slice().sort((a,b)=>(k=='g'?a.fm.localeCompare(b.fm):String(a[k]||'~').localeCompare(String(b[k]||'~')))||a.n.localeCompare(b.n))}
-function ptsVisible(){return S.pts=='none'?false:S.pts=='all'||S.force||S.m=='none'||map.getZoom()>=11}
+function ptsVisible(){return S.pts!='none'}
 function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none');const z=map.getZoom();
   if(vis){F.forEach(c=>{if(!c.mk)return;const sel=S.sel==c.id;c.mk.setStyle({radius:sel?8:dark?(z>=13?4.5:3):(z>=13?6:4.5),fillColor:dark?'#17192a':DEN[c.g][1],fillOpacity:1,color:sel?'#17192a':'#fff',weight:sel?3:1});ptLayer.addLayer(c.mk)});if(!map.hasLayer(ptLayer))map.addLayer(ptLayer)}
   else if(map.hasLayer(ptLayer))map.removeLayer(ptLayer);
@@ -1143,7 +1155,7 @@ $('#shownow').onclick=()=>{S.force=true;drawPts()};
 $('#bpts').onclick=()=>{S.pts=S.pts=='none'?'all':'none';$('#wpts').value=S.pts;drawPts()};
 $('#blegend').onclick=()=>{const h=!$('#wlegend').hidden;$('#wlegend').hidden=h;$('#blegend').textContent=h?'Show legend ▴':'Hide legend ▾'};
 $('#sidetog').onclick=()=>{const h=$('#app').classList.toggle('noside');$('#sidetog').textContent=h?'▶ Show panel':'◀ Hide panel';$('#sidetog').setAttribute('aria-expanded',!h);map.invalidateSize()};
-map.on('zoomend',()=>{drawPts();labZ();if($('#xst').value!='none')drawSt();if($('#xnh').value)drawNh()});
+map.on('zoomend',()=>{siteZ();drawPts();labZ();if($('#xst').value!='none')drawSt();if($('#xnh').value)drawNh()});
 $('#uxcopy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#uxcopy').textContent='Link copied'}catch(e){$('#uxcopy').textContent='Copy failed'}setTimeout(()=>$('#uxcopy').textContent='Copy link',1500)};
 function hash(){const p=new URLSearchParams();if(S.view!='map')p.set('v',S.view);if(S.m!='road')p.set('m',S.m);if(S.unit!='nta')p.set('u',S.unit);if(S.m2)p.set('m2',S.m2);if(S.cc)p.set('cc','1');{const ly=($('#xsub').checked?'s':'')+({all:'t',ada:'a'}[$('#xst').value]||'')+$('#xsc').value+$('#xnh').value;if(ly)p.set('ly',ly)}if(S.den)p.set('d',S.den);if(S.tier)p.set('t',S.tier);if(S.bor)p.set('b',S.bor);if(S.lang)p.set('l',S.lang);if(S.q)p.set('q',S.q);if(S.sel)p.set('c',S.sel);
   const h=p.toString();history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}
