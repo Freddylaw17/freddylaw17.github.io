@@ -1,9 +1,9 @@
-// Checks for the Frankfurt Rhine-Main map, German (/frankfurt/) and English (/frankfurt/en/):
+// Checks for the Frankfurt Rhine-Main map, English (/frankfurt/) and German (/frankfurt/de/):
 //   1. the London legend and filter behaviour (No colour first, × in the legend, pressed colours, filter notes, middle-area line);
 //   2. church and area cards, Findings and Method pages open without a JavaScript error;
 //   3. the four usage events reach the Google tag;
 //   4. no phone numbers or e-mail addresses in the page data; every church has a family and an area;
-//   5. the German page has no leftover English interface text, and the two pages link to each other (hreflang).
+//   5. the language button keeps filters and map view; the German page has no leftover English interface text, and the two pages link to each other (hreflang).
 // Requests to other sites are blocked, so the result does not depend on the network.
 // Run from the repository root:  node tests/frankfurt_check.js   (needs: npm i --no-save playwright@1)
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
@@ -17,9 +17,9 @@ const setSel=(p,sel,v)=>p.evaluate(([s,v])=>{const o=document.querySelector(s);o
 const click=(p,sel)=>p.evaluate(s=>{const b=document.querySelector(s);if(!b)throw new Error('missing '+s);b.click()},sel);
 const text=(p,sel)=>p.evaluate(s=>{const e=document.querySelector(s);return e?e.innerText.replace(/\s+/g,' '):''},sel);
 const L={
- de:{url:'/frankfurt/',other:'https://churchmaps.org/frankfurt/en/',lang:'de',cmp:/Vergleich mit/i,all:/zählen weiterhin alle [\d.]+ Kirchen, nicht nur die [\d.]+ in Ihrer Liste/,
+ de:{url:'/frankfurt/de/',other:'https://churchmaps.org/frankfurt/',lang:'de',cmp:/Vergleich mit/i,all:/zählen weiterhin alle [\d.]+ Kirchen, nicht nur die [\d.]+ in Ihrer Liste/,
      notaff:/hängen nicht von Ihren Filtern ab/,mid:/im mittleren Gebiet der Region/,range:/Rangspanne/},
- en:{url:'/frankfurt/en/',other:'https://churchmaps.org/frankfurt/',lang:'en',cmp:/Comparing with/,all:/still count all [\d,]+ churches, not only the [\d,]+ in your list/,
+ en:{url:'/frankfurt/',other:'https://churchmaps.org/frankfurt/de/',lang:'en',cmp:/Comparing with/,all:/still count all [\d,]+ churches, not only the [\d,]+ in your list/,
      notaff:/not affected by your filters/,mid:/in the middle area of the region/,range:/Rank range/}};
 const ENGLISH_UI=/\b(Churches|Areas|Layers|Findings|Copy link|Copy list|Hide legend|Export image|Zoom in to see|Show them now|All families|Evidence|Placed|Lowest|Highest|Darker areas|too uncertain|Sort: name|Directions|Report a correction)\b/;
 (async()=>{const s=await serve(),base='http://127.0.0.1:'+s.address().port,b=await chromium.launch();
@@ -60,6 +60,10 @@ const ENGLISH_UI=/\b(Churches|Areas|Layers|Findings|Copy link|Copy list|Hide leg
      const m=ui.match(ENGLISH_UI);ok(!m,'no leftover English interface text on the German page'+(m?': '+m[0]:''))}
    const ev=await p.evaluate(()=>(window.dataLayer||[]).filter(a=>a[0]==='event').map(a=>a[1]));
    for(const e of ['search','select_content','export_image','share'])ok(ev.includes(e),'usage event "'+e+'" is sent');
+   await setSel(p,'#fd','B');await p.evaluate(()=>{S.sel=null;$('#card').hidden=true;hash();map.setView([50.11,8.68],13)});await p.waitForTimeout(300);
+   await Promise.all([p.waitForURL(u=>!u.pathname.endsWith(c.url)||false,{timeout:8000}).catch(()=>{}),click(p,'#uxlang')]);await p.waitForTimeout(2500);
+   const sw=await p.evaluate(()=>({path:location.pathname,d:S.den,z:map.getZoom(),c:map.getCenter(),h:location.hash}));
+   ok(sw.path===new URL(c.other).pathname&&sw.d==='B'&&sw.z===13&&Math.abs(sw.c.lat-50.11)<.01,'language button opens the other language with the same filter and map view');
   }catch(e){ok(false,'check stopped: '+e.message.split('\n')[0])}
   ok(!errs.length,'no JavaScript error'+(errs.length?': '+errs[0]:''));await p.close()}
  const csv=fs.readFileSync(path.join(ROOT,'frankfurt/data/frankfurt_churches.csv'),'utf8');
