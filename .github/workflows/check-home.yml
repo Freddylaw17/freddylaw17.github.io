@@ -1,0 +1,30 @@
+name: Home page card checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'previews/**'
+      - 'tests/home_cards_check.js'
+      - '.github/workflows/check-home.yml'
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'previews/**'
+      - 'tests/home_cards_check.js'
+      - '.github/workflows/check-home.yml'
+permissions:
+  contents: read
+jobs:
+  home:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: London-style cards, ordered by churches per 10,000 residents
+        run: node tests/home_cards_check.js
