@@ -97,14 +97,24 @@ footer{padding:0 24px 40px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Church Maps","url":"https://churchmaps.org/","description":"Free, open church maps of London, New York City, Hong Kong, Singapore, Seoul, Tokyo, Shenzhen and Dubai, with census and community data. For churches, mission agencies and researchers.","inLanguage":"en","author":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"hasPart":[{"@type":"WebPage","name":"5000 London Churches and London Data","url":"https://churchmaps.org/london/"},{"@type":"WebPage","name":"New York City Churches and Community Data","url":"https://churchmaps.org/nyc/"},{"@type":"WebPage","name":"Hong Kong 1500 Churches and Community Data","url":"https://churchmaps.org/hk/"},{"@type":"WebPage","name":"Singapore Churches and Singapore Data","url":"https://churchmaps.org/singapore/"},{"@type":"WebPage","name":"Seoul Churches and Seoul Data","url":"https://churchmaps.org/seoul/en/"},{"@type":"WebPage","name":"Sydney Churches and Sydney Data","url":"https://churchmaps.org/sydney/"},{"@type":"WebPage","name":"ChurchMaps Tokyo","url":"https://churchmaps.org/tokyo/"},{"@type":"WebPage","name":"Shenzhen Churches and City Data","url":"https://churchmaps.org/shenzhen/"},{"@type":"WebPage","name":"Dubai Churches and Dubai Data","url":"https://churchmaps.org/dubai/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Church Maps","url":"https://churchmaps.org/","description":"Free, open church maps of London, New York City, Hong Kong, Singapore, Seoul, Tokyo, Shenzhen and Dubai, with census and community data. For churches, mission agencies and researchers.","inLanguage":"en","author":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"hasPart":[{"@type":"WebPage","name":"5000 London Churches and London Data","url":"https://churchmaps.org/london/"},{"@type":"WebPage","name":"New York City Churches and Community Data","url":"https://churchmaps.org/nyc/"},{"@type":"WebPage","name":"Hong Kong 1500 Churches and Community Data","url":"https://churchmaps.org/hk/"},{"@type":"WebPage","name":"Singapore Churches and Singapore Data","url":"https://churchmaps.org/singapore/"},{"@type":"WebPage","name":"Seoul Churches and Seoul Data","url":"https://churchmaps.org/seoul/"},{"@type":"WebPage","name":"Sydney Churches and Sydney Data","url":"https://churchmaps.org/sydney/"},{"@type":"WebPage","name":"ChurchMaps Tokyo","url":"https://churchmaps.org/tokyo/"},{"@type":"WebPage","name":"Shenzhen Churches and City Data","url":"https://churchmaps.org/shenzhen/"},{"@type":"WebPage","name":"Dubai Churches and Dubai Data","url":"https://churchmaps.org/dubai/"}]}</script>
 </head>
 <body>
 <main>
   <h1>Church Maps</h1>
-  <p class="lead">Explore nine free maps of churches, population and community data.</p>
+  <p class="lead">Explore eleven free maps of churches, population and community data.</p>
   <div class="summary"><strong>Most churches per 10,000 residents first</strong><span>Coverage varies by city</span></div>
   <div class="grid">
+    <a class="card" href="/frankfurt/">
+      <img src="previews/frankfurt.png?v=2" width="1200" height="630" alt="Map of the Frankfurt Rhine-Main region: 587 areas shaded by the Church Presence Gap Index, with 3,111 church points">
+      <div class="copy">
+        <div class="city"><h2>Frankfurt Rhine-Main</h2><span class="count">3,111 listings</span></div>
+        <p class="pop">5,746,346 residents · 2022 Census</p>
+        <div class="rate"><strong>5.41</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 3,111 churches and chapels with a public source, village chapels included</small></span></div>
+        <p class="desc">Explore 587 towns and city districts in 26 cities and districts with census, housing, growth and walking-distance data. In English and German.</p>
+        <div class="action"><span class="go">Open Frankfurt Rhine-Main map</span></div>
+      </div>
+    </a>
     <a class="card" href="/london/">
       <img src="previews/london.png" width="1200" height="630" alt="Map of London wards shaded by the Church Presence Gap Index, with 5,090 church points">
       <div class="copy">
@@ -125,7 +135,7 @@ footer{padding:0 24px 40px;color:var(--muted)}
         <div class="action"><span class="go">Open Sydney map</span></div>
       </div>
     </a>
-    <a class="card" href="/seoul/en/">
+    <a class="card" href="/seoul/">
       <img src="previews/seoul.png?v=2" width="1200" height="630" alt="Map of Seoul: 425 dongs shaded by the Church Presence Gap Index, with 3,207 church points">
       <div class="copy">
         <div class="city"><h2>Seoul</h2><span class="count">3,296 listings</span></div>
@@ -153,6 +163,16 @@ footer{padding:0 24px 40px;color:var(--muted)}
         <div class="rate"><strong>2.10</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 1,555 listings, 99 without a map pin</small></span></div>
         <p class="desc">Explore 18 districts and 452 constituency areas with census, housing and MTR data.</p>
         <div class="action"><span class="go">Open Hong Kong map</span></div>
+      </div>
+    </a>
+    <a class="card" href="/paris/">
+      <img src="previews/paris.png?v=2" width="1200" height="630" alt="Map of Paris and the inner ring: 2,752 neighbourhoods shaded by the Church Presence Gap Index, with 1,185 church points">
+      <div class="copy">
+        <div class="city"><h2>Paris</h2><span class="count">1,185 listings</span></div>
+        <p class="pop">6,862,396 residents · 2022 Census</p>
+        <div class="rate"><strong>1.73</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 1,185 listings in Paris and the inner ring; 53 placed at a neighbourhood centre</small></span></div>
+        <p class="desc">Explore 2,752 neighbourhoods across Paris and its three inner départements with poverty, social housing, growth and walking-distance data.</p>
+        <div class="action"><span class="go">Open Paris map</span></div>
       </div>
     </a>
     <a class="card" href="/singapore/">
@@ -198,7 +218,7 @@ footer{padding:0 24px 40px;color:var(--muted)}
   </div>
   <details id="counts">
     <summary>How to read the figures</summary>
-    <p>We divide each city’s eligible records from December 2026 by the population shown on its card, then multiply by 10,000. All nine cards are ordered by churches per 10,000 residents, from highest to lowest. Sources and definitions vary, so the rates cannot tell us which city has the greatest need. Each map has its own colour legend.</p>
+    <p>We divide each city’s eligible records from December 2026 by the population shown on its card, then multiply by 10,000. All eleven cards are ordered by churches per 10,000 residents, from highest to lowest. Sources and definitions vary, so the rates cannot tell us which city has the greatest need. Each map has its own colour legend.</p>
     <ul>
       <li><a href="/research/#london">London</a> has 5,090 listings. The rate uses the 3,335 churches counted at confirmed worship locations in the ward data. Several churches may share one venue.</li>
       <li><a href="/research/#nyc">New York City</a> and <a href="/research/#hk">Hong Kong</a> use all 2,644 and 1,555 listings respectively, including 176 and 99 without coordinates that the maps cannot show. The Hong Kong population is the sum of the 18 district figures.</li>

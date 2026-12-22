@@ -13,6 +13,8 @@ const CITIES={
  singapore:{page:'singapore/',name:'Singapore',areas:'332 subzones',legend:'Church Presence Gap Index',attr:'SingStat · URA · Commissioner of Charities · © OpenStreetMap contributors'},
  sydney:{page:'sydney/',name:'Sydney',areas:'359 local areas',legend:'Church Presence Gap Index',attr:'ABS (CC BY 4.0) · ACNC · © OpenStreetMap contributors',resOnly:true},
  seoul:{page:'seoul/en/',name:'Seoul',areas:'425 dongs',legend:'Church Presence Gap Index',attr:'Seoul Metropolitan Government · church directories · © OpenStreetMap contributors'},
+ paris:{page:'paris/',name:'Paris',areas:'2,752 neighbourhoods',legend:'Church Presence Gap Index',attr:'INSEE · IGN · Île-de-France Mobilités · © OpenStreetMap contributors'},
+ frankfurt:{page:'frankfurt/',name:'Frankfurt',areas:'Rhine-Main · 587 areas',legend:'Church Presence Gap Index',attr:'Zensus 2022 · BKG · Wikidata · © OpenStreetMap contributors'},
  dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
