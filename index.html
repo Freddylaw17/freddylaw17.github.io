@@ -97,7 +97,7 @@ footer{padding:0 24px 40px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Church Maps","url":"https://churchmaps.org/","description":"Free, open maps of churches in world cities, set against census and community data. Every listing has a public source, and each map states what it counts and what is likely missing. For churches, mission agencies and researchers.","inLanguage":"en","author":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"hasPart":[{"@type":"WebPage","name":"Toronto Churches and Toronto Data","url":"https://churchmaps.org/toronto/"},{"@type":"WebPage","name":"5000 London Churches and London Data","url":"https://churchmaps.org/london/"},{"@type":"WebPage","name":"New York City Churches and Community Data","url":"https://churchmaps.org/nyc/"},{"@type":"WebPage","name":"Hong Kong 1500 Churches and Community Data","url":"https://churchmaps.org/hk/"},{"@type":"WebPage","name":"Singapore Churches and Singapore Data","url":"https://churchmaps.org/singapore/"},{"@type":"WebPage","name":"Seoul Churches and Seoul Data","url":"https://churchmaps.org/seoul/"},{"@type":"WebPage","name":"Sydney Churches and Sydney Data","url":"https://churchmaps.org/sydney/"},{"@type":"WebPage","name":"ChurchMaps Tokyo","url":"https://churchmaps.org/tokyo/"},{"@type":"WebPage","name":"Shenzhen Churches and City Data","url":"https://churchmaps.org/shenzhen/"},{"@type":"WebPage","name":"Dubai Churches and Dubai Data","url":"https://churchmaps.org/dubai/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Church Maps","url":"https://churchmaps.org/","description":"Free, open maps of churches in world cities, set against census and community data. Every listing has a public source, and each map states what it counts and what is likely missing. For churches, mission agencies and researchers.","inLanguage":"en","author":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"hasPart":[{"@type":"WebPage","name":"Toronto Churches and Toronto Data","url":"https://churchmaps.org/toronto/"},{"@type":"WebPage","name":"5000 London Churches and London Data","url":"https://churchmaps.org/london/"},{"@type":"WebPage","name":"New York City Churches and Community Data","url":"https://churchmaps.org/nyc/"},{"@type":"WebPage","name":"Hong Kong 1500 Churches and Community Data","url":"https://churchmaps.org/hk/"},{"@type":"WebPage","name":"Singapore Churches and Singapore Data","url":"https://churchmaps.org/singapore/"},{"@type":"WebPage","name":"Seoul Churches and Seoul Data","url":"https://churchmaps.org/seoul/"},{"@type":"WebPage","name":"Sydney Churches and Sydney Data","url":"https://churchmaps.org/sydney/"},{"@type":"WebPage","name":"ChurchMaps Tokyo","url":"https://churchmaps.org/tokyo/"},{"@type":"WebPage","name":"Shenzhen Churches and City Data","url":"https://churchmaps.org/shenzhen/"},{"@type":"WebPage","name":"Dubai Churches and Dubai Data","url":"https://churchmaps.org/dubai/"},{"@type":"WebPage","name":"Istanbul Churches and Istanbul Data","url":"https://churchmaps.org/istanbul/"}]}</script>
 </head>
 <body>
 <main>
@@ -195,6 +195,16 @@ footer{padding:0 24px 40px;color:var(--muted)}
         <div class="action"><span class="go">Open Paris map</span></div>
       </div>
     </a>
+    <a class="card" href="/amsterdam/">
+      <img src="previews/amsterdam.png" width="1200" height="630" alt="Map of Amsterdam: 110 districts shaded by the Church Presence Gap Index, with 143 church points">
+      <div class="copy">
+        <div class="city"><h2>Amsterdam</h2><span class="count">143 listings</span></div>
+        <p class="pop">931,290 residents · 1 January 2024 (CBS)</p>
+        <div class="rate"><strong>1.54</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 143 churches with a public source</small></span></div>
+        <p class="desc">Explore 110 districts of Amsterdam and Weesp with need, social housing, growth and walking access. In English and Dutch.</p>
+        <div class="action"><span class="go">Open Amsterdam map</span></div>
+      </div>
+    </a>
     <a class="card" href="/singapore/">
       <img src="previews/singapore.png?v=3" width="1200" height="630" alt="Map of Singapore: 332 subzones shaded by the Church Presence Gap Index, with 577 church points">
       <div class="copy">
@@ -213,6 +223,16 @@ footer{padding:0 24px 40px;color:var(--muted)}
         <div class="rate"><strong>0.45</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 436 listings from a partial directory</small></span></div>
         <p class="desc">Explore 23 special wards, household data and worship times. Coverage varies by denomination.</p>
         <div class="action"><span class="go">Open Tokyo map</span></div>
+      </div>
+    </a>
+    <a class="card" href="/istanbul/">
+      <img src="previews/istanbul.png" width="1200" height="630" alt="Map of Istanbul: 963 neighbourhoods shaded by distance to the nearest church, with 172 church points">
+      <div class="copy">
+        <div class="city"><h2>Istanbul</h2><span class="count">175 churches</span></div>
+        <p class="pop">15,907,951 residents · end of 2022</p>
+        <div class="rate"><strong>0.11</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 175 historic and recognised churches with a public source</small></span></div>
+        <p class="desc">Explore 963 neighbourhoods with population, growth and distance to the nearest church, in English and Turkish.</p>
+        <div class="action"><span class="go">Open Istanbul map</span></div>
       </div>
     </a>
     <a class="card" href="/mumbai/">
@@ -255,6 +275,7 @@ footer{padding:0 24px 40px;color:var(--muted)}
       <li><a href="/research/#tokyo">Tokyo</a> uses 436 listings across the 23 special wards and 9,796,723 registered residents on 1 January 2026. The figure of 0.45 counts only listed churches. Coverage varies by denomination.</li>
       <li><a href="/mumbai/">Mumbai</a> counts all 126 listings in Greater Mumbai (86 Catholic parishes from the Archdiocese of Bombay directory and 40 other churches from OpenStreetMap) against 12,442,373 residents at the 2011 Census, the latest held. Most Protestant, Pentecostal and Orthodox congregations are not yet listed, so the figure is far below the real number.</li>
       <li><a href="/research/#shenzhen">Shenzhen</a> counts 56 public church buildings in the ten districts, excluding the Shenshan zone. Registered meeting points and house churches are outside the directory.</li>
+      <li><a href="/istanbul/">Istanbul</a> counts 175 Orthodox, Armenian, Syriac, Catholic, Anglican and Protestant churches with a public source against 15,907,951 residents at the end of 2022 (TÜİK address-based register). House churches and private gatherings are left out.</li>
       <li><a href="/dubai/">Dubai</a> counts the 11 church buildings on its two licensed church sites, not the more than 100 congregations that share them, against 3,654,991 residents at the end of 2023 (Dubai Statistics Center).</li>
     </ul>
   </details>
