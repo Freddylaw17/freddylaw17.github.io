@@ -1,0 +1,63 @@
+// Checks the city cards on the churchmaps.org home page (index.html) follow the house rule
+// set by Freddy on 22 Dec 2026: every card uses the London / New York layout, and the cards
+// are ordered by churches per 10,000 residents, highest first. See README.md, "Home page cards".
+// Run from the repository root: node tests/home_cards_check.js   (no browser needed)
+const fs=require('fs'),path=require('path');
+const ROOT=path.join(__dirname,'..');
+const html=fs.readFileSync(path.join(ROOT,'index.html'),'utf8');
+const errors=[];const fail=(card,msg)=>errors.push((card?card+': ':'')+msg);
+const num=s=>Number(String(s).replace(/,/g,''));
+const text=s=>s.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+
+// Front page is English only (Freddy 22 Dec 2026): no Chinese, Japanese or Korean script.
+const cjk=html.match(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\uf900-\ufaff]/);
+if(cjk)fail('','non-English script on the home page: '+cjk[0]);
+
+const grid=html.slice(html.indexOf('<div class="grid">'),html.indexOf('<details id="counts">')).replace(/<\/div>\s*$/,'');
+const cards=grid.split(/(?=<a class="card)/).slice(1);
+if(cards.length<2)fail('','fewer than two city cards found');
+const rates=[];
+for(const c of cards){
+  const name=(c.match(/<h2>([\s\S]*?)<\/h2>/)||[])[1];
+  const id=name?text(name):'(card without h2)';
+  if(!name){fail(id,'missing <h2> city name');continue}
+  if(!/^<a class="card" href="\/[a-z-]+\/(?:[a-z]{2}\/)?"/.test(c))fail(id,'card must be <a class="card" href="/city/"> (no "wide" or other variants), linking to the English main address');
+  if(!/<\/div>\s*<\/div>\s*<\/a>\s*$/.test(c.trim()))fail(id,'card markup is not closed with </div></div></a>');
+  // 1. Preview panel: a 1200 x 630 PNG drawn in the London style (tools/make_home_previews.js or the city's own tool)
+  const img=c.match(/<img src="([^"?]+)(?:\?[^"]*)?" width="1200" height="630" alt="([^"]+)">/);
+  if(!img)fail(id,'needs <img src="previews/<city>.png" width="1200" height="630" alt="..."> as the first element');
+  else{
+    const f=path.join(ROOT,img[1].replace(/^\//,''));
+    if(!fs.existsSync(f))fail(id,'preview image not found: '+img[1]);
+    else{const b=fs.readFileSync(f);if(b.readUInt32BE(16)!==1200||b.readUInt32BE(20)!==630)fail(id,'preview image is not 1200 x 630: '+img[1])}
+  }
+  // 2. Name and listings
+  if(!/<div class="city"><h2>[^<]+<\/h2><span class="count">[\d,]+ [a-z ]+<\/span><\/div>/.test(c))fail(id,'city line must be <h2>City</h2><span class="count">N listings</span>');
+  // 3. Residents and source
+  const pop=c.match(/<p class="pop">([\d,]+) residents · ([^<]+)<\/p>/);
+  if(!pop)fail(id,'needs <p class="pop">N residents · source</p>');
+  // 4. Rate block, worded as London's, with the basis count stated
+  const rate=c.match(/<div class="rate"><strong>([\d.]+)<\/strong><span class="unit">churches per 10,000 residents<small(?: lang="en")?>Based on (?:all )?([\d,]+) ([^<]+)<\/small><\/span><\/div>/);
+  if(!rate){fail(id,'rate block must read <strong>X</strong> "churches per 10,000 residents" <small>Based on N ...</small>');continue}
+  // 5. Description and button
+  if(!/<p class="desc">[^<]+<\/p>/.test(c))fail(id,'needs a one-line <p class="desc">');
+  const go=c.match(/<span class="go">Open ([^<]+) map<\/span>/);
+  if(!go)fail(id,'button must read "Open <City> map"');
+  // Same calculation everywhere: basis count / residents on the card x 10,000,
+  // two decimals (or two significant figures below 0.1).
+  if(pop){
+    const v=num(rate[2])/num(pop[1])*1e4;
+    const want=v>=0.1?v.toFixed(2):v.toPrecision(2);
+    if(rate[1]!==want)fail(id,`shows ${rate[1]} but ${rate[2]} / ${pop[1]} x 10,000 = ${want}`);
+  }
+  rates.push([id,Number(rate[1])]);
+}
+for(let i=1;i<rates.length;i++)if(rates[i][1]>rates[i-1][1])
+  fail('','order: '+rates[i][0]+' ('+rates[i][1]+') must come before '+rates[i-1][0]+' ('+rates[i-1][1]+'); cards are ordered by churches per 10,000 residents, highest first');
+if(!/<div class="summary"><strong>Most churches per 10,000 residents first<\/strong>/.test(html))fail('','summary line must say "Most churches per 10,000 residents first"');
+const words=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
+const lead=html.match(/<p class="lead">Explore (\w+) free maps/);
+if(!lead||(words.indexOf(lead[1])!==cards.length&&num(lead[1])!==cards.length))fail('','lead must say "Explore '+(words[cards.length]||cards.length)+' free maps"');
+
+if(errors.length){console.error('Home page card check failed:\n- '+errors.join('\n- '));process.exit(1)}
+console.log('Home page cards OK: '+rates.map(r=>r[0]+' '+r[1]).join(' > '));
