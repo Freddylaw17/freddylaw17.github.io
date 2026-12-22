@@ -29,7 +29,7 @@ Key facts (December 2026):
 - [Shenzhen church map 深圳教堂地图](https://churchmaps.org/shenzhen/): Shenzhen Churches and City Data 深圳教会与城市数据
 - [New York church map](https://churchmaps.org/nyc/): New York Churches and New York Data
 - [Singapore church map](https://churchmaps.org/singapore/): Singapore Churches and Singapore Data
-- [Frankfurt Rhine-Main church map](https://churchmaps.org/frankfurt/en/): Frankfurt Rhine-Main Churches and Regional Data (German: https://churchmaps.org/frankfurt/)
+- [Frankfurt Rhine-Main church map](https://churchmaps.org/frankfurt/): Frankfurt Rhine-Main Churches and Regional Data (German: https://churchmaps.org/frankfurt/de/)
 - [Seoul church map 서울 교회 지도](https://churchmaps.org/seoul/): Seoul Churches and Seoul Data 서울 교회와 서울 데이터 (English: https://churchmaps.org/seoul/en/)
 
 - [Tokyo church map 東京23区の教会地図](https://churchmaps.org/tokyo/)
