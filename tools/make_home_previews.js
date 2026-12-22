@@ -16,6 +16,7 @@ const CITIES={
  paris:{page:'paris/',name:'Paris',areas:'2,752 neighbourhoods',legend:'Church Presence Gap Index',attr:'INSEE · IGN · Île-de-France Mobilités · © OpenStreetMap contributors'},
  frankfurt:{page:'frankfurt/',name:'Frankfurt',areas:'Rhine-Main · 587 areas',legend:'Church Presence Gap Index',attr:'Zensus 2022 · BKG · Wikidata · © OpenStreetMap contributors'},
  geneva:{page:'geneva/',name:'Grand Genève',areas:'224 communes and sectors',legend:'Church Presence Gap Index',attr:'FSO · OCSTAT · swisstopo · INSEE · IGN · © OpenStreetMap contributors'},
+ amsterdam:{page:'amsterdam/',name:'Amsterdam',size:66,areas:'110 districts',legend:'Church Presence Gap Index',attr:'CBS · Kadaster/PDOK · church lists · © OpenStreetMap contributors'},
  dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
@@ -28,7 +29,7 @@ async function grab(page,cfg){
 }
 function html(cfg,d){
  const pinned=d.pts.length,dot=cfg.dot?cfg.dot(pinned):pinned.toLocaleString('en-GB')+' mapped';
- const size=cfg.name.length<=8?92:cfg.name.length<=10?80:62;
+ const size=cfg.size||(cfg.name.length<=8?92:cfg.name.length<=10?80:62);
  return `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#eef0f5;font-family:"DejaVu Sans",Verdana,sans-serif;color:#17192a}
 canvas{position:absolute;left:0;top:0}.t{position:absolute;left:45px}</style><canvas id="c" width="1200" height="630"></canvas>
 <div class="t" style="top:88px;font-size:30px;font-weight:700">ChurchMaps</div>
