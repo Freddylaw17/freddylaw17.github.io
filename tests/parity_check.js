@@ -1,4 +1,4 @@
-// Checks that the New York, Singapore, Seoul, Sydney, Grand Genève, Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
+// Checks that the New York, Singapore, Seoul, Sydney, Paris (English and French), Grand Genève (English and French), Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
 // that the London map introduced on 10, 11 and 18 December 2026:
 //   1. a × in the map legend turns the area colours off, and "No colours" is the first choice of measure;
 //   2. turning the colours off also clears a second comparison measure;
@@ -77,10 +77,44 @@ const CITIES={
   await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
   await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
   return {p,errs}},
- async seoul(b,base){return seoulCheck(b,base,'/seoul/','강남구',/교회 [\d,]+곳 모두를 셉니다/,/필터의 영향을 받지 않습니다/,/서울 중간 행정동/,/순위 범위/)},
- async seoul_en(b,base){return seoulCheck(b,base,'/seoul/en/','Gangnam-gu',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle Seoul dong/,/Rank range/)},
+ async seoul(b,base){return seoulCheck(b,base,'/seoul/ko/','강남구',/교회 [\d,]+곳 모두를 셉니다/,/필터의 영향을 받지 않습니다/,/서울 중간 행정동/,/순위 범위/)},
+ async seoul_en(b,base){return seoulCheck(b,base,'/seoul/','Gangnam-gu',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle Seoul dong/,/Rank range/)},
  async geneva(b,base){return genevaCheck(b,base,'/geneva/',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle area/,/Rank range/,/geneva\/fr\/$/)},
  async geneva_fr(b,base){return genevaCheck(b,base,'/geneva/fr/',/comptent toujours les [\d\s\u202f]+ églises/,/ne dépendent pas de vos filtres|ne suivent pas vos filtres/,/dans la zone médiane/,/Fourchette de rang/,/geneva\/$/)},
+ async paris_fr(b,base){const {p,errs}=await open(b,base,'/paris/fr/');
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','pov');ok(/Comparé avec/.test(await text(p,'#wlegend')),'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','pov');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb','Montreuil');ok(/comptent toujours les [\d\u202f ]+ églises, pas seulement les [\d\u202f ]+ de votre liste/.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','pov');ok(/ne dépendent pas de vos filtres/.test(await text(p,'#wlegend')),'legend says census colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(/dans le quartier médian/.test(await text(p,'#card .refline')),'neighbourhood card gives the middle neighbourhood');
+  ok(/Fourchette de rang/.test(await text(p,'#card')),'neighbourhood card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>D.cong.every(c=>!/\b(chez|c\/o|mr|mme|monsieur|madame|appt|appartement|etage|étage|escalier)\b/i.test((c.a||'')+' '+c.n))),'no private home address or person is shown');
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}},
+ async paris(b,base){const {p,errs}=await open(b,base,'/paris/');
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','pov');ok(/Comparing with/.test(await text(p,'#wlegend')),'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','pov');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb','Montreuil');ok(/still count all [\d,]+ churches, not only the [\d,]+ in your list/.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','pov');ok(/not affected by your filters/.test(await text(p,'#wlegend')),'legend says census colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(/in the middle neighbourhood/.test(await text(p,'#card .refline')),'neighbourhood card gives the middle neighbourhood');
+  ok(/Rank range/.test(await text(p,'#card')),'neighbourhood card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>D.cong.every(c=>!/\b(chez|c\/o|mr|mme|monsieur|madame|appt|appartement|etage|étage|escalier)\b/i.test((c.a||'')+' '+c.n))),'no private home address or person is shown');
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}},
  async tokyo(b,base){const {p,errs}=await open(b,base,'/tokyo/');
   await click(p,'#results [data-church]');await p.waitForTimeout(500);await click(p,'[data-act=back]').catch(()=>{});await p.waitForTimeout(300);
   ok(/Darker wards/.test(await text(p,'#legend')),'legend says which way the colours run');
@@ -153,4 +187,4 @@ async function genevaCheck(b,base,url,reAll,reFilt,reMid,reRange,reOther){const 
    for(const e of ['search','select_content','export_image','share'])ok(ev.includes(e),'usage event "'+e+'" is sent');
    ok(!errs.length,'no JavaScript error'+(errs.length?': '+errs[0]:''));await p.close()}
   catch(e){ok(false,city+' check stopped: '+e.message.split('\n')[0])}}
- await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Seoul (Korean and English), Sydney, Grand Genève (English and French), Tokyo, Shenzhen');process.exit(fails?1:0)})();
+ await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Seoul (Korean and English), Sydney, Paris, Grand Genève (English and French), Tokyo, Shenzhen');process.exit(fails?1:0)})();
