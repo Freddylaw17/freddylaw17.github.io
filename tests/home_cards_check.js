@@ -55,9 +55,12 @@ for(const c of cards){
 for(let i=1;i<rates.length;i++)if(rates[i][1]>rates[i-1][1])
   fail('','order: '+rates[i][0]+' ('+rates[i][1]+') must come before '+rates[i-1][0]+' ('+rates[i-1][1]+'); cards are ordered by churches per 10,000 residents, highest first');
 if(!/<div class="summary"><strong>Most churches per 10,000 residents first<\/strong>/.test(html))fail('','summary line must say "Most churches per 10,000 residents first"');
-const words=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
-const lead=html.match(/<p class="lead">Explore (\w+) free maps/);
-if(!lead||(words.indexOf(lead[1])!==cards.length&&num(lead[1])!==cards.length))fail('','lead must say "Explore '+(words[cards.length]||cards.length)+' free maps"');
-
+// No count of cities or maps anywhere on the page, including meta descriptions (Freddy 22 Dec 2026):
+// new cities keep arriving, so a number goes stale. Lists of city names in descriptions are banned for the same reason.
+const outsideCards=html.slice(0,html.indexOf('<div class="grid">'))+html.slice(html.indexOf('<details id="counts">'));
+const counted=outsideCards.match(/\b(?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|[a-z]+ty(?:-[a-z]+)?)\s+(?:free\s+|open\s+|interactive\s+|church\s+)*(?:maps|cities|city maps|cards)\b/i);
+if(counted)fail('','do not state how many cities or maps there are ("'+counted[0]+'")');
+for(const m of html.matchAll(/(?:name="description"|property="og:description"|"description":)\s*(?:content=)?"([^"]*)"/g))
+  if(/London.*(?:New York|Hong Kong)/.test(m[1]))fail('','descriptions must not list cities: "'+m[1].slice(0,60)+'..."');
 if(errors.length){console.error('Home page card check failed:\n- '+errors.join('\n- '));process.exit(1)}
 console.log('Home page cards OK: '+rates.map(r=>r[0]+' '+r[1]).join(' > '));
