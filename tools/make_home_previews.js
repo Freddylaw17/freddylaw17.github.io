@@ -16,6 +16,7 @@ const CITIES={
  paris:{page:'paris/',name:'Paris',areas:'2,752 neighbourhoods',legend:'Church Presence Gap Index',attr:'INSEE · IGN · Île-de-France Mobilités · © OpenStreetMap contributors'},
  frankfurt:{page:'frankfurt/',name:'Frankfurt',areas:'Rhine-Main · 587 areas',legend:'Church Presence Gap Index',attr:'Zensus 2022 · BKG · Wikidata · © OpenStreetMap contributors'},
  geneva:{page:'geneva/',name:'Grand Genève',areas:'224 communes and sectors',legend:'Church Presence Gap Index',attr:'FSO · OCSTAT · swisstopo · INSEE · IGN · © OpenStreetMap contributors'},
+ jakarta:{page:'jakarta/',name:'Jakarta',areas:'267 kelurahan',legend:'Church Presence Gap Index',attr:'Satu Data Jakarta · Jakarta Satu · © OpenStreetMap contributors',bounds:[[-6.375,106.68],[-6.085,106.98]]},
  dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
@@ -38,7 +39,7 @@ canvas{position:absolute;left:0;top:0}.t{position:absolute;left:45px}</style><ca
 <div class="t" style="top:418px;font-size:29px">${cfg.legend}</div><div class="t" style="top:463px;display:flex">${RAMP.map(s=>`<i style="width:37px;height:18px;background:${s}"></i>`).join('')}</div>
 <div class="t" style="top:492px;font-size:23px;width:296px;display:flex;justify-content:space-between"><span>Lower</span><span>Higher</span></div>
 <div class="t" style="top:594px;font-size:16px;color:#4a4e69">${cfg.attr}</div>
-<script>const P=${JSON.stringify(cfg.resOnly?d.polys.filter(p=>p.c!=='#d4d7de'&&p.c!=='#f4f2ec'):d.polys)},Q=${JSON.stringify(d.pts)},B=null;
+<script>const P=${JSON.stringify(cfg.resOnly?d.polys.filter(p=>p.c!=='#d4d7de'&&p.c!=='#f4f2ec'):d.polys)},Q=${JSON.stringify(d.pts)},B=${JSON.stringify(cfg.bounds||null)};
 const c=document.getElementById('c').getContext('2d');let a=1e9,b=1e9,dd=-1e9,e=-1e9;
 const lat0=B?(B[0][0]+B[1][0])/2:null;
 if(B){a=B[0][1];dd=B[1][1];b=B[0][0];e=B[1][0]}else for(const p of P)for(const r of p.r)for(const [x,y] of r){a=Math.min(a,x);dd=Math.max(dd,x);b=Math.min(b,y);e=Math.max(e,y)}
