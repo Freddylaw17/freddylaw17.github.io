@@ -1,0 +1,40 @@
+name: Map parity checks (New York, Tokyo, Shenzhen)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'nyc/index.html'
+      - 'tokyo/app.js'
+      - 'tokyo/index.html'
+      - 'shenzhen/index.html'
+      - 'vendor/track.js'
+      - 'tests/parity_check.js'
+      - '.github/workflows/check-parity.yml'
+  pull_request:
+    paths:
+      - 'nyc/index.html'
+      - 'tokyo/app.js'
+      - 'tokyo/index.html'
+      - 'shenzhen/index.html'
+      - 'vendor/track.js'
+      - 'tests/parity_check.js'
+      - '.github/workflows/check-parity.yml'
+permissions:
+  contents: read
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Legend controls, filter notes, area cards and usage events
+        run: node tests/parity_check.js

@@ -746,7 +746,14 @@ select{width:100%;border:1px solid var(--line);background:var(--panel);border-ra
 .wlegend h3 button{border:1.5px solid var(--accent);color:var(--accent);background:var(--panel);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;cursor:pointer}
 .wlegend .sub{color:var(--muted);font-size:12px;margin-bottom:8px}
 .ramp{display:flex;height:24px;border:1px solid var(--line);border-radius:3px;overflow:hidden;margin:8px 0 4px}
-.ramp button{flex:1;border:0;padding:0;cursor:pointer}.ramp button.off{opacity:.25}
+.ramp button{flex:1;border:0;padding:0;cursor:pointer}.ramp button.off{opacity:.25}.ramp button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-2px}
+.wlegend h3 .hb{display:flex;gap:6px;align-items:center;flex:none}
+.wlegend h3 button.wmoff{border:1px solid var(--line);color:var(--muted);border-radius:999px;width:26px;height:26px;padding:0;font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+.wlegend h3 button.wmoff:hover,.wlegend h3 button.wmoff:focus-visible{border-color:var(--ink);color:var(--ink)}
+.m2row{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 0 6px;margin-top:4px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.m2row b{color:var(--ink);font-weight:600}
+.m2row button{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;width:24px;height:24px;padding:0;font-size:14px;line-height:1;cursor:pointer}.m2row button:hover,.m2row button:focus-visible{border-color:var(--ink);color:var(--ink)}
+.scope{margin-top:6px;padding:6px 8px;border-radius:6px;background:#fff6d6;color:var(--ink);font-size:12px}
+.refline{margin:6px 0 10px;padding:6px 8px;border-left:3px solid var(--accent);background:#f6f7fa;font-size:13px}.refline small{display:block;color:var(--muted)}
 .ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}.ends b{color:var(--ink)}
 .keys{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12px;color:var(--muted)}
 .keys i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1px solid rgba(0,0,0,.15)}.keys i.sq{border-radius:2px}.scm{width:9px;height:9px;border:1.5px solid #fff;box-shadow:0 0 0 1px rgba(23,25,42,.55);box-sizing:content-box}.scm.sem{transform:rotate(45deg);width:10px;height:10px}
@@ -795,6 +802,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
  .notice{padding:7px 12px}
 }
 </style>
+<!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script>
 </head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif">
@@ -980,6 +988,8 @@ function drawNh(){nhLayer.clearLayers();if(!$('#xnh').value){map.removeLayer(nhL
   LY.hs.forEach(s=>{if(!nhShown(s))return;L.circleMarker([s[0],s[1]],{pane:'plyr',radius:nhR(s),color:s[4]?NHC:'#fff',weight:s[4]?2:1,fillColor:NHC,fillOpacity:s[4]?.08:.75})
     .bindTooltip('<b>'+esc(s[2])+'</b><br>'+s[3].toLocaleString()+' homes added'+(s[6]?' by altering a building':' in a new building')+'<br>'+(s[4]?'Permit issued '+s[5]+', not complete':'Completed '+s[5])+'<br>'+(s[7]?s[7]+' church'+(s[7]>1?'es':'')+' shown within 500 m':'No church shown within 500 m (the list is incomplete)'),{direction:'top'}).addTo(nhLayer)});nhLayer.addTo(map)}
 const nyLayer=L.geoJSON({type:'FeatureCollection',features:LY.nycha.map(d=>({type:'Feature',properties:{n:d.n},geometry:{type:'MultiPolygon',coordinates:d.g}}))},{pane:'plyr',style:{color:'#0b5d66',weight:1.2,fillColor:'#0f7c86',fillOpacity:.5},onEachFeature:(f,l)=>l.bindTooltip('<b>'+esc(f.properties.n)+'</b><br>NYCHA public housing',{sticky:true,direction:'top'})});
+const DATA_DATE=(document.querySelector('script[type="application/ld+json"]')?.textContent.match(/"dateModified": "([0-9-]+)"/)||[])[1]||'';
+function fdesc(){const a=[['#fd','Family'],['#ft','Evidence'],['#fb','Borough'],['#fl','Language'],['#fp','Placed']].filter(([i])=>$(i)&&$(i).value).map(([i,l])=>l+': '+$(i).selectedOptions[0].textContent);if(S.q)a.push('Search: "'+S.q+'"');return a.length?'Showing '+F.length.toLocaleString()+' churches · '+a.join(' · '):''}
 function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canvas');cv.width=sz.x*sc;cv.height=sz.y*sc;const g=cv.getContext('2d');g.scale(sc,sc);g.fillStyle='#c9d6e6';g.fillRect(0,0,sz.x,sz.y);g.lineJoin='round';
   const P=c=>{const p=map.latLngToContainerPoint([c[1],c[0]]);return [p.x,p.y]};
   const poly=gm=>{g.beginPath();(gm.type=='Polygon'?[gm.coordinates]:gm.coordinates).forEach(pg=>pg.forEach(r=>{r.forEach((c,i)=>{const p=P(c);i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])});g.closePath()}))};
@@ -993,11 +1003,11 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==3)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
   if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';Object.entries({Manhattan:[-73.966,40.783],Bronx:[-73.866,40.85],Brooklyn:[-73.95,40.645],Queens:[-73.80,40.71],'Staten Island':[-74.15,40.58]}).forEach(([n,c])=>{const p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Boroughs: ':'Neighbourhoods: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=S.m=='none'?62:104,x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Boroughs: ':'Neighbourhoods: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
   g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText('New York Churches and New York Data',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;
-  if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16}
-  g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/nyc · '+new Date().toISOString().slice(0,10),x0+10,y);
+  g.fillText('New York Churches and New York Data',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString()+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
+  g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/nyc · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='nyc_church_map.png';a.click()},'image/png')}
 const SMALL=matchMedia('(max-width:860px)').matches;
 function fit(){map.fitBounds(NYC,{paddingTopLeft:[SMALL?8:230,8],paddingBottomRight:[8,SMALL?40:8]})}fit();
@@ -1006,6 +1016,10 @@ function fit(){map.fitBounds(NYC,{paddingTopLeft:[SMALL?8:230,8],paddingBottomRi
 function pass(c){if(S.den&&c.g!=S.den)return false;if(S.tier&&c.ti!=S.tier)return false;if(S.bor&&c.b!=S.bor)return false;if(S.prec&&c.p!=S.prec)return false;if(S.lang&&!c.L.includes(S.lang))return false;
   if(S.q){const q=S.q.toLowerCase();if(!(c.n+' '+(c.nl||'')+' '+c.a+' '+c.nt+' '+c.b+' '+c.z+' '+c.dn+' '+c.fm+' '+c.L.join(' ')).toLowerCase().includes(q))return false}return true}
 let F=[];
+const anyFilter=()=>!!(S.den||S.tier||S.bor||S.lang||S.prec||S.q);
+const CHM=new Set(['ch','chu']);
+function scopeNote(){if(S.m=='none'||!anyFilter())return '';return '<div class="scope" role="note">'+(CHM.has(S.m)?'Area colours still count all '+D.cong.length.toLocaleString()+' churches, not only the '+F.length.toLocaleString()+' in your list.':'Area colours come from public data and are not affected by your filters.')+' Filters change the list and the dots only.</div>'}
+const MED={};function medOf(k){if(k in MED)return MED[k];const v=NT.map(n=>nv(n,k)).filter(x=>x!=null).sort((a,b)=>a-b);return MED[k]=v.length?(v.length%2?v[(v.length-1)/2]:(v[v.length/2-1]+v[v.length/2])/2):null}
 function sorted(){const k=S.sort;return F.slice().sort((a,b)=>(k=='g'?a.fm.localeCompare(b.fm):String(a[k]).localeCompare(String(b[k])))||a.n.localeCompare(b.n))}
 function ptsVisible(){return S.pts=='none'?false:S.pts=='all'||S.force||S.m=='none'||map.getZoom()>=12}
 function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none');const z=map.getZoom();
@@ -1020,7 +1034,7 @@ function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Show '+Math.min(60,rows.length-S.limit)+' more';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}
   if(!rows.length)L2.innerHTML='<p class="pad hint">No church shown here matches. It may simply not be collected yet.</p>';
-  drawPts();if(S.view=='table')drawTable();hash()}
+  drawPts();legend();if(S.view=='table')drawTable();hash()}
 
 /* ---------- area colours + legend */
 function recolour(){vals=[];if(S.m!='none'){if(S.unit=='bor')vals=BORO.map(b=>BV[b][S.m]).filter(v=>v!=null);else NT.forEach(n=>{if(n.res){const v=valOf(n);if(v!=null)vals.push(v)}});vals.sort((a,b)=>a-b)}
@@ -1032,29 +1046,31 @@ function legend(){const el=$('#wlegend');const dark=S.dot=='dark'||(S.dot=='auto
   const keys='<div class="keys">'+(dark?'<span><i style="background:#17192a"></i>church shown</span>':Object.keys(DEN).map(k=>'<span><i style="background:'+DEN[k][1]+'"></i>'+DEN[k][0]+'</span>').join(''))+'<span><i class="sq" style="background:#d4d7de"></i>park, airport, cemetery</span>'+($('#xst').value!='none'?'<span><i style="background:#fff;border-color:#17192a"></i>subway station</span>':'')+($('#xny').checked?'<span><i class="sq" style="background:#0f7c86"></i>public housing</span>':'')+($('#xnh').value&&$('#xnh').value!='g'?'<span><i style="background:#1b7a3d"></i>homes completed 2021–2025</span>':'')+($('#xnh').value&&$('#xnh').value!='n'?'<span><i style="background:#fff;border:2px solid #1b7a3d"></i>homes with a permit</span>':'')+($('#xsc').value?SCG.map((n,i)=>LY.sch.some(s=>s[3]==i&&scShown(s))?'<span><i class="sq" style="background:'+SCC[i]+(i==3?';transform:rotate(45deg)':'')+'"></i>'+(i==3?'seminary':(i==2?'Protestant, other Christian':n)+' school')+'</span>':'').join(''):'')+(S.m!='none'?'<span><i class="sq" style="background:#f4f2ec"></i>too uncertain to show</span>':'')+'</div>';
   if(S.m=='none'){el.innerHTML='<h3><span>Churches shown, by family</span><button data-go="w">Change</button></h3><div class="sub">No area colours</div>'+keys;return}
   const n=breaks.length+1,cl=cols();
-  el.innerHTML='<h3><span>'+esc(MEAS[S.m][0])+'</span><button data-go="w">Change</button></h3><div class="sub">Area colours</div>'+
+  el.innerHTML='<h3><span>'+esc(MEAS[S.m][0])+'</span><span class="hb"><button data-go="w">Change</button><button type="button" class="wmoff" id="wmoff" title="Turn off area colours" aria-label="Turn off area colours">×</button></span></h3><div class="sub">Area colours</div>'+
+   (S.m2&&S.m2!=S.m?'<div class="m2row"><span>Comparing with <b>'+esc(MEAS[S.m2][0])+'</b>'+(S.unit!='nta'?' (neighbourhoods only)':'')+'</span><button type="button" id="wm2off" title="Remove second measure" aria-label="Remove second measure">×</button></div>':'')+
    '<div class="seg2"><button data-u="nta" aria-pressed="'+(S.unit=='nta')+'">197 neighbourhoods</button><button data-u="bor" aria-pressed="'+(S.unit=='bor')+'">5 boroughs</button></div>'+
-   '<div style="margin-top:8px">Darker areas have a <b>higher</b> figure.</div><div class="ramp">'+cl.map((c,i)=>'<button style="background:'+c+'" class="'+(S.cls!=null&&S.cls!=i?'off':'')+'" data-c="'+i+'" aria-label="Highlight group '+(i+1)+' of '+n+'"></button>').join('')+'</div>'+
+   '<div style="margin-top:8px">Darker areas have a <b>higher</b> figure.</div><div class="ramp">'+cl.map((c,i)=>'<button style="background:'+c+'" class="'+(S.cls!=null&&S.cls!=i?'off':'')+'" data-c="'+i+'" aria-pressed="'+(S.cls===i)+'" aria-label="Highlight group '+(i+1)+' of '+n+'"></button>').join('')+'</div>'+
    '<div class="ends"><span><b>Lowest</b> · under '+fmt(S.m,breaks[0]??vals[0])+'</span><span>'+fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more · <b>Highest</b></span></div>'+
-   '<div class="hint">Click a colour to highlight areas. '+(S.unit=='nta'?'Eight equal groups of neighbourhoods.':'Borough figures are residents-weighted means.')+'</div>'+
+   (S.cls!=null?'<button type="button" class="xbtn" id="clsclr" style="margin-top:4px">✕ Show all areas</button>':'')+'<div class="hint">Click a colour to highlight areas; click again to clear. '+(S.unit=='nta'?'Eight equal groups of neighbourhoods.':'Borough figures are residents-weighted means.')+'</div>'+
    (Q2?'<div class="hint" style="color:var(--ink)"><b>Compared with:</b> '+esc(MEAS[S.m2][0])+'. Dark outline: the '+Q2.hi.size+' neighbourhoods in the highest quarter on both. Across '+Q2.P.length+' neighbourhoods the two '+(Math.abs(Q2.rs)<.2?'show little link':Q2.rs>0?'rise together':'move in opposite directions')+' (rank correlation '+(Q2.rs>0?'+':'−')+Math.abs(Q2.rs).toFixed(2)+').</div>'+scatter()+'<div class="hint">Left to right: the first measure. Bottom to top: the second. This compares areas, not people.</div>':'')+
-   (S.cc&&S.unit=='nta'?'<div class="hint" style="color:var(--ink)"><b>Dark outline:</b> few churches on both counts. A fact about the records and the neighbourhood together, not proof of a gap.</div>':'')+keys}
+   scopeNote()+(S.cc&&S.unit=='nta'?'<div class="hint" style="color:var(--ink)"><b>Dark outline:</b> few churches on both counts. A fact about the records and the neighbourhood together, not proof of a gap.</div>':'')+keys}
 
 /* ---------- cards */
 function near(c){if(c.la==null)return[];return D.cong.filter(o=>o!==c&&o.la!=null).map(o=>[Math.hypot((o.la-c.la)*111320,(o.lo-c.lo)*84400),o]).sort((a,b)=>a[0]-b[0]).slice(0,5)}
 function ntaRows(n,ks){return (ks||['fb','pov','lep','svi','inc']).map(k=>{const a=n.m[k];if(!a||a[0]==null)return'';return '<dt>'+esc(MEAS[k][0])+'</dt><dd>'+fmt(k,a[0])+(a[1]!=null?' ± '+(k=='inc'?'$'+Math.round(a[1]).toLocaleString():a[1].toFixed(1)):'')+(a[2]?'':' (too uncertain)')+'</dd>'}).join('')}
 function openCong(c,fly){S.sel=c.id;const n=ntaByName[c.nt];const nr=near(c);
   $('#card').innerHTML='<button class="x" aria-label="Close">×</button><div class="tag"><i style="background:'+DEN[c.g][1]+'"></i>'+esc(c.fm)+'</div><h2>'+esc(c.n)+(c.nl?'<br><span lang="zh-Hant" style="font-weight:600">'+esc(c.nl)+'</span>':'')+'</h2>'+
-  '<div class="acts">'+(c.w?'<a class="p" href="'+esc(c.w)+'" target="_blank" rel="noopener">Website</a>':'')+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">Directory page</a>':'')+(c.la!=null?'<a href="https://www.google.com/maps/dir/?api=1&destination='+c.la+','+c.lo+'" target="_blank" rel="noopener">Directions</a>':'')+'</div>'+
+  '<div class="acts" data-track-links>'+(c.w?'<a class="p" href="'+esc(c.w)+'" target="_blank" rel="noopener">Website</a>':'')+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">Directory page</a>':'')+(c.la!=null?'<a href="https://www.google.com/maps/dir/?api=1&destination='+c.la+','+c.lo+'" target="_blank" rel="noopener">Directions</a>':'')+'</div>'+
   '<dl><dt>Body</dt><dd>'+esc(c.dn||'not on any directory collected so far')+(c.al?'; also listed by '+esc(c.al):'')+'</dd><dt>Tradition</dt><dd>'+esc(c.t)+(c.tb=='directory'?'':' (from the '+(c.tb=='name'?'name only':esc(c.tb))+')')+'</dd><dt>Address</dt><dd>'+esc(c.a||'not given in the records')+'</dd><dt>Area</dt><dd>'+esc(c.nt||'not placed')+', '+esc(c.b)+'</dd>'+(c.L.length?'<dt>Language or community</dt><dd>'+esc(c.L.join(', '))+'<br><small>'+esc(c.lb)+'. A name shows which community a church names itself for, not the language of every service.</small></dd>':'')+
   '<dt>Placed</dt><dd>'+({building:'on the church\'s own tax lot',address:'at the directory address or a neighbouring religious lot',zip:'by ZIP code only; no map point yet'}[c.p])+'</dd><dt>Evidence</dt><dd>'+(c.ti=='d'?'on the body\'s own public list; not checked on the street':'no directory collected so far lists it. Shown because independent records agree: '+esc(c.ev)+'. Name as written in '+esc(c.ns)+'. It may be a second building, or a congregation that has moved or closed')+'</dd></dl>'+
   '<div class="acts"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform?usp=pp_url&entry.548406283='+encodeURIComponent('New York 紐約')+'&entry.1441570265='+encodeURIComponent(c.id)+'&entry.1167848096='+encodeURIComponent(c.n)+'" target="_blank" rel="noopener">Report a correction</a></div>'+
   (n?'<h3>Its neighbourhood: '+esc(n.n)+'</h3><dl>'+ntaRows(n)+'</dl>':'')+
   (nr.length?'<h3>Nearest churches shown</h3><ul>'+nr.map(([d,o])=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+' · '+(d<1000?Math.round(d/10)*10+' m':(d/1000).toFixed(1)+' km')+'</small></button></li>').join('')+'</ul>':'')+
   '<div class="ednote">Attendance, founding year and finances are not shown: no public source gives them for New York churches, and this map does not estimate them.</div>';
-  $('#card').hidden=false;if(S.view!='map')setView('map');if(fly&&c.la!=null)map.flyTo([c.la,c.lo],Math.max(map.getZoom(),15),{duration:.6});if(c.la!=null)S.force=true;render();$('#card').focus({preventScroll:true})}
+  $('#card').hidden=false;document.dispatchEvent(new CustomEvent('cm:church',{detail:{name:c.n}}));if(S.view!='map')setView('map');if(fly&&c.la!=null)map.flyTo([c.la,c.lo],Math.max(map.getZoom(),15),{duration:.6});if(c.la!=null)S.force=true;render();$('#card').focus({preventScroll:true})}
+function refLine(n){if(S.m=='none'||!n.res)return '';const v=nv(n,S.m),md=medOf(S.m);return '<div class="refline"><b>'+esc(MEAS[S.m][0])+'</b>: '+(v==null?'too uncertain to show':fmt(S.m,v))+' here · '+(md==null?'':fmt(S.m,md)+' in the middle New York neighbourhood')+'<small>Source: '+esc(MEAS[S.m][2])+'</small></div>'}
 function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.nt==n.n);
-  $('#card').innerHTML='<button class="x" aria-label="Close">×</button><div class="tag">Neighbourhood · '+esc(n.b)+'</div><h2>'+esc(n.n)+'</h2>'+
+  $('#card').innerHTML='<button class="x" aria-label="Close">×</button><div class="tag">Neighbourhood · '+esc(n.b)+'</div><h2>'+esc(n.n)+'</h2>'+refLine(n)+
   (n.res?'<dl><dt>Residents, 2020</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n,['fb','hisp','blk','asn','wht','u18','o65','pov','lep','svi','inc','rent','nh','pipe'])+'</dl>'+
    '<h3>Church counts per 10,000 residents</h3><dl><dt>Churches shown (lower count)</dt><dd>'+fmt('ch',n.m.ch[0])+'</dd><dt>With one-record places (upper count)</dt><dd>'+fmt('chu',n.m.chu[0])+'</dd><dt>Church buildings on the tax roll</dt><dd>'+fmt('lots',n.m.lots[0])+'</dd>'+
    (n.cc?'<dt>Reading</dt><dd>'+(n.cc=='l'?'In the lowest quarter of neighbourhoods on both counts':'In the highest quarter of neighbourhoods on both counts')+'</dd>':'')+'</dl>'+
@@ -1118,7 +1134,7 @@ function setView(v){S.view=v;$$('.views button').forEach(b=>b.setAttribute('aria
 function setPane(p){$$('.uxtab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==p));['c','w','x'].forEach(k=>$('#pane-'+k).hidden=k!=p)}
 $$('.views button').forEach(b=>b.onclick=()=>setView(b.dataset.v));$$('.uxtab').forEach(b=>b.onclick=()=>setPane(b.dataset.p));
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(!g)return;e.preventDefault();const k=g.dataset.go;if(k=='about')setView('about');else{$('#app').classList.remove('noside');setPane(k);map.invalidateSize()}});
-$('#wlegend').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.u){S.unit=b.dataset.u;$('#wunit').value=S.unit;S.cls=null;recolour();hash()}else if(b.dataset.c!=null){const c=+b.dataset.c;S.cls=S.cls===c?null:c;ntaLayer.setStyle(ntaStyle);legend()}});
+$('#wlegend').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='clsclr'){S.cls=null;ntaLayer.setStyle(ntaStyle);legend();return}if(b.id=='wmoff'){const s=$('#wm');s.value='none';s.dispatchEvent(new Event('change'));return}if(b.id=='wm2off'){const s=$('#wm2');s.value='';s.dispatchEvent(new Event('change'));return}if(b.dataset.u){S.unit=b.dataset.u;$('#wunit').value=S.unit;S.cls=null;recolour();hash()}else if(b.dataset.c!=null){const c=+b.dataset.c;S.cls=S.cls===c?null:c;ntaLayer.setStyle(ntaStyle);legend()}});
 function dseg(){$('#fd').innerHTML='<option value="">All families</option>'+Object.keys(DEN).map(k=>'<option value="'+k+'">'+esc(DEN[k][0])+' ('+D.cong.filter(c=>c.g==k).length+')</option>').join('');$('#fd').value=S.den;$('#ft').value=S.tier}
 $('#fb').innerHTML='<option value="">Any</option>'+BORO.map(b=>'<option>'+b+'</option>').join('');
 const allL={};D.cong.forEach(c=>c.L.forEach(l=>allL[l]=(allL[l]||0)+1));$('#fl').innerHTML='<option value="">Any</option>'+Object.entries(allL).sort((a,b)=>b[1]-a[1]).map(([l,n])=>'<option value="'+esc(l)+'">'+esc(l)+' ('+n+')</option>').join('');
@@ -1126,7 +1142,7 @@ const GRP=[...new Set(Object.values(MEAS).map(m=>m[3]).filter(Boolean))],opts=GR
 $('#wm').innerHTML='<option value="none">'+esc(MEAS.none[0])+'</option>'+opts;$('#wm2').innerHTML='<option value="">None</option>'+opts;
 const bind=(id,key,fn)=>$(id).addEventListener(id=='#q'?'input':'change',e=>{S[key]=e.target.value;S.limit=60;fn()});
 bind('#fd','den',render);bind('#ft','tier',render);bind('#fb','bor',render);bind('#fl','lang',render);bind('#fp','prec',render);bind('#q','q',render);bind('#sort','sort',render);
-bind('#wm','m',()=>{S.cls=null;recolour();hash()});bind('#wm2','m2',()=>{recolour();hash()});bind('#wsch','sch',recolour);bind('#wunit','unit',()=>{S.cls=null;recolour()});bind('#wpts','pts',drawPts);bind('#wdot','dot',()=>{drawPts();legend()});
+bind('#wm','m',()=>{S.cls=null;if(S.m=='none'){S.m2='';$('#wm2').value=''}recolour();hash()});bind('#wm2','m2',()=>{recolour();hash()});bind('#wsch','sch',recolour);bind('#wunit','unit',()=>{S.cls=null;recolour()});bind('#wpts','pts',drawPts);bind('#wdot','dot',()=>{drawPts();legend()});
 $('#xbase').onchange=()=>{if($('#xbase').value=='sat')sat.addTo(map);else map.removeLayer(sat);ntaLayer.setStyle(ntaStyle)};
 $('#xbor').onchange=e=>e.target.checked?borLayer.addTo(map):map.removeLayer(borLayer);$('#xlab').onchange=e=>e.target.checked?labLayer.addTo(map):map.removeLayer(labLayer);$('#xnp').onchange=()=>ntaLayer.setStyle(ntaStyle);
 $('#xsub').onchange=e=>{e.target.checked?subLayer.addTo(map):map.removeLayer(subLayer);hash()};$('#xst').onchange=()=>{drawSt();legend();hash()};$('#xny').onchange=e=>{e.target.checked?nyLayer.addTo(map):map.removeLayer(nyLayer);legend();hash()};
@@ -1149,5 +1165,6 @@ function hash(){const p=new URLSearchParams();if(S.view!='map')p.set('v',S.view)
   $('#abouthead').textContent='About this list: '+D.cong.length.toLocaleString()+' New York churches with a source';dseg();findings();about();recolour();render();
   const c=p.get('c')&&D.cong.find(o=>o.id==p.get('c'));if(c)openCong(c,true);if(['find','table','about'].includes(p.get('v')))setView(p.get('v'))})();
 </script>
+<script src="../vendor/track.js" data-map="New York"></script>
 </body>
 </html>
