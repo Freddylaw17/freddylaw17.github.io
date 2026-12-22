@@ -1,4 +1,4 @@
-// Checks that the New York, Singapore, Sydney, Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
+// Checks that the New York, Singapore, Seoul, Sydney, Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
 // that the London map introduced on 10, 11 and 18 December 2026:
 //   1. a × in the map legend turns the area colours off, and "No colours" is the first choice of measure;
 //   2. turning the colours off also clears a second comparison measure;
@@ -77,6 +77,8 @@ const CITIES={
   await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
   await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
   return {p,errs}},
+ async seoul(b,base){return seoulCheck(b,base,'/seoul/','강남구',/교회 [\d,]+곳 모두를 셉니다/,/필터의 영향을 받지 않습니다/,/서울 중간 행정동/,/순위 범위/)},
+ async seoul_en(b,base){return seoulCheck(b,base,'/seoul/en/','Gangnam-gu',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle Seoul dong/,/Rank range/)},
  async tokyo(b,base){const {p,errs}=await open(b,base,'/tokyo/');
   await click(p,'#results [data-church]');await p.waitForTimeout(500);await click(p,'[data-act=back]').catch(()=>{});await p.waitForTimeout(300);
   ok(/Darker wards/.test(await text(p,'#legend')),'legend says which way the colours run');
@@ -102,10 +104,30 @@ const CITIES={
   await click(p,'#clist button');await p.waitForTimeout(300);await click(p,'#sharev');await click(p,'#expimg');await p.waitForTimeout(1500);
   return {p,errs}}};
 
+async function seoulCheck(b,base,url,gu,reAll,reFilt,reMid,reRange){const {p,errs}=await open(b,base,url);
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','chr');ok(await p.$('#wm2off')!==null,'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','chr');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb',gu);ok(reAll.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','basic');ok(reFilt.test(await text(p,'#wlegend')),'legend says area colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(reMid.test(await text(p,'#card .refline')),'dong card gives the middle dong');
+  ok(reRange.test(await text(p,'#card')),'dong card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>D.cong.every(c=>!/0\d{1,2}-\d{3,4}-\d{4}|01[016789]-?\d{3,4}-?\d{4}|[\w.-]+@[\w-]+\.[a-z]{2,}/i.test(c.a+' '+c.w))),'no phone number or e-mail address is shown');
+  ok(await p.evaluate(()=>D.cong.filter(c=>c.p=='area').every(c=>!c.a)),'no home address is shown');
+  ok(await p.evaluate(()=>!/신천지|하나님의\s?교회|여호와|안식일|몰몬|통일교|만민중앙/.test(D.cong.filter(c=>c.ti=='s').map(c=>c.n+' '+(c.nl||'')).join('|'))),'no non-mainstream group from OpenStreetMap is listed (directory churches belong to mainstream denominations)');
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','교회');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}}
+
 (async()=>{const s=await serve(),base='http://127.0.0.1:'+s.address().port,b=await chromium.launch();
  for(const [city,run] of Object.entries(CITIES)){console.log(city);
   try{const {p,errs}=await run(b,base);const ev=await events(p);
    for(const e of ['search','select_content','export_image','share'])ok(ev.includes(e),'usage event "'+e+'" is sent');
    ok(!errs.length,'no JavaScript error'+(errs.length?': '+errs[0]:''));await p.close()}
   catch(e){ok(false,city+' check stopped: '+e.message.split('\n')[0])}}
- await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Sydney, Tokyo, Shenzhen');process.exit(fails?1:0)})();
+ await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Seoul (Korean and English), Sydney, Tokyo, Shenzhen');process.exit(fails?1:0)})();
