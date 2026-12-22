@@ -1,0 +1,76 @@
+// Checks that the New York, Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
+// that the London map introduced on 10, 11 and 18 December 2026:
+//   1. a × in the map legend turns the area colours off, and "No colours" is the first choice of measure;
+//   2. turning the colours off also clears a second comparison measure;
+//   3. legend colours are buttons with aria-pressed; a second click clears the highlight;
+//   4. with a filter or search on, the legend says the area colours do not follow the filter;
+//   5. an area card gives the area's value beside the middle area of the city;
+//   6. the Google tag records the four usage events: search, church card opened, image export, link copied;
+//   7. no JavaScript error on the way.
+// Requests to other sites are blocked, so the result does not depend on the network.
+// Run from the repository root:  node tests/parity_check.js   (needs: npm i --no-save playwright@1)
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const ROOT=path.join(__dirname,'..');
+const TYPES={html:'text/html; charset=utf-8',js:'text/javascript',css:'text/css',json:'application/json',svg:'image/svg+xml',png:'image/png',jpg:'image/jpeg',txt:'text/plain',xml:'application/xml'};
+const serve=()=>new Promise(res=>{const s=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(ROOT,p);
+ if(!f.startsWith(ROOT)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}
+ r.writeHead(200,{'content-type':TYPES[f.split('.').pop()]||'application/octet-stream'});fs.createReadStream(f).pipe(r)}).listen(0,'127.0.0.1',()=>res(s))});
+let fails=0;const ok=(c,m)=>{console.log((c?'  ok   ':'  FAIL ')+m);if(!c)fails++};
+const setSel=(p,sel,v)=>p.evaluate(([s,v])=>{const o=document.querySelector(s);o.value=v;o.dispatchEvent(new Event('change',{bubbles:true}))},[sel,v]);
+const click=(p,sel)=>p.evaluate(s=>{const b=document.querySelector(s);if(!b)throw new Error('missing '+s);b.click()},sel);
+const text=(p,sel)=>p.evaluate(s=>{const e=document.querySelector(s);return e?e.innerText.replace(/\s+/g,' '):''},sel);
+const events=p=>p.evaluate(()=>(window.dataLayer||[]).filter(a=>a[0]==='event').map(a=>a[1]));
+
+async function open(b,base,url){const p=await b.newPage({viewport:{width:1366,height:860}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+ await p.addInitScript(()=>{try{navigator.clipboard.writeText=()=>Promise.resolve()}catch(e){}});
+ await p.goto(base+url,{waitUntil:'load'});await p.waitForTimeout(2500);return {p,errs}}
+
+const CITIES={
+ async nyc(b,base){const {p,errs}=await open(b,base,'/nyc/');
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','pov');ok(/Comparing with/.test(await text(p,'#wlegend')),'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','pov');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb','Queens');ok(/still count all [\d,]+ churches, not only the [\d,]+ in your list/.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','pov');ok(/not affected by your filters/.test(await text(p,'#wlegend')),'legend says census colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res);openNta(n,n._l)});ok(/in the middle New York neighbourhood/.test(await text(p,'#card .refline')),'neighbourhood card gives the middle neighbourhood');
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}},
+ async tokyo(b,base){const {p,errs}=await open(b,base,'/tokyo/');
+  await click(p,'#results [data-church]');await p.waitForTimeout(500);await click(p,'[data-act=back]').catch(()=>{});await p.waitForTimeout(300);
+  ok(/Darker wards/.test(await text(p,'#legend')),'legend says which way the colours run');
+  await click(p,'#legend [data-act=shade][data-band="2"]');ok((await p.$eval('#legend [data-band="2"]',e=>e.getAttribute('aria-pressed')))==='true','legend colour is pressed after a click');
+  await click(p,'#legend [data-act=shade][data-band="2"]');ok((await p.$eval('#legend [data-band="2"]',e=>e.getAttribute('aria-pressed')))==='false','second click clears the highlight');
+  await p.fill('#query','grace');await p.waitForTimeout(1800);ok(/not affected by your filters/.test(await text(p,'#legend')),'legend says ward colours ignore filters');
+  await click(p,'#legend [data-act=wcoloff]');ok(/No ward colours/.test(await text(p,'#legend'))&&/nocol=1/.test(await p.evaluate(()=>location.hash)),'× turns ward colours off and the link keeps it');
+  await click(p,'#legend [data-act=change]');await p.waitForTimeout(200);ok((await p.$eval('#metric',s=>s.options[0].value+'|'+s.value))==='off|off','first measure choice is "No ward colours"');
+  await setSel(p,'#metric','foreign');await p.waitForTimeout(300);ok(/Foreign resident share/.test(await text(p,'#legend')),'choosing a measure turns colours back on');
+  await click(p,'[data-profile]');await p.waitForTimeout(500);ok(/in the middle ward of the 23/.test(await text(p,'.refline')),'ward card gives the middle ward');
+  await click(p,'[data-act=share]');await click(p,'[data-act=export]');await p.waitForTimeout(1200);
+  return {p,errs}},
+ async shenzhen(b,base){const {p,errs}=await open(b,base,'/shenzhen/');
+  ok((await p.$eval('#metric',s=>s.options[0].value))==='off','first measure choice is "No area colours"');
+  ok(/Darker subdistricts are higher/.test(await text(p,'#mlbody')),'legend says which way the colours run');
+  await click(p,'#mlbody [data-hl="2"]');ok((await p.$eval('#mlbody [data-hl="2"]',e=>e.getAttribute('aria-pressed')))==='true','legend colour is pressed after a click');
+  await click(p,'#mlbody [data-hl="2"]');ok((await p.$eval('#mlbody [data-hl="2"]',e=>e.getAttribute('aria-pressed')))==='false','second click clears the highlight');
+  await p.fill('#cq','罗湖');await p.waitForTimeout(1800);ok(/count all \d+ church buildings, not only the \d+ in your list/.test(await text(p,'#mlbody')),'legend says index colours count all churches while filtered');
+  await setSel(p,'#metric2','p60');await click(p,'#mlbody .bivclr:not(.lgoff)');ok((await p.$eval('#metric2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#metric2','p60');await click(p,'#mlbody .lgoff');
+  ok((await p.$eval('#metric',s=>s.value))==='off'&&(await p.$eval('#metric2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#metric','idx');await p.evaluate(()=>card(D.streets.find(x=>x.lv==='street')));ok(/in the middle subdistrict of 74/.test(await text(p,'#card .refline')),'area card gives the middle subdistrict');
+  await click(p,'#clist button');await p.waitForTimeout(300);await click(p,'#sharev');await click(p,'#expimg');await p.waitForTimeout(1500);
+  return {p,errs}}};
+
+(async()=>{const s=await serve(),base='http://127.0.0.1:'+s.address().port,b=await chromium.launch();
+ for(const [city,run] of Object.entries(CITIES)){console.log(city);
+  try{const {p,errs}=await run(b,base);const ev=await events(p);
+   for(const e of ['search','select_content','export_image','share'])ok(ev.includes(e),'usage event "'+e+'" is sent');
+   ok(!errs.length,'no JavaScript error'+(errs.length?': '+errs[0]:''));await p.close()}
+  catch(e){ok(false,city+' check stopped: '+e.message.split('\n')[0])}}
+ await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Tokyo, Shenzhen');process.exit(fails?1:0)})();

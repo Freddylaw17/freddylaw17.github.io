@@ -186,6 +186,13 @@ nav button[aria-selected="true"]{color:var(--accent-ink)}
 .bivhead{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px}
 .bivclr{flex:none;font:inherit;font-size:.82rem;line-height:1;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);cursor:pointer;padding:0}
 .bivclr:hover,.bivclr:focus-visible{color:var(--ink);border-color:var(--ink)}
+.lghead{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px;font-size:.82rem}.lghead .hb{display:flex;gap:6px;flex:none}
+.lgchoose{font:inherit;font-size:.76rem;font-weight:600;border:1.5px solid var(--accent,#3b2a8c);color:var(--accent,#3b2a8c);background:var(--bg);border-radius:999px;padding:2px 10px;cursor:pointer;min-height:24px}
+button.legend-row{width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:1px 2px;cursor:pointer;border-radius:4px}button.legend-row:hover{background:var(--soft,rgba(0,0,0,.05))}
+button.legend-row[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-1px}button.legend-row.dim{opacity:.4}
+.lgdark{font-size:.8rem;margin:4px 0 6px}.lghint{font-size:.74rem;color:var(--muted);margin:4px 0 0}
+.lgscope{font-size:.76rem;margin:6px 0 2px;padding:5px 7px;border-radius:6px;background:rgba(240,196,60,.18);color:var(--ink)}
+.refline{margin:6px 0 8px;padding:5px 8px;border-left:3px solid var(--accent,#3b2a8c);background:var(--soft,rgba(0,0,0,.04));font-size:.84rem}.refline small{display:block;color:var(--muted)}
 #walknote{font-size:.76rem;color:var(--muted);margin:8px 0 0}
 @media (min-width:821px){
  header{position:static}
@@ -309,7 +316,7 @@ const BIV=[['#e8e8e8','#ace4e4','#5ac8c8'],['#dfb0d6','#a5add3','#5698b9'],['#be
 function m2(){const o=document.getElementById('metric2'),k=o&&o.value;return k&&k!==metric().k?METRICS.find(x=>x.k===k):null}
 function bivFn(m,lv){const b=m2();if(!b)return null;const T=k=>{const q=breaks(rows(lv).map(s=>s[k]),3),lo=q[0],hi=q.length>1?q[1]:q[0];return v=>v==null?null:v>=hi?2:v>=lo?1:0},ta=T(m.k),tb=T(b.k);return s=>{const x=ta(s[m.k]),y=tb(s[b.k]);return x==null||y==null?css('--land'):BIV[y][x]}}
 function bivLegend(m){const b=m2();let g='';for(let y=2;y>=0;y--)for(let x=0;x<3;x++)g+=`<i style="background:${BIV[y][x]}"></i>`;
- return `<div class="bivhead" style="font-size:.82rem"><div><b>Two measures compared</b><br><span style="color:var(--muted)">两个指标比较</span></div><button type="button" class="bivclr" aria-label="Clear second measure 清除第二指标" title="Clear second measure 清除第二指标">×</button></div><div class="bivx"><b>↑ Up:</b> ${b.en}<br><span lang="zh-Hans">向上：${b.zh}</span></div><div class="bivg" role="img" aria-label="Three by three colour key: right is higher on the first measure, up is higher on the second">${g}</div><div class="bivx"><b>→ Right:</b> ${m.en}<br><span lang="zh-Hans">向右：${m.zh}</span></div><div class="bivx" style="color:var(--muted)">Each measure is split into thirds. Top right (dark blue) = high on both; bottom left (grey) = low on both. <span lang="zh-Hans">每个指标分三等分；右上（深蓝）两者皆高，左下（灰）两者皆低。</span></div>`}
+ return `<div class="bivhead" style="font-size:.82rem"><div><b>Two measures compared</b><br><span style="color:var(--muted)">两个指标比较</span></div><span class="hb" style="display:flex;gap:6px;flex:none"><button type="button" class="lgchoose">Change 更换</button><button type="button" class="bivclr lgoff" aria-label="Turn off area colours 地区不着色" title="Turn off area colours 地区不着色">×</button></span></div><div class="bivx bivrow" style="display:flex;justify-content:space-between;gap:6px;align-items:flex-start"><span><b>↑ Up:</b> ${b.en}<br><span lang="zh-Hans">向上：${b.zh}</span></span><button type="button" class="bivclr" aria-label="Remove second measure 移除第二指标" title="Remove second measure 移除第二指标">×</button></div><div class="bivg" role="img" aria-label="Three by three colour key: right is higher on the first measure, up is higher on the second">${g}</div><div class="bivx"><b>→ Right:</b> ${m.en}<br><span lang="zh-Hans">向右：${m.zh}</span></div><div class="bivx" style="color:var(--muted)">Each measure is split into thirds. Top right (dark blue) = high on both; bottom left (grey) = low on both. <span lang="zh-Hans">每个指标分三等分；右上（深蓝）两者皆高，左下（灰）两者皆低。</span></div>`}
 const RK=sc=>{const o=document.getElementById('ramp');return o&&o.value==='mono'?'mono':sc};
 const RAMP={mono:['#f0edf9','#d7cfee','#b5a6de','#8d78c8','#6249a8','#3b2a8c'],warm:['#fff3c4','#fed98e','#fdae61','#f46d43','#d73027','#a50026'],cool:['#e3f1ee','#bfe0d9','#8cc8bc','#57a99b','#2c8577','#0e5f55']};
 let ALLMK=[],D,G,HK,map,polyL,layers={},sel=null;
@@ -322,7 +329,7 @@ function init(){
  [['Hong Kong 香港',22.40,114.13],['Dongguan 东莞',22.86,113.86],['Huizhou 惠州',22.85,114.55],['Shenzhen Bay 深圳湾',22.47,113.96],['Daya Bay 大亚湾',22.58,114.62]].forEach(([t,a,b])=>L.marker([a,b],{interactive:false,icon:L.divIcon({className:'lbl',html:t,iconSize:null})}).addTo(map));
  L.control.scale({imperial:false,position:'bottomleft'}).addTo(map);
  hkBg(); distLabels(); drawPolys(); drawPoints(); legend(); kpis(); card(null); table(); research(); method(); zhLang(); enhance();
- m.onchange=()=>{style();legend()}; $('#yr').oninput=applyYear; $('#level').onchange=()=>{drawPolys();legend()};
+ m.onchange=()=>{HL=null;if(colOff()){const o=$('#metric2');if(o&&o.value){o.value='';const p=$('#p-metric2');if(p)p.value=''}}style();legend()}; $('#yr').oninput=applyYear; $('#level').onchange=()=>{HL=null;drawPolys();legend()};
  ['hk','rail','reg','med','hist','lines','metro','school','cross'].forEach(k=>$('#L-'+k).onchange=e=>{e.target.checked?layers[k].addTo(map):map.removeLayer(layers[k])});
  document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
  const h=location.hash.slice(1); if(['map','table','research','method'].includes(h)) show(h);
@@ -337,7 +344,11 @@ document.querySelector('nav[role=tablist]').addEventListener('keydown',e=>{const
 function show(v){document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));['map','table','research','method'].forEach(x=>$('#v-'+x).hidden=x!==v); if(location.hash.slice(1)!==v) history.replaceState(null,'','#'+v); if(v==='map') setTimeout(()=>map.invalidateSize(),50)}
 const rows=lv=>D.streets.filter(s=>s.lv===lv);
 function breaks(vals,n=6){const s=vals.filter(v=>v!=null).sort((a,b)=>a-b);const b=[];for(let i=1;i<n;i++)b.push(s[Math.floor(i*s.length/n)]);return [...new Set(b)]}
-function metric(){return METRICS.find(x=>x.k===$('#metric').value)}
+function metric(){return METRICS.find(x=>x.k===$('#metric').value)||METRICS[0]}
+const colOff=()=>$('#metric').value==='off';let HL=null;
+const CHM=new Set(['idx','epc','mw','b1','cp','ch']);const chFilterOn=()=>!!(CF.r||CF.d||CF.s||CF.y||CF.z||NEAR||($('#cq')&&$('#cq').value.trim()));
+function medOf(k,lv){const v=rows(lv).map(s=>s[k]).filter(x=>x!=null).sort((a,b)=>a-b);return v.length?(v.length%2?v[(v.length-1)/2]:(v[v.length/2-1]+v[v.length/2])/2):null}
+function clsOf(v,br){if(v==null)return -1;let i=0;while(i<br.length&&v>=br[i])i++;return i}
 function colorFor(v,br,sc){if(v==null)return css('--land');let i=0;while(i<br.length&&v>=br[i])i++;const r=RAMP[RK(sc)];return r[Math.min(i,r.length-1)+Math.max(0,r.length-1-br.length)]}
 function drawPolys(){
  if(polyL) map.removeLayer(polyL);
@@ -348,7 +359,7 @@ function drawPolys(){
  if(!window._fit){map.fitBounds(polyL.getBounds(),{padding:[10,10]});window._fit=1}
 }
 function hover(s){const m=metric();const v=s[m.k];
- return `<b>${s.e}</b> · ${s.n}<br>${m.en} · ${m.zh}: <b>${v==null?'–':fmt(v,m.d)}</b>`+
+ return `<b>${s.e}</b> · ${s.n}`+(colOff()?'':`<br>${m.en} · ${m.zh}: <b>${v==null?'–':fmt(v,m.d)}</b>`)+
  `<br>Residents 人口 ${fmt(s.pop)} · Churches 教堂 ${s.ch??'–'}`+
  (s.lv==='street'&&m.k!=='idx'?`<br>Building Access Index 教堂建筑可达性 ${fmt(s.idx,1)} (#${s.rk} of 74, range ${s.rmin}–${s.rmax})`:'')+
  `<br>Expected Christians 预期基督徒 ~${fmt(s.ex)}${s.ch?` · ${fmt(s.epc)} per church 每堂`:''}`+
@@ -358,25 +369,33 @@ function distLabels(){G.features.filter(f=>f.properties.level==='district').forE
 function style(){
  const m=metric(),lv=$('#level').value,vals=rows(lv).map(s=>s[m.k]),br=breaks(vals);window._br=br;
  const BF=bivFn(m,lv);
- polyL.eachLayer(l=>{const v=l.s[m.k];l.setStyle({fillColor:BF?BF(l.s):colorFor(v,br,m.sc),fillOpacity:.85,color:sel&&l.s.n===sel.n?css('--ink'):css('--bg'),weight:sel&&l.s.n===sel.n?2.5:.8})});
+ const off=colOff();polyL.eachLayer(l=>{const v=l.s[m.k];const dim=!off&&!BF&&HL!=null&&clsOf(v,br)!==HL;l.setStyle({fillColor:off?css('--land'):BF?BF(l.s):colorFor(v,br,m.sc),fillOpacity:off?.6:dim?.15:.85,color:sel&&l.s.n===sel.n?css('--ink'):css('--bg'),weight:sel&&l.s.n===sel.n?2.5:.8})});
 }
 function legend(){
  const m=metric(),br=window._br||[],r=RAMP[RK(m.sc)],off=Math.max(0,r.length-1-br.length);
- let h=`<div style="font-size:.82rem;margin-bottom:4px"><b>${m.en}</b><br><span style="color:var(--muted)">${m.zh}</span></div>`;
+ const lvn=$('#level').value==='street'?'subdistricts 街道':'districts 区';
+ const scope=chFilterOn()?`<div class="lgscope" role="note">${CHM.has(m.k)?`Area colours count all ${D.churches.length} church buildings, not only the ${window._chShown??D.churches.length} in your list. 地区颜色按全部 ${D.churches.length} 间教堂计算，不只列表中的 ${window._chShown??D.churches.length} 间。`:'Area colours come from public data and are not affected by your filters. 地区颜色来自公开数据，不受筛选影响。'} Filters change the list and the dots only. 筛选只改变列表和圆点。</div>`:'';
+ if(colOff()){$('#legend').innerHTML=`<div class="lghead"><div><b>No area colours</b><br><span style="color:var(--muted)">地区不着色</span></div><button type="button" class="lgchoose">Choose 选择</button></div>`;const ml=$('#mlbody');if(ml){ml.innerHTML=$('#legend').innerHTML+(CHCOL?'<div class="legend-row"><i style="background:var(--reg);border-radius:50%;width:12px;margin:0 5px"></i>Protestant, official source 基督教 · 官方出处</div><div class="legend-row"><i style="background:var(--med);border-radius:50%;width:12px;margin:0 5px"></i>Protestant, church media 基督教 · 教会媒体</div><div class="legend-row"><i style="background:var(--cath);border-radius:50%;width:12px;margin:0 5px"></i>Catholic church 天主教堂</div>':'<div class="legend-row"><i style="background:var(--chgrey);border-radius:50%;width:12px;margin:0 5px"></i>Church 教堂</div>')+'<div class="legend-row"><i style="background:transparent;border:1.5px dashed var(--ink);border-radius:50%;width:12px;margin:0 5px"></i>Approximate position 大约位置</div>';if(window.zhLang)zhLang()}return}
+ let h=`<div class="lghead"><div><b>${m.en}</b><br><span style="color:var(--muted)">${m.zh}</span></div><span class="hb"><button type="button" class="lgchoose">Change 更换</button><button type="button" class="bivclr lgoff" aria-label="Turn off area colours 地区不着色" title="Turn off area colours 地区不着色">×</button></span></div>`;
+ h+=`<div class="lgdark">Darker ${lvn.split(' ')[0]} are <b>higher</b> on this measure. <span lang="zh-Hans">颜色越深，数值越高。</span></div>`;
  const lo=[null,...br],hi=[...br,null];
- lo.forEach((a,i)=>{h+=`<div class="legend-row"><i style="background:${r[i+off]}"></i>${a==null?'under '+fmt(hi[i],m.d):hi[i]==null?fmt(a,m.d)+' and over':fmt(a,m.d)+' – '+fmt(hi[i],m.d)}</div>`});
+ lo.forEach((a,i)=>{const lab=a==null?'under '+fmt(hi[i],m.d):hi[i]==null?fmt(a,m.d)+' and over':fmt(a,m.d)+' – '+fmt(hi[i],m.d);h+=`<button type="button" class="legend-row${HL!=null&&HL!==i?' dim':''}" data-hl="${i}" aria-pressed="${HL===i}" title="Highlight these ${lvn} 突出显示"><i style="background:${r[i+off]}"></i>${lab}</button>`});
+ h+=`<div class="lghint">Click a colour to highlight ${lvn.split(' ')[0]}; click again to clear. 点击颜色突出显示，再点一次取消。</div>`+scope;
  if(m.note) h+=`<p style="font-size:.78rem;color:var(--muted);margin:6px 0 0">${m.note}</p>`;
  if(m.street&&$('#level').value==='district') h+=`<p style="font-size:.78rem;color:var(--muted)">The index is calculated for subdistricts only · 指数只按街道计算</p>`;
  h+=`<p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">Six equal-count classes across the ${$('#level').value==='street'?'74 subdistricts':'10 districts'} · 按数量分六级</p>`;
- if(m2())h=bivLegend(m);
+ if(m2())h=bivLegend(m)+scope;
  $('#legend').innerHTML=h;
  const ml=$('#mlbody');if(ml){ml.innerHTML=h.split('<p')[0]+(CHCOL?'<div class="legend-row"><i style="background:var(--reg);border-radius:50%;width:12px;margin:0 5px"></i>Protestant, official source 基督教 · 官方出处</div><div class="legend-row"><i style="background:var(--med);border-radius:50%;width:12px;margin:0 5px"></i>Protestant, church media 基督教 · 教会媒体</div><div class="legend-row"><i style="background:var(--cath);border-radius:50%;width:12px;margin:0 5px"></i>Catholic church 天主教堂</div>':'<div class="legend-row"><i style="background:var(--chgrey);border-radius:50%;width:12px;margin:0 5px"></i>Church 教堂</div>')+'<div class="legend-row"><i style="background:transparent;border:1.5px dashed var(--ink);border-radius:50%;width:12px;margin:0 5px"></i>Approximate position 大约位置</div>';if(window.zhLang)zhLang()}
 }
+document.addEventListener('click',e=>{const b=e.target.closest('#legend [data-hl],#mlbody [data-hl]');if(b){const i=+b.dataset.hl;HL=HL===i?null:i;style();legend();return}
+ if(e.target.closest('.lgoff')){const o=$('#metric');o.value='off';o.dispatchEvent(new Event('change',{bubbles:true}));return}
+ if(e.target.closest('.lgchoose')){if(window.sideTab)sideTab('ar');const o=$('#metric');if(o){o.scrollIntoView({block:'center'});o.focus()}}});
 let CHCOL=false;function mkColor(c){return c.r==='cath'?css('--mcath'):(c.cat==='reg'?css('--mreg'):css('--mmed'))}
 const APPROX=c=>/village|nearby|neighbourhood/.test(c.conf||'');
 const chBase=c=>c.lat.toFixed(4)+','+c.lng.toFixed(4),chKey=c=>{if(c._k)return c._k;const b=chBase(c),n=D.churches.slice(0,D.churches.indexOf(c)).filter(x=>chBase(x)===b).length;return c._k=b+(n>0?'~'+n:'')};let selRing=null,lastFocus=null;
 function openCh(c,opt){opt=opt||{};const el=$('#chcard');lastFocus=document.activeElement;
- el.innerHTML='<button class="x" type="button" aria-label="Close 关闭">×</button>'+chPopup(c);el.hidden=false;el.dataset.k=chKey(c);el.scrollTop=0;el.querySelector('.x').onclick=closeCh;
+ el.innerHTML='<button class="x" type="button" aria-label="Close 关闭">×</button>'+chPopup(c);el.hidden=false;document.dispatchEvent(new CustomEvent('cm:church',{detail:{name:c.e}}));el.dataset.k=chKey(c);el.scrollTop=0;el.querySelector('.x').onclick=closeCh;
  if(selRing)map.removeLayer(selRing);selRing=L.circleMarker([c.lat,c.lng],{radius:rad(c)+5,weight:2.5,color:css('--ink'),fill:false,interactive:false}).addTo(map);
  if(opt.fly||!map.getBounds().pad(-0.1).contains([c.lat,c.lng]))map.setView([c.lat,c.lng],Math.max(map.getZoom(),opt.fly?12.5:map.getZoom()));
  document.querySelectorAll('#clist button').forEach(b=>b.setAttribute('aria-current',b.dataset.k===chKey(c)));
@@ -408,7 +427,7 @@ async function exportImage(){
  if(bv){const gx=pad+10,gy=headH+R.height-pad-98;x.font='11px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillStyle=css('--ink');x.fillText('↑ '+bv.en+' '+bv.zh,pad,gy-9,legW-18);
   for(let yy=0;yy<3;yy++)for(let xx=0;xx<3;xx++){x.fillStyle=BIV[2-yy][xx];x.fillRect(gx+xx*19,gy+yy*19,18,18)}x.fillStyle=css('--ink');x.fillText('→ '+m.en+' '+m.zh,pad,gy+69,legW-18);x.fillStyle=css('--muted');x.fillText('Thirds; top right = high on both 三等分，右上两者皆高',pad,gy+86,legW-18)}
  x.fillStyle=css('--ink');x.font='700 17px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillText('Shenzhen Churches and City Data 深圳教会与城市数据',pad,22);
- x.font='13px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillStyle=css('--muted');x.fillText(m.en+' · '+m.zh+(bv?'  ×  '+bv.en+' · '+bv.zh:''),pad,46,R.width-2*pad);
+ x.font='13px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillStyle=css('--muted');x.fillText(colOff()?'No area colours · 地区不着色':m.en+' · '+m.zh+(bv?'  ×  '+bv.en+' · '+bv.zh:'')+(HL!=null?'  ·  highlighted group '+(HL+1):''),pad,46,R.width-2*pad);
  x.font='11px system-ui,"PingFang SC","Microsoft YaHei",sans-serif';x.fillText('churchmaps.org/shenzhen · Public church buildings only 只含公开教堂建筑 · Data '+D.built+' · © OpenStreetMap contributors (ODbL)',pad,headH+R.height+footH/2);
  return cv}
 let CF={r:'',d:'',s:'',y:'',z:''},NEAR=null;const KM=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r),y=(c-a)*r;return 6371*Math.sqrt(x*x+y*y)},DST=k=>k<1?Math.round(k*100)*10+' m':k.toFixed(1)+' km';
@@ -463,7 +482,7 @@ function enhance(){
   const r=qs.get('r');if(r==='prot'||r==='cath'){const b=document.querySelector('#cfilt .chips button[data-r="'+r+'"]');if(b)b.click()}
   const sync=()=>{const p=new URLSearchParams();Object.entries(F).forEach(([k,id])=>{const v=$('#'+id).value;if(v!==DEF[k]&&v!=='st')p.set(k,v)});if(CF.r)p.set('r',CF.r);const q=p.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash)};
   document.addEventListener('change',()=>setTimeout(sync,0));document.addEventListener('click',e=>{if(e.target.closest('#cfilt,#chcard'))setTimeout(sync,0)});window._sync=sync},0);
- {const o=$('#metric2');o.innerHTML+=$('#metric').innerHTML;o.value='';o.onchange=()=>{style();legend()};$('#metric').addEventListener('change',()=>{if(o.value===$('#metric').value){o.value=''}});document.addEventListener('click',e=>{if(!e.target.closest('.bivclr'))return;if(!o.value)return;o.value='';o.dispatchEvent(new Event('change',{bubbles:true}));const p=$('#p-metric2');if(p)p.value=''})}
+ {const o=$('#metric2');o.innerHTML+=$('#metric').innerHTML;o.value='';$('#metric').insertAdjacentHTML('afterbegin','<option value="off">No area colours · 地区不着色</option>');o.onchange=()=>{style();legend()};$('#metric').addEventListener('change',()=>{if(o.value===$('#metric').value){o.value=''}});document.addEventListener('click',e=>{if(!e.target.closest('.bivclr')||e.target.closest('.lgoff'))return;if(!o.value)return;o.value='';o.dispatchEvent(new Event('change',{bubbles:true}));const p=$('#p-metric2');if(p)p.value=''})}
  {map.createPane('walk');map.getPane('walk').style.zIndex=410;map.getPane('walk').style.pointerEvents='none';const wr=L.svg({pane:'walk'});let WALK=null,wl=null,cur=null;
   const clear=()=>{if(wl){map.removeLayer(wl);wl=null}const n=document.getElementById('walknote');if(n)n.remove()};
   const draw=()=>{clear();const c=cur;if(!c||!$('#L-walk').checked||!WALK)return;const p=WALK.p[chBase(c)];const card=$('#chcard');
@@ -521,7 +540,7 @@ function enhance(){
   $('#cst').innerHTML=sm.map(s=>`<button type="button" data-s="${s[0]}">Ⓜ ${s[1]} station <span lang="zh-Hans">${s[0]}站</span> · churches nearest to it <span lang="zh-Hans">离此站最近的教堂</span></button>`).join('');
   const AC=[];if(q)AC.push(['q','“'+$('#cq').value.trim()+'”']);if(CF.r)AC.push(['r',CF.r==='cath'?'Catholic 天主教':'Protestant 基督教']);if(CF.d)AC.push(['d',CF.d]);if(CF.s)AC.push(['s',CF.s==='reg'?'Official source 官方出处':'Church media only 仅教会媒体']);if(CF.y)AC.push(['y',{k:'Year known 年份已知',a:'Before 2000 · 2000 年前',b:'2000 or later · 2000 年及以后'}[CF.y]]);if(CF.z)AC.push(['z','Seats known 座位数已知']);if(NEAR)AC.push(['n','Near '+NEAR[1]+' 近'+NEAR[0]+'站']);
   $('#cact').innerHTML=AC.map(a=>`<button type="button" data-a="${a[0]}" aria-label="Remove filter 移除条件: ${a[1]}">${a[1]} ×</button>`).join('');const r=list.filter(c=>chFilter(c)&&(!q||(c.n+' '+c.e+' '+c.d+' '+(c.addr||'')).toLowerCase().includes(q)));
-  $('#ccount').textContent=r.length+' of '+list.length+' churches · 共 '+list.length+' 间，显示 '+r.length+' 间';
+  $('#ccount').textContent=r.length+' of '+list.length+' churches · 共 '+list.length+' 间，显示 '+r.length+' 间';window._chShown=r.length;if(polyL)legend();
   $('#clist').innerHTML=r.map(c=>`<button type="button" role="listitem" data-k="${chKey(c)}">${c.e}<small lang="zh-Hans">${c.n} · ${c.d}${sk==='st'?' · <b>'+DST(c._sd)+'</b>'+HOW(c._swk):sk==='mt'&&c._mn?' · <b>'+DST(c._md)+'</b> '+c._mn[0]+'站'+HOW(c._mwk):''}</small></button>`).join('')||'<p style="margin:8px;color:var(--muted);font-size:.84rem">No match · 没有符合的教堂</p>'};
  $('#cq').oninput=render;render();
  const setF=()=>{document.querySelectorAll('#cfilt .chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===CF.r));$('#cf-d').value=CF.d;$('#cf-s').value=CF.s;$('#cf-y').value=CF.y;$('#cf-z').value=CF.z;render();applyYear()};
@@ -582,7 +601,8 @@ function kpis(){
 function card(s){
  if(!s){$('#card').innerHTML=`<h2>Selected area <span>所选地区</span></h2><p style="margin:0;color:var(--muted);font-size:.86rem">Tap a subdistrict on the map to see its figures. Tap a dot for church details.<br>点击地图上的街道查看数据，点击圆点查看教堂资料。</p>`;return}
  const ch=D.churches.filter(c=>s.lv==='street'?inPoly(c,s.n):c.d.replace('深汕特别合作区','深汕合作区')===s.n);
- $('#card').innerHTML=`<div class="card"><h2>Selected area <span>所选地区</span></h2><h3>${s.e}</h3><div class="sub">${s.n}${s.lv==='street'?' · '+s.de+' '+s.d:''}</div>
+ const rm=metric(),md=colOff()?null:medOf(rm.k,s.lv),rv=s[rm.k];
+ $('#card').innerHTML=`<div class="card"><h2>Selected area <span>所选地区</span></h2><h3>${s.e}</h3><div class="sub">${s.n}${s.lv==='street'?' · '+s.de+' '+s.d:''}</div>${md==null?'':`<div class="refline"><b>${rm.en}</b>: ${rv==null?'–':fmt(rv,rm.d)} here · ${fmt(md,rm.d)} in the middle ${s.lv==='street'?'subdistrict of 74':'district of 10'}<small lang="zh-Hans">${rm.zh}：本区 ${rv==null?'–':fmt(rv,rm.d)} · ${s.lv==='street'?'74 个街道':'10 个区'}的中位数 ${fmt(md,rm.d)}</small></div>`}
  <dl>${s.lv==='street'?`<dt>Building Access Index · 教堂建筑可达性</dt><dd>${fmt(s.idx,1)} <span style="color:var(--muted)">(#${s.rk}, ${s.rmin}–${s.rmax})</span></dd><dt>Expected Christians, modelled · 预期基督徒（模型推算）</dt><dd>~${fmt(s.ex)}</dd><dt>From other provinces · 来自外省 (%)</dt><dd>${fmt(s.exo,0)}</dd><dt>Average walk to church · 平均步行 (km)</dt><dd>${fmt(s.mw,2)}</dd>`:''}
  <dt>Churches · 教堂</dt><dd>${s.ch}</dd><dt>Beyond 1 km walk · 步行超过 1 公里 (%)</dt><dd>${fmt(s.b1,1)}</dd>
  <dt>Residents · 常住人口</dt><dd>${fmt(s.pop)}</dd><dt>Per km² · 每平方公里</dt><dd>${fmt(s.dens)}</dd>
@@ -705,6 +725,6 @@ function method(){
  <p>Downloads (ODbL, please cite churchmaps.org): <a href="exports/churches.csv">churches CSV</a> · <a href="exports/churches.geojson">churches GeoJSON</a> · <a href="exports/units.csv">subdistrict and district indicators CSV</a>. · 数据下载。</p>`;
 }
 </script>
-<script src="vendor/track.js" data-map="Shenzhen"></script>
+<script src="../vendor/track.js" data-map="Shenzhen"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8e891e6416bf46d38b02eb0858897c32"}'></script>
 </body></html>
