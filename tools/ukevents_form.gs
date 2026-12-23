@@ -164,7 +164,8 @@ function writePublicFormula() {
   var blank = 'IF(LEN(' + any + '),"","")';
   var k = function (v) { return 'IF(LEN(' + any + '),"' + v + '","")'; };
   var ev = '{Events!A2:A, Events!B2:B, Events!K2:K, Events!L2:L, Events!O2:O, Events!C2:C, Events!D2:D, Events!E2:E, ' +
-    'Events!F2:F, Events!G2:G, Events!H2:H, Events!I2:I, Events!J2:J, IF(Events!B2:B="","",""), Events!Q2:Q, Events!R2:R, ' +
+    'Events!F2:F, Events!G2:G, Events!H2:H, Events!I2:I, REGEXREPLACE(Events!J2:J,"[,;]\\s*check\\)",")"), IF(Events!B2:B="","",""), Events!Q2:Q, ' +
+    'REGEXREPLACE(Events!R2:R,"\\s*\\((CCNI|OSCR)[^)]*\\)",""), ' +
     'Events!S2:S, Events!U2:U, IF(Events!B2:B="","",""), Events!W2:W, IF(Events!B2:B="","",""), IF(Events!B2:B="","",""), ' +
     'IF(Events!B2:B="","","ChurchMaps research"), IF(Events!B2:B="","","2026-12-23")}';
   var nation = 'IF(LEFT(' + c(Q.nation) + ',2)="UK","UK-wide",' + c(Q.nation) + ')';

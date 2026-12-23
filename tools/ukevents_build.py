@@ -2,7 +2,7 @@
 """Build churchmaps.org/ukevents/ from the "Public" tab of the UK Christian Signature Events sheet.
 
 Usage:
-  python3 tools/ukevents_build.py                      # build from ukevents/data/public.csv
+  python3 tools/ukevents_build.py                      # build from ukevents/data/source.csv
   python3 tools/ukevents_build.py --fetch              # download the published CSV (config.json csv_url) first
   python3 tools/ukevents_build.py --csv other.csv      # build from another file (used by the tests)
   python3 tools/ukevents_build.py --check-only --csv x # validate only, write nothing, print the report
@@ -16,7 +16,7 @@ other rows. The build stops without writing anything if the CSV looks broken: wr
 than 70% of the events of the last build (a guard against a half-loaded or emptied sheet).
 
 Writes: ukevents/index.html, ukevents/about/index.html, ukevents/event/<slug>/index.html,
-ukevents/data/events.json, ukevents/data/public.csv (snapshot), ukevents/data/report.json.
+ukevents/data/events.json, events.csv (download), source.csv (accepted rows, build input), report.json.
 Never edit those files by hand; change the sheet or this script and rebuild.
 """
 import argparse, csv, datetime as dt, html, io, json, os, re, shutil, sys, urllib.request
@@ -25,6 +25,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.environ.get('UKEVENTS_OUT') or os.path.join(ROOT, 'ukevents')
 SITE = 'https://churchmaps.org/ukevents/'
 GA = 'G-SY36GE11P8'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ukevents_logos import org_site, host  # noqa: E402
+LOGOS = {}
+
+
+def logo(ev, size=32):
+    s = org_site(ev)
+    f = LOGOS.get(host(s)) if s else ''
+    if f:
+        return f'<img class="logo" src="/ukevents/logos/{E(f)}" width="{size}" height="{size}" alt="" loading="lazy">'
+    words = [w for w in re.findall(r"[A-Za-z]+", ev['organiser']) if w.lower() not in ('the', 'of', 'and', 'for', 'in')]
+    ini = ''.join(w[0] for w in words[:2]).upper() or '?'
+    return f'<span class="logo ini" style="width:{size}px;height:{size}px" aria-hidden="true">{E(ini)}</span>'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from analytics import TRACK as GTAG  # site analytics rule (README "Privacy and analytics")
 
@@ -93,6 +106,9 @@ def nation_tags(text):
 def validate(row, today):
     """Return (event dict, None) or (None, reason)."""
     r = {k: (row.get(k) or '').strip() for k in HEADER}
+    for k in r:   # research notes such as "(CCNI, check)" or "(rotation; check)" are never published
+        r[k] = re.sub(r'\s*\((?:CCNI|OSCR)[^)]*\)', '', r[k])
+        r[k] = re.sub(r'[,;]\s*check\)', ')', r[k])
     for k, v in r.items():
         if '<' in v or '>' in v:
             return None, f'{k}: contains < or >'
@@ -148,6 +164,7 @@ def validate(row, today):
         'access': r['Accessibility'], 'under18': r['For under-18s'], 'added': r['Added by'] or 'ChurchMaps research',
         'checked': r['Last checked'], 'rank': rank,
     }
+    ev['_row'] = [r[k] for k in HEADER]
     return ev, None
 
 
@@ -160,7 +177,7 @@ def load(args):
         req = urllib.request.Request(url, headers={'User-Agent': 'churchmaps-ukevents-build'})
         text = urllib.request.urlopen(req, timeout=60).read().decode('utf-8-sig')
     else:
-        text = open(args.csv or os.path.join(OUT, 'data', 'public.csv'), encoding='utf-8-sig').read()
+        text = open(args.csv or os.path.join(OUT, 'data', 'source.csv'), encoding='utf-8-sig').read()
     rows = list(csv.DictReader(io.StringIO(text)))
     head = list(rows[0].keys()) if rows else []
     if head[:len(HEADER)] != HEADER:
@@ -238,7 +255,11 @@ ol.evs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .ev h3{font-size:18px;margin:0 0 2px;line-height:1.3}
 .ev h3 a{color:var(--ink);text-decoration:none}
 .ev h3 a:hover{text-decoration:underline}
-.ev .where{color:var(--muted);font-size:15px;margin:0 0 6px}
+.ev .where{color:var(--muted);font-size:15px;margin:0 0 2px}
+.ev .org{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;margin:4px 0 8px}
+.logo{flex:none;border-radius:8px;object-fit:contain;background:#fff;border:1px solid var(--line);padding:3px}
+.logo.ini{display:inline-flex;align-items:center;justify-content:center;background:var(--chip);color:var(--accent);font-weight:700;font-size:13px;padding:0}
+.orghead{display:flex;align-items:center;gap:12px;margin:6px 0 0;font-weight:600}
 .ev .how{margin:6px 0 8px;font-size:15px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
 .chips li{background:var(--chip);border-radius:999px;padding:2px 10px;font-size:13px}
@@ -286,7 +307,7 @@ def head(title, desc, canonical, extra=''):
 def foot(built, n):
     return f"""<footer>
 <p>{n} events. Built {E(built)} from the ChurchMaps list of UK Christian events. Free to reuse with credit to churchmaps.org (CC BY 4.0).
-Download: <a href="/ukevents/data/events.json">JSON</a> · <a href="/ukevents/data/public.csv">CSV</a>.</p>
+Download: <a href="/ukevents/data/events.json">JSON</a> · <a href="/ukevents/data/events.csv">CSV</a>.</p>
 <p><a href="/ukevents/about/">How events are chosen and checked</a> · <a href="/ukevents/about/#privacy">Privacy</a> · <a href="/ukevents/about/#corrections">Corrections</a></p>
 </footer>
 </div>
@@ -313,7 +334,7 @@ def card(ev):
     attrs = {
         'data-start': ev['start'], 'data-end': ev['end'], 'data-cat': ev['category'],
         'data-nat': '|'.join(ev['nations']), 'data-open': int(ev['open']), 'data-free': int(ev['free']),
-        'data-first': ev['first'], 'data-est': int(not STATUS[ev['status']][3]), 'data-rank': ev['rank'] or 9999,
+        'data-first': ev['first'], 'data-org': ev['organiser'], 'data-est': int(not STATUS[ev['status']][3]), 'data-rank': ev['rank'] or 9999,
         'data-text': ' '.join([ev['title'], ev['venue'], ev['organiser'], ev['tradition'], ev['why']]).lower(),
     }
     a = ' '.join(f'{k}="{E(v)}"' for k, v in attrs.items())
@@ -322,6 +343,7 @@ def card(ev):
 <div><div class="when">{E(fmt_range(ev['start'], ev['end']))}</div><span class="badge {cls}" title="{E(expl)}">{E(label)}</span></div>
 <div><h3><a href="/ukevents/event/{ev['slug']}/">{E(ev['title'])}</a></h3>
 <p class="where">{E(ev['venue'])} · {E(ev['nation'])}</p>
+<p class="org">{logo(ev)}<span><span class="vh">Organiser: </span>{E(ev['organiser'])}</span></p>
 <ul class="chips" aria-label="Key facts">{''.join(f'<li>{E(c)}</li>' for c in chips if c)}</ul>
 <p class="how"><strong>How to join:</strong> {E(ev['how'] or 'See the organiser’s page.')}</p>
 <div class="links"><a href="/ukevents/event/{ev['slug']}/">Details<span class="vh"> for {E(ev['title'])}</span></a><a href="{E(out)}" data-out="{E(ev['title'])}" rel="noopener" target="_blank">Organiser’s page<span class="vh"> for {E(ev['title'])} (opens in a new tab)</span> ↗</a></div>
@@ -338,6 +360,7 @@ def render_index(events, cfg, built):
         sections.append(f'<section class="mon" data-ym="{ym}"><h2 class="month" id="m-{ym}">{MONTHS[int(m)-1]} {y}</h2>'
                         f'<ol class="evs">{"".join(card(e) for e in evs)}</ol></section>')
     cats = sorted({e['category'] for e in events}, key=CATEGORIES.index)
+    orgs = sorted({e['organiser'] for e in events}, key=lambda o: re.sub(r'^the ', '', o.lower()))
     years = sorted({e['start'][:4] for e in events})
     title = 'UK Christian events ' + ('–'.join([years[0], years[-1]]) if len(years) > 1 else years[0])
     desc = ('Festivals, pilgrimages, carol services, lectures and open days run by UK churches and Christian '
@@ -353,10 +376,11 @@ def render_index(events, cfg, built):
 <p class="notice"><strong>{est} of {len(events)} dates are still estimates</strong> from past years and are marked <span class="badge est">Date estimated</span>. Check with the organiser before you plan a trip.</p>
 <form class="filters" role="search" aria-label="Filter events" onsubmit="return false">
 <label class="q">Search<input type="search" id="f-q" placeholder="Event, place, organiser or tradition" autocomplete="off"></label>
-<details class="more" id="more"><summary>Filters<span id="nf"></span></summary><div class="grid">
+<details class="more" id="more" open><summary>Filters<span id="nf"></span></summary><div class="grid">
 <label>Month<select id="f-m"><option value="">Any month</option>{month_opts}</select></label>
 <label>Where<select id="f-n"><option value="">Anywhere in the UK</option>{opts(NATIONS)}</select></label>
 <label>Type<select id="f-c"><option value="">Any type</option>{opts(cats)}</select></label>
+<label>Organiser<select id="f-o"><option value="">Any organiser</option>{opts(orgs)}</select></label>
 <label>Sort<select id="f-s"><option value="date">By date</option><option value="open">Most open to anyone first</option></select></label>
 <fieldset><legend>Show only</legend>
 <label class="tick"><input type="checkbox" id="f-open">Open to anyone</label>
@@ -375,18 +399,19 @@ def render_index(events, cfg, built):
 (function(){{
 var $=function(i){{return document.getElementById(i)}};
 var list=$('list'),items=[].slice.call(list.querySelectorAll('.ev')),secs=[].slice.call(list.querySelectorAll('.mon'));
-var ids=['q','m','n','c','s','open','free','first','conf','past'];
+var ids=['q','m','n','c','o','s','open','free','first','conf','past'];
 var today=new Date();today=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
 var flat=document.createElement('ol');flat.className='evs';flat.hidden=true;list.appendChild(flat);
 var homes=items.map(function(li){{return li.parentNode}});
 function val(k){{var el=$('f-'+k);return el.type==='checkbox'?el.checked:el.value}}
 function apply(push){{
- var q=val('q').trim().toLowerCase(),m=val('m'),n=val('n'),c=val('c'),s=val('s'),shown=0;
+ var q=val('q').trim().toLowerCase(),m=val('m'),n=val('n'),c=val('c'),o=val('o'),s=val('s'),shown=0;
  items.forEach(function(li){{var d=li.dataset,ok=true;
   if(q&&d.text.indexOf(q)<0)ok=false;
   if(m&&!(d.start.slice(0,7)<=m&&d.end.slice(0,7)>=m))ok=false;
   if(n&&d.nat.split('|').indexOf(n)<0)ok=false;
   if(c&&d.cat!==c)ok=false;
+  if(o&&d.org!==o)ok=false;
   if(val('open')&&d.open!=='1')ok=false;
   if(val('free')&&d.free!=='1')ok=false;
   if(val('first')&&d.first!=='Yes')ok=false;
@@ -408,7 +433,6 @@ function load(){{var p={{}};location.hash.slice(1).split('&').forEach(function(x
  ids.forEach(function(k){{var el=$('f-'+k);if(el.type==='checkbox')el.checked=p[k]==='1';else el.value=p[k]||(k==='s'?'date':'')}});apply(false);}}
 ids.forEach(function(k){{$('f-'+k).addEventListener(k==='q'?'input':'change',function(){{apply()}})}});
 $('reset').addEventListener('click',function(){{ids.forEach(function(k){{var el=$('f-'+k);if(el.type==='checkbox')el.checked=false;else el.value=k==='s'?'date':''}});apply();}});
-if(window.matchMedia('(min-width:721px)').matches)$('more').open=true;
 load();
 }})();
 </script>
@@ -467,6 +491,7 @@ def render_event(ev, cfg, built, n):
     body = f"""<main id="main">
 <p class="crumb"><a href="/ukevents/">All UK Christian events</a> › {E(ev['category'])}</p>
 <h1>{E(ev['title'])}</h1>
+<p class="orghead">{logo(ev, 48)}<span><span class="vh">Organiser: </span>{E(ev['organiser'])}</span></p>
 <p class="lead">{E(ev['why'])}</p>
 <div class="actions"><a class="btn" href="{E(ev['link'])}" data-out="{E(ev['title'])}" rel="noopener" target="_blank">Book or find out more<span class="vh"> (opens the organiser’s page in a new tab)</span> ↗</a></div>
 <dl class="facts">{''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows)}</dl>
@@ -510,7 +535,7 @@ def render_about(cfg, built, n):
 <p>The form asks for your name, your e-mail address and your role so we can check the listing with you. These are never published, never shared and never used for marketing. They are kept in a private spreadsheet only ChurchMaps can see and deleted 24 months after the event. The legal basis is legitimate interest: checking that a listing is genuine. To see or delete your details, use the form and choose “Remove my details”. Only the event facts you give (name, date, place, cost, who can come, how to join, organiser and links) are published.</p>
 <p>This site uses Google Analytics to count visits and clicks on organiser links. It does not record who you are.</p>
 <h2 id="data">Data</h2>
-<p>The whole list can be downloaded as <a href="/ukevents/data/events.json">JSON</a> or <a href="/ukevents/data/public.csv">CSV</a> and reused with credit to churchmaps.org (CC BY 4.0).</p>
+<p>The whole list can be downloaded as <a href="/ukevents/data/events.json">JSON</a> or <a href="/ukevents/data/events.csv">CSV</a> and reused with credit to churchmaps.org (CC BY 4.0).</p>
 </main>
 """
     return head('How UK Christian events are chosen and checked', 'What the ChurchMaps list of UK Christian events includes, how dates are labelled, how to add an event and how submissions are handled.', SITE + 'about/') + body + foot(built, n)
@@ -543,13 +568,35 @@ def main():
         if len(events) < 0.7 * old:
             sys.exit(f'Only {len(events)} events against {old} last time: the sheet looks broken. Nothing written (use --force if this is intended).')
     cfg = json.load(open(os.path.join(OUT, 'config.json')))
+    lp = os.path.join(OUT, 'logos', 'index.json')
+    if os.path.exists(lp):
+        LOGOS.update(json.load(open(lp)))
     built = today.isoformat()
+    pub = [{k: v for k, v in e.items() if k not in ('nations', '_row')} for e in events]
+    if os.path.exists(prev):
+        o = json.load(open(prev))
+        if o.get('events') == pub:   # nothing changed: keep the old date so the pages stay byte-identical
+            built = o['built']
     write(os.path.join(OUT, 'data', 'events.json'), json.dumps({'built': built, 'source': 'https://churchmaps.org/ukevents/',
-          'licence': 'CC BY 4.0', 'events': [{k: v for k, v in e.items() if k not in ('nations',)} for e in events]},
+          'licence': 'CC BY 4.0', 'events': pub},
           ensure_ascii=False, indent=1))
     write(os.path.join(OUT, 'data', 'report.json'), json.dumps(report, ensure_ascii=False, indent=1))
-    if os.path.abspath(args.csv or '') != os.path.abspath(os.path.join(OUT, 'data', 'public.csv')):
-        write(os.path.join(OUT, 'data', 'public.csv'), text)
+    # The public CSV is written from the screened, cleaned events (never the raw sheet text).
+    buf = io.StringIO(); w = csv.writer(buf, lineterminator='\n')
+    w.writerow(['Event', 'Start', 'End', 'Date status', 'Who can attend', 'Cost', 'Good first event for someone new',
+                'How to join', 'Type', 'Tradition', 'Nation', 'Venue', 'Postcode', 'Description', 'Organiser',
+                'Charity no.', 'Organiser website', 'Link', 'Date source', 'Access', 'Listed by', 'Last checked',
+                'Page on churchmaps.org'])
+    for e in events:
+        w.writerow([e['title'], e['start'], e['end'], e['status'], e['who'], e['cost'], e['first'], e['how'], e['category'],
+                    e['tradition'], e['nation'], e['venue'], e['postcode'], e['why'], e['organiser'], e['charity'],
+                    e['website'], e['link'], e['source'], e['access'], e['added'], e['checked'], SITE + 'event/' + e['slug'] + '/'])
+    write(os.path.join(OUT, 'data', 'events.csv'), buf.getvalue())
+    # Build input kept in the repository: the accepted rows only, research notes removed (rejected rows never kept).
+    buf = io.StringIO(); w = csv.writer(buf, lineterminator='\n'); w.writerow(HEADER)
+    for e in sorted(events, key=lambda e: (e['rank'] or 9999, e['start'])):
+        w.writerow(e['_row'])
+    write(os.path.join(OUT, 'data', 'source.csv'), buf.getvalue())
     write(os.path.join(OUT, 'index.html'), render_index(events, cfg, built))
     write(os.path.join(OUT, 'about', 'index.html'), render_about(cfg, built, len(events)))
     evdir = os.path.join(OUT, 'event')

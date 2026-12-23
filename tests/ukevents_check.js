@@ -40,11 +40,13 @@ for (const e of evs) {
 const dirs = fs.readdirSync(path.join(U, 'event'));
 if (dirs.length !== evs.length) bad('event/', dirs.length + ' folders for ' + evs.length + ' events');
 const MOBILE = /(?<!\d)(?:\+44\s?7|\(?07)\d{3}\)?[\s-]?\d{3}[\s-]?\d{3}(?!\d)/, MAIL = /[\w.+-]+@(?!example)[\w-]+\.[a-z]{2,}/i;
-for (const f of pages.concat([path.join(U, 'data/events.json'), path.join(U, 'data/public.csv')])) {
+for (const f of pages.concat([path.join(U, 'data/events.json'), path.join(U, 'data/events.csv'), path.join(U, 'data/source.csv'), path.join(U, 'data/report.json')])) {
   const h = rd(f), w = path.relative(R, f);
   if (MOBILE.test(h)) bad(w, 'mobile number ' + h.match(MOBILE)[0]);
   if (MAIL.test(h.replace(/https?:\/\/\S+/g, ''))) bad(w, 'e-mail address ' + h.match(MAIL)[0]);
   if (/claude\.ai/.test(h)) bad(w, 'claude.ai link');
+  if (/[,;]\s*check\)|\((?:CCNI|OSCR)/.test(h)) bad(w, 'research note left in public text');
+  if (/[(,;]\s*check\)|CCNI|OSCR, check/.test(h)) bad(w, 'research note left in public text: ' + h.match(/.{0,40}(?:check\)|CCNI).{0,10}/)[0]);
   if (f.endsWith('.html') && !/<meta name="robots" content="noindex">/.test(h)) bad(w, 'must be noindex while unlisted');
 }
 for (const f of ['sitemap.xml', 'llms.txt']) if (fs.existsSync(path.join(R, f)) && /ukevents/.test(rd(path.join(R, f)))) bad(f, 'lists ukevents while it is unlisted');
@@ -98,12 +100,17 @@ fs.rmSync(tmp, { recursive: true, force: true });
     await p.goto(base + '/ukevents/');
     const total = evs.length;
     if (!(await p.textContent('#count')).includes(String(total))) bad('filters @' + w, 'count does not show all ' + total);
-    if (w < 721) { if (await p.$eval('#more', d => d.open)) bad('filters @' + w, 'filter panel should start closed on a phone'); await p.click('#more summary'); }
+    if (!(await p.$eval('#more', d => d.open))) bad('filters @' + w, 'filter panel should start open (Freddy 23 Dec)');
+    if (!(await p.$$eval('.ev .org', l => l.length === l.filter(x => x.textContent.trim().length > 12).length && l.length))) bad('cards @' + w, 'every card must name its organiser');
     await p.selectOption('#f-m', '2027-07'); await p.check('#f-free');
     const want = evs.filter(e => e.start.slice(0, 7) <= '2027-07' && e.end.slice(0, 7) >= '2027-07' && e.free).length;
     const shown = await p.$$eval('.ev', l => l.filter(x => !x.hidden && x.offsetParent !== null).length);
     if (shown !== want) bad('filters @' + w, `July + free shows ${shown}, want ${want}`);
     if (!/m=2027-07/.test(p.url()) || !/free=1/.test(p.url())) bad('filters @' + w, 'state not kept in the address');
+    const org = evs[0].organiser, wantO = evs.filter(e => e.organiser === org).length;
+    await p.goto(base + '/ukevents/#o=' + encodeURIComponent(org)); await p.reload();
+    const so = await p.$$eval('.ev', l => l.filter(x => !x.hidden && x.offsetParent !== null).length);
+    if (so !== wantO) bad('filters @' + w, `organiser filter shows ${so}, want ${wantO}`);
     await p.goto(base + '/ukevents/#n=Scotland&s=open'); await p.reload();
     const sc = await p.$$eval('.ev', l => l.filter(x => !x.hidden && x.offsetParent !== null).length);
     const wantSc = evs.filter(e => /Scotland|^UK|Great Britain/.test(e.nation)).length;
