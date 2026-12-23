@@ -1,0 +1,32 @@
+name: Vienna map checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'vienna/**'
+      - 'tests/vienna_check.js'
+      - '.github/workflows/check-vienna.yml'
+  pull_request:
+    paths:
+      - 'vienna/**'
+      - 'tests/vienna_check.js'
+      - '.github/workflows/check-vienna.yml'
+permissions:
+  contents: read
+jobs:
+  vienna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Both languages, legend behaviour, privacy and leftover English
+        run: node tests/vienna_check.js

@@ -137,6 +137,8 @@
   <url><loc>https://churchmaps.org/brussels/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/brussels/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/brussels/nl/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/vienna/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/vienna/de/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/shenzhen/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://churchmaps.org/shenzhen/facts/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://churchmaps.org/shenzhen/district/</loc><lastmod>2026-12-11</lastmod></url>
@@ -517,5 +519,9 @@
   <url><loc>https://churchmaps.org/sydney/churches/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/toronto/facts/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/toronto/churches/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://churchmaps.org/vienna/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/vienna/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/vienna/de/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/vienna/de/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <!-- seo_pages:end -->
 </urlset>
