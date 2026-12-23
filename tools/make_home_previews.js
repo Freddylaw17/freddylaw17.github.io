@@ -40,6 +40,7 @@ const CITIES={
  stockholm:{page:'stockholm/',name:'Stockholm',areas:'127 areas · 11 districts',legend:'Church Presence Gap Index',attr:'SCB (Statistics Sweden) · Wikidata · Overture Maps · © OpenStreetMap contributors'},
  oslo:{page:'oslo/',name:'Oslo',areas:'98 sub-districts · 15 districts',legend:'Church Presence Gap Index',attr:'Oslo kommune · SSB · Kirkesøk · Brønnøysund · Overture Maps · © OpenStreetMap contributors'},
  copenhagen:{page:'copenhagen/',name:'Copenhagen',areas:'128 parishes · 17 municipalities',legend:'Church Presence Gap Index',bounds:[[55.55,11.93],[55.81,12.80]],attr:'Statistics Denmark · Ministry of Church Affairs · migrantmenigheder.dk · SDFI · © OpenStreetMap contributors'},
+ bucharest:{page:'bucharest/',name:'Bucharest',areas:'133 areas · 6 sectors and Ilfov',legend:'Church Presence Gap Index',attr:'INS · Eurostat census grid · Archdiocese of Bucharest · CIMEC · Overture Maps · © OpenStreetMap contributors'},
  warsaw:{page:'warsaw/',name:'Warsaw',areas:'143 areas · 18 districts',legend:'Church Presence Gap Index',attr:'GUS · Archdiocese of Warsaw · Wikidata · © OpenStreetMap contributors'},
  moscow:{page:'moscow/',name:'Moscow',areas:'132 districts · 12 okrugs',legend:'Church Presence Gap Index',attr:'Rosstat via citypopulation.de · Moscow City Diocese · Wikidata · © OpenStreetMap contributors'},
  taipei:{page:'taipei/',name:'Taipei',areas:'1,495 villages',bounds:[[24.86,121.32],[25.24,121.74]],legend:'Church Presence Gap Index',attr:'MOI · MOF · CCNDA · GCatholic · © OpenStreetMap contributors'},
