@@ -20,6 +20,7 @@ const CITIES={
  bangkok:{page:'bangkok/',name:'Bangkok',areas:'169 subdistricts',legend:'Church Presence Gap Index',attr:'NSO 2025 Census · WorldPop · Overture Maps · © OpenStreetMap contributors'},
  brussels:{page:'brussels/',name:'Brussels',areas:'145 neighbourhoods',legend:'Church Presence Gap Index',attr:'Statbel · IBSA/perspective.brussels · Eurostat · WorldPop · CACPE · © OpenStreetMap contributors'},
  amsterdam:{page:'amsterdam/',name:'Amsterdam',size:66,areas:'110 districts',legend:'Church Presence Gap Index',attr:'CBS · Kadaster/PDOK · church lists · © OpenStreetMap contributors'},
+ madrid:{page:'madrid/',name:'Madrid',areas:'131 neighbourhoods',legend:'Church Presence Gap Index',attr:'Ayuntamiento de Madrid · INE · Archdiocese · RER · © OpenStreetMap contributors'},
  istanbul:{page:'istanbul/',name:'Istanbul',areas:'963 neighbourhoods',legend:'Distance to a church',attr:'TÜİK via citypopulation.de · TeK · © OpenStreetMap contributors',resOnly:true},
  toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},
  'kuala-lumpur':{page:'kuala-lumpur/',name:'Kuala Lumpur',size:58,areas:'52 constituencies',legend:'Church Presence Gap Index',attr:'DOSM (CC BY 4.0) · WorldPop · church directories · © OpenStreetMap contributors'},
