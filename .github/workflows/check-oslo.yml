@@ -1,0 +1,32 @@
+name: Oslo map checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'oslo/**'
+      - 'tests/oslo_check.js'
+      - '.github/workflows/check-oslo.yml'
+  pull_request:
+    paths:
+      - 'oslo/**'
+      - 'tests/oslo_check.js'
+      - '.github/workflows/check-oslo.yml'
+permissions:
+  contents: read
+jobs:
+  oslo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Both languages, legend behaviour, privacy and leftover English
+        run: node tests/oslo_check.js
