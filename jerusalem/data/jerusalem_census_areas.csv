@@ -1,0 +1,201 @@
+area_id,cbs_statistical_areas,census_area,quarter,area_km2,majority_religion,residents_2022,residents_per_km2,under_20_pct,median_employee_wage_ils,no_car_households_pct,academic_degree_pct,growth_2020_2025_pct_worldpop,churches_per_10000,residents_per_church_15min,no_church_15min_pct,avg_walk_to_nearest_church_m
+a111,111,Kiryat Kamnetz (area 111),"Quarter 1 (Neve Yaakov, Pisgat Ze'ev North)",0.39,Jewish,2980,7721.34,54.9,62500.0,54.1,7.6,8.96,0.0,,100.0,2543
+a112,112,Kiryat Kamnetz (area 112),"Quarter 1 (Neve Yaakov, Pisgat Ze'ev North)",0.15,Jewish,2470,16545.98,45.2,61800.0,56.1,15.3,8.32,0.0,,100.0,2366
+a113,113,Neve Yaakov (area 113),"Quarter 1 (Neve Yaakov, Pisgat Ze'ev North)",0.36,Jewish,6050,16873.87,57.1,73500.0,54.2,12.3,8.63,0.0,,100.0,1849
+a114,114,Neve Yaakov (area 114),"Quarter 1 (Neve Yaakov, Pisgat Ze'ev North)",0.11,Jewish,4360,38049.47,58.4,77900.0,67.7,12.0,7.67,0.0,,100.0,1841
+a115,115,Neve Yaakov (area 115),"Quarter 1 (Neve Yaakov, Pisgat Ze'ev North)",0.13,Jewish,4210,31567.67,58.3,77500.0,54.2,9.7,8.14,0.0,,100.0,1598
+a116,116,Neve Yaakov (area 116),"Quarter 1 (Neve Yaakov, Pisgat Ze'ev North)",0.41,Jewish,3120,7598.65,54.5,72300.0,59.0,11.5,7.74,0.0,34064.82,20.04,896
+a117,117,Pisgat Ze'ev North (area 117),"Quarter 1 (Neve Yaakov, Pisgat Ze'ev North)",0.21,Jewish,3060,14418.17,57.5,73700.0,50.9,10.4,8.83,0.0,38926.32,30.02,1077
+a211,211,Pisgat Ze'ev North (area 211),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.34,Jewish,5490,16164.52,35.7,104900.0,24.9,25.7,8.18,0.0,47294.35,42.41,1236
+a212,212,Pisgat Ze'ev North (area 212),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.22,Jewish,3680,17015.35,36.2,102900.0,29.4,23.7,7.7,0.0,64690.35,57.89,1230
+a213,213,Pisgat Ze'ev Central (area 213),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.44,Jewish,4840,11035.0,32.4,98500.0,35.6,27.3,8.0,0.0,,100.0,2052
+a214,214,Pisgat Ze'ev Central (area 214),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.21,Jewish,1770,8627.45,35.0,79800.0,37.6,22.1,8.2,0.0,,100.0,2602
+a215,215,Pisgat Ze'ev Central (area 215),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",1.51,Jewish,4860,3215.26,36.4,95800.0,32.3,22.8,9.16,0.0,,100.0,2795
+a221,221,Pisgat Ze'ev East (area 221),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.81,Jewish,3070,3811.35,33.7,136100.0,12.2,24.1,9.41,0.0,,100.0,3572
+a222,222,"Pisgat Ze'ev, Pisgat Ze'ev East","Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.32,Jewish,4480,14049.41,30.7,112200.0,23.4,32.1,8.18,0.0,,100.0,2918
+a223,223,Pisgat Ze'ev East (area 223),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.6,Jewish,5270,8732.19,32.4,103400.0,19.0,25.3,8.73,0.0,,100.0,2557
+a224,224,Pisgat Ze'ev West (area 224),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.45,Jewish,2890,6374.0,33.8,115200.0,25.6,27.9,8.82,0.0,,100.0,2114
+a225,225,Pisgat Ze'ev West (area 225),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.4,Jewish,3880,9789.79,29.6,100200.0,26.2,27.9,8.55,0.0,,100.0,2347
+a226,226,Pisgat Ze'ev West (area 226),"Quarter 2 (Pisgat Ze'ev North, Pisgat Ze'ev East)",0.34,Jewish,3940,11576.29,29.6,106300.0,26.2,25.8,8.32,0.0,,100.0,2133
+a311,311,Ramot (area 311),"Quarter 3 (Ramot, Ramot Bet)",0.87,Jewish,5820,6679.75,39.7,84500.0,32.4,25.1,8.02,0.0,,100.0,6135
+a312,312,Ramot (area 312),"Quarter 3 (Ramot, Ramot Bet)",0.27,Jewish,5740,21458.89,45.6,79600.0,49.5,11.9,7.65,0.0,,100.0,5804
+a321,321,Ramot Bet (area 321),"Quarter 3 (Ramot, Ramot Bet)",0.21,Jewish,3000,14144.53,49.3,97000.0,26.0,26.6,7.62,0.0,,100.0,4615
+a322,322,Ramot Bet (area 322),"Quarter 3 (Ramot, Ramot Bet)",0.13,Jewish,3650,29022.77,49.0,82600.0,39.9,23.3,7.8,0.0,,100.0,4903
+a323,323+324,Ramot Bet (area 323),"Quarter 3 (Ramot, Ramot Bet)",4.07,Jewish,3210,788.42,38.4,85900.0,24.5,34.3,8.23,0.0,,100.0,4436
+a411,411,Ramot Alef (area 411),"Quarter 4 (Ramot Alef, Ramot)",0.29,Jewish,5030,17141.85,53.9,82300.0,30.4,19.7,7.79,0.0,,100.0,4503
+a412,412,Ramot Alef (area 412),"Quarter 4 (Ramot Alef, Ramot)",0.16,Jewish,3890,23913.04,51.4,75800.0,50.5,22.7,7.68,0.0,,100.0,4222
+a413,413,Ramot Alef (area 413),"Quarter 4 (Ramot Alef, Ramot)",0.64,Jewish,2930,4606.9,56.8,120000.0,16.1,26.4,10.81,0.0,,100.0,3931
+a421,421,Ramot Alef (area 421),"Quarter 4 (Ramot Alef, Ramot)",0.56,Jewish,5860,10456.55,57.5,74800.0,67.9,9.0,7.86,0.0,,100.0,4738
+a422,422,Ramot (area 422),"Quarter 4 (Ramot Alef, Ramot)",0.15,Jewish,2800,18234.36,57.0,84900.0,51.1,9.3,7.69,0.0,,100.0,5096
+a431,431,Ramot (area 431),"Quarter 4 (Ramot Alef, Ramot)",0.15,Jewish,3220,20965.21,56.1,78600.0,60.1,8.9,7.87,0.0,,100.0,5469
+a432,432,Ramot (area 432),"Quarter 4 (Ramot Alef, Ramot)",0.09,Jewish,2770,30408.91,50.1,75400.0,72.1,8.0,7.66,0.0,,100.0,5342
+a433,433,Ramot (area 433),"Quarter 4 (Ramot Alef, Ramot)",0.51,Jewish,4770,9409.5,49.0,67700.0,61.3,8.7,8.62,0.0,,100.0,5613
+a512,511+512,Har Hotzvim,"Quarter 5 (Ramat Eshkol, Maalot Dafna)",1.02,Jewish,4320,4253.22,39.1,57400.0,85.4,6.6,8.52,0.0,,100.0,2420
+a513,513,Tel Arza (area 513),"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.12,Jewish,4880,40900.65,48.0,60100.0,83.5,3.6,8.27,0.0,,100.0,1677
+a514,514,Tel Arza (area 514),"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.14,Jewish,4780,33928.75,43.0,54400.0,76.6,4.6,8.27,0.0,,100.0,1791
+a515,515,Sanhedriyya,"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.18,Jewish,5390,30186.04,45.9,55600.0,76.4,12.3,8.32,0.0,,100.0,2052
+a521,521,Sanhedria HaMurhevet,"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.38,Jewish,5090,13444.16,45.3,68100.0,74.3,13.8,7.93,0.0,,100.0,2474
+a522,522,Ramat Eshkol (area 522),"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.4,Jewish,6410,16179.15,49.6,88500.0,52.9,18.2,8.02,0.0,8370126.59,99.71,1971
+a523,523,Ramat Eshkol (area 523),"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.21,Jewish,3290,15387.08,40.1,91700.0,56.8,23.0,7.41,0.0,1590851.81,98.49,1492
+a524,524,Givat HaMivtar,"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.38,Jewish,1690,4504.34,36.5,82500.0,36.2,27.7,7.52,0.0,25772.69,6.75,931
+a531,531,Maalot Dafna (area 531),"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.39,Jewish,4600,11763.73,46.2,76800.0,54.7,13.1,8.01,0.0,201790.6,77.98,1348
+a532,532,Maalot Dafna (area 532),"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.11,Jewish,5460,50740.2,54.0,57400.0,68.5,4.8,8.26,0.0,,100.0,1479
+a533,533,Maalot Dafna (area 533),"Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.14,Jewish,3450,23854.06,41.8,60600.0,73.9,15.1,8.27,0.0,9817.32,10.4,892
+a541,541,"Zameret HaBira, French Hill","Quarter 5 (Ramat Eshkol, Maalot Dafna)",0.58,Jewish,4510,7826.68,33.8,114300.0,29.7,41.4,7.52,0.0,28304.6,15.09,830
+a542,542+543,Mount Scopus,"Quarter 5 (Ramat Eshkol, Maalot Dafna)",1.48,Jewish,5280,3559.63,27.1,64500.0,38.4,38.0,8.22,1.89,43999.82,62.38,1324
+a611,611,Ramat Shlomo (area 611),Quarter 6 (Ramat Shlomo),0.48,Jewish,6690,14038.21,50.1,82100.0,50.5,10.2,7.8,0.0,214083.2,88.77,1747
+a612,612,Ramat Shlomo (area 612),Quarter 6 (Ramat Shlomo),0.22,Jewish,5920,27379.78,49.7,79900.0,48.7,8.4,7.59,0.0,,100.0,2404
+a613,613,Ramat Shlomo (area 613),Quarter 6 (Ramat Shlomo),0.67,Jewish,4270,6395.07,42.8,69500.0,44.8,9.7,8.11,0.0,,100.0,2649
+a711,711,HaBukharim (area 711),"Quarter 7 (Geula, Beit Yisroel)",0.13,Jewish,4510,34512.45,51.0,53000.0,78.9,3.8,8.18,0.0,24290.1,30.85,1127
+a712,712,HaBukharim (area 712),"Quarter 7 (Geula, Beit Yisroel)",0.1,Jewish,5500,54144.71,51.2,60700.0,84.5,2.9,8.37,0.0,261519.55,85.66,1398
+a713,713,Geula (area 713),"Quarter 7 (Geula, Beit Yisroel)",0.13,Jewish,6870,51049.73,54.4,54700.0,81.8,3.4,8.26,0.0,16558.14,18.4,1027
+a714,714,Geula (area 714),"Quarter 7 (Geula, Beit Yisroel)",0.06,Jewish,2030,33291.45,56.8,33700.0,88.4,6.3,8.27,0.0,6038.46,0.0,718
+a721,721,Beit Yisroel (area 721),"Quarter 7 (Geula, Beit Yisroel)",0.15,Jewish,6340,42598.54,50.9,47800.0,82.3,4.4,8.15,0.0,4811.01,0.0,691
+a722,722,Beit Yisroel (area 722),"Quarter 7 (Geula, Beit Yisroel)",0.07,Jewish,3900,59268.14,50.9,42400.0,79.1,4.5,8.27,0.0,4163.58,0.0,651
+a723,723,Meah Shearim (area 723),"Quarter 7 (Geula, Beit Yisroel)",0.09,Jewish,3790,43197.84,55.1,48400.0,83.3,3.5,7.53,0.0,2897.31,0.0,328
+a724,724,Batei Ungarin,"Quarter 7 (Geula, Beit Yisroel)",0.07,Jewish,4310,59368.89,55.9,50500.0,92.4,2.1,9.26,0.0,2511.71,0.0,288
+a812,812,Sha'arei Yerushalayim (area 812),"Quarter 8 (Kerem Avraham, Sha'arei Yerushalayim)",0.13,Jewish,4470,35693.92,49.6,65900.0,70.6,9.9,8.29,0.0,48277.67,36.08,1141
+a813,813,Sha'arei Yerushalayim (area 813),"Quarter 8 (Kerem Avraham, Sha'arei Yerushalayim)",0.07,Jewish,1600,24090.2,44.7,60700.0,69.7,12.2,8.27,0.0,11210.5,0.0,621
+a814,811+814,Kerem Avraham,"Quarter 8 (Kerem Avraham, Sha'arei Yerushalayim)",0.23,Jewish,5390,23536.03,47.5,58800.0,74.6,5.4,8.29,0.0,26752.83,27.06,1056
+a815,815,Zikhron Moshe (area 815),"Quarter 8 (Kerem Avraham, Sha'arei Yerushalayim)",0.07,Jewish,3110,45988.7,45.9,51200.0,72.5,2.0,8.39,0.0,7688.99,0.0,643
+a816,816,Zikhron Moshe (area 816),"Quarter 8 (Kerem Avraham, Sha'arei Yerushalayim)",0.13,Jewish,4360,32321.42,47.9,51600.0,79.7,8.9,8.27,0.0,4684.88,0.0,368
+a911,911,Kiryat Sanz,"Quarter 9 (Romema, Kiryat Belz)",0.3,Jewish,4450,14896.21,34.7,63300.0,69.7,9.3,8.4,0.0,,100.0,2291
+a912,912,"Kiryat Belz, Kiryat Sanz","Quarter 9 (Romema, Kiryat Belz)",0.24,Jewish,9120,37909.26,42.4,60900.0,82.0,8.5,8.27,0.0,,100.0,2028
+a913,913,Romema (area 913),"Quarter 9 (Romema, Kiryat Belz)",0.23,Jewish,9340,41354.06,48.4,67300.0,72.8,9.7,8.34,0.0,,100.0,1867
+a914,914,Romema (area 914),"Quarter 9 (Romema, Kiryat Belz)",0.29,Jewish,3480,11855.05,47.2,76500.0,77.5,6.9,8.22,0.0,,100.0,1631
+a921,921,Kiryat Unsdorf,"Quarter 9 (Romema, Kiryat Belz)",0.2,Jewish,3130,15430.01,36.3,58600.0,78.5,9.8,8.27,0.0,,100.0,2378
+a922,922,Kiryat Mattersdorf,"Quarter 9 (Romema, Kiryat Belz)",0.1,Jewish,5530,54370.78,50.6,68100.0,86.2,6.1,8.58,0.0,,100.0,2391
+a923,923+924,Givat Shaul (area 923),"Quarter 9 (Romema, Kiryat Belz)",0.61,Jewish,3360,5517.02,47.5,58600.0,86.3,7.0,8.48,0.0,,100.0,2571
+a1011,1011,Yefe Nof (area 1011),"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",0.45,Jewish,4240,9387.73,26.1,124300.0,33.7,52.4,8.24,0.0,,100.0,3084
+a1012,1012,Ramat Beit HaKerem,"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",0.47,Jewish,6470,13717.56,25.0,154600.0,24.2,42.2,8.3,0.0,,100.0,2370
+a1013,1013,Beit HaKerem (area 1013),"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",0.36,Jewish,3790,10667.84,31.6,155900.0,15.9,56.5,8.24,0.0,,100.0,2562
+a1014,1014,Beit HaKerem (area 1014),"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",0.29,Jewish,3270,11335.35,28.6,143000.0,19.8,49.8,8.03,0.0,,100.0,2505
+a1022,1022+1023+1024,"Givat Ram, Nayot","Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",1.27,Jewish,2610,2049.32,28.0,153500.0,24.0,48.9,8.38,0.0,34405.77,47.95,1230
+a1025,1021+1025+1026,Kiryat HaMemshalah,"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",1.63,Jewish,1940,1191.88,24.0,101900.0,43.8,31.6,8.27,5.15,43618.03,65.42,1344
+a1031,1031,Kiryat Moshe (area 1031),"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",0.13,Jewish,3650,29146.09,45.4,86800.0,49.1,25.3,8.27,0.0,,100.0,2379
+a1032,1032,Kiryat Moshe (area 1032),"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",0.1,Jewish,2070,20307.68,45.2,118200.0,34.5,34.8,8.14,0.0,,100.0,2492
+a1033,1033,Kiryat Moshe (area 1033),"Quarter 10 (Ramat Beit HaKerem, Yefe Nof)",0.13,Jewish,3680,27329.72,42.0,87800.0,48.1,34.6,8.39,0.0,,100.0,2677
+a1115,1114+1115+1116,"Ein Kerem, Moskoviya","Quarter 11 (Ir Gannim, Kiryat Menachem)",3.15,Jewish,2710,859.98,32.9,102500.0,19.5,35.9,8.38,18.45,808.73,9.06,616
+a1121,1121,Kiryat HaYovel (area 1121),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.27,Jewish,2650,9679.77,32.6,107400.0,44.0,42.4,8.31,0.0,20831.76,79.49,1292
+a1122,1122,Kiryat HaYovel (area 1122),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.14,Jewish,3360,24552.86,45.1,73800.0,48.5,21.8,8.71,0.0,6924.76,51.11,1200
+a1123,1123,Kiryat HaYovel (area 1123),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.14,Jewish,1990,14618.11,47.8,103100.0,27.0,30.2,8.29,0.0,,100.0,1651
+a1124,1124,Kiryat HaYovel (area 1124),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.28,Jewish,3570,12707.09,47.7,105600.0,35.5,34.0,8.28,0.0,,100.0,1865
+a1125,1125,Kiryat HaYovel (area 1125),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.16,Jewish,870,5496.26,40.1,85400.0,22.6,35.4,7.74,0.0,14087.39,78.69,1595
+a1131,1131,Ramat Denya (area 1131),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.19,Jewish,3650,19355.45,27.2,98000.0,35.2,36.4,8.25,0.0,,100.0,2472
+a1132,1132,Malha (area 1132),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.26,Jewish,4230,16544.84,35.0,88700.0,40.2,25.8,8.27,0.0,,100.0,2868
+a1133,1133,Ir Gannim (area 1133),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.25,Jewish,2010,7937.29,30.9,111900.0,35.7,29.1,8.21,0.0,,100.0,1858
+a1141,1141,Kiryat Menachem (area 1141),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.25,Jewish,4910,19854.29,35.6,96400.0,39.1,22.9,8.28,0.0,5743.85,67.25,1325
+a1142,1142,Kiryat Menachem (area 1142),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.27,Jewish,2580,9588.32,36.1,91700.0,39.7,24.8,8.27,0.0,,100.0,1800
+a1143,1143,Ir Gannim (area 1143),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.2,Jewish,4920,24136.6,34.5,98300.0,30.3,26.9,8.27,0.0,,100.0,2371
+a1144,1144,Ir Gannim (area 1144),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.34,Jewish,1120,3308.99,34.1,104900.0,27.8,23.6,8.37,0.0,,100.0,2148
+a1152,1151+1152,Malha (area 1152),"Quarter 11 (Ir Gannim, Kiryat Menachem)",1.27,Jewish,3730,2935.62,22.6,126100.0,13.8,34.3,8.44,0.0,,100.0,3573
+a1154,1154,Givat Massuah (area 1154),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.6,Jewish,4010,6683.13,32.4,155400.0,13.8,37.3,8.25,0.0,,100.0,2616
+a1211,1211,Holyland-Park (area 1211),"Quarter 12 (Givat Mordekhay, Katamonim)",0.16,Jewish,2100,13429.42,26.1,82200.0,61.0,14.9,8.01,0.0,,100.0,2874
+a1212,1212,Holyland-Park (area 1212),"Quarter 12 (Givat Mordekhay, Katamonim)",0.19,Jewish,2940,15170.19,31.0,89100.0,46.3,16.3,8.27,0.0,,100.0,2731
+a1213,1213,Katamonim (area 1213),"Quarter 12 (Givat Mordekhay, Katamonim)",0.12,Jewish,2450,20755.46,29.2,97400.0,36.5,20.6,6.49,0.0,,100.0,2201
+a1214,1214,Katamonim (area 1214),"Quarter 12 (Givat Mordekhay, Katamonim)",0.3,Jewish,3190,10574.44,33.3,105900.0,24.9,34.8,8.28,0.0,2982777.35,99.05,1832
+a1215,1215,Katamonim (area 1215),"Quarter 12 (Givat Mordekhay, Katamonim)",0.38,Jewish,5070,13498.03,34.3,94500.0,29.6,36.6,8.25,0.0,44866.81,36.54,1115
+a1216,1216,San Simon (area 1216),"Quarter 12 (Givat Mordekhay, Katamonim)",0.3,Jewish,4440,14905.29,34.7,115700.0,30.5,45.2,8.23,0.0,,100.0,1950
+a1221,1221,Givat Mordekhay,"Quarter 12 (Givat Mordekhay, Katamonim)",0.7,Jewish,6810,9772.43,43.1,113600.0,32.3,42.2,8.28,0.0,1297795.47,98.52,2050
+a1222,1222,"Giv'at Oranim, Rassco","Quarter 12 (Givat Mordekhay, Katamonim)",0.4,Jewish,5010,12398.47,26.6,120600.0,22.6,56.4,8.29,0.0,377221.2,94.9,1619
+a1223,1223,Old Katamon (area 1223),"Quarter 12 (Givat Mordekhay, Katamonim)",0.22,Jewish,3610,16653.26,25.0,116300.0,26.5,49.0,8.28,0.0,12671.88,0.0,834
+a1311,1311,Old Katamon (area 1311),"Quarter 13 (Baka, San Simon)",0.2,Jewish,2560,12822.55,22.6,103400.0,30.6,51.4,8.27,0.0,63541.95,75.2,1332
+a1312,1312,Old Katamon (area 1312),"Quarter 13 (Baka, San Simon)",0.27,Jewish,3450,12830.29,24.4,102700.0,36.2,52.2,8.27,0.0,11579.29,0.0,813
+a1313,1313,Greek Colony,"Quarter 13 (Baka, San Simon)",0.19,Jewish,1830,9657.79,23.9,103200.0,39.8,51.7,8.26,0.0,22396.09,21.7,1044
+a1314,1314,German Colony,"Quarter 13 (Baka, San Simon)",0.41,Jewish,2680,6520.8,23.8,92400.0,28.2,45.2,8.27,0.0,7538.84,0.0,767
+a1315,1315,San Simon (area 1315),"Quarter 13 (Baka, San Simon)",0.21,Jewish,3770,17675.16,30.0,111600.0,29.6,44.0,8.3,0.0,57099.15,50.13,1172
+a1321,1321,Talbiyeh,"Quarter 13 (Baka, San Simon)",0.44,Jewish,2590,5940.41,19.9,79300.0,39.2,50.4,8.27,3.86,3217.09,0.0,414
+a1322,1322,Mahane Israel (area 1322),"Quarter 13 (Baka, San Simon)",0.26,Jewish,1420,5405.27,19.6,81600.0,32.3,40.8,8.31,14.08,1295.3,0.0,218
+a1331,1331,Allenby Compound (area 1331),"Quarter 13 (Baka, San Simon)",0.2,Jewish,1790,9071.57,22.7,127300.0,31.3,43.2,8.27,0.0,13589.97,0.0,664
+a1333,1333,Baka (area 1333),"Quarter 13 (Baka, San Simon)",0.17,Jewish,2150,12357.45,26.3,100400.0,35.6,50.2,8.27,0.0,11545.84,0.0,691
+a1334,1334,Baka (area 1334),"Quarter 13 (Baka, San Simon)",0.2,Jewish,5210,25502.85,32.8,118400.0,25.1,35.1,8.27,0.0,13751.27,0.0,614
+a1335,1335,Baka (area 1335),"Quarter 13 (Baka, San Simon)",0.2,Jewish,3460,17183.59,30.3,103500.0,41.0,43.6,8.27,0.0,20222.62,0.0,387
+a1336,1332+1336,"Yemin Moshe, Givat Hananya","Quarter 13 (Baka, San Simon)",0.72,Jewish,2870,3978.1,32.4,79400.0,34.5,28.4,8.01,17.42,2459.63,0.0,339
+a1337,1337,Allenby Compound (area 1337),"Quarter 13 (Baka, San Simon)",0.68,Jewish,920,1348.3,27.3,130700.0,27.5,50.9,8.38,10.87,23701.86,37.46,870
+a1412,1411+1412,"Morasha, Mamilla","Quarter 14 (Morasha, Mamilla)",0.32,Jewish,3730,11815.03,45.3,65700.0,57.8,9.5,8.82,13.4,1097.64,0.0,155
+a1421,1421,Meah Shearim (area 1421),"Quarter 14 (Morasha, Mamilla)",0.16,Jewish,2130,13251.6,28.7,62500.0,66.3,24.0,8.24,9.39,2418.89,0.0,149
+a1422,1422,Russian Compound (area 1422),"Quarter 14 (Morasha, Mamilla)",0.11,Jewish,1090,10163.57,38.8,84900.0,63.7,14.3,8.22,9.17,1855.36,0.0,180
+a1423,1423,Russian Compound (area 1423),"Quarter 14 (Morasha, Mamilla)",0.23,Jewish,1270,5585.86,20.2,52000.0,53.6,16.4,8.29,15.75,1086.69,0.0,228
+a1424,1424,Nahalat Shiva,"Quarter 14 (Morasha, Mamilla)",0.15,Jewish,2050,13243.97,11.0,65400.0,70.3,26.6,8.13,9.76,2284.08,0.0,195
+a1425,1425,Mahane Israel (area 1425),"Quarter 14 (Morasha, Mamilla)",0.19,Jewish,1330,7028.23,12.5,51900.0,64.0,31.6,8.27,0.0,2114.98,0.0,228
+a1426,1426,Shaarei Hesed (area 1426),"Quarter 14 (Morasha, Mamilla)",0.14,Jewish,960,7026.86,19.1,75500.0,43.8,43.3,8.27,20.83,2599.75,0.0,169
+a1431,1431,Nahlaot (area 1431),"Quarter 14 (Morasha, Mamilla)",0.03,Jewish,910,27222.27,43.3,51100.0,71.0,14.4,8.2,0.0,4512.92,0.0,348
+a1432,1432,Nahlaot (area 1432),"Quarter 14 (Morasha, Mamilla)",0.04,Jewish,960,22296.31,21.7,77400.0,55.6,40.1,8.28,0.0,4035.74,0.0,215
+a1433,1433,Sha'arei Yerushalayim (area 1433),"Quarter 14 (Morasha, Mamilla)",0.17,Jewish,3020,17446.58,29.2,67800.0,57.8,22.5,8.27,6.62,6904.69,7.53,556
+a1434,1434,Sha'arei Yerushalayim (area 1434),"Quarter 14 (Morasha, Mamilla)",0.07,Jewish,1940,25903.53,22.4,73600.0,50.5,22.2,8.26,0.0,10140.81,0.0,759
+a1435,1435,Nahlaot (area 1435),"Quarter 14 (Morasha, Mamilla)",0.06,Jewish,2130,34204.36,28.1,61900.0,59.9,37.4,8.25,0.0,5341.07,0.0,507
+a1436,1436,Nahlaot (area 1436),"Quarter 14 (Morasha, Mamilla)",0.04,Jewish,920,23502.59,22.1,60300.0,57.4,26.7,8.27,0.0,6366.12,0.0,665
+a1437,1437,Shaarei Hesed (area 1437),"Quarter 14 (Morasha, Mamilla)",0.08,Jewish,1310,17213.93,21.8,99400.0,51.7,37.9,8.27,0.0,4827.86,0.0,389
+a1438,1438,Shaarei Hesed (area 1438),"Quarter 14 (Morasha, Mamilla)",0.07,Jewish,910,13449.39,32.8,62400.0,34.4,22.1,8.27,0.0,3115.66,0.0,393
+a1441,1441,Shaarei Hesed (area 1441),"Quarter 14 (Morasha, Mamilla)",0.05,Jewish,1160,22102.58,23.3,69500.0,63.8,50.0,7.91,0.0,4837.84,0.0,620
+a1442,1442,Rehavia (area 1442),"Quarter 14 (Morasha, Mamilla)",0.12,Jewish,1700,14336.56,31.7,61100.0,50.2,37.0,8.32,0.0,2859.98,0.0,415
+a1443,1443,Rehavia (area 1443),"Quarter 14 (Morasha, Mamilla)",0.27,Jewish,3360,12412.55,24.1,73500.0,49.7,43.0,8.28,0.0,3727.22,0.0,372
+a1444,1444,Kiryat Shmuel,"Quarter 14 (Morasha, Mamilla)",0.2,Jewish,2780,13790.26,15.4,88000.0,37.6,50.1,8.24,3.6,4646.43,0.0,333
+a1511,1511,Givat Shaul (area 1511),"Quarter 15 (Yefe Nof, Givat Shaul)",0.1,Jewish,4160,42149.2,47.4,66500.0,56.3,16.7,7.59,0.0,,100.0,3114
+a1512,1512,Givat Shaul (area 1512),"Quarter 15 (Yefe Nof, Givat Shaul)",0.12,Jewish,3590,30796.91,51.6,86400.0,60.4,20.4,8.25,0.0,,100.0,2810
+a1513,1513,Givat Shaul (area 1513),"Quarter 15 (Yefe Nof, Givat Shaul)",0.09,Jewish,3160,36606.07,45.8,69300.0,57.4,19.5,8.32,0.0,,100.0,3079
+a1514,1514+1515,Givat Shaul (area 1514),"Quarter 15 (Yefe Nof, Givat Shaul)",2.53,Jewish,3770,1492.89,55.2,83500.0,45.0,14.1,8.21,0.0,,100.0,3342
+a1516,1516,Motza (area 1516),"Quarter 15 (Yefe Nof, Givat Shaul)",0.85,Jewish,740,868.9,31.6,157700.0,6.9,38.8,8.27,0.0,,100.0,3897
+a1521,1521,Motza (area 1521),"Quarter 15 (Yefe Nof, Givat Shaul)",0.32,Jewish,3130,9901.14,36.7,78300.0,35.0,22.7,8.29,0.0,,100.0,3331
+a1522,1522,Har Nof (area 1522),"Quarter 15 (Yefe Nof, Givat Shaul)",0.09,Jewish,2610,29309.42,35.5,94400.0,43.3,23.8,7.95,0.0,,100.0,3372
+a1523,1523,Har Nof (area 1523),"Quarter 15 (Yefe Nof, Givat Shaul)",0.37,Jewish,3120,8531.9,38.8,84300.0,45.8,18.2,8.28,0.0,,100.0,3552
+a1524,1524,Yefe Nof (area 1524),"Quarter 15 (Yefe Nof, Givat Shaul)",0.41,Jewish,4550,10966.8,42.3,82400.0,39.5,13.1,8.21,0.0,,100.0,2933
+a1525,1525,Har Nof (area 1525),"Quarter 15 (Yefe Nof, Givat Shaul)",0.22,Jewish,2740,12379.16,40.6,87200.0,35.9,25.3,8.26,0.0,,100.0,2673
+a1613,1611+1612+1613,Givat Hamatos,"Quarter 16 (Homat Shmuel, Givat Hamatos)",2.19,Jewish,2610,1190.74,42.7,99400.0,26.5,25.0,8.42,3.83,5975.02,48.86,1212
+a1614,1614,Homat Shmuel (area 1614),"Quarter 16 (Homat Shmuel, Givat Hamatos)",0.18,Jewish,3550,19578.8,41.0,97800.0,23.0,22.1,7.96,0.0,,100.0,1878
+a1615,1615,Homat Shmuel (area 1615),"Quarter 16 (Homat Shmuel, Givat Hamatos)",0.35,Jewish,4170,11916.95,48.4,119200.0,17.1,22.9,8.0,0.0,,100.0,2261
+a1616,1616,Homat Shmuel (area 1616),"Quarter 16 (Homat Shmuel, Givat Hamatos)",0.32,Jewish,5920,18729.78,42.8,110800.0,18.0,25.5,9.05,0.0,,100.0,2335
+a1617,1617,Homat Shmuel (area 1617),"Quarter 16 (Homat Shmuel, Givat Hamatos)",0.59,Jewish,5600,9517.28,46.4,117200.0,10.3,20.6,9.46,0.0,,100.0,2869
+a1618,1618,Homat Shmuel (area 1618),"Quarter 16 (Homat Shmuel, Givat Hamatos)",0.49,Jewish,3660,7521.58,49.0,126800.0,8.4,24.7,12.04,0.0,,100.0,3225
+a1711,1711,Bayit Wegan (area 1711),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.51,Jewish,3530,6923.06,37.1,82400.0,37.5,26.0,8.4,0.0,,100.0,2668
+a1712,1712+1713,Kiryat HaYovel (area 1712),"Quarter 17 (Ramat Denya, Bayit Wegan)",1.92,Jewish,4300,2233.88,49.8,97200.0,48.1,20.7,8.31,0.0,35815.93,97.14,2787
+a1714,1714,Bayit Wegan (area 1714),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.18,Jewish,5040,27987.57,46.2,78500.0,55.4,20.1,8.27,0.0,,100.0,2849
+a1715,1715,Ramat Denya (area 1715),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.36,Jewish,5890,16510.07,48.4,86600.0,43.3,18.1,8.29,0.0,,100.0,2572
+a1716,1716,Bayit Wegan (area 1716),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.18,Jewish,5580,31361.2,48.5,90500.0,44.3,17.2,8.19,0.0,,100.0,3036
+a1721,1721,Ramat Denya (area 1721),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.21,Jewish,2120,9908.79,27.6,124100.0,19.2,39.8,8.18,0.0,,100.0,2576
+a1722,1722,Ramat Sharett (area 1722),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.15,Jewish,2600,17489.5,28.9,115900.0,18.6,36.4,8.27,0.0,,100.0,3033
+a1723,1723,Ramat Sharett (area 1723),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.24,Jewish,3620,15396.4,36.7,126300.0,16.7,30.2,8.06,0.0,,100.0,3345
+a1724,1724,Holyland-Park (area 1724),"Quarter 17 (Ramat Denya, Bayit Wegan)",0.28,Jewish,2720,9687.94,31.6,120000.0,12.7,29.0,8.26,0.0,,100.0,3200
+a1811,1811,Talpiot,"Quarter 18 (Talpiot, Arnona)",0.32,Jewish,3160,9845.29,25.5,152300.0,25.6,38.3,8.3,0.0,77650.32,73.44,1345
+a1812,1812,"Talpiot, Arnona","Quarter 18 (Talpiot, Arnona)",0.33,Jewish,4860,14892.15,30.6,112900.0,36.5,40.1,8.19,0.0,33658.97,15.41,960
+a1814,1814,Arnona (area 1814),"Quarter 18 (Talpiot, Arnona)",0.32,Jewish,4500,14091.7,32.3,142400.0,16.6,39.8,8.19,0.0,138076.31,79.38,1382
+a1815,1815,Arnona (area 1815),"Quarter 18 (Talpiot, Arnona)",0.13,Jewish,2750,20376.85,26.6,81300.0,53.8,17.2,8.56,0.0,35085.86,18.85,880
+a1816,1816,Arnona (area 1816),"Quarter 18 (Talpiot, Arnona)",0.19,Jewish,1200,6364.09,37.1,118400.0,38.5,32.5,8.2,0.0,29062.5,2.03,697
+a1818,1817+1818,Mekor Haim,"Quarter 18 (Talpiot, Arnona)",1.08,Jewish,3030,2813.58,33.4,135800.0,32.7,37.1,8.24,3.3,31914.94,35.63,974
+a1821,1821,Arnona Hills (area 1821),"Quarter 18 (Talpiot, Arnona)",0.53,Jewish,4220,8008.31,36.8,126400.0,16.3,35.9,8.37,0.0,,100.0,2191
+a1822,1822,East Talpiot (area 1822),"Quarter 18 (Talpiot, Arnona)",0.3,Jewish,2350,7926.95,27.8,101200.0,33.7,32.4,7.22,0.0,,100.0,2148
+a1823,1823,East Talpiot (area 1823),"Quarter 18 (Talpiot, Arnona)",0.14,Jewish,2130,14835.71,31.6,88400.0,31.8,17.3,7.85,0.0,,100.0,2660
+a1824,1824,East Talpiot (area 1824),"Quarter 18 (Talpiot, Arnona)",0.16,Jewish,2710,16959.35,29.2,96700.0,41.6,20.1,7.97,0.0,,100.0,2305
+a1825,1825,East Talpiot (area 1825),"Quarter 18 (Talpiot, Arnona)",0.25,Jewish,2160,8562.39,33.5,107100.0,27.9,34.2,7.08,0.0,,100.0,2364
+a1911,1911,Sharafat (area 1911),Quarter 19 (Gilo),0.18,Jewish,3350,18114.44,42.0,85600.0,40.5,18.4,8.09,0.0,42470.43,92.81,1530
+a1912,1912,Sharafat (area 1912),Quarter 19 (Gilo),0.5,Jewish,5700,11422.73,32.5,102100.0,32.4,22.7,7.62,0.0,,100.0,2087
+a1913,1913,Gilo (area 1913),Quarter 19 (Gilo),0.65,Jewish,5440,8411.95,31.6,96600.0,25.6,19.9,8.41,0.0,,100.0,2330
+a1914,1914,Gilo (area 1914),Quarter 19 (Gilo),0.55,Jewish,4530,8257.57,30.5,104900.0,19.2,20.7,7.8,0.0,,100.0,2896
+a1921,1921,Gilo (area 1921),Quarter 19 (Gilo),0.32,Jewish,3420,10661.83,33.4,93600.0,38.3,16.6,8.42,0.0,,100.0,3254
+a1922,1922,Gilo (area 1922),Quarter 19 (Gilo),0.18,Jewish,2680,14520.22,33.5,99300.0,33.2,26.8,9.02,0.0,,100.0,3692
+a1923,1923,Gilo (area 1923),Quarter 19 (Gilo),0.35,Jewish,2840,8129.51,32.8,101400.0,23.2,23.7,8.36,0.0,,100.0,3946
+a1924,1924,Gilo (area 1924),Quarter 19 (Gilo),0.32,Jewish,3190,9966.37,29.4,126400.0,12.2,29.4,9.3,0.0,,100.0,4382
+a2111,2111+2112,"Kafr 'Aqab, Atarot industrial zone","Quarter 21 (Beit Hanina, Kafr 'Aqab)",6.07,Muslim,46300,7633.08,48.0,69400.0,20.9,11.8,8.66,0.0,,100.0,4778
+a2123,2121+2122+2123+2124+2125+2126,Beit Hanina,"Quarter 21 (Beit Hanina, Kafr 'Aqab)",5.31,Muslim,51180,9630.53,43.9,72100.0,19.3,18.2,8.16,0.2,77919.47,65.04,1528
+a2213,2211+2212+2213+2214,Shuafat refugee camp,"Quarter 22 (Shuafat, Shuafat refugee camp)",1.75,Muslim,20870,11911.52,51.7,67000.0,31.1,6.7,8.31,0.0,281955.66,91.48,1892
+a2222,2221+2222,Shuafat,"Quarter 22 (Shuafat, Shuafat refugee camp)",2.63,Muslim,26380,10025.62,42.8,66800.0,26.6,14.0,8.14,0.38,41174.9,41.63,1105
+a2312,2311+2312,Isawiya,"Quarter 23 (at-Tur, Isawiya)",1.8,Muslim,20450,11366.01,47.1,71600.0,26.6,7.4,8.11,0.0,12684118.42,99.85,1836
+a2321,2321+2322+2323+2324,at-Tur,"Quarter 23 (at-Tur, Isawiya)",3.06,Muslim,34260,11208.54,43.9,69600.0,26.0,9.6,7.92,4.38,3293.1,0.0,409
+a2411,2411+2412,"Sheikh Jarrah, Wadi al-Joz","Quarter 24 (Sheikh Jarrah, Wadi al-Joz)",1.08,Muslim,11700,10867.59,39.1,67600.0,17.0,15.7,7.7,0.0,14523.73,29.0,1025
+a2413,2413+2414,Bab a-Zahara,"Quarter 24 (Sheikh Jarrah, Wadi al-Joz)",0.81,Muslim,6230,7717.63,40.4,73300.0,30.2,18.4,7.55,9.63,2129.5,0.0,341
+a2511,2511,"Old City, Muslim Quarter",Quarter 25 (Old City),0.48,Muslim,24940,51606.9,42.6,63100.0,32.7,8.0,8.68,3.61,1049.64,0.0,210
+a2512,2512,"Old City, Jewish Quarter",Quarter 25 (Old City),0.14,Jewish,3080,22458.38,39.7,66000.0,45.3,21.0,8.68,3.25,993.35,0.0,158
+a2513,2513,"Old City, Armenian Quarter",Quarter 25 (Old City),0.14,Jewish,2630,19184.97,41.8,63000.0,46.5,15.1,8.36,22.81,1001.3,0.0,140
+a2514,2514,"Old City, Christian Quarter",Quarter 25 (Old City),0.2,Christian,4190,21154.14,34.4,74200.0,40.6,13.3,8.77,35.8,927.59,0.0,125
+a2611,2611+2613,Silwan,"Quarter 26 (Ras al-Amud, Silwan)",1.03,Muslim,14520,14073.45,45.0,63300.0,31.4,10.2,7.87,1.38,2286.65,0.0,382
+a2612,2612,Abu Tor,"Quarter 26 (Ras al-Amud, Silwan)",0.68,Muslim,6860,10041.49,47.6,68700.0,21.4,8.9,8.8,1.46,5778.77,4.96,702
+a2621,2621+2622,"Ras al-Amud, Maale HaZeitim","Quarter 26 (Ras al-Amud, Silwan)",1.28,Muslim,23840,18583.74,48.2,71800.0,25.6,9.8,8.23,0.42,9033.33,14.69,767
+a2711,2711+2712,"Jabel Mukabar, Al-Sawahra al-Gharbiyye","Quarter 27 (Jabel Mukabar, Al-Sawahra al-Gharbiyye)",4.63,Muslim,23260,5026.67,46.9,63600.0,23.0,10.8,9.15,0.0,2263661.83,98.94,2372
+a2811,2811+2812+2813,"Sur Baher, Umm Tuba","Quarter 28 (Sur Baher, Umm Tuba)",6.75,Muslim,33360,4945.63,50.1,67800.0,21.1,10.3,8.62,0.0,397512739.88,100.0,3239
+a2912,2911+2912+2913+2914,"Sharafat, Beit Safafa","Quarter 29 (Beit Safafa, Sharafat)",9.24,Muslim,19450,2104.67,41.8,78500.0,19.1,19.5,9.25,0.0,42784.73,92.86,2222
+a1111,1111,Mevo Betar,"Quarter 11 (Ir Gannim, Kiryat Menachem)",4.9,,0,0.0,,,,,,,,,
+a1112,1112,Maoz Ziyyon,"Quarter 11 (Ir Gannim, Kiryat Menachem)",2.73,,0,0.0,,,,,,,,,
+a1113,1113,Even Sappir,"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.47,,0,0.0,,,,,,,,,
+a1153,1153,Givat Massuah (area 1153),"Quarter 11 (Ir Gannim, Kiryat Menachem)",0.56,,0,0.0,,,,,8.35,,,,
+a1155,1155,Ora,"Quarter 11 (Ir Gannim, Kiryat Menachem)",2.88,,0,0.0,,,,,,,,,
+a1813,1813,Arnona Hills (area 1813),"Quarter 18 (Talpiot, Arnona)",0.26,,0,0.0,,,,,8.2,,,,
