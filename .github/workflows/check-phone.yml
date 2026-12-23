@@ -1,0 +1,27 @@
+name: Phone layout checks
+# Runs on every pull request and push, whatever it changes: a new or rebuilt city map can bring back a
+# header that runs off the screen, map buttons under the zoom control or a legend over its buttons.
+# See README "Phone layout".
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  phone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Every home-page map and language version at 360 and 390 px
+        run: node tests/phone_check.js
