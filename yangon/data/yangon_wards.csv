@@ -1,0 +1,656 @@
+area_id,ward,ward_burmese,township,district,area_km2,residents_2023_proj,residents_per_km2,growth_2020_2025_pct_worldpop,churches_per_10000,residents_per_church_15min,no_church_15min_pct,avg_walk_to_nearest_church_m
+w001,Aye Yar Wa Di Ward,ဧရာဝတီရပ်ကွက်,Ahlone,West District,0.47,5972,12710.97,4.57,0.0,15483.96,3.81,680
+w002,Ga Lon Ward,ဂဠုန်ရပ်ကွက်,Ahlone,West District,0.06,2000,33249.6,3.43,0.0,12784.36,0.0,224
+w003,Htar Nar Ward,ဌာနာရပ်ကွက်,Ahlone,West District,0.11,3362,31679.33,3.17,0.0,9636.36,0.0,390
+w004,Kayin Chan Ward,ကရင်ခြံရပ်ကွက်,Ahlone,West District,0.52,11393,21932.41,2.95,1.76,10993.98,0.0,369
+w005,Lut Lat Yay Ward,လွတ်လပ်ရေးရပ်ကွက်,Ahlone,West District,0.31,5339,17433.21,4.41,0.0,14622.33,0.0,376
+w006,Sayar Hmat Gyi (East) Ward (Saw Yan Paing_East Ward),ဆရာမှတ်ကြီး (အရှေ့) ရပ်ကွက် (စောရန်ပိုင်(အရှေ့)),Ahlone,West District,0.26,8461,32308.6,2.8,2.36,9943.08,0.0,227
+w007,Sayar Hmat Gyi (West) Ward (Saw Yan Paing_West Ward),ဆရာမှတ်ကြီး (အနောက်) ရပ်ကွက် (စောရန်ပိုင်(အနောက်)),Ahlone,West District,0.58,10072,17370.04,3.76,0.0,17255.59,23.8,890
+w008,Sin Min Ward,ဆင်မင်းရပ်ကွက်,Ahlone,West District,0.2,6090,29963.03,3.12,3.28,10937.75,0.0,261
+w009,Super Pin (North) Ward (Saw Yan Paing_North Ward),ဆူပါပင် (မြောက်) ရပ်ကွက် (စောရန်ပိုင်(မြောက်)),Ahlone,West District,0.04,1212,30613.96,2.5,0.0,10566.16,0.0,220
+w010,Super Pin (South) Ward (Saw Yan Paing_South Ward),ဆူပါပင် (တောင်) ရပ်ကွက် (စောရန်ပိုင်(တောင်)),Ahlone,West District,0.22,6058,27893.15,3.06,1.65,8820.19,0.0,436
+w011,Thit Taw Ward,သစ်တောရပ်ကွက်,Ahlone,West District,0.49,7565,15286.83,4.26,0.0,21939.62,5.51,880
+w012,Rest of Ahlone,,Ahlone,West District,0.28,1034,3688.88,4.93,0.0,75309.07,48.11,1149
+w013,Ah Zit Kone Ward (Sa Yar San Ward),အဇစ်ကုန်းရပ်ကွက် (ဆရာစံရပ်ကွက်),Bahan,West District,0.61,11140,18170.19,3.51,0.0,898292.38,97.1,1767
+w014,Bahan Myo Ma Ward,ဗဟန်းမြို့မ ရပ်ကွက်,Bahan,West District,0.28,4669,16506.06,3.19,0.0,,100.0,1558
+w015,Bo Sein Hman Ward,ဗိုလ်စိန်မှန်ရပ်ကွက်,Bahan,West District,0.07,1169,17670.02,3.26,0.0,39953.72,0.0,739
+w016,Gyar Taw Ya Ward,ကြားတောရရပ်ကွက်,Bahan,West District,0.12,2883,23708.71,3.21,0.0,54997.02,51.58,1203
+w017,Jamar (1) Ward (Bo Cho-1 Ward),ဂျမား (၁) ရပ်ကွက် (ဗိုလ်ချို(၁)ရပ်ကွက်),Bahan,West District,0.39,5475,13906.96,3.63,0.0,51428.5,42.4,1179
+w018,Jamar (2) Ward (Bo Cho-2 Ward),ဂျမား (၂) ရပ်ကွက် (ဗိုလ်ချို(၂)ရပ်ကွက်),Bahan,West District,0.91,10643,11651.56,3.78,0.0,47483.69,7.93,878
+w019,Koet Min Koet Chin Ward,ကိုယ့်မင်းကိုယ့်ချင်းရပ်ကွက်,Bahan,West District,0.17,3160,18923.77,3.26,3.16,15798.75,0.0,290
+w020,Kyaik Ka San Ward,ကျိုက္ကဆံရပ်ကွက်,Bahan,West District,0.37,4578,12489.78,3.41,2.18,38767.36,0.0,471
+w021,Ngar Htat Gyi (North)Ward,ငါးထပ်ကြီး (မြောက်) ရပ်ကွက်,Bahan,West District,0.19,2749,14340.43,3.44,0.0,24743.45,0.0,511
+w022,Ngar Htat Gyi (Sorth) Ward,ငါးထပ်ကြီး (တောင်) ရပ်ကွက်,Bahan,West District,0.06,983,15523.67,3.5,0.0,39953.72,0.0,357
+w023,Ngar Htat Gyi(West/Yae Lel) Ward,ငါးထပ်ကြီးအနောက် (ရေလယ်) ရပ်ကွက်,Bahan,West District,0.29,4585,16072.39,3.4,0.0,16311.32,0.0,635
+w024,Sa Yar San (North/East) Ward,ဆရာစံမြောက်/အရှေ့ (ဂွတ္တလစ် မြောက်/အရှေ့ရပ်ကွက် ),Bahan,West District,0.15,2802,18806.19,3.7,0.0,892074.7,95.52,1462
+w025,Sa Yar San (North/West) Ward,ဆရာစံမြောက်/နောက် (ဂွတ္တလစ် မြောက်/အနောက်ရပ်ကွက်),Bahan,West District,0.26,3980,15586.99,3.87,0.0,596298.65,93.3,1467
+w026,Sa Yar San (South) Ward,ဆရာစံတောင် (ဂွတ္တလစ် တောင်ရပ်ကွက်),Bahan,West District,0.17,1553,9166.33,3.77,0.0,39953.72,0.0,991
+w027,Shwe Gon Taing (East) Ward,အရှေ့ရွှေဂုံတိုင်ရပ်ကွက်,Bahan,West District,0.13,1657,12602.72,3.09,0.0,39953.72,0.0,587
+w028,Shwe Gon Taing (Middle) Ward,အလယ်ရွှေဂုံတိုင်ရပ်ကွက်,Bahan,West District,0.18,2256,12479.55,3.6,0.0,16492.87,0.0,622
+w029,Shwe Gon Taing (West) Ward,အနောက်ရွှေဂုံတိုင်ရပ်ကွက်,Bahan,West District,0.39,7585,19660.97,3.07,0.0,29602.2,20.7,842
+w030,Shwe Nant Thar Ward,ရွှေနံ့သာရပ်ကွက်,Bahan,West District,0.12,2663,22503.58,3.43,0.0,180640.5,85.18,1379
+w031,Shwe Taung Kyar No (1) Ward,ရွှေတောင်ကြားအမှတ် (၁) ရပ်ကွက်,Bahan,West District,1.08,14666,13557.05,3.85,0.0,172227.34,85.91,1501
+w032,Shwe Taung Kyar No (2) Ward,ရွှေတောင်ကြားအမှတ် (၂) ရပ်ကွက်,Bahan,West District,1.38,21637,15672.12,3.42,0.46,29180.68,16.13,833
+w033,Thar Tha Na Yeik Thar Ward,သာသနာ့ရိပ်သာရပ်ကွက်,Bahan,West District,0.26,2946,11452.2,3.49,0.0,18419.8,8.06,904
+w034,Yae Tar Shey Ward,ရေတာရှည်ရပ်ကွက်,Bahan,West District,0.36,5334,15016.89,3.28,0.0,22985.35,10.21,914
+w035,Rest of Bahan,,Bahan,West District,0.54,393,728.91,6.71,0.0,139366.93,45.23,1212
+w036,Ward 1,အမှတ် (၁) ရပ်ကွက်,Botahtaung,East District,0.51,4182,8240.57,4.52,0.0,104971.87,30.71,1208
+w037,Ward 2,အမှတ် (၂) ရပ်ကွက်,Botahtaung,East District,0.79,8241,10473.2,3.79,0.0,125154.79,41.89,1212
+w038,Ward 3,အမှတ် (၃) ရပ်ကွက်,Botahtaung,East District,0.29,7404,25178.36,3.87,0.0,47703.13,0.0,532
+w039,Ward 4,အမှတ် (၄) ရပ်ကွက်,Botahtaung,East District,0.14,4315,29784.56,3.19,0.0,28557.88,0.0,522
+w040,Ward 5,အမှတ် (၅) ရပ်ကွက်,Botahtaung,East District,0.08,1709,20686.23,3.45,5.85,18088.92,0.0,142
+w041,Ward 6,အမှတ် (၆) ရပ်ကွက်,Botahtaung,East District,0.18,4116,23057.18,3.39,0.0,18084.17,0.0,464
+w042,Ward 7,အမှတ် (၇) ရပ်ကွက်,Botahtaung,East District,0.04,1240,32178.74,3.47,0.0,12933.2,0.0,229
+w043,Ward 8,အမှတ် (၈) ရပ်ကွက်,Botahtaung,East District,0.08,2330,28628.36,2.91,0.0,10185.63,0.0,340
+w044,Ward 9,အမှတ် (၉) ရပ်ကွက်,Botahtaung,East District,0.25,7394,30148.8,3.3,0.0,12279.3,0.0,343
+w045,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Botahtaung,East District,0.19,6231,32718.99,2.75,1.6,12105.54,0.0,250
+w046,Ye Yeik Thar Ward,ရဲရိပ်သာရပ်ကွက်,Botahtaung,East District,0.23,3568,15445.6,4.26,0.0,44012.73,0.0,899
+w047,Hpa Yar Gyi Ward,ဘုရားကြီးရပ်ကွက်,Dagon,West District,1.15,5935,5182.11,3.36,1.69,32843.02,47.46,1063
+w048,Pyay Lan (East) Ward,ပြည်လမ်း (အရှေ့)ရပ်ကွက်,Dagon,West District,1.63,9841,6026.81,2.91,0.0,28524.24,24.84,1002
+w049,Pyay Lan (West) Ward,ပြည်လမ်း (အနောက်)ရပ်ကွက်,Dagon,West District,1.28,7725,6058.37,3.26,0.0,18204.23,16.57,873
+w050,U Wi Sa Ra Ward,ဦးဝိစာရရပ်ကွက်,Dagon,West District,0.26,1998,7646.18,2.96,0.0,8447.83,0.0,551
+w051,Yaw Min Gyi Ward,ယောမင်းကြီးရပ်ကွက်,Dagon,West District,0.57,5328,9361.92,3.12,7.51,7962.35,0.0,249
+w052,Industrial Zone (1),Industrial Zone,Dagon Seikkan,East District,1.53,245,159.33,0.54,0.0,,100.0,8924
+w053,Industrial Zone (2),Industrial Zone,Dagon Seikkan,East District,1.99,5868,2943.86,4.22,0.0,,100.0,9028
+w054,Industrial Zone (3),Industrial Zone,Dagon Seikkan,East District,1.02,5503,5373.08,3.53,0.0,,100.0,8596
+w055,Industrial Zone (4),Industrial Zone,Dagon Seikkan,East District,1.28,4196,3282.05,3.86,0.0,,100.0,10196
+w056,Industrial Zone (5),Industrial Zone,Dagon Seikkan,East District,3.23,19882,6164.35,3.7,0.0,,100.0,3866
+w057,Industrial Zone (6),Industrial Zone,Dagon Seikkan,East District,2.42,20179,8345.63,3.36,0.0,,100.0,2559
+w058,Ward 58,အမှတ် (၅၈) ရပ်ကွက်,Dagon Seikkan,East District,0.64,5123,7990.94,2.65,1.95,31889.51,10.57,815
+w059,Ward 59,အမှတ် (၅၉) ရပ်ကွက်,Dagon Seikkan,East District,0.84,1927,2288.43,3.65,0.0,25286.13,47.76,1196
+w060,Ward 60,အမှတ် (၆၀) ရပ်ကွက်,Dagon Seikkan,East District,1.39,6759,4869.08,4.4,0.0,32385.41,37.26,1077
+w061,Ward 61,အမှတ် (၆၁) ရပ်ကွက်,Dagon Seikkan,East District,1.85,10126,5461.53,2.77,0.0,,100.0,2709
+w062,Ward 67,အမှတ် (၆၇) ရပ်ကွက်,Dagon Seikkan,East District,1.41,14724,10436.39,2.77,0.0,,100.0,4132
+w063,Ward 68,အမှတ် (၆၈) ရပ်ကွက်,Dagon Seikkan,East District,0.68,5032,7372.79,3.73,1.99,29231.6,6.69,715
+w064,Ward 69,အမှတ် (၆၉) ရပ်ကွက်,Dagon Seikkan,East District,0.54,1759,3243.03,6.39,0.0,30647.88,11.01,786
+w065,Ward 73,အမှတ် (၇၃) ရပ်ကွက်,Dagon Seikkan,East District,0.57,1710,3001.2,2.36,0.0,,100.0,2505
+w066,Ward 74,အမှတ် (၇၄) ရပ်ကွက်,Dagon Seikkan,East District,1.02,1249,1220.97,5.66,0.0,89132.93,78.98,1602
+w067,Ward 75,အမှတ် (၇၅) ရပ်ကွက်,Dagon Seikkan,East District,0.93,1839,1968.03,6.16,0.0,14469.69,20.43,813
+w068,Ward 76,အမှတ် (၇၆) ရပ်ကွက်,Dagon Seikkan,East District,0.35,152,439.66,,0.0,309808.11,93.95,1597
+w069,Ward 77,အမှတ် (၇၇) ရပ်ကွက်,Dagon Seikkan,East District,0.73,796,1091.56,3.07,12.56,5782.44,2.27,575
+w070,Ward 78,အမှတ် (၇၈) ရပ်ကွက်,Dagon Seikkan,East District,0.55,2672,4821.92,3.81,0.0,4124.08,0.0,378
+w071,Ward 79,အမှတ် (၇၉) ရပ်ကွက်,Dagon Seikkan,East District,0.84,1787,2128.71,4.57,0.0,6142.46,4.02,761
+w072,Ward 80,အမှတ် (၈၀) ရပ်ကွက်,Dagon Seikkan,East District,0.79,1184,1498.24,4.62,0.0,,100.0,1815
+w073,Ward 81,အမှတ် (၈၁) ရပ်ကွက်,Dagon Seikkan,East District,0.42,1712,4106.73,4.42,0.0,,100.0,2358
+w074,Ward 82,အမှတ် (၈၂) ရပ်ကွက်,Dagon Seikkan,East District,0.65,762,1176.57,4.33,0.0,211940.47,87.13,1529
+w075,Ward 83,အမှတ် (၈၃) ရပ်ကွက်,Dagon Seikkan,East District,0.5,365,732.92,0.75,0.0,,100.0,2052
+w076,Ward 84,အမှတ် (၈၄) ရပ်ကွက်,Dagon Seikkan,East District,0.33,395,1193.48,1.88,0.0,,100.0,2667
+w077,Ward 85,အမှတ် (၈၅) ရပ်ကွက်,Dagon Seikkan,East District,1.46,1997,1369.23,5.8,0.0,,100.0,3918
+w078,Ward 86,အမှတ် (၈၆) ရပ်ကွက်,Dagon Seikkan,East District,0.59,1525,2601.16,4.76,0.0,,100.0,3979
+w079,Ward 87,အမှတ် (၈၇) ရပ်ကွက်,Dagon Seikkan,East District,0.55,5358,9801.5,3.53,0.0,,100.0,3360
+w080,Ward 88,အမှတ် (၈၈) ရပ်ကွက်,Dagon Seikkan,East District,0.84,12364,14656.54,3.33,0.0,,100.0,2697
+w081,Ward 89,အမှတ် (၈၉) ရပ်ကွက်,Dagon Seikkan,East District,0.67,7902,11779.22,2.9,0.0,,100.0,2882
+w082,Ward 90,အမှတ် (၉၀) ရပ်ကွက်,Dagon Seikkan,East District,0.78,8318,10660.75,3.36,0.0,2550759.77,99.17,1915
+w083,Ward 91,အမှတ် (၉၁) ရပ်ကွက်,Dagon Seikkan,East District,0.85,4755,5611.31,3.24,0.0,30637.82,38.43,1018
+w084,Ward 92,အမှတ် (၉၂) ရပ်ကွက်,Dagon Seikkan,East District,1.07,10166,9495.33,3.42,0.98,14545.94,24.38,878
+w085,Ward 93,အမှတ် (၉၃) ရပ်ကွက်,Dagon Seikkan,East District,0.76,8224,10858.26,3.12,0.0,26197.7,58.67,1284
+w086,Ward 94,အမှတ် (၉၄) ရပ်ကွက်,Dagon Seikkan,East District,0.55,10328,18803.49,2.66,1.94,6956.25,0.0,404
+w087,Ward 98,အမှတ် (၉၈) ရပ်ကွက်,Dagon Seikkan,East District,0.75,2696,3577.89,3.98,0.0,,100.0,4989
+w088,Ward 148,အမှတ် (၁၄၈) ရပ်ကွက်,Dagon Seikkan,East District,0.64,272,421.77,2.42,0.0,,100.0,5588
+w089,Ward 149,အမှတ် (၁၄၉) ရပ်ကွက်,Dagon Seikkan,East District,2.01,1209,600.74,2.76,0.0,,100.0,7900
+w090,Ward 150,အမှတ် (၁၅၀) ရပ်ကွက်,Dagon Seikkan,East District,1.19,182,152.19,,0.0,,100.0,8424
+w091,Ward 151,အမှတ် (၁၅၁) ရပ်ကွက်,Dagon Seikkan,East District,1.27,395,311.85,1.07,0.0,,100.0,7757
+w092,Ward 168,အမှတ် (၁၆၈) ရပ်ကွက်,Dagon Seikkan,East District,1.92,8582,4476.46,5.71,0.0,,100.0,4960
+w093,Rest of Dagon Seikkan,,Dagon Seikkan,East District,37.36,4583,122.66,2.55,0.0,3503070.18,99.19,7340
+w094,Ant Gyi Ah Nauk (Pyin Ma Kone) Ward,အံ့ကြီးအနောက် (ပျဉ်းမကုန်း) ရပ်ကွက်,Dala,South District,0.75,7839,10503.1,3.1,0.0,,100.0,3216
+w095,Ant Gyi Ah Shey (Ant Gyi) Ward,အံ့ကြီးအရှေ့ (အံ့ကြီး) ရပ်ကွက်,Dala,South District,0.68,8910,13194.06,4.29,0.0,,100.0,2906
+w096,Aung Min Ga Lar Ward,အောင်မင်္ဂလာရပ်ကွက်,Dala,South District,0.33,7320,21953.44,3.02,0.0,,100.0,2100
+w097,BI / IF Ward,ဘီအိုင်/အိုင်အက်ဖ်ရပ်ကွက်,Dala,South District,0.35,6880,19705.53,2.93,0.0,,100.0,1897
+w098,Ba Nyar Da La Ward,ဗညားဒလရပ်ကွက်,Dala,South District,0.38,9928,26091.39,3.05,0.0,,100.0,2926
+w099,Ba Yint Naung Ward,ဘုရင့်နောင်ရပ်ကွက်,Dala,South District,0.17,4963,29230.11,3.77,0.0,,100.0,3154
+w100,Hmaw Set Ward,မှော်စက်ရပ်ကွက်,Dala,South District,0.47,10366,22038.24,3.16,0.0,,100.0,2217
+w101,Ka Mar Ka Sit Ward,ကမာကဆစ်ရပ်ကွက်,Dala,South District,0.57,19809,34548.06,3.07,0.0,,100.0,2453
+w102,Ka Mar Ka Thwei Ward,ကမာကသွယ်ရက်ကွက်,Dala,South District,0.35,8664,24612.05,3.05,0.0,,100.0,2254
+w103,Kyan Mar Yae Wun Htan Ein Yar Ward,ကျန်းမာရေးဝန်ထမ်းအိမ်ရာရပ်ကွက်,Dala,South District,0.39,4078,10407.72,3.44,0.0,,100.0,2438
+w104,Kyan Sit Thar Ward,ကျန်စစ်သားရပ်ကွက်,Dala,South District,1.14,16255,14272.0,3.52,0.0,,100.0,3466
+w105,Myo Ma (1) Ward,မြို့မအပိုင်း (၁) ရပ်ကွက်,Dala,South District,0.08,1759,21067.72,3.81,0.0,,100.0,2413
+w106,Myo Ma (2) Ward,မြို့မအပိုင်း (၂) ရပ်ကွက်,Dala,South District,0.06,1021,17402.63,3.57,0.0,,100.0,2460
+w107,Myo Ma (3) Ward,မြို့မအပိုင်း (၃) ရပ်ကွက်,Dala,South District,0.08,1928,22976.58,3.14,0.0,,100.0,2492
+w108,Myo Ma (4) Ward,မြို့မအပိုင်း (၄) ရပ်ကွက်,Dala,South District,0.39,9869,25166.21,3.59,0.0,,100.0,2411
+w109,Nyaung Kone Ward,ညောင်ကုန်းရပ်ကွက်,Dala,South District,0.53,7631,14520.03,3.57,0.0,,100.0,3373
+w110,Sar Par Chaung /Kyaung Su Ward,ဆာပါချောင်/ကျောင်းစုရပ်ကွက်,Dala,South District,0.31,2575,8279.14,4.13,0.0,,100.0,2929
+w111,Set Myay Ward,စက်မြေရပ်ကွက်,Dala,South District,0.19,5393,28807.64,3.29,0.0,,100.0,2409
+w112,Ta Pin Shwe Htee Ward,တပင်ရွှေထီးရပ်ကွက်,Dala,South District,0.3,8898,29391.54,3.68,0.0,,100.0,3387
+w113,Tar Gyi Ward,တာကြီးရပ်ကွက်,Dala,South District,0.95,3310,3471.36,4.22,0.0,,100.0,4151
+w114,Tha Ma Ta Kan Chay Ward,သမတကမ်းခြေရပ်ကွက်,Dala,South District,0.29,3137,10742.54,5.56,0.0,,100.0,3327
+w115,Ward 6,အမှတ် (၆) ရပ်ကွက်,Dala,South District,0.26,1682,6361.57,4.1,0.0,,100.0,4735
+w116,Ward 11 /14) Ward,အမှတ် (၁၁/၁၄) ရပ်ကွက်,Dala,South District,0.53,3701,6944.42,4.4,0.0,,100.0,4430
+w117,Yar Za Thin Gyan Ward,ရာဇသင်္ကြင်္န်ရပ်ကွက်,Dala,South District,0.38,7072,18434.87,3.69,0.0,,100.0,3291
+w118,Rest of Dala,,Dala,South District,220.03,48520,220.52,3.67,0.0,,100.0,11997
+w119,Aung Chan Thar Ward,အောင်ချမ်းသာရပ်ကွက်,Dawbon,East District,0.05,1617,33344.55,3.03,0.0,72730.23,0.0,1042
+w120,Bamar Aye Ward,ဗမာအေးရပ်ကွက်,Dawbon,East District,0.14,5687,40716.61,3.55,0.0,,100.0,2084
+w121,Bo Htun Zan Ward,ဗိုလ်ထွန်းဇံရပ်ကွက်,Dawbon,East District,0.2,7377,36163.41,3.56,0.0,,100.0,2917
+w122,Kyi Su Ward,ကြည်စုရပ်ကွက်,Dawbon,East District,0.14,5472,38072.84,3.67,0.0,,100.0,2202
+w123,La Mu Tan Ward,လမုတန်းရပ်ကွက်,Dawbon,East District,0.09,4114,46221.39,2.17,0.0,810070.44,91.02,1422
+w124,Myo Thit Ward,မြို့သစ်ရပ်ကွက်,Dawbon,East District,0.15,6634,44945.49,2.49,0.0,,100.0,2033
+w125,Nwe Aye Ward,နွယ်အေးရပ်ကွက်,Dawbon,East District,0.39,14698,37979.56,3.68,0.0,,100.0,2712
+w126,Pa Thein Myay Ward,ပုသိမ်မြေရပ်ကွက်,Dawbon,East District,0.12,4147,33923.46,1.95,0.0,,100.0,1509
+w127,Say Sat Ward,ဆေးစက်ရပ်ကွက်,Dawbon,East District,0.07,2987,42212.05,2.36,0.0,,100.0,1813
+w128,Thin Baw Kyin Ward,သင်္ဘောကျင်းရပ်ကွက်,Dawbon,East District,0.48,7748,16142.81,5.07,0.0,,100.0,2637
+w129,War So Ward,ဝါဆိုရပ်ကွက်,Dawbon,East District,0.09,3346,39301.96,2.75,0.0,168844.73,56.92,1250
+w130,Ya Mon Nar (1) Ward,ယမုံနာ(၁)ရပ်ကွက်,Dawbon,East District,0.12,3420,29597.34,4.86,0.0,,100.0,1893
+w131,Ya Mon Nar (2) Ward,ယမုံနာ(၂)ရပ်ကွက်,Dawbon,East District,0.32,11321,35594.91,3.1,0.0,966174.56,92.47,1582
+w132,Zay Yar Thiri Ward,ဇေယျာသီရိရပ်ကွက်,Dawbon,East District,0.14,5761,40505.72,4.02,0.0,,100.0,2304
+w133,Rest of Dawbon,,Dawbon,East District,0.63,8228,12982.85,4.31,0.0,257776.03,88.27,1486
+w134,Sit Pin (South) Ward,စစ်ပင်တောင်ရပ်ကွက်,East Dagon,East District,1.63,924,567.62,3.22,0.0,,100.0,4058
+w135,Taung Ta Loke Ward,တောင်တလုပ်ရပ်ကွက်,East Dagon,East District,3.0,711,236.88,6.13,0.0,,100.0,4673
+w136,Thone Khwa (Ah Shey Paing) Ward,သုံးခွ (အရှေ့ပိုင်း) ရပ်ကွက်,East Dagon,East District,3.22,3043,946.28,4.02,3.29,10477.96,46.84,1359
+w137,Ward 1,အမှတ် (၁) ရပ်ကွက်,East Dagon,East District,0.45,7862,17540.1,3.22,0.0,,100.0,2101
+w138,Ward 2,အမှတ် (၂) ရပ်ကွက်,East Dagon,East District,0.7,9397,13459.12,3.48,0.0,,100.0,2163
+w139,Ward 3,အမှတ် (၃) ရပ်ကွက်,East Dagon,East District,0.38,4430,11554.95,3.46,0.0,34616.3,30.27,1043
+w140,Ward 4,အမှတ် (၄) ရပ်ကွက်,East Dagon,East District,0.34,7203,21066.32,2.89,0.0,64758.94,50.16,1207
+w141,Ward 5,အမှတ် (၅) ရပ်ကွက်,East Dagon,East District,0.67,11618,17298.49,2.99,0.86,20413.22,0.0,599
+w142,Ward 6,အမှတ် (၆) ရပ်ကွက်,East Dagon,East District,0.61,8237,13444.99,3.36,1.21,21153.31,0.0,506
+w143,Ward 7,အမှတ် (၇) ရပ်ကွက်,East Dagon,East District,0.64,11780,18396.55,3.24,0.0,99251.99,74.79,1524
+w144,Ward 8,အမှတ် (၈) ရပ်ကွက်,East Dagon,East District,0.57,11824,20568.79,3.15,0.0,69294.01,67.05,1399
+w145,Ward 9,အမှတ် (၉) ရပ်ကွက်,East Dagon,East District,0.59,10041,17088.24,2.87,0.0,71055.34,54.87,1216
+w146,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,East Dagon,East District,0.53,5982,11309.2,3.01,0.0,,100.0,2105
+w147,Ward 11,အမှတ် (၁၁) ရပ်ကွက်,East Dagon,East District,0.56,7489,13464.81,2.96,0.0,,100.0,2415
+w148,Ward 12,အမှတ် (၁၂) ရပ်ကွက်,East Dagon,East District,0.59,11051,18749.73,3.15,0.0,,100.0,2665
+w149,Ward 13,အမှတ် (၁၃) ရပ်ကွက်,East Dagon,East District,0.9,10588,11735.94,3.29,0.0,,100.0,2993
+w150,Ward 14,အမှတ် (၁၄) ရပ်ကွက်,East Dagon,East District,0.6,2855,4781.44,3.2,0.0,,100.0,2290
+w151,Ward 15,အမှတ် (၁၅) ရပ်ကွက်,East Dagon,East District,0.38,2656,6903.58,3.79,0.0,,100.0,1868
+w152,Ward 52,အမှတ် (၅၂) ရပ်ကွက်,East Dagon,East District,1.25,3017,2414.98,5.31,0.0,,100.0,2663
+w153,Ward 108,အမှတ် (၁၀၈) ရပ်ကွက်,East Dagon,East District,1.85,9903,5345.62,4.32,0.0,,100.0,4019
+w154,Ward 109,အမှတ် (၁၀၉) ရပ်ကွက်,East Dagon,East District,0.36,2639,7257.52,3.7,0.0,,100.0,2969
+w155,Ward 110,အမှတ် (၁၁၀) ရပ်ကွက်,East Dagon,East District,0.55,3926,7088.78,3.08,0.0,939719.6,97.34,1873
+w156,Ward 111,အမှတ် (၁၁၁) ရပ်ကွက်,East Dagon,East District,0.57,2682,4725.87,4.81,0.0,,100.0,2515
+w157,Ward 112,အမှတ် (၁၁၂) ရပ်ကွက်,East Dagon,East District,0.56,3496,6269.25,4.12,0.0,,100.0,3288
+w158,Ward 113,အမှတ် (၁၁၃) ရပ်ကွက်,East Dagon,East District,0.45,2466,5489.55,3.6,0.0,,100.0,4569
+w159,Ward 114,အမှတ် (၁၁၄) ရပ်ကွက်,East Dagon,East District,0.3,1298,4352.8,4.54,0.0,,100.0,3914
+w160,Ward 115,အမှတ် (၁၁၅) ရပ်ကွက်,East Dagon,East District,0.39,933,2386.23,5.6,0.0,,100.0,3053
+w161,Ward 116,အမှတ် (၁၁၆) ရပ်ကွက်,East Dagon,East District,0.33,1793,5422.49,4.28,0.0,,100.0,3307
+w162,Ward 117,အမှတ် (၁၁၇) ရပ်ကွက်,East Dagon,East District,0.88,5133,5840.6,3.7,0.0,,100.0,3851
+w163,Ward 118,အမှတ် (၁၁၈) ရပ်ကွက်,East Dagon,East District,0.4,1007,2511.28,8.44,0.0,,100.0,3138
+w164,Ward 119,အမှတ် (၁၁၉) ရပ်ကွက်,East Dagon,East District,0.42,530,1267.58,5.18,0.0,,100.0,2731
+w165,Ward 120,အမှတ် (၁၂၀) ရပ်ကွက်,East Dagon,East District,0.47,329,693.47,2.0,0.0,,100.0,2271
+w166,Ward 121,အမှတ် (၁၂၁) ရပ်ကွက်,East Dagon,East District,0.63,474,750.32,2.8,0.0,,100.0,2441
+w167,Ward 122,အမှတ် (၁၂၂) ရပ်ကွက်,East Dagon,East District,0.61,629,1029.63,5.13,0.0,21812.39,55.0,1236
+w168,Ward 123,အမှတ် (၁၂၃) ရပ်ကွက်,East Dagon,East District,0.34,413,1207.23,4.71,0.0,18354.31,46.52,1207
+w169,Ward 124,အမှတ် (၁၂၄) ရပ်ကွက်,East Dagon,East District,0.35,1592,4552.91,4.89,0.0,9815.86,0.0,568
+w170,Ward 125,အမှတ် (၁၂၅) ရပ်ကွက်,East Dagon,East District,0.34,2616,7603.6,4.45,0.0,12067.35,18.66,1015
+w171,Ward 126,အမှတ် (၁၂၆) ရပ်ကွက်,East Dagon,East District,0.26,445,1694.05,4.83,0.0,,100.0,1461
+w172,Ward 127,အမှတ် (၁၂၇) ရပ်ကွက်,East Dagon,East District,0.4,113,282.45,,0.0,,100.0,2038
+w173,Ward 128,အမှတ် (၁၂၈) ရပ်ကွက်,East Dagon,East District,0.29,65,227.86,,0.0,,100.0,2731
+w174,Ward 129,အမှတ် (၁၂၉) ရပ်ကွက်,East Dagon,East District,0.29,35,121.29,,0.0,,100.0,2133
+w175,Ward 130,အမှတ် (၁၃၀) ရပ်ကွက်,East Dagon,East District,0.82,547,665.99,2.95,0.0,,100.0,2195
+w176,Ward 131,အမှတ် (၁၃၁) ရပ်ကွက်,East Dagon,East District,0.65,289,444.79,0.53,0.0,,100.0,2242
+w177,Ward 132,အမှတ် (၁၃၂) ရပ်ကွက်,East Dagon,East District,0.66,951,1434.85,4.47,10.51,10017.38,2.01,529
+w178,Ward 133,အမှတ် (၁၃၃) ရပ်ကွက်,East Dagon,East District,0.53,4499,8566.57,4.18,0.0,10654.65,7.87,693
+w179,Ward 134,အမှတ် (၁၃၄) ရပ်ကွက်,East Dagon,East District,0.67,411,609.96,2.68,0.0,11138.97,11.88,940
+w180,Ward 135,အမှတ် (၁၃၅) ရပ်ကွက်,East Dagon,East District,0.65,105,160.8,,0.0,,100.0,1845
+w181,Ward 136,အမှတ် (၁၃၆) ရပ်ကွက်,East Dagon,East District,0.34,422,1227.15,3.13,0.0,27982.3,64.92,1359
+w182,Ward 137,အမှတ် (၁၃၇) ရပ်ကွက်,East Dagon,East District,0.38,122,317.0,,0.0,,100.0,2032
+w183,Ward 138,အမှတ် (၁၃၈) ရပ်ကွက်,East Dagon,East District,1.01,321,317.55,3.39,0.0,,100.0,2659
+w184,Ward 139,အမှတ် (၁၃၉) ရပ်ကွက်,East Dagon,East District,0.73,135,184.37,,0.0,,100.0,3206
+w185,Ward 155,အမှတ် (၁၅၅) ရပ်ကွက်,East Dagon,East District,0.58,707,1211.47,5.52,0.0,,100.0,2608
+w186,Ward 156,အမှတ် (၁၅၆) ရပ်ကွက်,East Dagon,East District,0.47,1560,3335.79,4.54,0.0,,100.0,1847
+w187,Ward 157,အမှတ် (၁၅၇) ရပ်ကွက်,East Dagon,East District,0.74,392,530.72,2.78,0.0,,100.0,2530
+w188,Ward 158,အမှတ် (၁၅၈) ရပ်ကွက်,East Dagon,East District,0.21,143,681.91,,0.0,,100.0,3270
+w189,Ward 159,အမှတ် (၁၅၉) ရပ်ကွက်,East Dagon,East District,0.39,35,88.49,,0.0,,100.0,3390
+w190,Ward 160,အမှတ် (၁၆၀) ရပ်ကွက်,East Dagon,East District,1.15,174,150.93,,0.0,,100.0,4144
+w191,Ward 161,အမှတ် (၁၆၁) ရပ်ကွက်,East Dagon,East District,0.64,53,81.7,,0.0,,100.0,5797
+w192,Ward 162,အမှတ် (၁၆၂) ရပ်ကွက်,East Dagon,East District,0.76,156,205.17,,0.0,,100.0,6487
+w193,Ward 163,အမှတ် (၁၆၃) ရပ်ကွက်,East Dagon,East District,0.63,92,146.06,,0.0,,100.0,5991
+w194,Ward 164,အမှတ် (၁၆၄) ရပ်ကွက်,East Dagon,East District,1.94,116,59.76,,0.0,,100.0,4982
+w195,Ywar Thar Gyi (Ah Shey Paing) Ward,ရွာသာကြီး (အရှေ့ပိုင်း) ရပ်ကွက်,East Dagon,East District,4.66,3588,770.61,4.96,0.0,,100.0,4309
+w196,Rest of East Dagon,,East Dagon,East District,36.72,15247,415.16,3.25,0.0,403362.35,95.74,2916
+w197,Ward 1,အမှတ် (၁) ရပ်ကွက်,Hlaing,West District,0.25,8669,34225.34,3.32,0.0,23855.91,3.12,814
+w198,Ward 2,အမှတ် (၂) ရပ်ကွက်,Hlaing,West District,0.32,9098,28124.6,3.25,0.0,87428.07,48.81,1218
+w199,Ward 3,အမှတ် (၃) ရပ်ကွက်,Hlaing,West District,0.28,5438,19495.11,4.13,0.0,1754124.61,96.16,1518
+w200,Ward 4,အမှတ် (၄) ရပ်ကွက်,Hlaing,West District,0.64,11802,18466.61,4.01,0.0,534794.1,87.4,1508
+w201,Ward 5,အမှတ် (၅) ရပ်ကွက်,Hlaing,West District,0.49,12953,26402.18,3.76,0.0,48585.22,14.6,920
+w202,Ward 6,အမှတ် (၆) ရပ်ကွက်,Hlaing,West District,0.18,6177,33823.44,3.11,0.0,22328.25,0.0,384
+w203,Ward 7,အမှတ် (၇) ရပ်ကွက်,Hlaing,West District,0.48,12833,26797.24,3.81,0.0,27140.51,4.58,685
+w204,Ward 8,အမှတ် (၈) ရပ်ကွက်,Hlaing,West District,0.21,5662,26890.3,3.44,3.53,22328.25,0.0,233
+w205,Ward 9,အမှတ် (၉) ရပ်ကွက်,Hlaing,West District,0.2,5745,29063.01,3.54,1.74,22328.25,0.0,352
+w206,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Hlaing,West District,0.41,13087,31883.52,3.47,0.0,22572.46,0.0,786
+w207,Ward 11,အမှတ် (၁၁) ရပ်ကွက်,Hlaing,West District,0.75,17184,22913.99,3.71,0.0,60912.37,49.71,1184
+w208,Ward 12,အမှတ် (၁၂) ရပ်ကွက်,Hlaing,West District,2.21,37161,16784.34,3.69,0.0,157898.55,70.21,1438
+w209,Ward 13,အမှတ် (၁၃) ရပ်ကွက်,Hlaing,West District,0.6,15076,25093.72,3.65,0.0,131509.95,57.59,1248
+w210,Ward 14,အမှတ် (၁၄) ရပ်ကွက်,Hlaing,West District,1.11,11660,10462.86,3.31,0.0,3514826.05,98.32,1592
+w211,Ward 15,အမှတ် (၁၅) ရပ်ကွက်,Hlaing,West District,1.09,12061,11043.65,2.9,0.0,32239.77,14.61,889
+w212,Ward 16,အမှတ် (၁၆) ရပ်ကွက်,Hlaing,West District,0.37,13372,36192.41,2.79,0.0,59037.86,0.0,612
+w213,Rest of Hlaing,,Hlaing,West District,0.4,47,117.18,,0.0,,,
+w214,Ward 1,အမှတ် (၁) ရပ်ကွက်,Hlaingthaya East,North District,1.49,29899,20083.07,3.56,0.0,,100.0,4210
+w215,Ward 2,အမှတ် (၂) ရပ်ကွက်,Hlaingthaya East,North District,0.72,16481,22763.35,3.31,0.0,,100.0,4256
+w216,Ward 3,အမှတ် (၃) ရပ်ကွက်,Hlaingthaya East,North District,1.01,23076,22853.02,3.4,0.0,,100.0,4162
+w217,Ward 4,အမှတ် (၄) ရပ်ကွက်,Hlaingthaya East,North District,2.45,38198,15605.48,3.18,0.0,,100.0,2913
+w218,Ward 5,အမှတ် (၅) ရပ်ကွက်,Hlaingthaya East,North District,1.48,35317,23852.89,2.87,0.0,,100.0,4270
+w219,Ward 6,အမှတ် (၆) ရပ်ကွက်,Hlaingthaya East,North District,2.45,52523,21444.02,2.92,0.0,,100.0,4531
+w220,Ward 7,အမှတ် (၇) ရပ်ကွက်,Hlaingthaya East,North District,1.5,34814,23241.49,3.43,0.0,,100.0,2881
+w221,Ward 8,အမှတ် (၈) ရပ်ကွက်,Hlaingthaya East,North District,1.21,22002,18232.1,3.68,0.0,,100.0,3157
+w222,Ward 15,အမှတ် (၁၅) ရပ်ကွက်,Hlaingthaya East,North District,1.04,21051,20289.91,3.3,0.0,,100.0,3648
+w223,Rest of Hlaingthaya East,,Hlaingthaya East,North District,22.96,224150,9762.63,3.71,0.0,,100.0,4285
+w224,Ward 9,အမှတ် (၉) ရပ်ကွက်,Hlaingthaya West,North District,0.75,21183,28146.29,3.26,0.0,2280133.39,97.69,1704
+w225,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Hlaingthaya West,North District,0.62,15707,25145.22,3.19,0.0,39693.52,6.04,749
+w226,Ward 11,အမှတ် (၁၁) ရပ်ကွက်,Hlaingthaya West,North District,0.79,21032,26512.47,3.27,0.48,41253.18,0.0,666
+w227,Ward 12,အမှတ် (၁၂) ရပ်ကွက်,Hlaingthaya West,North District,0.58,16596,28695.29,2.8,0.0,59667.56,11.76,803
+w228,Ward 13,အမှတ် (၁၃) ရပ်ကွက်,Hlaingthaya West,North District,0.39,11971,30995.33,3.0,0.0,163688.94,67.84,1328
+w229,Ward 14,အမှတ် (၁၄) ရပ်ကွက်,Hlaingthaya West,North District,0.61,16806,27425.2,3.19,0.0,,100.0,2091
+w230,Ward 16,အမှတ် (၁၆) ရပ်ကွက်,Hlaingthaya West,North District,0.68,20390,29916.32,2.89,0.0,,100.0,2174
+w231,Ward 17,အမှတ် (၁၇) ရပ်ကွက်,Hlaingthaya West,North District,0.87,11413,13099.36,3.95,0.0,86717.86,39.29,1027
+w232,Ward 18,အမှတ် (၁၈) ရပ်ကွက်,Hlaingthaya West,North District,0.61,15541,25655.3,3.38,0.0,440066.38,88.04,1526
+w233,Ward 19,အမှတ် (၁၉) ရပ်ကွက်,Hlaingthaya West,North District,0.94,20559,21790.49,3.43,0.0,,100.0,2677
+w234,Ward 20,အမှတ် (၂၀) ရပ်ကွက်,Hlaingthaya West,North District,1.3,25511,19689.17,3.93,0.0,,100.0,2529
+w235,Rest of Hlaingthaya West,,Hlaingthaya West,North District,29.28,144833,4946.51,4.0,0.07,256439.51,84.37,3014
+w236,Aung San Ward,အောင်ဆန်း ရပ်ကွက်,Insein,North District,3.42,22842,6674.44,4.3,0.0,67587.99,60.03,1373
+w237,Da Nyin Kone Ward,ဒညင်းကုန်းရပ်ကွက်,Insein,North District,4.92,37046,7524.26,4.0,0.0,,100.0,3083
+w238,Hpawt Kan Ward,ဖေါ့ကန် ရပ်ကွက်,Insein,North District,1.52,23014,15157.23,3.79,0.87,14140.12,15.86,752
+w239,Kan Nar (Middle) Ward,ကမ်းနား (အလယ်) ရပ်ကွက်,Insein,North District,0.69,17018,24567.04,3.52,0.0,152840.05,66.83,1335
+w240,Kan Nar (West) Ward,ကမ်းနား (အနောက်) ရပ်ကွက်,Insein,North District,0.58,8492,14651.86,4.05,0.0,,100.0,1951
+w241,Kwet Thit Ward,ကွက်သစ်ရပ်ကွက်,Insein,North District,0.08,1679,21058.95,2.62,0.0,54475.68,34.04,1170
+w242,Kyo Kone (East) Ward,ကြို့ကုန်း (အရှေ့) ရပ်ကွက်,Insein,North District,1.97,28016,14256.72,3.04,0.71,11610.08,0.0,507
+w243,Kyo Kone (West) Ward,ကြို့ကုန်း (အနောက်) ရပ်ကွက်,Insein,North District,0.69,10478,15110.84,2.54,0.95,9265.09,8.94,534
+w244,Myo Thit ((Ka)/Kha) Ward,မြို့သစ် (က/ခ) ရပ်ကွက်,Insein,North District,1.1,14314,13044.19,3.73,0.0,109859.47,53.86,1273
+w245,Myo Thit (Ga) Ward,မြို့သစ် (ဂ) ရပ်ကွက်,Insein,North District,0.48,4649,9586.0,3.96,0.0,1018190.38,97.52,1495
+w246,Nant Thar Kone Ward,နံ့သာကုန်း ရပ်ကွက်,Insein,North District,1.14,26862,23461.59,3.13,0.74,7717.88,0.0,417
+w247,Pauk Taw Ward,ပေါက်တောရပ်ကွက်,Insein,North District,0.11,3392,29966.88,3.5,0.0,39705.36,0.0,904
+w248,Pein Hne Kone Ward,ပိန်းနှဲကုန်း ရပ်ကွက်,Insein,North District,0.67,12064,18017.89,3.37,0.83,28413.33,0.8,545
+w249,Saw Bwar Gyi Kone Ward,စော်ဘွားကြီးကုန်း ရပ်ကွက်,Insein,North District,3.27,33672,10302.01,3.85,0.59,24578.85,3.65,694
+w250,Sint Ngu Ward,စဉ့်ငူ ရပ်ကွက်,Insein,North District,2.04,17092,8368.98,3.78,0.59,17764.44,6.68,609
+w251,Taung Thu Kone Ward,တောင်သူကုန်းရပ်ကွက်,Insein,North District,1.2,21153,17643.05,3.83,2.84,6800.6,0.0,344
+w252,Ywar Ma (East) Ward,ရွာမ (အရှေ့) ရပ်ကွက်,Insein,North District,1.41,30158,21443.53,2.99,0.66,10813.84,4.73,532
+w253,Ywar Ma (Middle) Ward,ရွာမ (အလယ်) ရပ်ကွက်,Insein,North District,0.69,11947,17293.05,3.09,0.0,40598.63,34.87,1103
+w254,Ywar Ma (West) Ward,ရွာမ (အနောက်) ရပ်ကွက်,Insein,North District,2.02,29529,14583.61,3.64,0.0,1633799.14,97.16,1803
+w255,Zay Kone (East) Ward,ဈေးကုန်း (အရှေ့) ရပ်ကွက်,Insein,North District,0.97,19450,20147.38,2.45,0.0,12890.11,0.0,568
+w256,Zay Kone (West) Ward,ဈေးကုန်း (အနောက်) ရပ်ကွက်,Insein,North District,0.1,2501,23912.82,3.57,0.0,26149.82,0.0,703
+w257,Rest of Insein,,Insein,North District,1.52,144,94.67,,0.0,,100.0,3409
+w258,Ward 1,အမှတ် (၁) ရပ်ကွက်,Kamayut,West District,0.32,8132,25124.26,3.97,0.0,34647.34,21.86,1037
+w259,Ward 2,အမှတ် (၂) ရပ်ကွက်,Kamayut,West District,0.32,7251,22832.84,3.64,0.0,24208.48,0.0,658
+w260,Ward 3,အမှတ် (၃) ရပ်ကွက်,Kamayut,West District,0.31,7594,24421.56,3.84,0.0,81217.51,55.84,1222
+w261,Ward 4,အမှတ် (၄) ရပ်ကွက်,Kamayut,West District,0.74,9636,13065.16,3.91,0.0,274331.57,73.15,1418
+w262,Ward 5,အမှတ် (၅) ရပ်ကွက်,Kamayut,West District,0.21,3508,16983.39,3.71,0.0,78927.05,6.67,860
+w263,Ward 6,အမှတ် (၆) ရပ်ကွက်,Kamayut,West District,0.17,3219,18465.34,3.32,0.0,70991.2,0.0,417
+w264,Ward 7,အမှတ် (၇) ရပ်ကွက်,Kamayut,West District,0.34,7575,22178.48,2.37,0.0,56076.07,0.0,687
+w265,Ward 8,အမှတ် (၈) ရပ်ကွက်,Kamayut,West District,0.53,12838,24002.27,2.82,0.0,51059.87,11.69,1066
+w266,Ward 9,အမှတ် (၉) ရပ်ကွက်,Kamayut,West District,2.1,20295,9664.08,3.35,0.99,14765.59,0.43,593
+w267,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Kamayut,West District,1.43,23860,16716.06,3.59,0.42,27859.22,4.97,732
+w268,Ward 1,အမှတ် (၁) ရပ်ကွက်,Kyauktada,West District,0.17,10047,57793.16,3.35,0.0,7903.94,0.0,289
+w269,Ward 2,အမှတ် (၂) ရပ်ကွက်,Kyauktada,West District,0.11,2345,21517.47,3.43,12.79,,,
+w270,Ward 3,အမှတ် (၃) ရပ်ကွက်,Kyauktada,West District,0.08,940,11272.04,3.49,10.64,,,
+w271,Ward 4,အမှတ် (၄) ရပ်ကွက်,Kyauktada,West District,0.07,2801,42936.77,3.63,0.0,,,
+w272,Ward 5,အမှတ် (၅) ရပ်ကွက်,Kyauktada,West District,0.06,6558,108898.4,3.78,0.0,9487.93,0.0,232
+w273,Ward 6,အမှတ် (၆) ရပ်ကွက်,Kyauktada,West District,0.05,0,0.0,,,,,
+w274,Ward 7,အမှတ် (၇) ရပ်ကွက်,Kyauktada,West District,0.07,5610,81353.45,4.07,0.0,10427.12,0.0,251
+w275,Ward 8,အမှတ် (၈) ရပ်ကွက်,Kyauktada,West District,0.06,6420,113295.56,3.76,0.0,8674.2,0.0,218
+w276,Ward 9,အမှတ် (၉) ရပ်ကွက်,Kyauktada,West District,0.06,2506,42577.54,3.82,3.99,,,
+w277,Aye Ywar Ba Loke Nyut Set Ka Kay Ward,အေးရွာဘလုတ်ညွန့်စက်ကလေးရပ်ကွက်,Kyimyindaing,West District,0.9,13237,14641.45,7.15,0.0,4616906.46,98.45,1833
+w278,Baw Kar Ward (Baw Ga Ward),ဘော်ကာရပ်ကွက် (ဘောဂရပ်ကွက်),Kyimyindaing,West District,0.15,7593,51866.35,2.88,1.32,16478.08,0.0,237
+w279,Chin Chaung Hone Lan Ward (Pan Hlaing Ward),ချင်းချောင်းဟုမ်းလမ်းရပ်ကွက် (ပန်းလှိုင်ရပ်ကွက်),Kyimyindaing,West District,0.13,9949,74016.7,3.52,0.0,18855.02,0.0,594
+w280,Htee Tan Set Myay Ward,ထီးတန်းစက်မြေရပ်ကွက်,Kyimyindaing,West District,0.16,6009,37921.6,6.75,0.0,20644.14,0.0,613
+w281,Kayin Ah Myo Thar Ward,ကရင်အမျိုးသားရပ်ကွက်,Kyimyindaing,West District,0.11,9092,86480.4,3.27,0.0,12355.9,0.0,489
+w282,Ma Gyi Tan (North/East) Ward,မကျည်းတန်း (မြောက်/အရှေ့) ရပ်ကွက်,Kyimyindaing,West District,0.14,7238,52613.83,4.89,0.0,38804.61,0.0,506
+w283,Ma Gyi Tan (North/West) Ward,မကျည်းတန်း (မြောက်/အနောက်) ရပ်ကွက်,Kyimyindaing,West District,0.05,1087,21714.97,6.59,0.0,40056.62,0.0,787
+w284,Ma Gyi Tan (South/East) Ward,မကျည်းတန်း (တောင်/အရှေ့) ရပ်ကွက်,Kyimyindaing,West District,0.14,7129,51983.11,3.6,1.4,20895.25,0.0,277
+w285,Ma Gyi Tan (South/West) Ward,မကျည်းတန်း (တောင်/အနောက်) ရပ်ကွက်,Kyimyindaing,West District,0.02,366,17848.91,,0.0,25687.67,0.0,649
+w286,Oe Bo Ward,အိုးဘိုရပ်ကွက်,Kyimyindaing,West District,0.13,7350,55607.26,4.48,1.36,15115.91,0.0,220
+w287,Say Yoe Tan Nyein Chan Yay Ward,ဆေးရိုးတန်းငြိမ်းချမ်းရေးရက်ကွက်,Kyimyindaing,West District,0.07,4553,66132.22,3.76,0.0,13947.15,0.0,359
+w288,Seik Gyi U Mya Ngar Sin Ward,ဆိပ်ကြီးဦးမြငါးစင်ရပ်ကွက်,Kyimyindaing,West District,0.23,3168,13859.57,7.44,0.0,464500.45,84.58,1472
+w289,Set San Auk Yon Ah Lat Chaung Ward,စက်ဆန်းအောက်ရုံအလတ်ချောင်းရပ်ကွက်,Kyimyindaing,West District,0.36,3560,9866.29,6.85,0.0,2467547.64,97.1,1548
+w290,Tha Yet Taw (North) Ward,သရက်တော (မြောက်) ရပ်ကွက်,Kyimyindaing,West District,0.18,7563,41369.94,5.03,0.0,73664.98,0.0,685
+w291,Tha Yet Taw (South) Ward,သရက်တော (တောင်) ရပ်ကွက်,Kyimyindaing,West District,0.11,8365,74974.46,3.34,1.2,47350.27,0.0,252
+w292,Thar Du (East) Ward,သာဓု (အရှေ့) ရပ်ကွက်,Kyimyindaing,West District,0.1,5944,58999.59,4.34,0.0,40056.62,0.0,411
+w293,Thar Du (West) Ward,သာဓု (အနောက်) ရပ်ကွက်,Kyimyindaing,West District,0.07,1119,16596.49,5.83,0.0,44535.02,0.0,715
+w294,Thi Dar Ward,သီတာရပ်ကွက်,Kyimyindaing,West District,1.29,10697,8308.82,6.3,0.0,,100.0,1854
+w295,War Yon Seik/Aye Ywar (West) Ward,ဝါးရုံဆိပ်/အေးရွာ (အနောက်ရပ်ကွက်),Kyimyindaing,West District,0.09,6862,72783.28,2.91,1.46,13127.02,0.0,312
+w296,Zay Gyi (East) Ward,ဈေးကြီး (အရှေ့) ရပ်ကွက်,Kyimyindaing,West District,0.14,6031,42449.03,4.79,0.0,16931.9,0.0,432
+w297,Zay Gyi (West) Ward,ဈေးကြီး (အနောက်) ရပ်ကွက်,Kyimyindaing,West District,0.03,0,0.0,,,,,
+w298,Zay Ka Lay Ward,ဈေးကလေးရပ်ကွက်,Kyimyindaing,West District,0.03,1026,34683.16,5.64,0.0,32462.86,0.0,438
+w299,Rest of Kyimyindaing,,Kyimyindaing,West District,6.45,9539,1478.5,6.54,0.0,,100.0,4058
+w300,Maw Tin Yar Yi Zay Ward,မော်တင်ယာယီဈေးရပ်ကွက်,Lanmadaw,West District,0.22,5657,25499.77,4.64,0.0,22495.56,0.0,577
+w301,Seik Kan Mi Thar Su Yeik Thar Ward,ဆိပ်ကမ်းမိသားစုရိပ်သာရပ်ကွက်,Lanmadaw,West District,0.23,3434,15056.1,4.97,0.0,18407.0,0.0,463
+w302,Ward 1,အမှတ် (၁) ရပ်ကွက်,Lanmadaw,West District,0.04,1651,37934.0,3.36,6.06,14955.13,0.0,95
+w303,Ward 2,အမှတ် (၂) ရပ်ကွက်,Lanmadaw,West District,0.04,1988,48907.92,4.29,0.0,16859.91,0.0,323
+w304,Ward 3,အမှတ် (၃) ရပ်ကွက်,Lanmadaw,West District,0.04,2062,48801.26,4.22,0.0,15523.26,0.0,554
+w305,Ward 4,အမှတ် (၄) ရပ်ကွက်,Lanmadaw,West District,0.05,1997,39799.25,4.02,0.0,18094.08,0.0,748
+w306,Ward 5,အမှတ် (၅) ရပ်ကွက်,Lanmadaw,West District,0.06,2853,48815.07,3.89,0.0,20430.16,0.0,736
+w307,Ward 6,အမှတ် (၆) ရပ်ကွက်,Lanmadaw,West District,0.07,2180,29647.11,4.15,0.0,27376.61,0.0,579
+w308,Ward 7,အမှတ် (၇) ရပ်ကွက်,Lanmadaw,West District,0.08,3230,41311.49,4.31,0.0,40351.61,0.0,447
+w309,Ward 8,အမှတ် (၈) ရပ်ကွက်,Lanmadaw,West District,0.29,10604,36476.19,3.07,1.89,11237.08,0.0,232
+w310,Ward 9,အမှတ် (၉) ရပ်ကွက်,Lanmadaw,West District,0.28,9537,34669.73,3.5,0.0,12505.26,0.0,612
+w311,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Lanmadaw,West District,0.08,4345,52084.87,3.63,0.0,14067.52,0.0,409
+w312,Ward 11,အမှတ် (၁၁) ရပ်ကွက်,Lanmadaw,West District,0.08,2220,27520.46,3.91,0.0,13578.38,0.0,780
+w313,Ward 12,အမှတ် (၁၂) ရပ်ကွက်,Lanmadaw,West District,0.2,6379,31372.88,3.8,0.0,21476.94,0.0,654
+w314,Ward 1,အမှတ် (၁) ရပ်ကွက်,Latha,West District,0.04,2321,55661.61,4.56,0.0,34168.27,0.0,481
+w315,Ward 2,အမှတ် (၂) ရပ်ကွက်,Latha,West District,0.04,2863,64929.78,4.15,3.49,31351.5,0.0,158
+w316,Ward 3,အမှတ် (၃) ရပ်ကွက်,Latha,West District,0.04,1492,36211.62,4.58,0.0,24678.62,0.0,480
+w317,Ward 4,အမှတ် (၄) ရပ်ကွက်,Latha,West District,0.04,2556,62049.89,3.85,3.91,21499.9,0.0,164
+w318,Ward 5,အမှတ် (၅) ရပ်ကွက်,Latha,West District,0.04,2016,49963.43,4.4,0.0,22839.34,0.0,612
+w319,Ward 6,အမှတ် (၆) ရပ်ကွက်,Latha,West District,0.04,2182,52110.64,3.55,0.0,18813.79,0.0,309
+w320,Ward 7,အမှတ် (၇) ရပ်ကွက်,Latha,West District,0.04,2431,56270.81,4.63,0.0,14908.51,0.0,566
+w321,Ward 8,အမှတ် (၈) ရပ်ကွက်,Latha,West District,0.04,2529,60908.45,3.31,0.0,15586.65,0.0,478
+w322,Ward 9,အမှတ် (၉) ရပ်ကွက်,Latha,West District,0.16,8427,51832.04,3.59,0.0,16505.42,0.0,323
+w323,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Latha,West District,0.12,4245,35435.52,3.91,0.0,8560.42,0.0,494
+w324,Ward 1 -Tha Maing Bu Tar (West),အမှတ် (၁) ရပ်ကွက် (သမိုင်းဘူတာအနောက်),Mayangone,West District,1.93,24429,12682.59,3.61,0.41,20656.88,3.48,745
+w325,Ward 2 -Tha Maing Myo,အမှတ် (၂) ရပ်ကွက် (သမိုင်းမြို့),Mayangone,West District,1.07,24715,23163.03,3.31,1.62,9949.22,0.0,367
+w326,Ward 3 -Kyaik Waing Gyi,အမှတ် (၃) ရပ်ကွက် (ကျိုက်ဝိုင်းကြီး),Mayangone,West District,1.81,31691,17508.01,3.27,0.63,20904.05,36.3,1004
+w327,Ward 4 -Kyaik Waing Lay,အမှတ် (၄) ရပ်ကွက် (ကျိုက်ဝိုင်းလေး),Mayangone,West District,1.76,23367,13314.07,3.27,0.0,44580.73,36.06,1043
+w328,Ward 5 -Sein Pan Myaing/9 Miles,အမှတ် (၅) ရပ်ကွက် (စိန်ပန်းမြိုင်၊ ကိုးမိုင်),Mayangone,West District,4.64,48062,10359.48,3.7,0.42,43485.9,34.76,981
+w329,Ward 6 -Nyar Na Sar Gi,အမှတ် (၆) ရပ်ကွက် (ဉာဏစာဂီ),Mayangone,West District,1.32,22340,16981.52,3.61,0.0,89918.76,61.51,1309
+w330,Ward 7 -Ywar Tan Shey,အမှတ် (၇) ရပ်ကွက်(ရွာတန်းရှည်),Mayangone,West District,3.12,30166,9669.22,3.49,0.33,117781.76,70.61,1551
+w331,Ward 8 -Ka Ba Aye San Pya,အမှတ် (၈) ရပ်ကွက် (ကမ္ဘာအေးစံပြ),Mayangone,West District,1.3,8781,6735.29,3.75,0.0,,100.0,2081
+w332,Ward 9 -Yae Ku,အမှတ် (၉) ရပ်ကွက် (ရေကူး),Mayangone,West District,2.77,14282,5158.77,3.63,0.0,1671843.47,96.83,2047
+w333,Ward 10 -Chaw Twin Kone,အမှတ် (၁၀) ရပ်ကွက် (ချော်တွင်းကုန်း),Mayangone,West District,2.18,14985,6888.11,3.58,0.0,5587947.92,99.69,2269
+w334,Rest of Mayangone,,Mayangone,West District,2.75,766,278.51,4.97,0.0,82897.36,80.59,1980
+w335,Hpoet Myay Ward,ဖို့မြေရပ်ကွက်,Mingala Taungnyunt,East District,0.15,8096,53959.92,2.51,0.0,42841.02,0.0,288
+w336,Kan Taw Ka Lay (East) Ward,ကန်တော်ကလေး (အရှေ့) ရပ်ကွက်,Mingala Taungnyunt,East District,0.08,4244,51212.34,4.08,2.36,43288.54,0.0,260
+w337,Kan Taw Ka Lay (North) Ward,ကန်တော်ကလေး (မြောက်) ရပ်ကွက်,Mingala Taungnyunt,East District,0.25,8347,33988.21,3.36,0.0,47263.7,0.0,748
+w338,Kan Taw Ka Lay (South) Ward,ကန်တော်ကလေး (တောင်) ရပ်ကွက်,Mingala Taungnyunt,East District,0.19,9899,51831.75,3.39,1.01,14690.74,0.0,295
+w339,Kan Taw Ka Lay (West) Ward,ကန်တော်ကလေး (အနောက်) ရပ်ကွက်,Mingala Taungnyunt,East District,0.08,2248,27802.2,3.81,0.0,14418.41,0.0,645
+w340,Ku Toet Seik Ward,ကူးတို့ဆိပ်ရပ်ကွက်,Mingala Taungnyunt,East District,0.41,8337,20516.84,8.64,0.0,,100.0,2284
+w341,Kyee Taw Ward,ကျီတော်ရပ်ကွက်,Mingala Taungnyunt,East District,0.09,5243,58757.82,0.63,0.0,66205.37,6.69,1050
+w342,Lut Lat Yay Ward,လွတ်လပ်ရေးရပ်ကွက်,Mingala Taungnyunt,East District,0.06,2948,47354.79,1.77,0.0,21432.67,0.0,708
+w343,Ma Hlwa Kone Mee Ya Htar Ward,မလွှကုန်းမီးရထားရပ်ကွက်,Mingala Taungnyunt,East District,0.44,7431,16910.69,4.87,0.0,,100.0,1566
+w344,Min Ga Lar Taung Nyunt Ward,မင်္ဂလာတောင်ညွှန့်ရပ်ကွက်,Mingala Taungnyunt,East District,0.27,15201,56713.6,1.56,0.0,96609.69,3.09,826
+w345,Pa Thein Nyunt Ward,ပုသိမ်ညွှန့်ရပ်ကွက်,Mingala Taungnyunt,East District,0.39,9793,24829.58,6.85,0.0,,100.0,1837
+w346,San Pya Hpa Sa Pa La Ward,စံပြ ဖ-ဆ-ပ-လ ရပ်ကွက်,Mingala Taungnyunt,East District,0.35,13273,38245.79,2.99,0.75,9339.36,0.0,392
+w347,Sat San Ward,စက်ဆန်းရပ်ကွက်,Mingala Taungnyunt,East District,0.54,10682,19768.33,7.0,0.0,,100.0,2013
+w348,Taung Lone Pyan Ward,တောင်လုံးပြန်ရပ်ကွက်,Mingala Taungnyunt,East District,0.1,3785,37910.84,2.1,0.0,425724.5,75.68,1289
+w349,Taung Nyunt Mee Ya Htar Ward,တောင်ညွှန့်မီးရထားရပ်ကွက်,Mingala Taungnyunt,East District,0.06,2529,44926.56,0.31,0.0,32373.94,0.0,714
+w350,Thar Yar Kone Ward,သာယာကုန်းရပ်ကွက်,Mingala Taungnyunt,East District,0.29,12555,43978.12,3.46,0.0,2931123.65,97.15,1410
+w351,The Pyay Kone Ward,သပြေကုန်းရပ်ကွက်,Mingala Taungnyunt,East District,0.37,17679,47902.72,2.95,0.0,92580.05,0.0,742
+w352,Thein Hpyu Mee Ya Htar Ward,သိမ်ဖြူမီးရထားရပ်ကွက်,Mingala Taungnyunt,East District,0.36,13922,38203.21,2.66,0.0,8273.92,0.0,333
+w353,U Yin Ward,ဥယျာဉ်ရပ်ကွက်,Mingala Taungnyunt,East District,0.44,5609,12702.92,1.59,0.0,26753.29,31.97,1084
+w354,Yae Twin Kone Ward,ရေတွင်းကုန်းရပ်ကွက်,Mingala Taungnyunt,East District,0.05,2195,45661.09,2.97,0.0,130176.22,20.48,1129
+w355,Ah Nan Pin Ward,အနန်းပင်ရပ်ကွက်,Mingaladon,North District,4.25,19735,4641.73,3.75,0.0,295737.68,93.51,2170
+w356,Aye Ka Rit Ward,ဧကရာဇ်ရပ်ကွက်,Mingaladon,North District,0.56,5387,9547.72,3.68,0.0,,100.0,2369
+w357,Bago Lan Ward,ပဲခူးလမ်းရပ်ကွက်,Mingaladon,North District,0.3,1759,5813.38,3.76,0.0,227510.45,92.11,1557
+w358,Baw Lone Kwin Ward,ဘော်လုံးကွင်းရပ်ကွက်,Mingaladon,North District,0.39,3962,10042.63,3.43,0.0,,100.0,3210
+w359,Chit Tee Kone Ward,ချစ်တီးကုန်းရပ်ကွက်,Mingaladon,North District,3.11,19899,6399.24,3.13,0.5,68882.43,76.39,1811
+w360,Du-San Pya Ward,ဒု-စံပြရပ်ကွက်,Mingaladon,North District,0.28,3166,11265.37,3.66,0.0,19767.46,9.24,995
+w361,Htauk Kyant Myauk Paing Ward,ထောက်ကြန့် (မြောက်ပိုင်း)ရပ်ကွက်,Mingaladon,North District,13.15,24242,1843.04,3.52,0.0,,100.0,5408
+w362,Htauk Kyant Taung Paing Ward,ထောက်ကြန့် (တောင်ပိုင်း)ရပ်ကွက်,Mingaladon,North District,1.01,6797,6714.32,3.33,1.47,10060.69,4.43,611
+w363,Htauk Kyant Toe Cheit Ward,ထောက်ကြန့်တိုးချဲ့ရပ်ကွက်,Mingaladon,North District,1.22,10431,8553.92,3.82,0.96,10861.93,2.06,553
+w364,Kyan Khin Su Ward,ကြံခင်းစုရပ်ကွက်,Mingaladon,North District,1.83,17970,9818.19,3.23,0.0,118606.37,71.64,1432
+w365,Lan Son Paing Ward (Htauk Kyant Lan Son),လမ်းဆုံပိုင်းရပ်ကွက် (ထောက်ကြံ့လမ်းဆုံ),Mingaladon,North District,0.54,7426,13785.29,3.14,0.0,172302.94,89.59,1739
+w366,Min Ga Lar Don Zay Ward,မင်္ဂလာဒုံဈေးရပ်ကွက်,Mingaladon,North District,9.66,33398,3459.05,2.94,0.6,21133.87,20.57,905
+w367,Pa-San Pya Ward,ပ-စံပြရပ်ကွက်,Mingaladon,North District,0.35,6064,17086.92,3.44,0.0,,100.0,2225
+w368,Pyan Lel Nay Yar Cha Htar Ye Ward,ပြန်လည်နေရာချထားရေးရပ်ကွက်,Mingaladon,North District,3.44,13825,4023.23,3.47,0.72,18742.77,27.18,876
+w369,Pyi Taw Thar Ward,ပြည်တော်သာရပ်ကွက်,Mingaladon,North District,6.08,17636,2902.94,3.34,0.0,57146.43,72.0,1544
+w370,Tat Ma Daw San Pya Ward,တပ်မတော်စံပြ ရပ်ကွက်,Mingaladon,North District,0.15,1122,7446.81,3.76,0.0,30639.28,24.32,1120
+w371,Taw Taik,တောတိုက်ရပ်ကွက်,Mingaladon,North District,0.54,3352,6193.16,4.2,2.98,14313.64,44.83,1020
+w372,Ti Law Kar Yon Ward,တိလောကရုံရပ်ကွက်,Mingaladon,North District,0.71,5346,7543.25,3.25,0.0,,100.0,2325
+w373,Ward 2 (Ka) Ward,အမှတ် (၂) (က) ရပ်ကွက်,Mingaladon,North District,0.26,3615,13697.23,3.74,0.0,13636.7,0.0,809
+w374,Ward 2 (Kha) Ward,အမှတ် (၂) (ခ) ရပ်ကွက်,Mingaladon,North District,0.21,3364,15744.67,3.56,0.0,15130.88,0.0,749
+w375,Ward 3 (Ka) Ward,အမှတ် (၃) (က) ရပ်ကွက်,Mingaladon,North District,0.27,3710,13868.25,3.71,0.0,15646.44,0.0,705
+w376,Ward 3 (Kha) Ward,အမှတ် (၃) (ခ) ရပ်ကွက်,Mingaladon,North District,0.22,2413,11089.28,3.72,0.0,16333.88,8.06,1003
+w377,Ye Su (South) Ward,ရဲစုတောင်ရပ်ကွက်,Mingaladon,North District,11.05,10940,989.86,3.78,0.0,,100.0,5066
+w378,Ywar Ma Paing Ward (Htauk Kyant Ywar Ma),ရွာမပိုင်းရပ်ကွက် (ထောက်ကြံ့ရွာမ),Mingaladon,North District,4.49,1709,380.62,2.24,0.0,,100.0,3384
+w379,Zay Paing Ward (Htauk Kyant Zay),ဈေးပိုင်းရပ်ကွက် (ထောက်ကြံ့ဈေး),Mingaladon,North District,0.22,3723,17154.99,3.45,0.0,546787.45,96.72,1467
+w380,Rest of Mingaladon,,Mingaladon,North District,67.75,174626,2577.41,3.66,0.11,70584.87,77.6,2367
+w381,Ward 16,၁၆ ရပ်ကွက်,North Dagon,East District,2.65,7183,2711.55,3.55,1.39,25822.28,54.05,1270
+w382,Ward 27,၂၇ ရပ်ကွက်,North Dagon,East District,1.74,17816,10225.77,3.25,0.0,62119.95,52.85,1191
+w383,Ward 28,၂၈ ရပ်ကွက်,North Dagon,East District,0.58,6593,11335.83,3.58,0.0,26921.97,14.08,854
+w384,Ward 29,၂၉ ရပ်ကွက်,North Dagon,East District,0.52,6398,12304.25,3.82,1.56,29726.96,0.0,603
+w385,Ward 30,၃၀ ရပ်ကွက်,North Dagon,East District,0.44,7214,16413.79,3.4,0.0,14018.17,0.0,648
+w386,Ward 32,၃၂ ရပ်ကွက်,North Dagon,East District,1.01,15570,15445.36,3.39,0.64,17307.82,0.0,557
+w387,Ward 33 (1),၃၁ ရပ်ကွက်,North Dagon,East District,0.5,7861,15586.5,3.32,1.27,16509.76,0.0,523
+w388,Ward 33 (2),၃၃ ရပ်ကွက်,North Dagon,East District,0.71,9831,13850.11,3.23,0.0,45107.82,30.56,1060
+w389,Ward 34,၃၄ ရပ်ကွက်,North Dagon,East District,0.79,10226,12953.56,3.87,0.0,52296.34,53.86,1214
+w390,Ward 35,၃၅ ရပ်ကွက်,North Dagon,East District,0.72,10413,14461.1,3.6,0.96,18406.79,0.0,551
+w391,Ward 36,၃၆ ရပ်ကွက်,North Dagon,East District,0.6,9135,15234.26,3.32,0.0,26270.01,7.24,832
+w392,Ward 37,၃၇ ရပ်ကွက်,North Dagon,East District,0.61,8167,13481.06,3.69,0.0,243869.07,87.5,1451
+w393,Ward 38,အမှတ် (၃၈) ရပ်ကွက်,North Dagon,East District,0.75,10457,13968.64,3.34,0.0,31683.74,23.0,869
+w394,Ward 39,အမှတ် (၃၉) ရပ်ကွက်,North Dagon,East District,0.62,9614,15421.15,3.37,0.0,41978.82,19.62,882
+w395,Ward 40,အမှတ် (၄၀) ရပ်ကွက်,North Dagon,East District,0.76,10956,14349.39,3.61,0.0,159367.16,78.13,1451
+w396,Ward 41,အမှတ် (၄၁) ရပ်ကွက်,North Dagon,East District,0.82,11384,13947.15,3.75,0.0,,100.0,2187
+w397,Ward 41 Extension Ward,အမှတ် (၄၁) တိုးချဲ့ရပ်ကွက်,North Dagon,East District,0.52,3151,6089.73,3.86,0.0,,100.0,2893
+w398,Ward 42,အမှတ် (၄၂) ရပ်ကွက်,North Dagon,East District,1.37,14312,10426.51,3.56,0.0,1102550.56,97.57,2128
+w399,Ward 43,အမှတ် (၄၃) ရပ်ကွက်,North Dagon,East District,0.69,9110,13292.67,3.73,0.0,361650.65,90.7,1656
+w400,Ward 44,အမှတ် (၄၄) ရပ်ကွက်,North Dagon,East District,0.55,7838,14175.29,3.61,0.0,37394.37,10.07,801
+w401,Ward 45,(၄၅) ရပ်ကွက်,North Dagon,East District,0.67,9495,14140.38,3.29,1.05,19902.08,0.0,604
+w402,Ward 46,အမှတ် (၄၆) ရပ်ကွက်,North Dagon,East District,0.9,12929,14418.42,3.32,0.0,232989.45,83.9,1584
+w403,Ward 47,အမှတ် (၄၇) ရပ်ကွက်,North Dagon,East District,0.4,5267,13048.37,3.7,0.0,1473067.43,97.72,1610
+w404,Ward 48,အမှတ် (၄၈) ရပ်ကွက်,North Dagon,East District,1.62,10491,6459.27,3.54,0.0,94082.41,77.44,1491
+w405,Ward 49,အမှတ် (၄၉) ရပ်ကွက်,North Dagon,East District,0.72,8520,11915.03,3.56,0.0,73209.07,53.85,1252
+w406,Ward 50,အမှတ် (၅၀) ရပ်ကွက်,North Dagon,East District,0.54,6185,11376.7,3.59,0.0,127401.01,73.48,1430
+w407,Ward 51,အမှတ် (၅၁) ရပ်ကွက်,North Dagon,East District,1.39,6981,5011.6,3.61,0.0,45522.56,25.78,1011
+w408,Rest of North Dagon,,North Dagon,East District,0.84,622,744.12,4.31,0.0,107208.33,69.85,1619
+w409,(Ga Gyi) Ward,ဃ-ရပ်ကွက်,North Okkalapa,East District,0.62,15585,25082.29,3.0,0.0,17537.56,0.0,767
+w410,(Ga) Ward,ဂ-ရပ်ကွက်,North Okkalapa,East District,0.34,7791,23251.5,3.13,0.0,338713.13,89.92,1518
+w411,(Hta Won Bei) Ward,ဌ-ရပ်ကွက်,North Okkalapa,East District,1.69,37032,21972.15,3.39,0.0,,100.0,2728
+w412,(Ka) Ward,က-ရပ်ကွက်,North Okkalapa,East District,0.48,11023,23192.91,2.99,0.0,,100.0,2756
+w413,(Kha) Ward,ခ-ရပ်ကွက်,North Okkalapa,East District,0.38,8988,23811.23,2.96,0.0,,100.0,2290
+w414,(Nga) Ward,င-ရပ်ကွက်,North Okkalapa,East District,1.42,22944,16165.77,3.7,0.87,19860.97,7.96,627
+w415,(Nya) Ward,ည-ရပ်ကွက်,North Okkalapa,East District,1.02,23020,22676.79,3.35,0.0,847885.26,96.02,1795
+w416,(Sa) Ward,စ-ရပ်ကွက်,North Okkalapa,East District,0.23,6392,28299.18,3.3,0.0,37067.44,34.91,1126
+w417,(Saa) Ward,ဆ-ရပ်ကွက်,North Okkalapa,East District,0.84,19982,23712.88,2.83,0.0,365351.18,93.38,1728
+w418,(Ta Ta Lin Cheik) Ward,ဋ-ရပ်ကွက်,North Okkalapa,East District,1.18,23932,20326.75,3.05,0.42,37048.4,8.81,775
+w419,(Za Myin Zwe) Ward,ဈ-ရပ်ကွက်,North Okkalapa,East District,1.23,25551,20839.11,3.14,0.0,,100.0,2346
+w420,(Za) Ward,ဇ-ရပ်ကွက်,North Okkalapa,East District,0.33,9492,28373.27,3.19,0.0,,100.0,1469
+w421,Kyauk Yae Twin Ward,ကျောက်ရေတွင်းရပ်ကွက်,North Okkalapa,East District,0.26,5560,21068.66,3.06,0.0,38983.46,18.86,842
+w422,Pa Ywet Seik Kone Ward,ပုရွက်ဆိတ်ကုန်းရပ်ကွက်,North Okkalapa,East District,0.24,3654,15323.71,3.49,0.0,,100.0,2207
+w423,Shwe Pauk Kan Myo Thit Ward,ရွှေပေါက်ကံမြို့သစ်ရပ်ကွက်,North Okkalapa,East District,13.66,134602,9856.05,4.01,0.0,,100.0,4548
+w424,Ta Dar Gyi Ward,တံတားကြီးရပ်ကွက်,North Okkalapa,East District,0.28,5454,19400.07,3.6,0.0,51979.43,34.31,995
+w425,Ward 1,အမှတ် (၁) ရပ်ကွက်,North Okkalapa,East District,0.48,11730,24433.08,3.21,0.0,,100.0,2000
+w426,Ward 2,အမှတ် (၂) ရပ်ကွက်,North Okkalapa,East District,0.99,18810,19066.78,3.85,0.0,,100.0,2212
+w427,Way Bar Gi Myo Thit Ward,ဝေဘာဂီမြို့သစ်ရပ်ကွက်,North Okkalapa,East District,1.28,17295,13553.04,3.43,0.0,,100.0,2410
+w428,Rest of North Okkalapa,,North Okkalapa,East District,0.63,782,1249.72,5.14,0.0,93598.7,77.58,2100
+w429,Ward 1,အမှတ် (၁) ရပ်ကွက်,Pabedan,West District,0.04,3062,78270.17,4.24,0.0,11370.36,0.0,348
+w430,Ward 2,အမှတ် (၂) ရပ်ကွက်,Pabedan,West District,0.09,7620,82303.46,3.57,0.0,7750.66,0.0,443
+w431,Ward 3,အမှတ် (၃) ရပ်ကွက်,Pabedan,West District,0.08,6444,79185.97,4.03,0.0,12461.82,0.0,196
+w432,Ward 4,အမှတ် (၄) ရပ်ကွက်,Pabedan,West District,0.04,2779,70146.13,3.91,0.0,8569.28,0.0,508
+w433,Ward 5,အမှတ် (၅) ရပ်ကွက်,Pabedan,West District,0.15,11477,74387.72,3.58,0.87,6627.28,0.0,228
+w434,Ward 6,အမှတ် (၆) ရပ်ကွက်,Pabedan,West District,0.04,3009,75420.5,3.8,3.32,9346.4,0.0,207
+w435,Ward 7,အမှတ် (၇) ရပ်ကွက်,Pabedan,West District,0.04,3229,85427.7,4.06,0.0,8018.83,0.0,462
+w436,Ward 8,အမှတ် (၈) ရပ်ကွက်,Pabedan,West District,0.04,2585,67421.57,3.73,0.0,5812.94,0.0,169
+w437,Ward 9,အမှတ် (၉) ရပ်ကွက်,Pabedan,West District,0.02,381,15713.67,,0.0,,,
+w438,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Pabedan,West District,0.02,403,17538.1,,0.0,,,
+w439,Ward 11,အမှတ် (၁၁) ရပ်ကွက်,Pabedan,West District,0.02,358,15911.84,,27.91,,,
+w440,Ward 1,အမှတ် (၁) ရပ်ကွက်,Pazundaung,East District,0.09,5848,64425.14,4.72,0.0,20054.03,0.0,268
+w441,Ward 2,အမှတ် (၂) ရပ်ကွက်,Pazundaung,East District,0.21,12719,60257.74,2.88,0.79,27792.17,0.0,471
+w442,Ward 3,အမှတ် (၃) ရပ်ကွက်,Pazundaung,East District,0.12,5839,50561.43,2.79,0.0,47142.13,0.0,349
+w443,Ward 4,အမှတ် (၄) ရပ်ကွက်,Pazundaung,East District,0.13,3778,28403.04,7.42,0.0,72730.23,0.0,683
+w444,Ward 5,အမှတ် (၅) ရပ်ကွက်,Pazundaung,East District,0.14,7589,52909.77,4.11,0.0,35297.93,0.0,680
+w445,Ward 6,အမှတ် (၆) ရပ်ကွက်,Pazundaung,East District,0.06,2911,50790.83,5.28,0.0,59123.79,15.68,1070
+w446,Ward 7,အမှတ် (၇) ရပ်ကွက်,Pazundaung,East District,0.13,8567,65685.59,1.07,0.0,44440.41,0.0,839
+w447,Ward 8,အမှတ် (၈) ရပ်ကွက်,Pazundaung,East District,0.07,3200,46317.08,1.35,0.0,19342.67,0.0,610
+w448,Ward 9,အမှတ် (၉) ရပ်ကွက်,Pazundaung,East District,0.06,3297,57160.63,0.7,0.0,25926.48,0.0,490
+w449,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Pazundaung,East District,0.09,6477,69124.56,4.86,1.54,23033.34,0.0,291
+w450,Aung Chan Thar Ward,အောင်ချမ်းသာရပ်ကွက်,Sanchaung,West District,0.19,11293,59623.46,2.42,0.0,20434.15,0.0,809
+w451,Hone Lan Bu Tar Ward,ဟုမ်းလမ်းဘူတာရပ်ကွက်,Sanchaung,West District,0.05,2795,56571.01,3.33,0.0,13605.34,0.0,773
+w452,Kyun Taw (Middle) Ward,ကျွန်းတော (အလယ်) ရပ်ကွက်,Sanchaung,West District,0.06,3597,58798.21,3.42,0.0,18324.46,0.0,357
+w453,Kyun Taw (North) Ward,ကျွန်းတော (မြောက်) ရပ်ကွက်,Sanchaung,West District,0.09,5096,57874.65,3.28,0.0,16170.94,0.0,318
+w454,Kyun Taw (South) Ward,ကျွန်းတော (တောင်) ရပ်ကွက်,Sanchaung,West District,0.24,12589,53011.83,2.27,2.38,20256.74,0.0,291
+w455,Lin Lun( North) Ward,လင်းလွန်း (မြောက်) ရပ်ကွက်,Sanchaung,West District,0.11,3841,34247.62,3.55,0.0,14609.41,0.0,382
+w456,Lin Lun( South) Ward,လင်းလွန်း (တောင်) ရပ်ကွက်,Sanchaung,West District,0.12,4434,37365.95,4.0,2.26,14609.41,0.0,298
+w457,Mont Loke Saung Kone (North) Ward,မုန့်လုပ်ဆောင်းကုန်း (မြောက်) ရပ်ကွက်,Sanchaung,West District,0.05,2520,46407.19,3.05,0.0,28986.37,0.0,711
+w458,Mont Loke Saung Kone (South) Ward,မုန့်လုပ်ဆောင်းကုန်း (တောင်) ရပ်ကွက်,Sanchaung,West District,0.3,14640,48484.26,3.33,0.0,21676.17,0.0,724
+w459,Myay Ni Kone (North) Ward,မြေနီကုန်း (မြောက်) ရပ်ကွက်,Sanchaung,West District,0.29,16793,58131.56,2.83,0.6,38581.05,0.0,346
+w460,Myay Ni Kone (South) Ward,မြေနီကုန်း (တောင်) ရပ်ကွက်,Sanchaung,West District,0.12,7393,59954.57,1.39,0.0,56781.17,0.0,722
+w461,San Chaung (North) Ward,စမ်းချောင်း (မြောက်) ရပ်ကွက်,Sanchaung,West District,0.08,4381,57465.57,2.86,0.0,18279.11,0.0,271
+w462,San Chaung (South) Ward,စမ်းချောင်း (တောင်) ရပ်ကွက်,Sanchaung,West District,0.09,4367,46945.23,3.68,0.0,21074.06,0.0,421
+w463,Shin Saw Pu Ward,ရှင်စောပုရပ်ကွက်,Sanchaung,West District,0.12,7352,61038.92,1.16,0.0,24374.14,0.0,742
+w464,Than Ta Dar Ward,သံတံတားရပ်ကွက်,Sanchaung,West District,0.06,2597,44452.41,2.69,0.0,17279.62,0.0,348
+w465,Thi Ri Khay Mar Ward,သီရိခေမာရပ်ကွက်,Sanchaung,West District,0.17,10514,61313.49,3.01,0.0,16108.83,0.0,429
+w466,Way Lu Wun (North) Ward,ဝေဠုဝန် (မြောက်) ရပ်ကွက်,Sanchaung,West District,0.12,6708,56966.77,2.92,0.0,36620.23,0.0,640
+w467,Way Lu Wun (South) Ward,ဝေဠုဝန် (တောင်) ရပ်ကွက်,Sanchaung,West District,0.07,2399,35287.39,2.89,0.0,25443.18,0.0,358
+w468,Chaung Waing Lay Ward,ချောင်းဝိုင်းလေးရပ်ကွက်,Seikgyikanaungto,South District,1.09,1686,1541.77,2.76,0.0,,100.0,2476
+w469,Kha Naung To (East) Ward,ခနောင်တို (အရှေ့) ရပ်ကွက်,Seikgyikanaungto,South District,1.51,7987,5305.38,4.27,0.0,,100.0,5924
+w470,Kha Naung To (West) Ward (Ah Ra Kan),ခနောင်တို (အနောက်) ရပ်ကွက်,Seikgyikanaungto,South District,0.4,2032,5118.63,4.05,0.0,,100.0,6068
+w471,Pan Pin Chaung Ward,ပန်းပင်ချောင်ရပ်ကွက်,Seikgyikanaungto,South District,0.41,1324,3207.96,3.11,0.0,,100.0,5266
+w472,Seik Gyi (East) Ward,ဆိပ်ကြီး (အရှေ့) ရပ်ကွက်,Seikgyikanaungto,South District,0.48,9555,20034.83,3.26,0.0,,100.0,3973
+w473,Seik Gyi (West) Ward,ဆိပ်ကြီး (အနောက်) ရပ်ကွက်,Seikgyikanaungto,South District,0.5,8740,17558.63,3.39,0.0,,100.0,4468
+w474,Tha Khin Ba Thaung Ward,သခင်ဘသောင်းရပ်ကွက်,Seikgyikanaungto,South District,0.7,1404,2019.1,4.05,0.0,,100.0,7022
+w475,U Htun Oh Ward,ဦးထွန်းအိုရပ်ကွက်,Seikgyikanaungto,South District,0.7,1771,2515.7,6.13,0.0,,100.0,6149
+w476,Ward 5 /6/7) Ward,အမှတ် (၅/၆/၇) ရပ်ကွက်,Seikgyikanaungto,South District,1.9,4090,2148.85,2.66,0.0,,100.0,3782
+w477,Rest of Seikgyikanaungto,,Seikgyikanaungto,South District,4.64,3085,664.63,2.29,0.0,,100.0,5605
+w478,Ward 1,အမှတ် (၁) ရပ်ကွက်,Shwepyithar,North District,2.94,38929,13261.22,3.36,0.0,,100.0,3315
+w479,Ward 2,အမှတ် (၂) ရပ်ကွက်,Shwepyithar,North District,1.01,12221,12101.78,3.12,0.0,31642.62,37.81,1077
+w480,Ward 3,အမှတ် (၃) ရပ်ကွက်,Shwepyithar,North District,0.79,6471,8145.07,3.0,0.0,28158.28,30.12,985
+w481,Ward 4,အမှတ် (၄) ရပ်ကွက်,Shwepyithar,North District,2.97,15444,5198.29,3.85,0.0,703191.33,97.2,2475
+w482,Ward 5,အမှတ် (၅) ရပ်ကွက်,Shwepyithar,North District,1.36,28223,20752.16,2.96,0.0,69872.17,73.51,1641
+w483,Ward 6,အမှတ် (၆) ရပ်ကွက်,Shwepyithar,North District,1.48,23046,15531.72,3.31,0.0,65072.97,64.65,1375
+w484,Ward 7,အမှတ် (၇) ရပ်ကွက်,Shwepyithar,North District,0.85,9935,11661.22,3.41,0.0,,100.0,2339
+w485,Ward 8,အမှတ် (၈) ရပ်ကွက်,Shwepyithar,North District,1.55,19514,12613.53,3.56,0.0,290827.31,89.03,1972
+w486,Ward 9,အမှတ် (၉) ရပ်ကွက်,Shwepyithar,North District,1.34,20450,15207.99,3.25,0.0,,100.0,3443
+w487,Ward 10,အမှတ် (၁၀) ရပ်ကွက်,Shwepyithar,North District,1.31,30730,23407.21,3.05,0.0,,100.0,2462
+w488,Ward 11,အမှတ် (၁၁) ရပ်ကွက်,Shwepyithar,North District,0.79,14030,17851.33,3.1,0.0,47264.96,53.91,1218
+w489,Ward 12,အမှတ် (၁၂) ရပ်ကွက်,Shwepyithar,North District,0.74,12496,16872.42,3.04,0.0,,100.0,2986
+w490,Ward 13,အမှတ် (၁၃) ရပ်ကွက်,Shwepyithar,North District,0.93,11514,12333.12,3.63,0.0,418875.54,92.64,1761
+w491,Ward 14,အမှတ် (၁၄) ရပ်ကွက်,Shwepyithar,North District,1.3,14671,11311.27,3.5,0.0,,100.0,3144
+w492,Ward 15,အမှတ် (၁၅) ရပ်ကွက်,Shwepyithar,North District,1.72,18444,10729.48,3.58,0.0,,100.0,2703
+w493,Ward 16,အမှတ် (၁၆) ရပ်ကွက်,Shwepyithar,North District,1.78,12979,7297.28,3.75,0.0,,100.0,2183
+w494,Ward 17,အမှတ် (၁၇) ရပ်ကွက်,Shwepyithar,North District,2.07,6153,2972.15,4.9,0.0,,100.0,3747
+w495,Ward 18,အမှတ် (၁၈) ရပ်ကွက်,Shwepyithar,North District,1.44,16937,11772.18,3.75,0.0,,100.0,3076
+w496,Ward 19,အမှတ် (၁၉) ရပ်ကွက်,Shwepyithar,North District,2.18,12582,5775.24,3.67,0.79,37506.19,49.03,1169
+w497,Ward 20,အမှတ် (၂၀) ရပ်ကွက်,Shwepyithar,North District,1.23,11039,8943.56,3.82,0.91,21819.16,22.96,844
+w498,Ward 21,အမှတ် (၂၁) ရပ်ကွက်,Shwepyithar,North District,1.23,2544,2073.59,3.49,0.0,,100.0,5337
+w499,Ward 22,အမှတ် (၂၂) ရပ်ကွက်,Shwepyithar,North District,1.25,3408,2736.28,4.13,0.0,,100.0,5551
+w500,Ward 23,အမှတ် (၂၃) ရပ်ကွက်,Shwepyithar,North District,5.06,12740,2519.26,5.6,0.0,,100.0,3918
+w501,Rest of Shwepyithar,,Shwepyithar,North District,17.61,65955,3744.26,3.66,0.3,34757.06,59.53,1627
+w502,Kyi Su (West) Ward,ကြည်စု (အနောက်) ရပ်ကွက်,South Dagon,East District,0.62,331,529.46,4.46,0.0,,100.0,7149
+w503,Lay Daunt Kan (South) Ward,လေးဒေါင့်ကန် (တောင်) ရပ်ကွက်,South Dagon,East District,13.57,2242,165.21,2.13,0.0,,100.0,3671
+w504,Saik Pyo Mway Myu Yay No.(1) Ward,စိုက်ပျိုးမွေးမြူရေး အမှတ် (၁) ရပ်ကွက်,South Dagon,East District,11.9,9797,823.03,3.72,0.0,14011.12,60.24,1707
+w505,Shan Te Gyi (South) Ward,ရှမ်းတဲကြီး (တောင်) ရပ်ကွက်,South Dagon,East District,10.17,1085,106.69,2.47,0.0,,100.0,7164
+w506,Thone Gwa (South) Ward,သုံးခွ (တောင်) ရပ်ကွက်,South Dagon,East District,3.8,2633,692.11,3.76,0.0,,100.0,5370
+w507,Ward 17 (South) Ward,အမှတ် (၁၇) (တောင်ပိုင်း)ရပ်ကွက်,South Dagon,East District,3.82,11838,3099.36,3.83,0.0,19983.63,51.89,1481
+w508,Ward 18,အမှတ် (၁၈) ရပ်ကွက်,South Dagon,East District,1.02,22523,21982.21,3.55,0.0,,100.0,1947
+w509,Ward 19,အမှတ် (၁၉) ရပ်ကွက်,South Dagon,East District,0.78,20767,26573.33,3.38,0.0,,100.0,2323
+w510,Ward 20,အမှတ် (၂၀) ရပ်ကွက်,South Dagon,East District,0.82,19485,23669.7,3.02,0.0,315795.14,90.96,1631
+w511,Ward 21,အမှတ် (၂၁) ရပ်ကွက်,South Dagon,East District,0.89,21800,24479.72,3.22,0.0,118110.72,75.84,1514
+w512,Ward 22,အမှတ် (၂၂) ရပ်ကွက်,South Dagon,East District,2.98,24525,8236.39,3.84,0.0,,100.0,3738
+w513,Ward 23,အမှတ် (၂၃) ရပ်ကွက်,South Dagon,East District,2.0,23732,11874.29,3.88,0.0,203080.07,82.93,1784
+w514,Ward 24,အမှတ် (၂၄) ရပ်ကွက်,South Dagon,East District,0.65,18927,28936.27,3.13,0.0,258634.41,86.6,1615
+w515,Ward 25,အမှတ် (၂၅) ရပ်ကွက်,South Dagon,East District,0.54,13245,24664.29,3.16,0.0,60863.78,43.06,1155
+w516,Ward 26,အမှတ် (၂၆) ရပ်ကွက်,South Dagon,East District,1.97,29517,14981.38,2.82,0.34,52646.22,45.4,1034
+w517,Ward 53,အမှတ် (၅၃) ရပ်ကွက်,South Dagon,East District,0.65,9279,14230.11,3.69,0.0,,100.0,2742
+w518,Ward 54,အမှတ် (၅၄) ရပ်ကွက်,South Dagon,East District,0.88,9835,11159.72,3.57,0.0,,100.0,2509
+w519,Ward 55,အမှတ် (၅၅) ရပ်ကွက်,South Dagon,East District,1.24,25377,20493.41,3.34,0.0,53893.03,49.39,1177
+w520,Ward 56,အမှတ် (၅၆) ရပ်ကွက်,South Dagon,East District,0.88,15555,17776.22,3.5,0.0,56825.63,52.0,1190
+w521,Ward 57,အမှတ် (၅၇) ရပ်ကွက်,South Dagon,East District,0.42,7705,18511.04,3.22,0.0,,100.0,2014
+w522,Ward 62,အမှတ် (၆၂) ရပ်ကွက်,South Dagon,East District,0.65,2822,4343.84,3.77,0.0,,100.0,2551
+w523,Ward 63,အမှတ် (၆၃) ရပ်ကွက်,South Dagon,East District,0.63,4678,7462.59,4.24,0.0,,100.0,2173
+w524,Ward 64,အမှတ် (၆၄) ရပ်ကွက်,South Dagon,East District,0.69,6607,9569.23,3.88,0.0,126372.19,72.58,1521
+w525,Ward 65,အမှတ် (၆၅) ရပ်ကွက်,South Dagon,East District,0.91,15872,17490.91,3.59,0.0,77243.96,63.06,1304
+w526,Ward 66,အမှတ် (၆၆) ရပ်ကွက်,South Dagon,East District,0.42,6930,16494.9,3.11,0.0,29556.2,3.5,683
+w527,Ward 70,အမှတ် (၇၀) ရပ်ကွက်,South Dagon,East District,1.11,18112,16382.11,3.61,0.0,,100.0,2195
+w528,Ward 71,အမှတ် (၇၁) ရပ်ကွက်,South Dagon,East District,0.6,13865,23075.78,3.33,0.0,,100.0,2929
+w529,Ward 72,အမှတ် (၇၂) ရပ်ကွက်,South Dagon,East District,0.57,9460,16578.08,3.48,0.0,,100.0,3457
+w530,Ward 104,အမှတ် (၁၀၄) ရပ်ကွက်,South Dagon,East District,1.27,17333,13616.36,3.57,0.0,,100.0,3335
+w531,Ward 105,အမှတ် (၁၀၅) ရပ်ကွက်,South Dagon,East District,0.89,5825,6543.16,4.0,0.0,,100.0,4435
+w532,Ward 106,အမှတ် (၁၀၆) ရပ်ကွက်,South Dagon,East District,0.79,9313,11782.3,3.79,0.0,,100.0,4910
+w533,Ward 107,အမှတ် (၁၀၇) ရပ်ကွက်,South Dagon,East District,0.76,16505,21778.36,3.46,0.0,,100.0,4086
+w534,Ward 140,အမှတ် (၁၄၀) ရပ်ကွက်,South Dagon,East District,0.78,2568,3296.12,4.47,0.0,,100.0,4938
+w535,Ward 141,အမှတ် (၁၄၁) ရပ်ကွက်,South Dagon,East District,0.67,2875,4280.27,4.82,0.0,,100.0,5363
+w536,Ward 142,အမှတ် (၁၄၂) ရပ်ကွက်,South Dagon,East District,1.27,5821,4584.59,4.79,0.0,,100.0,4744
+w537,Ward 143,အမှတ် (၁၄၃) ရပ်ကွက်,South Dagon,East District,0.88,7374,8354.3,3.98,0.0,,100.0,4659
+w538,Ward 144,အမှတ် (၁၄၄) ရပ်ကွက်,South Dagon,East District,0.5,5276,10486.38,3.73,0.0,,100.0,5538
+w539,Ward 145,အမှတ် (၁၄၅) ရပ်ကွက်,South Dagon,East District,0.89,1426,1595.92,4.4,0.0,,100.0,5884
+w540,Ward 146,အမှတ် (၁၄၆) ရပ်ကွက်,South Dagon,East District,0.79,552,699.09,3.28,0.0,,100.0,6588
+w541,Ward 147,အမှတ် (၁၄၇) ရပ်ကွက်,South Dagon,East District,1.44,1207,837.48,5.65,0.0,,100.0,5444
+w542,Ward 152,အမှတ် (၁၅၂) ရပ်ကွက်,South Dagon,East District,1.88,1847,984.97,3.42,0.0,,100.0,5592
+w543,Ward 153,အမှတ် (၁၅၃) ရပ်ကွက်,South Dagon,East District,1.81,905,499.61,1.73,0.0,,100.0,6042
+w544,Ward 154,အမှတ် (၁၅၄) ရပ်ကွက်,South Dagon,East District,6.68,1312,196.47,2.22,0.0,,100.0,5871
+w545,Ywar Thar Gyi (South) Ward,ရွာသာကြီး (တောင်) ရပ်ကွက်,South Dagon,East District,2.22,6128,2762.59,4.76,0.0,,100.0,4497
+w546,Rest of South Dagon,,South Dagon,East District,0.46,633,1361.83,3.65,0.0,45805.86,38.68,1202
+w547,Ward 3,၃ ရပ်ကွက်,South Okkalapa,East District,0.39,10212,25898.19,3.37,0.0,86668.22,39.05,1140
+w548,Ward 4,၄ ရပ်ကွက်,South Okkalapa,East District,0.78,16812,21486.94,4.03,0.59,53509.09,0.88,553
+w549,Ward 5,၅ ရပ်ကွက်,South Okkalapa,East District,0.68,15787,23253.26,4.0,0.0,81017.47,34.54,1002
+w550,Ward 6,၆ ရပ်ကွက်,South Okkalapa,East District,0.61,16944,27995.05,3.54,0.0,74469.55,28.78,991
+w551,Ward 7,၇ ရပ်ကွက်,South Okkalapa,East District,0.62,16728,27087.67,3.62,0.0,126454.05,58.06,1235
+w552,Ward 8,၈ ရပ်ကွက်,South Okkalapa,East District,0.29,4492,15456.06,3.45,0.0,100247.26,67.72,1265
+w553,Ward 9,၉ ရပ်ကွက်,South Okkalapa,East District,0.48,15727,32769.94,2.97,0.0,,100.0,1705
+w554,Ward 10,၁၀ ရပ်ကွက်,South Okkalapa,East District,0.69,17888,26090.44,3.38,0.0,,100.0,1762
+w555,Ward 11,၁၁ ရပ်ကွက်,South Okkalapa,East District,0.46,14771,31839.48,3.02,0.0,,100.0,2038
+w556,Ward 12,၁၂ ရပ်ကွက်,South Okkalapa,East District,0.56,17448,30979.6,3.07,0.0,,100.0,2171
+w557,Ward 13,၁၃ ရပ်ကွက်,South Okkalapa,East District,0.81,21701,26762.42,3.35,0.0,78935.07,50.02,1151
+w558,Ward 14 /1 Ward,၁၄/၁ ရပ်ကွက်,South Okkalapa,East District,0.57,9802,17286.46,4.26,1.02,37365.8,0.0,545
+w559,Ward 14 /2 Ward,၁၄/၂ ရပ်ကွက်,South Okkalapa,East District,0.3,6684,22444.17,3.62,0.0,192738.02,79.53,1458
+w560,Ward 14 /3 Ward,၁၄/၃ ရပ်ကွက်,South Okkalapa,East District,0.28,5915,21389.29,3.58,0.0,,100.0,1813
+w561,Rest of South Okkalapa,,South Okkalapa,East District,0.62,8357,13423.63,4.2,0.0,9457546.7,99.67,1671
+w562,Ah Yoe Kone Ward,အရိုးကုန်းရပ်ကွက်,Tamwe,East District,0.08,4529,59431.5,3.5,0.0,83677.17,0.0,621
+w563,Bo Lein Aung Min Ga Lar Ward,ဘိုလိန်းအောင်မင်္ဂလာရပ်ကွက်,Tamwe,East District,0.17,9378,53991.08,2.87,0.0,142003.62,41.07,1177
+w564,Byaing Yay Oe Zin Kwet Thit Ward,ဗျိုင်းရေအိုးစဉ်ကွက်သစ်ရပ်ကွက်,Tamwe,East District,0.13,6643,49445.47,2.13,0.0,89433.0,6.44,976
+w565,Byaing Yay Oe Zin Ywar Ma Ward,ဗျိုင်းရေအိုးစဉ်ရွာမရပ်ကွက်,Tamwe,East District,0.07,2044,28740.34,3.0,0.0,83677.17,0.0,678
+w566,Kyar Kwet Thit Ward,ကျားကွက်သစ်ရပ်ကွက်,Tamwe,East District,0.12,6071,52294.44,4.5,0.0,83677.17,0.0,913
+w567,Kyauk Myaung (East) Ward,ကျောက်မြောင်း (အရှေ့) ရပ်ကွက်,Tamwe,East District,0.09,3210,35028.57,4.65,0.0,93769.28,10.76,952
+w568,Kyauk Myaung Ah Htet Ward,ကျောက်မြောင်းအထက်ရပ်ကွက်,Tamwe,East District,0.06,2378,40590.98,2.87,0.0,83677.17,0.0,524
+w569,Kyauk Myaung Gyi Ward,ကျောက်မြောင်းကြီးရပ်ကွက်,Tamwe,East District,0.16,8540,54403.54,3.73,0.0,83677.17,0.0,856
+w570,Ma Au Kone Ward,မအူကုန်းရပ်ကွက်,Tamwe,East District,0.13,8601,64823.51,3.3,0.0,83677.17,0.0,986
+w571,Ma Hlwa Kone Htay Kywe (Ka) Ward,မလွှကုန်းဌေးကြွယ် (က) ရပ်ကွက်,Tamwe,East District,0.15,8155,53280.69,3.83,0.0,285728.33,70.71,1278
+w572,Man Aung Ward,မာန်အောင်ရပ်ကွက်,Tamwe,East District,0.14,5329,36926.32,3.22,0.0,307226.93,83.95,1394
+w573,Myit Tar Nyunt Ward,မေတ္တာညွန့်ရပ်ကွက်,Tamwe,East District,0.87,35898,41293.28,4.86,0.0,,100.0,1936
+w574,Nat Chaung Ward,နတ်ချောင်းရပ်ကွက်,Tamwe,East District,0.21,9561,45543.35,3.86,0.0,,100.0,1684
+w575,Nat Mauk Ward,နတ်မောက်ရပ်ကွက်,Tamwe,East District,0.47,18204,38522.9,2.98,0.55,82675.67,0.0,412
+w576,Pa Thein Nyunt Ward,ပုသိမ်ညွှန့်ရပ်ကွက်,Tamwe,East District,0.1,4447,42634.62,5.53,0.0,317019.66,73.61,1267
+w577,Pon Nar Kone Ward,ပုဏ္ဏားကုန်းရပ်ကွက်,Tamwe,East District,0.06,3238,50598.69,2.17,0.0,83677.17,0.0,615
+w578,Pyar Yay Kone Ward,ပျားရည်ကုန်းရပ်ကွက်,Tamwe,East District,0.05,2642,49710.17,1.91,0.0,83677.17,0.0,279
+w579,Tar Mway Gyi (Ka + Ga) Ward,တာမွေကြီး (က+ဂ) ရပ်ကွက်,Tamwe,East District,0.16,9473,60571.02,3.42,0.0,112519.64,66.77,1269
+w580,Tar Mway Gyi (Kha) Ward,တာမွေကြီး (ခ) ရပ်ကွက်,Tamwe,East District,0.85,27016,31969.25,2.28,0.0,110411.62,63.05,1275
+w581,Tar Mway Lay Ward,တာမွေလေးရပ်ကွက်,Tamwe,East District,0.67,29751,44318.8,3.48,0.0,,100.0,1968
+w582,Set Hmu Let Hmu Ward,စက်မှုလက်မှုရပ်ကွက်,Thaketa,East District,1.36,19263,14157.03,3.84,0.0,95938.91,68.49,1609
+w583,Shu Khin Thar Ward,ရှုခင်းသာရပ်ကွက်,Thaketa,East District,1.79,15799,8842.58,4.14,0.0,,100.0,4514
+w584,Ward 1 Ah Naw Mar Ward,အမှတ် (၁) အနော်မာရပ်ကွက်,Thaketa,East District,0.6,19411,32445.09,3.1,0.0,,100.0,2193
+w585,Ward 1 Htu Par Yon Ward,အမှတ် (၁) ထူပါရုံရပ်ကွက်,Thaketa,East District,0.45,15064,33227.15,3.22,0.0,,100.0,2668
+w586,Ward 2 (North),အမှတ် (၂) ရပ်ကွက် (မြောက်),Thaketa,East District,0.46,15163,33137.08,3.07,0.0,,100.0,3210
+w587,Ward 2 (South),အမှတ် (၂) ရပ်ကွက် (တောင်),Thaketa,East District,0.29,8407,29139.18,3.55,0.0,,100.0,3601
+w588,Ward 3 Man Pyay Ward,အမှတ် (၃) မန်ပြေရပ်ကွက်,Thaketa,East District,0.4,12081,30262.26,3.76,0.0,,100.0,3025
+w589,Ward 3 Yan Pyay Ward,အမှတ် (၃) ရန်ပြေရပ်ကွက်,Thaketa,East District,0.52,15907,30864.19,3.26,0.0,,100.0,2736
+w590,Ward 4 (North),အမှတ် (၄) ရပ်ကွက် (မြောက်),Thaketa,East District,0.28,7108,25420.58,4.2,0.0,,100.0,3727
+w591,Ward 4 (South),အမှတ် (၄) ရပ်ကွက် (တောင်),Thaketa,East District,0.4,9107,22719.87,3.88,0.0,,100.0,3227
+w592,Ward 5,အမှတ် (၅) ရပ်ကွက်,Thaketa,East District,0.39,9929,25203.29,3.11,0.0,,100.0,3937
+w593,Ward 6 (East),အမှတ် (၆) ရပ်ကွက် (အရှေ့),Thaketa,East District,0.32,9192,28756.16,3.7,0.0,,100.0,3764
+w594,Ward 6 (West),အမှတ် (၆) ရပ်ကွက် (အနောက်),Thaketa,East District,0.28,8390,29534.58,3.19,0.0,,100.0,3262
+w595,Ward 7 (East),အမှတ် (၇) ရပ်ကွက် (အရှေ့),Thaketa,East District,0.45,14381,32048.3,3.46,0.0,,100.0,3447
+w596,Ward 7 (West),အမှတ် (၇) ရပ်ကွက် (အနောက်),Thaketa,East District,0.45,12512,27913.04,2.98,0.0,,100.0,2894
+w597,Ward 8,အမှတ် (၈) ရပ်ကွက်,Thaketa,East District,0.59,14363,24370.76,3.35,0.0,,100.0,2984
+w598,Ward 9,အမှတ် (၉) ရပ်ကွက်,Thaketa,East District,0.78,12200,15724.28,3.74,0.0,,100.0,3771
+w599,Ward 10 (North),အမှတ် (၁၀) ရပ်ကွက် (မြောက်),Thaketa,East District,1.75,20687,11789.06,3.79,0.0,,100.0,4636
+w600,Ward 10 (South),အမှတ် (၁၀) ရပ်ကွက် (တောင်),Thaketa,East District,1.26,32716,25941.27,3.59,0.0,,100.0,4188
+w601,Rest of Thaketa,,Thaketa,East District,0.47,177,373.71,,0.0,246145.95,87.72,2463
+w602,(Ga Gyi) Ward,ဃ-ရပ်ကွက်,Thingangyun,East District,0.24,3657,15096.19,3.61,0.0,80947.44,31.69,1045
+w603,(Ga) Ward,ဂ-ရပ်ကွက်,Thingangyun,East District,0.19,4011,20997.12,3.76,0.0,55291.9,0.0,687
+w604,(Ka) Ward,က-ရပ်ကွက်,Thingangyun,East District,0.3,6183,20332.4,3.68,0.0,62821.72,11.99,995
+w605,(Kha) Ward,ခ-ရပ်ကွက်,Thingangyun,East District,0.36,9388,26138.09,3.54,1.07,55291.9,0.0,478
+w606,(Sa/Ka) Ward,ဆ/က-ရပ်ကွက်,Thingangyun,East District,0.39,12934,33440.62,3.34,0.0,280115.82,80.26,1457
+w607,(Sa/Kha) Ward,ဆ/ခ-ရပ်ကွက်,Thingangyun,East District,0.34,10353,30031.76,3.23,0.0,212708.9,74.01,1380
+w608,Aung Su Pan Ward,အောင်ဆုပန်ရပ်ကွက်,Thingangyun,East District,0.32,4192,13045.7,3.26,0.0,41352.37,26.9,936
+w609,B.T.F Ward,ဘီတီအက်ဖ်ရပ်ကွက်,Thingangyun,East District,1.02,20192,19731.28,3.46,0.0,199912.61,82.66,1484
+w610,Ba Wa Myint Ward,ဘဝမြင့်ရပ်ကွက်,Thingangyun,East District,0.23,6204,26733.62,3.39,0.0,67306.12,41.39,1147
+w611,Bank Yeik Thar Ward,ဘဏ်ရိပ်သာရပ်ကွက်,Thingangyun,East District,0.02,321,13047.36,3.18,0.0,55291.9,0.0,651
+w612,Bo Kan Nyunt Ward,ဗိုလ်ကံညွှန့်ရပ်ကွက်,Thingangyun,East District,0.06,1356,23187.69,3.45,0.0,55291.9,0.0,741
+w613,Kyaik Ka San (West) Ward,ကျိုက္ကဆံ(အနောက်)ရပ်ကွက်,Thingangyun,East District,0.18,5808,32375.62,3.17,0.0,,100.0,2032
+w614,Lay Daunt Kan Ward,လေးဒေါင့်ကန်ရပ်ကွက်,Thingangyun,East District,0.34,7640,22422.02,3.52,0.0,115156.58,51.99,1213
+w615,Mi Chaung Kan 1 Ward,မိချောင်းကန်အမှတ် (၁) ရပ်ကွက်,Thingangyun,East District,0.24,4226,17806.13,2.91,0.0,,100.0,2010
+w616,Mi Chaung Kan 2 Ward,မိချောင်းကန်အမှတ် (၂) ရပ်ကွက်,Thingangyun,East District,0.11,2164,19965.17,3.25,0.0,621016.54,92.06,1448
+w617,Mi Chaung Kan 3 Ward,မိချောင်းကန်အမှတ် (၃) ရပ်ကွက်,Thingangyun,East District,0.13,3788,28245.94,3.5,0.0,120550.97,59.11,1268
+w618,Na Nwin Kone Ward,နနွင်းကုန်းရပ်ကွက်,Thingangyun,East District,0.23,7210,31039.06,3.22,0.0,679103.14,91.86,1587
+w619,Nga Moe Yeik Ward,ငမိုးရိပ်ရပ်ကွက်,Thingangyun,East District,0.24,6669,27771.37,3.64,0.0,131225.02,69.94,1308
+w620,Nga/Ka Ward,င/က-ရပ်ကွက်,Thingangyun,East District,0.67,11243,16720.65,3.53,0.0,105676.19,47.68,1177
+w621,Nga/Kha Ward,င/ခ-ရပ်ကွက်,Thingangyun,East District,0.15,3572,24469.51,2.99,0.0,55291.9,0.0,353
+w622,San Pya Ward,စံပြရပ်ကွက်,Thingangyun,East District,0.5,9550,19103.42,3.82,0.0,47061.04,16.17,835
+w623,Sei Thein Ward,ဆယ်သိန်းရပ်ကွက်,Thingangyun,East District,0.12,3820,32231.3,3.11,0.0,137325.73,59.74,1265
+w624,Su Paung Ein Yar Ward,စုပေါင်းအိမ်ယာရပ်ကွက်,Thingangyun,East District,0.62,15123,24472.14,3.91,0.0,36768.58,16.56,956
+w625,Thu Min Ga Lar Ward,သုမင်္ဂလာရပ်ကွက်,Thingangyun,East District,0.26,3611,13853.86,3.12,0.0,,100.0,1688
+w626,Thut Waing Gyi Ward,သွပ်ဝိုင်းကြီးရပ်ကွက်,Thingangyun,East District,0.51,7307,14269.22,2.74,0.0,,100.0,1832
+w627,U San Hpe Ward,ဦးစံဖေရပ်ကွက်,Thingangyun,East District,0.16,4863,31193.03,3.26,0.0,58013.79,4.69,974
+w628,Ward 16 /1 Ward,၁၆/၁ ရပ်ကွက်,Thingangyun,East District,0.2,5369,26588.64,3.59,0.0,,100.0,2309
+w629,Ward 16 /2 Ward,၁၆/၂ ရပ်ကွက်,Thingangyun,East District,0.2,5829,29734.02,3.36,0.0,,100.0,1857
+w630,Ward 16 /3 Ward,၁၆/၃ ရပ်ကွက်,Thingangyun,East District,0.12,3708,30402.39,3.33,0.0,,100.0,1992
+w631,Ward 16 /4 Ward,၁၆/၄ ရပ်ကွက်,Thingangyun,East District,0.15,3881,25704.8,3.57,0.0,,100.0,2043
+w632,Ward 24 Thu Wa Na Ward,အမှတ် (၂၄) သုဝဏ္ဏရပ်ကွက်,Thingangyun,East District,0.38,6296,16735.27,3.47,1.59,30228.48,0.0,313
+w633,Ward 25 Thu Wa Na Ward,အမှတ် (၂၅) သုဝဏ္ဏရပ်ကွက်,Thingangyun,East District,0.27,4927,18323.59,3.64,0.0,66863.7,17.31,1027
+w634,Ward 29 Thu Wa Na Ward,အမှတ် (၂၉) သုဝဏ္ဏရပ်ကွက်,Thingangyun,East District,1.68,20302,12079.67,4.04,0.0,321932.83,90.17,1725
+w635,Yan Aung Ward,ရန်အောင်ရပ်ကွက်,Thingangyun,East District,0.07,1913,25877.17,3.22,0.0,55291.9,0.0,526
+w636,Yangon Thit Ward,ရန်ကုန်သစ်ရပ်ကွက်,Thingangyun,East District,0.81,14352,17793.0,4.09,0.0,1296101.06,95.73,1928
+w637,Za (North) Ward,ဇ-ရပ်ကွက် (မြောက်),Thingangyun,East District,0.15,4499,29697.36,3.26,0.0,,100.0,2078
+w638,Za (South) Ward,ဇ-ရပ်ကွက် (တောင်),Thingangyun,East District,0.29,7505,25594.96,3.16,0.0,,100.0,2237
+w639,Za Wa Na Ward,ဇဝနရပ်ကွက်,Thingangyun,East District,0.13,3881,30821.52,3.49,0.0,,100.0,1580
+w640,Rest of Thingangyun,,Thingangyun,East District,0.84,628,747.56,4.95,0.0,83640.28,59.04,1631
+w641,Ward 1,အမှတ် (၁) ရပ်ကွက်,Yankin,East District,0.14,2941,21632.91,3.25,0.0,20188.43,6.84,646
+w642,Ward 2,အမှတ် (၂) ရပ်ကွက်,Yankin,East District,0.21,4833,22499.68,3.23,0.0,41044.25,48.14,1177
+w643,Ward 3,အမှတ် (၃) ရပ်ကွက်,Yankin,East District,0.08,1560,18602.14,3.05,0.0,16203.32,0.0,667
+w644,Ward 4,အမှတ် (၄) ရပ်ကွက်,Yankin,East District,0.08,1490,17971.91,3.51,0.0,16203.32,0.0,410
+w645,Ward 5,အမှတ် (၅) ရပ်ကွက်,Yankin,East District,0.41,9173,22510.24,3.3,0.0,74805.46,56.16,1216
+w646,Ward 6,အမှတ် (၆) ရပ်ကွက်,Yankin,East District,0.13,2079,15829.86,3.44,0.0,28918.19,11.99,891
+w647,Ward 7,အမှတ် (၇) ရပ်ကွက်,Yankin,East District,0.94,8495,8999.66,3.5,0.0,70618.85,62.25,1328
+w648,Ward 8,၈ ရပ်ကွက်,Yankin,East District,0.43,6188,14486.88,3.89,0.0,1214212.3,95.63,1549
+w649,Ward 9,၉ ရပ်ကွက်,Yankin,East District,0.09,1250,14506.66,3.83,0.0,541726.93,90.21,1307
+w650,Ward 11,အမှတ် (၁၁) ရပ်ကွက်,Yankin,East District,0.44,7951,17876.66,3.73,0.0,25292.96,13.99,824
+w651,Ward 12,အမှတ် (၁၂) ရပ်ကွက်,Yankin,East District,0.23,5088,21781.17,3.81,0.0,29745.33,9.38,944
+w652,Ward 13,အမှတ် (၁၃) ရပ်ကွက်,Yankin,East District,0.27,6548,23824.43,3.64,0.0,17066.42,0.0,712
+w653,Ward 14,အမှတ် (၁၄) ရပ်ကွက်,Yankin,East District,0.42,10576,24937.69,3.7,2.84,16203.32,0.0,268
+w654,Ward 15,အမှတ် (၁၅) ရပ်ကွက်,Yankin,East District,0.54,8505,15755.45,3.29,0.0,20862.59,0.0,545
+w655,Ward 16,အမှတ် (၁၆) ရပ်ကွက်,Yankin,East District,0.52,11236,21665.57,3.37,0.0,74023.24,35.1,1162
