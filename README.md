@@ -17,6 +17,37 @@ This is the GitHub Pages user site (`freddylaw17.github.io`); its custom domain
 
 `tests/parity_check.js` checks that the New York, Tokyo and Shenzhen maps keep the legend controls, filter notes, area-card reference line and usage events that the London map introduced (10–18 Dec 2026). The shared usage-event script is `vendor/track.js`.
 
+## Search and AI visibility (rule set 23 Dec 2026)
+
+Every map is written so that search engines and AI assistants (ChatGPT, Claude, Perplexity, Google
+AI Overviews) can find it, read it without running JavaScript, and quote it correctly. When a map is
+added or rebuilt:
+
+1. **Run `node tools/seo_pages.js <city>`** (no argument = every map on the home page). It opens the map
+   in a browser, copies what the map itself shows, and writes, for the English page and each language version:
+   - `<city>/facts/`: findings, method and sources, a "how to quote" sentence, how to cite, the data
+     downloads, with `FAQPage`, `Dataset` and `BreadcrumbList` markup;
+   - `<city>/churches/`: every church in one plain table (as in the map's table view);
+   - on the map page itself: a meta description of 160 characters or fewer (the longer text stays in
+     `og:description`), the CSV and GeoJSON files as `distribution` in its `Dataset` markup, and links to
+     the two pages in `<noscript>`;
+   - the generated blocks of `sitemap.xml` (with `lastmod`) and `llms.txt`.
+   Nothing is typed by hand, so the pages always agree with the map. Never edit the generated pages;
+   rebuild them. Maps with a hand-made facts page (London, Hong Kong, New York, Tokyo, Shenzhen) are left alone.
+2. **Map page rules:** `<html lang>`; title 15–100 characters; meta description 50–160 characters;
+   canonical = the page's own address; `og:image` (the home-page preview) and `twitter:card`;
+   reciprocal `hreflang` between the English page and its language versions, plus `x-default`;
+   a `<noscript>` summary of 40 words or more; a schema.org `Dataset` with name, description, licence,
+   creator and every downloadable file; listed in `sitemap.xml` with `lastmod` and in `llms.txt`.
+3. **Site rules:** `robots.txt` allows every crawler and names the AI crawlers; `/ukchinese/` and `/ppt/`
+   stay `noindex` and out of `sitemap.xml` and `llms.txt`; the `llms.txt` introduction does not state a
+   number of cities; no private mobiles, personal e-mail addresses or claude.ai links in generated pages.
+
+`tests/seo_check.js` (run by `.github/workflows/check-seo.yml` on every pull request) fails when any
+of these breaks, including a facts page made from an older version of its map:
+`node tests/seo_check.js`. Bing and other IndexNow engines are told about changes by
+`.github/workflows/indexnow.yml` after each publish.
+
 ## Home page cards (rule set 22 Dec 2026)
 
 Every city on the home page gets one card in the London / New York style, and the cards are
