@@ -66,6 +66,7 @@ const CITIES={
  baghdad:{page:'baghdad/',name:'Baghdad',size:80,areas:'517 areas',legend:'No church in 15-min walk',attr:'WorldPop · Overture Maps · © OpenStreetMap contributors',bounds:[[33.22,44.28],[33.42,44.52]]},
  karachi:{page:'karachi/',name:'Karachi',areas:'184 union councils',legend:'No church in 15-min walk',attr:'WorldPop · Alhasan Systems · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[24.80,66.92],[25.06,67.25]]},
  dhaka:{page:'dhaka/',name:'Dhaka',areas:'110 areas · 41 thanas',legend:'Church Presence Gap Index',attr:'BBS Census 2022 · WorldPop · Meta RWI · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[23.67,90.33],[23.90,90.51]]},
+ 'ho-chi-minh-city':{page:'ho-chi-minh-city/',name:'Ho Chi Minh City',size:52,areas:'168 wards and communes',legend:'Church Presence Gap Index',attr:'WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[10.35,105.95],[11.35,107.6]]},
  tehran:{page:'tehran/',name:'Tehran',areas:'374 neighbourhoods',legend:'Distance to a church',attr:'WorldPop · Wikidata · © OpenStreetMap contributors',bounds:[[35.55,50.98],[35.85,51.62]]},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
 };
