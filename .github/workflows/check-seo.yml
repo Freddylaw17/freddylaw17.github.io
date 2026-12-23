@@ -20,3 +20,5 @@ jobs:
           node-version: '22'
       - name: Titles, descriptions, canonical, hreflang, Dataset markup, facts pages, sitemap, llms.txt, privacy
         run: node tests/seo_check.js
+      - name: High-gap area pages (one per stable high-gap area, matching the map)
+        run: node tests/area_pages_check.js

@@ -273,6 +273,60 @@ Key facts (December 2026):
 - [Yangon church map: key facts, method and sources](https://churchmaps.org/yangon/facts/): 124 churches of established denominations with a source; 30 mapped on OpenStreetMap; 94 more listed in Overture Maps open places. Full church list: https://churchmaps.org/yangon/churches/ · Data: https://churchmaps.org/yangon/data/yangon_churches.csv · https://churchmaps.org/yangon/data/yangon_churches.geojson · https://churchmaps.org/yangon/data/yangon_wards.csv
 <!-- seo_pages:end -->
 
+<!-- area_pages:start -->
+## High-gap areas in each city (generated from the maps)
+
+- [Accra: areas with the largest church presence gap](https://churchmaps.org/accra/areas/): 23 areas, each with its own page.
+- [Addis Ababa: woredas with the largest church presence gap](https://churchmaps.org/addis-ababa/areas/): 11 areas, each with its own page.
+- [Amsterdam: districts with the largest church presence gap](https://churchmaps.org/amsterdam/areas/): 1 areas, each with its own page.
+- [Athens: areas with the largest church presence gap](https://churchmaps.org/athens/areas/): 1 areas, each with its own page.
+- [Auckland: statistical areas with the largest church presence gap](https://churchmaps.org/auckland/areas/): 6 areas, each with its own page.
+- [Bangkok: areas with the largest church presence gap](https://churchmaps.org/bangkok/areas/): 12 areas, each with its own page.
+- [Bogotá: neighbourhoods with the largest church presence gap](https://churchmaps.org/bogota/areas/): 52 areas, each with its own page.
+- [Brussels: neighbourhoods with the largest church presence gap](https://churchmaps.org/brussels/areas/): 1 areas, each with its own page.
+- [Bucharest: areas with the largest church presence gap](https://churchmaps.org/bucharest/areas/): 7 areas, each with its own page.
+- [Budapest: areas with the largest church presence gap](https://churchmaps.org/budapest/areas/): 9 areas, each with its own page.
+- [Buenos Aires: census tracts with the largest church presence gap](https://churchmaps.org/buenos-aires/areas/): 84 areas, each with its own page.
+- [Caracas: areas with the largest church presence gap](https://churchmaps.org/caracas/areas/): 63 areas, each with its own page.
+- [Copenhagen: parishes with the largest church presence gap](https://churchmaps.org/copenhagen/areas/): 5 areas, each with its own page.
+- [Dar es Salaam: wards with the largest church presence gap](https://churchmaps.org/dar-es-salaam/areas/): 13 areas, each with its own page.
+- [Dublin: areas with the largest church presence gap](https://churchmaps.org/dublin/areas/): 8 areas, each with its own page.
+- [Frankfurt Rhine-Main: areas with the largest church presence gap](https://churchmaps.org/frankfurt/areas/): 33 areas, each with its own page.
+- [Grand Genève: areas with the largest church presence gap](https://churchmaps.org/geneva/areas/): 6 areas, each with its own page.
+- [Helsinki: sub-districts with the largest church presence gap](https://churchmaps.org/helsinki/areas/): 2 areas, each with its own page.
+- [Jakarta: areas with the largest church presence gap](https://churchmaps.org/jakarta/areas/): 11 areas, each with its own page.
+- [Johannesburg: areas with the largest church presence gap](https://churchmaps.org/johannesburg/areas/): 5 areas, each with its own page.
+- [Kampala: parishes with the largest church presence gap](https://churchmaps.org/kampala/areas/): 2 areas, each with its own page.
+- [Kinshasa: health areas with the largest church presence gap](https://churchmaps.org/kinshasa/areas/): 26 areas, each with its own page.
+- [Kuala Lumpur: areas with the largest church presence gap](https://churchmaps.org/kuala-lumpur/areas/): 2 areas, each with its own page.
+- [Kyiv: areas with the largest church presence gap](https://churchmaps.org/kyiv/areas/): 7 areas, each with its own page.
+- [Lagos: wards with the largest church presence gap](https://churchmaps.org/lagos/areas/): 44 areas, each with its own page.
+- [Lima: areas with the largest church presence gap](https://churchmaps.org/lima/areas/): 97 areas, each with its own page.
+- [Lisbon: parishes with the largest church presence gap](https://churchmaps.org/lisbon/areas/): 2 areas, each with its own page.
+- [Luanda: hexagon areas with the largest church presence gap](https://churchmaps.org/luanda/areas/): 41 areas, each with its own page.
+- [Luxembourg: communes and quartiers with the largest church presence gap](https://churchmaps.org/luxembourg/areas/): 5 areas, each with its own page.
+- [Manila: barangays with the largest church presence gap](https://churchmaps.org/manila/areas/): 67 areas, each with its own page.
+- [Mexico City: neighbourhoods with the largest church presence gap](https://churchmaps.org/mexico-city/areas/): 29 areas, each with its own page.
+- [Milan: neighbourhoods with the largest church presence gap](https://churchmaps.org/milan/areas/): 2 areas, each with its own page.
+- [Moscow: districts with the largest church presence gap](https://churchmaps.org/moscow/areas/): 4 areas, each with its own page.
+- [Mumbai: areas with the largest church presence gap](https://churchmaps.org/mumbai/areas/): 16 areas, each with its own page.
+- [Nairobi: wards with the largest church presence gap](https://churchmaps.org/nairobi/areas/): 5 areas, each with its own page.
+- [Niamey: areas with the largest church presence gap](https://churchmaps.org/niamey/areas/): 9 areas, each with its own page.
+- [Oslo: sub-districts with the largest church presence gap](https://churchmaps.org/oslo/areas/): 1 areas, each with its own page.
+- [Paris: neighbourhoods with the largest church presence gap](https://churchmaps.org/paris/areas/): 98 areas, each with its own page.
+- [Phnom Penh: sangkats with the largest church presence gap](https://churchmaps.org/phnom-penh/areas/): 6 areas, each with its own page.
+- [Prague: areas with the largest church presence gap](https://churchmaps.org/prague/areas/): 6 areas, each with its own page.
+- [Santiago: census zones with the largest church presence gap](https://churchmaps.org/santiago/areas/): 17 areas, each with its own page.
+- [Seoul: dongs with the largest church presence gap](https://churchmaps.org/seoul/areas/): 6 areas, each with its own page.
+- [Singapore: subzones with the largest church presence gap](https://churchmaps.org/singapore/areas/): 14 areas, each with its own page.
+- [Stockholm: areas with the largest church presence gap](https://churchmaps.org/stockholm/areas/): 4 areas, each with its own page.
+- [Sydney: local areas with the largest church presence gap](https://churchmaps.org/sydney/areas/): 6 areas, each with its own page.
+- [Taipei: villages with the largest church presence gap](https://churchmaps.org/taipei/areas/): 37 areas, each with its own page.
+- [Toronto: areas with the largest church presence gap](https://churchmaps.org/toronto/areas/): 10 areas, each with its own page.
+- [Vienna: areas with the largest church presence gap](https://churchmaps.org/vienna/areas/): 7 areas, each with its own page.
+- [Warsaw: areas with the largest church presence gap](https://churchmaps.org/warsaw/areas/): 8 areas, each with its own page.
+<!-- area_pages:end -->
+
 ## How to cite
 
 - London: Freddy Law, 5000 London Churches and London Data, version 1.0.1 (2026). https://doi.org/10.5281/zenodo.25258058

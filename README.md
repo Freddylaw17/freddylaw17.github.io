@@ -78,6 +78,16 @@ of these breaks, including a facts page made from an older version of its map:
 `node tests/seo_check.js`. Bing and other IndexNow engines are told about changes by
 `.github/workflows/indexnow.yml` after each publish.
 
+**High-gap area pages (23 Dec 2026).** After `seo_pages.js`, run **`node tools/area_pages.js <city>`**, then
+`node tools/seo_pages.js <city>` once more if the city has area pages for the first time (it adds the link
+to them). For every area the map marks as a stable high-gap area (top fifth of the Church Presence Gap
+Index under at least 95% of 1,000 random weightings), it writes `<city>/areas/<area>/` from the map's own
+area card, with a small locator drawing, the nearest churches outside the area and the other high-gap
+areas nearby, and one `<city>/areas/` index per city; plus the `area_pages` blocks of `sitemap.xml` and
+`llms.txt`. Maps graded "public" in `tools/home_cities.json` never get area pages. `tests/area_pages_check.js`
+(in the same workflow) fails if a page is missing, left over, thin (under 150 words), stale against its map,
+or breaks the title, description, canonical, markup or privacy rules.
+
 ## Phone layout (rule set 23 Dec 2026)
 
 Every map must work on a phone as well as on a computer. Maps built on the city template (the page has
