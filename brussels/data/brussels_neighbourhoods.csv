@@ -1,0 +1,146 @@
+code,neighbourhood,name_fr,name_nl,commune,commune_fr,commune_nl,ranked,residents_2026,growth_2011_21_pct_per_year,aged_under_15_pct,aged_65_plus_pct,born_abroad_pct,born_outside_eu_pct,aged_15_64_not_in_work_pct,moved_from_abroad_past_year_pct,churches_per_10k,residents_per_church_15min_walk,beyond_15min_walk_pct,gap_index
+MDQ007,Sablon / Zavel,Sablon,Zavel,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,2934,0.98,14.19,11.17,59.63,34.88,47.9,3.9,27.27,1122.0,0.0,50.6
+MDQ012,Cureghem Vétérinaire / Kuregem Veeartsenij,Cureghem Vétérinaire,Kuregem Veeartsenij,Anderlecht,Anderlecht,Anderlecht,yes,9170,0.89,24.99,8.81,53.93,38.3,55.2,1.32,8.72,822.0,1.6,52.6
+MDQ018,Quartier Maritime / Havenwijk,Quartier Maritime,Havenwijk,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,19274,-0.81,23.49,8.33,50.42,37.37,50.9,1.71,3.11,3594.0,0.0,45.6
+MDQ020,Vieux Laeken Est / Oud Laken Oost,Vieux Laeken Est,Oud Laken Oost,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,19453,0.88,25.38,8.59,49.68,36.79,51.7,1.2,2.06,4183.0,0.4,72.2
+MDQ028,Plasky,Plasky,Plasky,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,10758,0.67,17.31,10.13,50.36,24.61,37.8,2.54,1.86,4152.0,0.0,40.4
+MDQ030,Porte Tervueren / Tervurense Poort,Porte Tervueren,Tervurense Poort,Etterbeek,Etterbeek,Etterbeek,yes,11155,0.69,14.55,12.02,54.67,22.05,35.3,3.61,7.17,2473.0,0.7,23.7
+MDQ036,Matonge,Matonge,Matonge,Ixelles / Elsene,Ixelles,Elsene,yes,9182,0.71,12.0,7.73,62.93,27.97,40.3,5.25,5.45,1699.0,0.0,30.4
+MDQ037,Flagey - Malibran,Flagey - Malibran,Flagey - Malibran,Ixelles / Elsene,Ixelles,Elsene,yes,13943,0.5,13.29,9.4,59.15,27.93,41.0,4.11,2.87,3009.0,0.0,35.7
+MDQ043,Brugmann - Lepoutre,Brugmann - Lepoutre,Brugmann - Lepoutre,Ixelles / Elsene,Ixelles,Elsene,yes,16800,0.56,13.32,14.31,54.37,20.86,36.7,3.22,1.79,4795.0,0.0,40.1
+MDQ045,Molière - Longchamp,Molière - Longchamp,Molière - Longchamp,Forest / Vorst,Forest,Vorst,yes,10570,0.45,16.71,14.71,43.75,19.4,37.2,1.92,0.95,5483.0,0.0,40.4
+MDQ058,Anderlecht Centre - Wayez / Anderlecht Centrum - Wayez,Anderlecht Centre - Wayez,Anderlecht Centrum - Wayez,Anderlecht,Anderlecht,Anderlecht,yes,14759,0.98,22.95,10.72,45.34,29.66,47.7,1.2,0.68,2923.0,0.0,59.1
+MDQ060,Buffon,Buffon,Buffon,Anderlecht,Anderlecht,Anderlecht,yes,6010,0.91,22.55,13.09,41.23,27.36,47.4,0.99,1.66,4768.0,0.0,71.6
+MDQ061,Moortebeek - Peterbos,Moortebeek - Peterbos,Moortebeek - Peterbos,Anderlecht,Anderlecht,Anderlecht,yes,9781,1.03,22.42,15.91,35.9,24.11,45.8,0.65,3.07,4719.0,1.2,72.2
+MDQ065,Korenbeek,Korenbeek,Korenbeek,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,yes,11019,1.63,23.17,15.13,35.44,25.43,41.7,0.59,0.0,9171.0,0.0,77.5
+MDQ067,Berchem Sainte-Agathe Centre / Sint-Agatha Berchem Centrum,Berchem Sainte-Agathe Centre,Sint-Agatha Berchem Centrum,Berchem-Sainte-Agathe / Sint-Agatha-Berchem,Berchem-Sainte-Agathe,Sint-Agatha-Berchem,yes,16368,1.22,21.9,15.19,34.95,24.98,40.7,0.83,3.67,4095.0,0.0,61.4
+MDQ072,Jette Centre / Jette Centrum,Jette Centre,Jette Centrum,Jette,Jette,Jette,yes,13515,0.75,20.41,15.46,35.09,23.74,40.0,1.1,2.96,4193.0,0.0,49.4
+MDQ074,Heysel / Heizel,Heysel,Heizel,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,15996,1.12,21.13,16.88,37.48,26.24,43.5,0.68,1.88,3644.0,1.0,62.3
+MDQ075,Houba,Houba,Houba,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,17681,0.93,22.33,11.83,43.92,29.17,46.8,1.11,3.96,2311.0,0.0,52.9
+MDQ078,Haren,Haren,Haren,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,6696,3.36,24.6,9.17,33.53,25.5,42.1,0.52,1.49,3530.0,6.0,65.5
+MDQ080,Helmet,Helmet,Helmet,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,12498,0.23,22.88,11.2,41.76,29.14,47.5,0.93,3.2,3861.0,0.9,49.7
+MDQ100,Chaussée de Wavre - Saint-Julien / Waversesteenweg - Sint-Juliaan,Chaussée de Wavre - Saint-Julien,Waversesteenweg - Sint-Juliaan,Auderghem / Oudergem,Auderghem,Oudergem,yes,17933,1.12,18.11,14.91,40.68,20.28,34.9,2.47,0.56,3931.0,0.4,47.1
+MDQ111,Vivier d'Oie / Diesdelle,Vivier d'Oie,Diesdelle,Uccle / Ukkel,Uccle,Ukkel,yes,3556,-0.24,16.43,23.29,38.49,14.35,40.4,2.18,2.81,3518.0,30.1,28.4
+MDQ114,Dieweg,Dieweg,Dieweg,Uccle / Ukkel,Uccle,Ukkel,yes,7033,0.92,17.61,19.43,38.1,15.62,38.9,1.79,1.42,5078.0,16.9,55.8
+MDQ702,Cimetière Saint-Gilles / Kerkhof Sint-Gillis,Cimetière Saint-Gilles,Kerkhof Sint-Gillis,Uccle / Ukkel,Uccle,Ukkel,no,45,,,,,,,,,10352.0,0.4,
+MDQ901,Parc Josaphat / Josaphatpark,Parc Josaphat,Josaphatpark,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,no,11,,,,,,,,,4734.0,0.0,
+MDQ907,Bois de la Cambre / Ter Kamerenbos,Bois de la Cambre,Ter Kamerenbos,City of Brussels,Bruxelles-Ville,Brussel-Stad,no,0,,,,,,,,,6985.0,0.0,
+MDQ909,Parc Duden - Parc de Forest / Dudenpark - Park van Vorst,Parc Duden - Parc de Forest,Dudenpark - Park van Vorst,Forest / Vorst,Forest,Vorst,no,682,0.2,17.93,11.08,50.08,25.19,43.1,1.92,0.0,2117.0,0.0,
+MDQ005,Notre-Dame aux Neiges / Onze Lieve Vrouw ter Sneeuw,Notre-Dame aux Neiges,Onze Lieve Vrouw ter Sneeuw,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,2841,1.03,15.18,7.65,59.65,37.0,48.0,4.47,14.08,2103.0,0.9,55.8
+MDQ019,Vieux Laeken Ouest / Oud Laken West,Vieux Laeken Ouest,Oud Laken West,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,8825,0.85,25.62,8.06,48.69,35.13,50.2,1.14,3.4,3744.0,2.4,66.4
+MDQ039,Étangs d'Ixelles / Vijvers van Elsene,Étangs d'Ixelles,Vijvers van Elsene,Ixelles / Elsene,Ixelles,Elsene,yes,9380,0.61,12.1,13.02,57.16,24.83,39.0,4.07,2.13,4249.0,1.6,43.9
+MDQ041,Berckmans - Hôtel des Monnaies / Berckmans - Munthof,Berckmans - Hôtel des Monnaies,Berckmans - Munthof,Saint-Gilles / Sint-Gillis,Saint-Gilles,Sint-Gillis,yes,8907,0.74,13.17,9.31,57.97,28.19,46.4,3.77,4.49,2206.0,0.0,45.9
+MDQ047,Haut Saint-Gilles / Hoog Sint-Gillis,Haut Saint-Gilles,Hoog Sint-Gillis,Saint-Gilles / Sint-Gillis,Saint-Gilles,Sint-Gillis,yes,15079,0.27,15.01,9.72,54.33,22.6,39.9,2.89,2.65,3284.0,0.8,29.2
+MDQ048,Porte de Hal / Hallepoort,Porte de Hal,Hallepoort,Saint-Gilles / Sint-Gillis,Saint-Gilles,Sint-Gillis,yes,13892,0.0,18.78,9.71,54.47,33.46,51.0,2.06,4.32,1336.0,0.0,35.4
+MDQ054,Vogelenzang - Erasme / Vogelenzang - Erasmus,Vogelenzang - Erasme,Vogelenzang - Erasmus,Anderlecht,Anderlecht,Anderlecht,no,1850,2.43,18.39,17.78,36.14,22.72,50.3,2.63,5.41,5585.0,18.6,
+MDQ064,Hôpital Français / Frans Hospitaal,Hôpital Français,Frans Hospitaal,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,yes,13510,1.28,21.86,14.12,39.28,26.73,40.0,1.08,0.0,8468.0,1.7,71.1
+MDQ066,Potaarde,Potaarde,Potaarde,Berchem-Sainte-Agathe / Sint-Agatha-Berchem,Berchem-Sainte-Agathe,Sint-Agatha-Berchem,yes,3550,1.01,21.12,16.54,29.5,20.99,38.1,0.61,0.0,10682.0,1.7,63.2
+MDQ073,Heymbosch - Az-Jette,Heymbosch - Az-Jette,Heymbosch - Az-Jette,Jette,Jette,Jette,yes,9742,1.04,18.9,17.54,35.4,24.4,39.0,0.7,0.0,20589.0,25.3,67.0
+MDQ076,Mutsaard,Mutsaard,Mutsaard,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,14642,1.2,20.05,16.95,35.72,22.79,41.1,0.97,0.68,13136.0,3.6,74.9
+MDQ077,Heembeek,Heembeek,Heembeek,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,15844,1.7,22.17,15.86,31.61,22.68,41.8,0.48,2.52,4174.0,0.8,67.8
+MDQ081,Gare de Schaerbeek / Schaarbeek Station,Gare de Schaerbeek,Schaarbeek Station,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,8355,-0.19,24.14,9.39,45.47,33.03,49.3,1.11,0.0,3953.0,0.0,49.1
+MDQ082,Terdelt,Terdelt,Terdelt,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,9959,0.5,20.53,13.18,40.36,24.91,42.9,1.14,1.0,4687.0,1.4,52.3
+MDQ088,Georges Henri,Georges Henri,Georges Henri,Woluwe-Saint-Lambert / Sint-Lambrechts-Woluwe,Woluwe-Saint-Lambert,Sint-Lambrechts-Woluwe,yes,16309,0.74,16.03,14.52,45.79,20.74,35.0,2.8,1.23,4828.0,0.0,44.2
+MDQ096,Saint-Paul / Sint-Paulus,Saint-Paul,Sint-Paulus,Woluwe-Saint-Pierre / Sint-Pieters-Woluwe,Woluwe-Saint-Pierre,Sint-Pieters-Woluwe,yes,8089,0.66,17.79,20.01,37.87,17.51,39.8,2.07,7.42,2090.0,0.8,28.7
+MDQ109,Observatoire / Observatorium,Observatoire,Observatorium,Uccle / Ukkel,Uccle,Ukkel,yes,6841,0.89,16.32,20.2,43.04,17.34,39.7,2.14,4.39,4345.0,7.2,53.5
+MDQ117,Vossegat - Roosendaal,Vossegat - Roosendaal,Vossegat - Roosendaal,Forest / Vorst,Forest,Vorst,yes,8449,1.06,18.0,19.16,35.61,18.28,37.9,1.4,1.18,3783.0,2.0,49.7
+MDQ801,Industrie OTAN / Industrie NATO,Industrie OTAN,Industrie NATO,City of Brussels,Bruxelles-Ville,Brussel-Stad,no,1154,2.02,22.17,11.93,34.12,25.81,54.2,0.89,8.66,6690.0,41.2,
+MDQ802,Delta,Delta,Delta,Auderghem / Oudergem,Auderghem,Oudergem,no,83,,,,,,,,,5824.0,29.6,
+MDQ805,Industrie Birmingham,Industrie Birmingham,Industrie Birmingham,Anderlecht,Anderlecht,Anderlecht,no,337,0.71,25.98,9.05,51.74,37.51,55.5,1.09,29.69,2733.0,0.0,
+MDQ904,Parc Léopold / Leopoldpark,Parc Léopold,Leopoldpark,City of Brussels,Bruxelles-Ville,Brussel-Stad,no,413,0.58,14.67,9.37,61.05,28.99,40.6,3.89,0.0,3111.0,0.0,
+MDQ906,Foret de Soignes / Zonienwoud,Foret de Soignes,Zonienwoud,Watermael-Boitsfort / Watermaal-Bosvoorde,Watermael-Boitsfort,Watermaal-Bosvoorde,no,347,0.72,18.13,17.26,26.72,13.71,34.7,0.93,57.68,1896.0,52.0,
+MDQ911,Parc Astrid / Astridpark,Parc Astrid,Astridpark,Anderlecht,Anderlecht,Anderlecht,no,2,,,,,,,,,4869.0,19.5,
+MDQ912,Parc Forestier / Bospark,Parc Forestier,Bospark,Anderlecht,Anderlecht,Anderlecht,no,232,1.13,22.7,9.78,45.17,29.2,46.3,1.28,0.0,3477.0,0.0,
+MDQ914,Scheutbos,Scheutbos,Scheutbos,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,no,61,,,,,,,,,15406.0,19.7,
+MDQ001,Grand Place / Grote Markt,Grand Place,Grote Markt,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,3893,0.52,15.34,9.99,57.52,35.72,46.8,3.44,2.57,1231.0,0.0,36.8
+MDQ004,Martyrs / Martelaars,Martyrs,Martelaars,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,3104,0.78,15.1,7.89,58.99,36.25,46.2,4.17,3.22,2189.0,0.0,47.1
+MDQ008,Marolles / Marollen,Marolles,Marollen,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,12442,0.59,15.58,10.12,57.42,33.47,49.8,3.24,1.61,1322.0,1.5,43.0
+MDQ010,Anneessens,Anneessens,Anneessens,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,10410,0.23,20.76,8.33,56.81,40.52,53.5,2.35,2.88,1083.0,1.5,36.8
+MDQ011,Cureghem Bara / Kuregem Bara,Cureghem Bara,Kuregem Bara,Anderlecht,Anderlecht,Anderlecht,yes,12388,0.14,23.79,7.23,58.84,43.31,55.8,1.95,30.68,726.0,2.3,36.0
+MDQ013,Cureghem Rosee / Kuregem Dauw,Cureghem Rosee,Kuregem Dauw,Anderlecht,Anderlecht,Anderlecht,yes,6704,0.18,23.84,7.78,55.14,41.71,57.1,1.65,7.46,944.0,0.0,38.3
+MDQ014,Duchesse / Hertogin,Duchesse,Hertogin,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,yes,5403,0.48,24.49,8.96,49.02,38.72,56.9,1.16,3.7,2020.0,0.0,46.2
+MDQ017,Koekelberg,Koekelberg,Koekelberg,Koekelberg,Koekelberg,Koekelberg,yes,8832,-0.08,25.05,8.27,51.78,40.71,57.4,1.43,1.13,3085.0,1.0,47.7
+MDQ021,Quartier Nord / Noordwijk,Quartier Nord,Noordwijk,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,16689,-0.68,23.03,8.09,55.61,39.45,55.7,1.83,3.6,3787.0,0.5,50.9
+MDQ026,Dailly,Dailly,Dailly,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,18272,0.17,18.96,9.54,52.25,29.24,42.9,2.46,2.74,4647.0,0.0,46.5
+MDQ032,Saint-Pierre / Sint-Pieter,Saint-Pierre,Sint-Pieter,Etterbeek,Etterbeek,Etterbeek,yes,14894,0.63,14.73,10.81,55.49,26.2,38.4,2.99,2.69,2752.0,0.0,29.5
+MDQ034,Jourdan,Jourdan,Jourdan,Etterbeek,Etterbeek,Etterbeek,yes,9372,0.24,14.9,9.9,58.8,28.61,41.0,3.49,3.2,3066.0,0.0,31.0
+MDQ042,Chatelain / Kastelein,Chatelain,Kastelein,Ixelles / Elsene,Ixelles,Elsene,yes,10811,0.74,12.63,10.34,58.8,23.61,38.9,4.23,3.7,3124.0,2.5,36.8
+MDQ056,Bon Air / Goede Lucht,Bon Air,Goede Lucht,Anderlecht,Anderlecht,Anderlecht,no,1933,1.62,19.04,19.67,29.51,20.61,47.2,0.44,0.0,2221.0,0.0,
+MDQ059,Scheut,Scheut,Scheut,Anderlecht,Anderlecht,Anderlecht,yes,14499,1.06,23.04,12.99,43.14,29.86,46.7,1.02,5.52,3729.0,0.7,66.7
+MDQ062,Machtens,Machtens,Machtens,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,yes,23782,1.25,23.13,15.09,39.53,28.47,45.1,0.77,0.0,5891.0,1.7,79.8
+MDQ068,Villas de Ganshoren / Villa'S van Ganshoren,Villas de Ganshoren,Villa'S van Ganshoren,Ganshoren,Ganshoren,Ganshoren,yes,7475,0.86,19.22,21.06,35.69,26.14,44.2,0.92,2.68,4286.0,0.0,62.0
+MDQ079,Paix / Vrede,Paix,Vrede,Evere,Evere,Evere,yes,13248,0.93,22.31,12.89,40.05,28.13,44.4,1.35,0.75,5354.0,0.1,71.3
+MDQ084,Avenue Léopold III / Léopold III Laan,Avenue Léopold III,Léopold III Laan,Evere,Evere,Evere,yes,9920,1.6,19.05,16.64,43.49,29.78,43.5,2.01,0.0,5263.0,2.1,76.6
+MDQ091,Val d'Or / Gulledelle,Val d'Or,Gulledelle,Woluwe-Saint-Lambert / Sint-Lambrechts-Woluwe,Woluwe-Saint-Lambert,Sint-Lambrechts-Woluwe,yes,12124,2.54,16.34,17.86,45.88,23.85,35.4,2.71,0.0,6785.0,22.2,64.9
+MDQ092,Kapelleveld,Kapelleveld,Kapelleveld,Woluwe-Saint-Lambert / Sint-Lambrechts-Woluwe,Woluwe-Saint-Lambert,Sint-Lambrechts-Woluwe,yes,6064,0.58,16.26,16.53,44.57,28.19,49.9,3.43,6.6,2218.0,0.6,47.4
+MDQ093,Boulevard de la Woluwe / Woluwelaan,Boulevard de la Woluwe,Woluwelaan,Woluwe-Saint-Lambert / Sint-Lambrechts-Woluwe,Woluwe-Saint-Lambert,Sint-Lambrechts-Woluwe,yes,6840,0.72,18.32,17.33,38.58,19.01,37.7,2.02,2.92,3618.0,0.7,36.5
+MDQ094,Stockel / Stokkel,Stockel,Stokkel,Woluwe-Saint-Pierre / Sint-Pieters-Woluwe,Woluwe-Saint-Pierre,Sint-Pieters-Woluwe,yes,9469,1.04,17.45,19.74,40.94,19.73,41.8,2.72,2.11,3619.0,3.2,57.0
+MDQ095,Sainte-Alix  - Joli Bois / Sinte-Aleidis - Mooibos,Sainte-Alix  - Joli Bois,Sinte-Aleidis - Mooibos,Woluwe-Saint-Pierre / Sint-Pieters-Woluwe,Woluwe-Saint-Pierre,Sint-Pieters-Woluwe,yes,4625,0.27,18.87,19.31,32.92,15.58,39.0,1.39,2.16,2505.0,1.1,21.6
+MDQ099,Chant d'Oiseau / Vogelzang,Chant d'Oiseau,Vogelzang,Woluwe-Saint-Pierre / Sint-Pieters-Woluwe,Woluwe-Saint-Pierre,Sint-Pieters-Woluwe,yes,11032,0.76,18.47,16.85,43.07,17.37,34.9,2.43,0.91,5824.0,0.2,48.2
+MDQ800,Industrie Nord / Industrie Noord,Industrie Nord,Industrie Noord,City of Brussels,Bruxelles-Ville,Brussel-Stad,no,1907,10.47,18.5,5.35,53.21,49.67,60.9,8.51,0.0,22405.0,69.5,
+MDQ900,Domaine Royal Laeken / Koninklijk Domein Laken,Domaine Royal Laeken,Koninklijk Domein Laken,City of Brussels,Bruxelles-Ville,Brussel-Stad,no,1079,1.25,20.5,9.12,46.2,30.52,44.7,0.74,9.27,6762.0,26.7,
+MDQ101,Trois Tilleuls / Drie Linden,Trois Tilleuls,Drie Linden,Watermael-Boitsfort / Watermaal-Bosvoorde,Watermael-Boitsfort,Watermaal-Bosvoorde,yes,7719,0.84,17.91,18.75,30.57,18.03,41.3,1.53,3.89,3277.0,0.0,47.1
+MDQ106,Boondael / Boondaal,Boondael,Boondaal,Ixelles / Elsene,Ixelles,Elsene,yes,12356,0.5,14.5,19.16,42.13,22.81,40.4,2.66,0.81,10532.0,0.4,55.3
+MDQ107,Université / Universiteitswijk,Université,Universiteitswijk,Ixelles / Elsene,Ixelles,Elsene,yes,12078,0.53,11.52,11.95,55.18,31.19,47.2,4.5,0.83,6109.0,0.6,66.1
+MDQ110,Fort Jaco,Fort Jaco,Fort Jaco,Uccle / Ukkel,Uccle,Ukkel,yes,3086,0.34,16.49,21.87,40.99,17.01,41.9,1.67,0.0,10188.0,47.9,55.6
+MDQ112,Kriekenput - Homborch - Verrewinkel,Kriekenput - Homborch - Verrewinkel,Kriekenput - Homborch - Verrewinkel,Uccle / Ukkel,Uccle,Ukkel,yes,4852,0.79,19.25,17.95,32.61,19.69,49.5,1.0,4.12,2944.0,0.8,57.0
+MDQ113,Saint-Job Kauwberg / Sint-Job Kauwberg,Saint-Job Kauwberg,Sint-Job Kauwberg,Uccle / Ukkel,Uccle,Ukkel,yes,6273,0.46,17.23,20.65,38.22,14.91,38.0,2.16,1.59,5154.0,1.5,41.8
+MDQ701,Cimetière d'Ixelles / Kerkhof Elsene,Cimetière d'Ixelles,Kerkhof Elsene,Ixelles / Elsene,Ixelles,Elsene,no,0,,,,,,,,,,,
+MDQ903,Cinquantenaire / Jubelpark,Cinquantenaire,Jubelpark,City of Brussels,Bruxelles-Ville,Brussel-Stad,no,18,,,,,,,,,2915.0,3.2,
+MDQ002,Dansaert,Dansaert,Dansaert,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,9214,0.01,16.58,8.26,56.54,36.07,45.5,3.2,7.6,2073.0,1.3,30.1
+MDQ003,Béguinage - Dixmude / Begijnhof - Diksmuide,Béguinage - Dixmude,Begijnhof - Diksmuide,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,6614,-2.32,18.42,7.7,55.48,38.3,48.0,2.94,3.02,2730.0,0.0,35.1
+MDQ009,Stalingrad,Stalingrad,Stalingrad,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,4299,0.62,16.45,11.05,57.49,37.21,51.0,3.15,4.65,1109.0,3.7,44.7
+MDQ016,Molenbeek Historique / Historisch Molenbeek,Molenbeek Historique,Historisch Molenbeek,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,yes,17940,-0.65,23.78,8.06,52.05,40.8,57.3,1.59,2.23,2440.0,0.0,40.9
+MDQ022,Quartier Brabant / Brabantwijk,Quartier Brabant,Brabantwijk,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,17964,0.13,22.32,8.61,56.38,38.75,55.9,1.96,1.67,3284.0,0.0,49.7
+MDQ023,Colignon,Colignon,Colignon,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,18218,-0.14,23.47,8.89,48.71,34.09,50.7,1.38,5.49,3264.0,0.0,43.6
+MDQ027,Josaphat,Josaphat,Josaphat,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,7224,0.28,19.29,11.92,45.21,25.21,41.2,1.68,1.38,5489.0,0.0,49.7
+MDQ029,Squares,Squares,Squares,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,15478,1.26,15.73,8.52,62.94,29.27,39.7,4.29,1.94,3306.0,0.0,51.8
+MDQ040,Louise - Longue Haie / Louiza - Langehaag,Louise - Longue Haie,Louiza - Langehaag,Ixelles / Elsene,Ixelles,Elsene,yes,6433,0.73,12.14,8.61,61.98,27.01,40.2,5.04,9.33,1970.0,1.8,31.3
+MDQ049,Bosnie,Bosnie,Bosnie,Saint-Gilles / Sint-Gillis,Saint-Gilles,Sint-Gillis,yes,7277,-0.09,18.84,10.02,53.21,31.15,48.8,1.89,4.12,1675.0,0.0,32.2
+MDQ051,Van Volxem - van Haelen,Van Volxem - van Haelen,Van Volxem - van Haelen,Forest / Vorst,Forest,Vorst,yes,13703,1.25,19.81,12.57,44.7,25.74,43.1,1.55,2.92,2005.0,0.0,50.9
+MDQ053,Bizet - Roue - CERIA / Bizet - Rad - COOVI,Bizet - Roue - CERIA,Bizet - Rad - COOVI,Anderlecht,Anderlecht,Anderlecht,yes,16272,1.32,21.42,13.11,39.92,23.95,44.7,1.0,3.07,2533.0,0.0,58.8
+MDQ055,Neerpede,Neerpede,Neerpede,Anderlecht,Anderlecht,Anderlecht,yes,2247,3.32,18.81,16.28,24.44,12.49,31.6,0.64,13.35,5661.0,61.6,62.0
+MDQ063,Karreveld,Karreveld,Karreveld,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,yes,14014,1.28,24.26,11.31,43.04,32.08,49.1,1.02,3.57,5215.0,0.0,83.6
+MDQ069,Ganshoren Centre / Ganshoren Centrum,Ganshoren Centre,Ganshoren Centrum,Ganshoren,Ganshoren,Ganshoren,yes,12608,0.95,20.4,16.6,35.85,24.37,39.5,1.05,1.59,4552.0,0.0,55.0
+MDQ085,Gare Josaphat / Josaphat Station,Gare Josaphat,Josaphat Station,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,4782,1.82,18.29,15.42,44.32,27.76,40.7,2.11,6.27,4650.0,0.4,68.4
+MDQ087,Reyers,Reyers,Reyers,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,3762,2.6,18.95,11.46,44.07,26.45,41.9,1.88,0.0,5021.0,4.4,75.1
+MDQ089,Gribaumont,Gribaumont,Gribaumont,Woluwe-Saint-Pierre / Sint-Pieters-Woluwe,Woluwe-Saint-Pierre,Sint-Pieters-Woluwe,yes,11964,0.61,16.61,16.66,46.02,18.61,34.0,2.49,2.51,3769.0,0.3,31.3
+MDQ090,Roodebeek - Constellations / Roodebeek - Sterrebeelden,Roodebeek - Constellations,Roodebeek - Sterrebeelden,Woluwe-Saint-Lambert / Sint-Lambrechts-Woluwe,Woluwe-Saint-Lambert,Sint-Lambrechts-Woluwe,yes,14928,1.09,16.94,18.51,41.6,20.96,37.4,2.02,4.69,3010.0,0.4,41.5
+MDQ115,Kalevoet - Moensberg,Kalevoet - Moensberg,Kalevoet - Moensberg,Uccle / Ukkel,Uccle,Ukkel,yes,12127,1.69,18.97,17.07,33.37,18.89,37.6,0.92,2.47,3563.0,2.9,50.6
+MDQ908,Parc Wolvendael / Wolvendaelpark,Parc Wolvendael,Wolvendaelpark,Uccle / Ukkel,Uccle,Ukkel,no,0,,,,,,,,,3607.0,0.0,
+MDQ910,Parc des Étangs / Vijverspark,Parc des Étangs,Vijverspark,Anderlecht,Anderlecht,Anderlecht,no,17,,,,,,,,,2545.0,0.0,
+MDQ006,Quartier Royal / Koningswijk,Quartier Royal,Koningswijk,City of Brussels,Bruxelles-Ville,Brussel-Stad,no,358,1.82,10.38,8.89,66.35,31.72,40.1,5.86,195.72,1227.0,4.8,
+MDQ015,Gare de l'Ouest / Weststation,Gare de l'Ouest,Weststation,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,yes,11211,0.41,24.98,9.12,48.94,38.3,55.7,1.2,4.46,2901.0,0.2,48.8
+MDQ024,Chaussée de Haecht / Haachtse Steenweg,Chaussée de Haecht,Haachtse Steenweg,Schaerbeek / Schaarbeek,Schaerbeek,Schaarbeek,yes,18156,0.0,21.24,8.84,52.97,33.44,49.8,2.02,3.3,3827.0,0.0,50.3
+MDQ025,Saint-Josse Centre / Sint-Joost Centrum,Saint-Josse Centre,Sint-Joost Centrum,Saint-Josse-ten-Noode / Sint-Joost-ten-Node,Saint-Josse-ten-Noode,Sint-Joost-ten-Node,yes,19161,0.02,19.22,8.75,57.89,36.0,48.4,3.21,1.57,2713.0,0.0,38.6
+MDQ031,Saint-Michel / Sint-Michiel,Saint-Michel,Sint-Michiel,Etterbeek,Etterbeek,Etterbeek,yes,7188,0.82,15.21,14.9,53.67,21.36,35.7,3.42,4.17,3489.0,0.0,35.7
+MDQ033,Chasse / Jacht,Chasse,Jacht,Etterbeek,Etterbeek,Etterbeek,yes,18117,0.56,14.81,10.53,54.89,28.66,41.8,3.17,1.66,3933.0,0.4,48.0
+MDQ035,Quartier Europeen / Europawijk,Quartier Europeen,Europawijk,City of Brussels,Bruxelles-Ville,Brussel-Stad,yes,3704,2.77,11.98,7.37,71.46,29.51,36.5,6.01,8.1,2595.0,1.3,43.6
+MDQ038,Hôpital Etterbeek - Ixelles / Hospitaal Etterbeek - Elsene,Hôpital Etterbeek - Ixelles,Hospitaal Etterbeek - Elsene,Ixelles / Elsene,Ixelles,Elsene,yes,10628,0.48,13.32,10.54,54.97,28.32,42.5,3.27,1.88,4514.0,0.0,49.4
+MDQ044,Churchill,Churchill,Churchill,Uccle / Ukkel,Uccle,Ukkel,yes,13304,0.5,13.89,17.48,51.13,20.14,36.8,2.73,0.75,5349.0,1.4,41.5
+MDQ046,Altitude 100 / Hoogte 100,Altitude 100,Hoogte 100,Forest / Vorst,Forest,Vorst,yes,8215,0.68,17.21,14.65,43.18,20.04,37.9,1.83,2.43,6152.0,1.0,50.9
+MDQ050,Bas Forest / Laag Vorst,Bas Forest,Laag Vorst,Forest / Vorst,Forest,Vorst,yes,13678,0.31,19.92,9.68,51.18,30.06,46.8,1.7,7.31,1524.0,0.6,33.9
+MDQ052,Veeweyde - Aurore / Veeweide - Aurore,Veeweyde - Aurore,Veeweide - Aurore,Anderlecht,Anderlecht,Anderlecht,yes,16487,0.88,21.13,13.17,45.06,26.16,44.3,1.24,3.64,2179.0,0.0,46.8
+MDQ057,Scherdemael / Scherdemaal,Scherdemael,Scherdemaal,Anderlecht,Anderlecht,Anderlecht,yes,11199,1.02,19.12,19.03,35.25,20.88,40.1,0.91,2.68,3060.0,0.9,46.8
+MDQ070,Basilique / Basiliek,Basilique,Basiliek,Koekelberg,Koekelberg,Koekelberg,yes,13623,0.77,22.45,11.58,43.93,30.11,42.8,1.38,3.67,4602.0,0.0,59.4
+MDQ071,Woeste,Woeste,Woeste,Jette,Jette,Jette,yes,20330,0.74,22.43,11.5,43.06,29.95,44.2,1.35,1.48,3669.0,0.0,53.2
+MDQ083,Conscience,Conscience,Conscience,Evere,Evere,Evere,yes,8845,1.17,21.58,14.01,39.19,27.46,44.6,1.2,4.52,5032.0,0.0,74.6
+MDQ086,Paduwa,Paduwa,Paduwa,Evere,Evere,Evere,yes,12313,2.56,19.47,17.0,41.81,28.51,44.3,1.78,1.62,5784.0,3.8,81.6
+MDQ097,Putdaal,Putdaal,Putdaal,Woluwe-Saint-Pierre / Sint-Pieters-Woluwe,Woluwe-Saint-Pierre,Sint-Pieters-Woluwe,no,1500,0.66,17.93,19.97,29.97,14.35,37.5,2.46,0.0,4313.0,0.3,
+MDQ098,Auderghem Centre / Oudergem Centrum,Auderghem Centre,Oudergem Centrum,Auderghem / Oudergem,Auderghem,Oudergem,yes,5850,1.0,18.26,17.15,35.6,18.26,36.0,2.87,3.42,4240.0,0.2,48.0
+MDQ700,Cimetière de Bruxelles / Kerkhof Brussel,Cimetière de Bruxelles,Kerkhof Brussel,Evere,Evere,Evere,no,35,,,,,,,,,46126.0,77.8,
+MDQ102,Transvaal,Transvaal,Transvaal,Auderghem / Oudergem,Auderghem,Oudergem,yes,7192,0.5,18.23,19.15,30.28,16.79,40.4,1.46,2.78,2911.0,0.0,31.6
+MDQ103,Boitsfort Centre / Bosvoorde Centrum,Boitsfort Centre,Bosvoorde Centrum,Watermael-Boitsfort / Watermaal-Bosvoorde,Watermael-Boitsfort,Watermaal-Bosvoorde,yes,6157,0.38,17.12,18.71,27.22,14.36,37.8,1.09,3.25,6565.0,14.4,43.0
+MDQ104,Watermael Centre / Watermaal Centrum,Watermael Centre,Watermaal Centrum,Watermael-Boitsfort / Watermaal-Bosvoorde,Watermael-Boitsfort,Watermaal-Bosvoorde,yes,10586,0.72,15.82,20.15,33.91,18.79,40.1,1.78,1.89,3376.0,3.1,40.6
+MDQ105,Dries,Dries,Dries,Watermael-Boitsfort / Watermaal-Bosvoorde,Watermael-Boitsfort,Watermaal-Bosvoorde,yes,5981,1.86,16.71,20.19,37.77,21.91,40.8,1.54,1.67,6723.0,0.0,76.0
+MDQ108,Montjoie - Langeveld,Montjoie - Langeveld,Montjoie - Langeveld,Uccle / Ukkel,Uccle,Ukkel,yes,5884,0.39,15.3,21.46,45.51,19.27,38.5,2.26,3.4,3280.0,0.0,27.8
+MDQ116,Globe,Globe,Globe,Uccle / Ukkel,Uccle,Ukkel,yes,16466,0.86,16.8,17.34,39.65,18.53,37.3,1.56,4.25,2781.0,0.6,33.3
+MDQ118,Saint-Denis - Neerstalle / Sint-Denijs - Neerstalle,Saint-Denis - Neerstalle,Sint-Denijs - Neerstalle,Forest / Vorst,Forest,Vorst,yes,8190,0.43,20.01,13.26,42.32,26.1,44.8,1.19,3.66,3740.0,0.4,47.4
+MDQ803,Industrie Sud / Industrie Zuid,Industrie Sud,Industrie Zuid,Anderlecht,Anderlecht,Anderlecht,yes,4016,1.61,20.75,11.14,43.68,27.76,43.2,1.18,24.9,760.0,11.6,49.1
+MDQ804,Gare du Midi / Zuidstation,Gare du Midi,Zuidstation,Saint-Gilles / Sint-Gillis,Saint-Gilles,Sint-Gillis,no,64,,,,,,,,,763.0,0.9,
+MDQ902,Botanique / Kruidtuin,Botanique,Kruidtuin,Saint-Josse-ten-Noode / Sint-Joost-ten-Node,Saint-Josse-ten-Noode,Sint-Joost-ten-Node,no,553,1.03,15.18,7.65,59.65,37.0,48.0,4.47,0.0,2431.0,0.0,
+MDQ905,Parc de la Woluwe / Park van Woluwe,Parc de la Woluwe,Park van Woluwe,Woluwe-Saint-Pierre / Sint-Pieters-Woluwe,Woluwe-Saint-Pierre,Sint-Pieters-Woluwe,no,179,,17.65,20.59,36.69,17.27,39.9,3.11,55.83,4191.0,2.1,
+MDQ913,Parc Marie-Jose / Marie-Josepark,Parc Marie-Jose,Marie-Josepark,Molenbeek-Saint-Jean / Sint-Jans-Molenbeek,Molenbeek-Saint-Jean,Sint-Jans-Molenbeek,no,0,,,,,,,,,,,
+MDQ915,Parc Élisabeth / Elisabethpark,Parc Élisabeth,Elisabethpark,Koekelberg,Koekelberg,Koekelberg,no,320,0.98,21.53,12.78,41.79,27.07,37.8,1.38,31.24,7714.0,0.0,
+MDQ916,Bois du Laarbeek - Poelbos / Laarbeekbos - Poelbos,Bois du Laarbeek - Poelbos,Laarbeekbos - Poelbos,Jette,Jette,Jette,no,19,,,,,,,,,29143.0,69.7,
+MDQ917,Parc Baudouin - Dielegembos / Boudewijnpark - Dielegembos,Parc Baudouin - Dielegembos,Boudewijnpark - Dielegembos,Jette,Jette,Jette,no,132,,19.94,16.23,36.37,24.82,41.6,0.82,75.99,7731.0,0.0,
