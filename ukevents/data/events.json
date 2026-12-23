@@ -31,7 +31,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 72,
-   "slug": "world-watch-list-parliamentary-launch-2027"
+   "slug": "world-watch-list-parliamentary-launch-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.49939,
+    "lon": -0.12448
+   }
   },
   {
    "title": "Week of Prayer for Christian Unity",
@@ -61,7 +66,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 14,
-   "slug": "week-of-prayer-for-christian-unity-2027"
+   "slug": "week-of-prayer-for-christian-unity-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Limitless Leaders",
@@ -91,7 +99,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 78,
-   "slug": "limitless-leaders-2027"
+   "slug": "limitless-leaders-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "Boyle Lecture",
@@ -121,7 +132,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 58,
-   "slug": "boyle-lecture-2027"
+   "slug": "boyle-lecture-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.51373,
+    "lon": -0.09353
+   }
   },
   {
    "title": "General Synod (February group of sessions)",
@@ -151,7 +167,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 45,
-   "slug": "general-synod-february-group-of-sessions-2027"
+   "slug": "general-synod-february-group-of-sessions-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.49782,
+    "lon": -0.12904
+   }
   },
   {
    "title": "Racial Justice Sunday",
@@ -181,7 +202,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 41,
-   "slug": "racial-justice-sunday-2027"
+   "slug": "racial-justice-sunday-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "CAFOD Family Fast Day (Lent)",
@@ -211,7 +235,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 28,
-   "slug": "cafod-family-fast-day-lent-2027"
+   "slug": "cafod-family-fast-day-lent-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "World Day of Prayer",
@@ -241,7 +268,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 13,
-   "slug": "world-day-of-prayer-2027"
+   "slug": "world-day-of-prayer-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Flame Congress",
@@ -271,7 +301,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 22,
-   "slug": "flame-congress-2027"
+   "slug": "flame-congress-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.558,
+    "lon": -0.28279
+   }
   },
   {
    "title": "Commonwealth Day Service",
@@ -301,7 +336,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 59,
-   "slug": "commonwealth-day-service-2027"
+   "slug": "commonwealth-day-service-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.4994,
+    "lon": -0.12739
+   }
   },
   {
    "title": "Affinity Theological Study Conference",
@@ -331,7 +371,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 69,
-   "slug": "affinity-theological-study-conference-2027"
+   "slug": "affinity-theological-study-conference-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "UCCF Forum (regional)",
@@ -361,7 +404,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 61,
-   "slug": "uccf-forum-regional-2027"
+   "slug": "uccf-forum-regional-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "St Patrick's Day pilgrimage, Downpatrick",
@@ -391,7 +437,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 18,
-   "slug": "st-patricks-day-pilgrimage-downpatrick-2027"
+   "slug": "st-patricks-day-pilgrimage-downpatrick-2027",
+   "place": {
+    "kind": "one",
+    "lat": 54.32758,
+    "lon": -5.7217
+   }
   },
   {
    "title": "Student Cross walking pilgrimage",
@@ -421,7 +472,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 57,
-   "slug": "student-cross-walking-pilgrimage-2027"
+   "slug": "student-cross-walking-pilgrimage-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Northern Cross pilgrimage",
@@ -451,7 +505,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 56,
-   "slug": "northern-cross-pilgrimage-2027"
+   "slug": "northern-cross-pilgrimage-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Easter on Iona (Holy Week retreat)",
@@ -481,7 +538,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 34,
-   "slug": "easter-on-iona-holy-week-retreat-2027"
+   "slug": "easter-on-iona-holy-week-retreat-2027",
+   "place": {
+    "kind": "one",
+    "lat": 56.33503,
+    "lon": -6.39136
+   }
   },
   {
    "title": "Royal Maundy Service",
@@ -511,7 +573,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 48,
-   "slug": "royal-maundy-service-2027"
+   "slug": "royal-maundy-service-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "Good Friday Walks of Witness",
@@ -541,7 +606,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 2,
-   "slug": "good-friday-walks-of-witness-2027"
+   "slug": "good-friday-walks-of-witness-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "The Passion of Jesus, Trafalgar Square",
@@ -571,7 +639,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 16,
-   "slug": "the-passion-of-jesus-trafalgar-square-2027"
+   "slug": "the-passion-of-jesus-trafalgar-square-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.50742,
+    "lon": -0.12836
+   }
   },
   {
    "title": "Society for the Study of Theology conference",
@@ -601,7 +674,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 70,
-   "slug": "society-for-the-study-of-theology-conference-2027"
+   "slug": "society-for-the-study-of-theology-conference-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "Rising Lights",
@@ -631,7 +707,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 62,
-   "slug": "rising-lights-2027"
+   "slug": "rising-lights-2027",
+   "place": {
+    "kind": "one",
+    "lat": 50.4646,
+    "lon": -3.53874
+   }
   },
   {
    "title": "Spring Harvest (Minehead week)",
@@ -661,7 +742,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 5,
-   "slug": "spring-harvest-minehead-week-2027"
+   "slug": "spring-harvest-minehead-week-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.20352,
+    "lon": -3.45462
+   }
   },
   {
    "title": "Festival of Life London (spring)",
@@ -691,7 +777,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 11,
-   "slug": "festival-of-life-london-spring-2027"
+   "slug": "festival-of-life-london-spring-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.50811,
+    "lon": 0.02971
+   }
   },
   {
    "title": "Spring Harvest (Skegness week)",
@@ -721,7 +812,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 12,
-   "slug": "spring-harvest-skegness-week-2027"
+   "slug": "spring-harvest-skegness-week-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.18076,
+    "lon": 0.35146
+   }
   },
   {
    "title": "Vineyard Leaders Gathering",
@@ -751,7 +847,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 77,
-   "slug": "vineyard-leaders-gathering-2027"
+   "slug": "vineyard-leaders-gathering-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "Bible by the Beach",
@@ -781,7 +880,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 52,
-   "slug": "bible-by-the-beach-2027"
+   "slug": "bible-by-the-beach-2027",
+   "place": {
+    "kind": "one",
+    "lat": 50.76279,
+    "lon": 0.2834
+   }
   },
   {
    "title": "May Morning",
@@ -811,7 +915,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 17,
-   "slug": "may-morning-2027"
+   "slug": "may-morning-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.75451,
+    "lon": -1.24595
+   }
   },
   {
    "title": "Alpha Leadership Conference",
@@ -841,7 +950,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 24,
-   "slug": "alpha-leadership-conference-2027"
+   "slug": "alpha-leadership-conference-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.50101,
+    "lon": -0.17741
+   }
   },
   {
    "title": "Thy Kingdom Come",
@@ -871,7 +985,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 21,
-   "slug": "thy-kingdom-come-2027"
+   "slug": "thy-kingdom-come-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Christian Aid Week",
@@ -901,7 +1018,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 3,
-   "slug": "christian-aid-week-2027"
+   "slug": "christian-aid-week-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Baptist Assembly",
@@ -931,7 +1051,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 43,
-   "slug": "baptist-assembly-2027"
+   "slug": "baptist-assembly-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "Church of Scotland General Assembly",
@@ -961,7 +1084,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 38,
-   "slug": "church-of-scotland-general-assembly-2027"
+   "slug": "church-of-scotland-general-assembly-2027",
+   "place": {
+    "kind": "one",
+    "lat": 55.94919,
+    "lon": -3.19489
+   }
   },
   {
    "title": "Cliff Festival",
@@ -991,7 +1119,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 25,
-   "slug": "cliff-festival-2027"
+   "slug": "cliff-festival-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.26263,
+    "lon": -1.62796
+   }
   },
   {
    "title": "Walsingham National Pilgrimage",
@@ -1021,7 +1154,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 27,
-   "slug": "walsingham-national-pilgrimage-2027"
+   "slug": "walsingham-national-pilgrimage-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.89424,
+    "lon": 0.87345
+   }
   },
   {
    "title": "Presbyterian Church in Ireland General Assembly",
@@ -1051,7 +1189,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 47,
-   "slug": "presbyterian-church-in-ireland-general-assembly-2027"
+   "slug": "presbyterian-church-in-ireland-general-assembly-2027",
+   "place": {
+    "kind": "one",
+    "lat": 54.59614,
+    "lon": -5.93383
+   }
   },
   {
    "title": "National Prayer Breakfast for Scotland",
@@ -1081,7 +1224,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 74,
-   "slug": "national-prayer-breakfast-for-scotland-2027"
+   "slug": "national-prayer-breakfast-for-scotland-2027",
+   "place": {
+    "kind": "area",
+    "lat": 55.95335,
+    "lon": -3.18837
+   }
   },
   {
    "title": "The Life of Christ at Wintershall",
@@ -1111,7 +1259,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 20,
-   "slug": "the-life-of-christ-at-wintershall-2027"
+   "slug": "the-life-of-christ-at-wintershall-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.16537,
+    "lon": -0.55232
+   }
   },
   {
    "title": "Alban Pilgrimage",
@@ -1141,7 +1294,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 19,
-   "slug": "alban-pilgrimage-2027"
+   "slug": "alban-pilgrimage-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.75053,
+    "lon": -0.34256
+   }
   },
   {
    "title": "Holywell National Pilgrimage (St Winefride)",
@@ -1171,7 +1329,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 35,
-   "slug": "holywell-national-pilgrimage-st-winefride-2027"
+   "slug": "holywell-national-pilgrimage-st-winefride-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.27716,
+    "lon": -3.22361
+   }
   },
   {
    "title": "St Mellitus College open evening (London)",
@@ -1201,7 +1364,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 75,
-   "slug": "st-mellitus-college-open-evening-london-2027"
+   "slug": "st-mellitus-college-open-evening-london-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.49338,
+    "lon": -0.18776
+   }
   },
   {
    "title": "Evangelical Ministry Assembly (EMA)",
@@ -1231,7 +1399,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 73,
-   "slug": "evangelical-ministry-assembly-ema-2027"
+   "slug": "evangelical-ministry-assembly-ema-2027",
+   "place": {
+    "kind": "area",
+    "lat": 51.50745,
+    "lon": -0.12777
+   }
   },
   {
    "title": "Methodist Conference",
@@ -1261,7 +1434,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 39,
-   "slug": "methodist-conference-2027"
+   "slug": "methodist-conference-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.6735,
+    "lon": -2.44286
+   }
   },
   {
    "title": "Glastonbury Pilgrimage",
@@ -1291,7 +1469,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 53,
-   "slug": "glastonbury-pilgrimage-2027"
+   "slug": "glastonbury-pilgrimage-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.14639,
+    "lon": -2.71547
+   }
   },
   {
    "title": "Petertide ordinations",
@@ -1321,7 +1504,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 29,
-   "slug": "petertide-ordinations-2027"
+   "slug": "petertide-ordinations-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "National Parliamentary Prayer Breakfast",
@@ -1351,7 +1537,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 68,
-   "slug": "national-parliamentary-prayer-breakfast-2027"
+   "slug": "national-parliamentary-prayer-breakfast-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.49992,
+    "lon": -0.12536
+   }
   },
   {
    "title": "Tyndale Fellowship Study Groups",
@@ -1381,7 +1572,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 67,
-   "slug": "tyndale-fellowship-study-groups-2027"
+   "slug": "tyndale-fellowship-study-groups-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.76082,
+    "lon": -0.026
+   }
   },
   {
    "title": "URC General Assembly",
@@ -1411,7 +1607,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 76,
-   "slug": "urc-general-assembly-2027"
+   "slug": "urc-general-assembly-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.06887,
+    "lon": -1.38917
+   }
   },
   {
    "title": "Keswick at Portstewart",
@@ -1441,7 +1642,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 54,
-   "slug": "keswick-at-portstewart-2027"
+   "slug": "keswick-at-portstewart-2027",
+   "place": {
+    "kind": "one",
+    "lat": 55.18291,
+    "lon": -6.7187
+   }
   },
   {
    "title": "General Synod (July group of sessions)",
@@ -1471,7 +1677,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 46,
-   "slug": "general-synod-july-group-of-sessions-2027"
+   "slug": "general-synod-july-group-of-sessions-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.94539,
+    "lon": -1.03146
+   }
   },
   {
    "title": "Durham Miners' Festival Service",
@@ -1501,7 +1712,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 7,
-   "slug": "durham-miners-festival-service-2027"
+   "slug": "durham-miners-festival-service-2027",
+   "place": {
+    "kind": "one",
+    "lat": 54.77326,
+    "lon": -1.57633
+   }
   },
   {
    "title": "Southern Cathedrals Festival",
@@ -1531,7 +1747,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 33,
-   "slug": "southern-cathedrals-festival-2027"
+   "slug": "southern-cathedrals-festival-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.06073,
+    "lon": -1.31325
+   }
   },
   {
    "title": "Keswick Convention",
@@ -1561,7 +1782,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 1,
-   "slug": "keswick-convention-2027"
+   "slug": "keswick-convention-2027",
+   "place": {
+    "kind": "one",
+    "lat": 54.60098,
+    "lon": -3.13758
+   }
   },
   {
    "title": "Wildfires",
@@ -1591,7 +1817,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 63,
-   "slug": "wildfires-2027"
+   "slug": "wildfires-2027",
+   "place": {
+    "kind": "one",
+    "lat": 50.89888,
+    "lon": -0.35668
+   }
   },
   {
    "title": "Three Choirs Festival",
@@ -1621,7 +1852,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 26,
-   "slug": "three-choirs-festival-2027"
+   "slug": "three-choirs-festival-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.18873,
+    "lon": -2.22081
+   }
   },
   {
    "title": "New Wine Festival",
@@ -1651,7 +1887,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 8,
-   "slug": "new-wine-festival-2027"
+   "slug": "new-wine-festival-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.15558,
+    "lon": -2.52749
+   }
   },
   {
    "title": "Limitless Festival",
@@ -1681,7 +1922,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 55,
-   "slug": "limitless-festival-2027"
+   "slug": "limitless-festival-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "Creation Fest",
@@ -1711,7 +1955,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 30,
-   "slug": "creation-fest-2027"
+   "slug": "creation-fest-2027",
+   "place": {
+    "kind": "one",
+    "lat": 50.51476,
+    "lon": -4.86495
+   }
   },
   {
    "title": "Satellites",
@@ -1741,7 +1990,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 40,
-   "slug": "satellites-2027"
+   "slug": "satellites-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.15558,
+    "lon": -2.52749
+   }
   },
   {
    "title": "New Horizon",
@@ -1771,7 +2025,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 32,
-   "slug": "new-horizon-2027"
+   "slug": "new-horizon-2027",
+   "place": {
+    "kind": "one",
+    "lat": 55.15111,
+    "lon": -6.67664
+   }
   },
   {
    "title": "Aberystwyth Conference (EMW)",
@@ -1801,7 +2060,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 37,
-   "slug": "aberystwyth-conference-emw-2027"
+   "slug": "aberystwyth-conference-emw-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.43379,
+    "lon": -4.01945
+   }
   },
   {
    "title": "Youth 2000 Summer Festival",
@@ -1831,7 +2095,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 42,
-   "slug": "youth-2000-summer-festival-2027"
+   "slug": "youth-2000-summer-festival-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "David's Tent",
@@ -1861,7 +2128,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 64,
-   "slug": "davids-tent-2027"
+   "slug": "davids-tent-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.60143,
+    "lon": -2.06996
+   }
   },
   {
    "title": "Season of Creation",
@@ -1891,7 +2163,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 51,
-   "slug": "season-of-creation-2027"
+   "slug": "season-of-creation-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Heritage Open Days (churches and cathedrals open)",
@@ -1921,7 +2196,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 6,
-   "slug": "heritage-open-days-churches-and-cathedrals-open-2027"
+   "slug": "heritage-open-days-churches-and-cathedrals-open-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Ride+Stride for historic churches",
@@ -1951,7 +2229,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 15,
-   "slug": "ride-stride-for-historic-churches-2027"
+   "slug": "ride-stride-for-historic-churches-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Premier Gospel Awards",
@@ -1981,7 +2262,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 50,
-   "slug": "premier-gospel-awards-2027"
+   "slug": "premier-gospel-awards-2027",
+   "place": {
+    "kind": "area",
+    "lat": 51.50745,
+    "lon": -0.12777
+   }
   },
   {
    "title": "Festival of Life London (autumn)",
@@ -2011,7 +2297,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 10,
-   "slug": "festival-of-life-london-autumn-2027"
+   "slug": "festival-of-life-london-autumn-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.50811,
+    "lon": 0.02971
+   }
   },
   {
    "title": "John Stott London Lecture",
@@ -2041,7 +2332,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 49,
-   "slug": "john-stott-london-lecture-2027"
+   "slug": "john-stott-london-lecture-2027",
+   "place": {
+    "kind": "area",
+    "lat": 51.50745,
+    "lon": -0.12777
+   }
   },
   {
    "title": "Prisons Week",
@@ -2071,7 +2367,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 66,
-   "slug": "prisons-week-2027"
+   "slug": "prisons-week-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "Church Resources Exhibition (CRE)",
@@ -2101,7 +2400,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 36,
-   "slug": "church-resources-exhibition-cre-2027"
+   "slug": "church-resources-exhibition-cre-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.37365,
+    "lon": -0.35924
+   }
   },
   {
    "title": "Bible Sunday",
@@ -2131,7 +2435,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 44,
-   "slug": "bible-sunday-2027"
+   "slug": "bible-sunday-2027",
+   "place": {
+    "kind": "many"
+   }
   },
   {
    "title": "FIEC Leaders' Conference",
@@ -2161,7 +2468,10 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 60,
-   "slug": "fiec-leaders-conference-2027"
+   "slug": "fiec-leaders-conference-2027",
+   "place": {
+    "kind": "tbc"
+   }
   },
   {
    "title": "National Service of Remembrance",
@@ -2191,7 +2501,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 4,
-   "slug": "national-service-of-remembrance-2027"
+   "slug": "national-service-of-remembrance-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.50268,
+    "lon": -0.12609
+   }
   },
   {
    "title": "National Youth Ministry Weekend",
@@ -2221,7 +2536,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 71,
-   "slug": "national-youth-ministry-weekend-2027"
+   "slug": "national-youth-ministry-weekend-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.44789,
+    "lon": -1.71723
+   }
   },
   {
    "title": "The Nativity at Wintershall",
@@ -2251,7 +2571,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 31,
-   "slug": "the-nativity-at-wintershall-2027"
+   "slug": "the-nativity-at-wintershall-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.16537,
+    "lon": -0.55232
+   }
   },
   {
    "title": "Together at Christmas carol service",
@@ -2281,7 +2606,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 65,
-   "slug": "together-at-christmas-carol-service-2027"
+   "slug": "together-at-christmas-carol-service-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.4994,
+    "lon": -0.12739
+   }
   },
   {
    "title": "A Festival of Nine Lessons and Carols",
@@ -2311,7 +2641,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 9,
-   "slug": "a-festival-of-nine-lessons-and-carols-2027"
+   "slug": "a-festival-of-nine-lessons-and-carols-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.20478,
+    "lon": 0.11654
+   }
   },
   {
    "title": "Royal Christmas Day service",
@@ -2341,7 +2676,12 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 23,
-   "slug": "royal-christmas-day-service-2027"
+   "slug": "royal-christmas-day-service-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.82835,
+    "lon": 0.50876
+   }
   }
  ]
 }

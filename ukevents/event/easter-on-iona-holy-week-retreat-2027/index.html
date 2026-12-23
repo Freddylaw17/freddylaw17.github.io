@@ -52,7 +52,20 @@ ol.evs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .ev h3{font-size:18px;margin:0 0 2px;line-height:1.3}
 .ev h3 a{color:var(--ink);text-decoration:none}
 .ev h3 a:hover{text-decoration:underline}
-.ev .where{color:var(--muted);font-size:15px;margin:0 0 2px}
+.ev .where{display:flex;gap:6px;align-items:flex-start;color:var(--ink);font-size:15px;font-weight:500;margin:2px 0 2px}
+.pin{flex:none;color:var(--accent);margin-top:3px}
+.pn{color:var(--muted);font-weight:400}
+.views{display:inline-flex;border:1px solid var(--accent);border-radius:10px;overflow:hidden}
+.views button{font:inherit;font-weight:650;min-height:44px;padding:8px 18px;border:0;background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.views button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+#map,.evmap{height:min(70vh,560px);border:1px solid var(--line);border-radius:14px;margin:6px 0 12px;z-index:0}
+.evmap{height:260px}
+.nopin{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px}
+.nopin ul{margin:6px 0 0;padding-left:20px}
+.leaflet-popup-content{font:14px/1.4 system-ui,sans-serif}
+.leaflet-popup-content a{font-weight:650}
+.maplinks{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.maplinks a{display:inline-flex;align-items:center;min-height:44px}
 .ev .org{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;margin:4px 0 8px}
 .logo{flex:none;border-radius:8px;object-fit:contain;background:#fff;border:1px solid var(--line);padding:3px}
 .logo.ini{display:inline-flex;align-items:center;justify-content:center;background:var(--chip);color:var(--accent);font-weight:700;font-size:13px;padding:0}
@@ -86,6 +99,14 @@ dl.facts dt{font-weight:650}dl.facts dd{margin:0}
 <p class="lead">Holy Week retreat living in community at the restored Abbey where Columba landed in 563.</p>
 <div class="actions"><a class="btn" href="https://iona.org.uk/event/easter-2027/" data-out="Easter on Iona (Holy Week retreat)" rel="noopener" target="_blank">Book or find out more<span class="vh"> (opens the organiser’s page in a new tab)</span> ↗</a></div>
 <dl class="facts"><dt>When</dt><dd>Wed 24 – Tue 30 Mar 2027 <span class="badge ok">Date confirmed</span><br><span style="color:var(--muted)">The organiser has published this date.</span></dd><dt>Where</dt><dd>Iona Abbey, Isle of Iona · Scotland</dd><dt>Who can attend</dt><dd>Anyone: book a place</dd><dt>Cost</dt><dd>Ticketed</dd><dt>Good first event for someone new to church?</dt><dd>Partly</dd><dt>How to join</dt><dd>Book on iona.org.uk; GBP 960, concession GBP 480</dd><dt>Type</dt><dd>Retreat</dd><dt>Tradition</dt><dd>Ecumenical (Iona Community)</dd><dt>Organiser</dt><dd>The Iona Community</dd><dt>Where the date comes from</dt><dd><a href="https://iona.org.uk/event/easter-2027/" rel="noopener">iona.org.uk/event/easter-2027/</a></dd><dt>Listed by</dt><dd>ChurchMaps research · last checked 2026-12-23</dd></dl>
+<h2 style="font-size:20px;margin:22px 0 6px">Location</h2>
+<p class="where" style="display:flex;gap:6px"><svg class="pin" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Iona Abbey, Isle of Iona · Scotland</span></p>
+<div class="evmap" id="evmap" role="region" aria-label="Map showing Iona Abbey, Isle of Iona"></div>
+<p class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=56.33503,-6.39136" rel="noopener" target="_blank">Open in Google Maps<span class="vh"> (new tab)</span> ↗</a><a href="https://www.openstreetmap.org/?mlat=56.33503&amp;mlon=-6.39136#map=16/56.33503/-6.39136" rel="noopener" target="_blank">OpenStreetMap<span class="vh"> (new tab)</span> ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=56.33503,-6.39136" rel="noopener" target="_blank">Directions<span class="vh"> (new tab)</span> ↗</a></p>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css"><script src="/vendor/leaflet/leaflet.js"></script>
+<script>(function(){var m=L.map('evmap',{scrollWheelZoom:false}).setView([56.33503,-6.39136],15);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; Esri. Sources: Esri, HERE, Garmin, &copy; OpenStreetMap contributors and others'}).addTo(m);
+L.circleMarker([56.33503,-6.39136],{radius:10,color:'#fff',weight:3,fillColor:'#3b2a8c',fillOpacity:.95}).addTo(m);})();</script>
 <p>Is something wrong or out of date? <a href="/ukevents/about/#add" >Send a correction</a> (choose “Correction to a listing”).</p>
 </main>
 <footer>
