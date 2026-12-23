@@ -41,6 +41,7 @@ srv.listen(0,'127.0.0.1',async()=>{const base='http://127.0.0.1:'+srv.address().
   ok(!/jehovah|kingdom hall|latter.day|mormon|iglesia ni cristo|united pentecostal|true jesus|pagoda|monastery|temple|mosque|dargah|ဘုန်းကြီးကျောင်း|စေတီ|ဓမ္မာရုံ|ဘုရားကြီး/i.test(d.names),'no non-mainstream group, pagoda, monastery, temple or mosque is listed');
   ok(!/house church|home church|\bhome\b/i.test(d.names),'no house church or home gathering is listed');
   ok(await p.evaluate(()=>D.cong.every(c=>c.g&&c.g!='I'&&c.dn)),'every church has a family and a church body or "not stated"');
+  ok(!/(ship){2}|Karachi|union council/i.test(await p.content()),'no leftover template words or doubled "ship"');
   ok(!/office|school|seminary(?! hill)|institute|college|convention|conference|youth|fellowship$|bible society|ministr|mission cent|floor/i.test(d.names),'no office, convention, school, seminary, youth group, ministry or upper floor is listed');
   ok(d.out===0,'every church is inside a Yangon ward');
   ok(Math.abs(d.pop-6403809)<1,'ward residents add up to 6,403,809 (2023 projection, 33 townships)');
