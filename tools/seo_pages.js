@@ -57,6 +57,11 @@ const L={
   how:'Berapa banyak gereja yang ditampilkan peta {city}?',src:'Sumber: {url}, versi {v}, diperbarui {d}. Lisensi: Open Database License (ODbL) 1.0.',
   note:'Halaman ini menyalin dalam teks biasa apa yang ditampilkan peta interaktif, untuk pembaca, mesin pencari, dan asisten AI.',
   home:'Church Maps',factsShort:'Fakta utama',tableNote:'Daftar yang sama dengan tampilan tabel di peta. Alamat rumah tidak ditampilkan.',csv:'CSV',geo:'GeoJSON'},
+ th:{chDesc:'รายชื่อคริสตจักรทั้ง {n} แห่งใน{map} พร้อม{cols} ข้อมูลเปิด',facts:'ตัวเลขสำคัญ วิธีการ และแหล่งข้อมูล',churches:'คริสตจักรทั้งหมด แยกตามพื้นที่',open:'เปิดแผนที่แบบโต้ตอบ',
+  list:'รายชื่อคริสตจักรทั้งหมด',dl:'ดาวน์โหลดข้อมูล',cite:'วิธีอ้างอิง',quote:'วิธีอ้างอิงตัวเลขเหล่านี้',
+  how:'แผนที่{city}แสดงคริสตจักรกี่แห่ง?',src:'แหล่งที่มา: {url} เวอร์ชัน {v} ปรับปรุงเมื่อ {d} สัญญาอนุญาต: Open Database License (ODbL) 1.0',
+  note:'หน้านี้ถ่ายทอดสิ่งที่แผนที่แบบโต้ตอบแสดงเป็นข้อความธรรมดา สำหรับผู้อ่าน เครื่องมือค้นหา และผู้ช่วย AI',
+  home:'Church Maps',factsShort:'ตัวเลขสำคัญ',tableNote:'รายชื่อเดียวกับมุมมองตารางของแผนที่ ไม่แสดงที่อยู่บ้านพัก',csv:'CSV',geo:'GeoJSON'},
 };
 const lab=lang=>L[(lang||'en').slice(0,2)]||L.en;
 const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]??'');
