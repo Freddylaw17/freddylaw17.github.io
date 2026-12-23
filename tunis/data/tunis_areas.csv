@@ -1,0 +1,333 @@
+area_code,area,area_ar,delegation,governorate,area_km2,residents_2020_est,residents_2025_est,residents_per_km2,growth_2020_2025_pct,relative_wealth_index,road_km_nearest_church,straight_km_nearest_church,pct_residents_over_3km_road,km_nearest_rail_station,nearest_church,distance_gap,gap_rank,gap_rank_best,gap_rank_worst
+12001,Ariana El Jadida,أريانة الجديدة,Ariana Ville,Ariana,0.48,4560,4708,9870.94,3.25,1.37,4.626,3.995,100.0,1.073,Church of St Joan of Arc,30.37,253,213,253
+12002,Ariana Supérieure,أريانة العليا,Ariana Ville,Ariana,5.95,22766,23510,3948.55,3.26,0.86,7.316,5.947,100.0,2.697,Church of St Joan of Arc,69.79,78,60,261
+12003,Ariana Ville,أريانة المدينة,Ariana Ville,Ariana,0.87,9318,9627,11008.77,3.32,0.79,6.313,5.29,100.0,1.289,Church of St Joan of Arc,53.83,164,80,164
+12004,El Menzah 5,المنزه 5,Ariana Ville,Ariana,1.4,14596,15048,10738.2,3.09,1.07,4.697,3.356,100.0,1.153,Church of St Joan of Arc,55.21,157,156,222
+12005,El Menzah 6,المنزه 6,Ariana Ville,Ariana,0.84,7362,7583,9040.3,3.0,0.45,4.805,3.793,100.0,2.085,Church of St Joan of Arc,42.33,203,203,282
+12006,El Yasmina,الياسمينة,Ariana Ville,Ariana,1.27,11551,11927,9355.9,3.26,1.14,5.449,4.215,100.0,0.456,Church of St Joan of Arc,53.99,162,118,193
+12007,Ennasr 2,النصر2,Ariana Ville,Ariana,4.38,19758,20416,4664.75,3.33,0.91,6.771,5.437,100.0,3.294,Church of St Joan of Arc,66.72,97,44,254
+12008,Ettaamir I,التعمير 2,Ariana Ville,Ariana,1.18,12667,13092,11110.19,3.36,0.72,6.516,5.39,100.0,0.866,Church of St Joan of Arc,59.36,135,53,135
+12009,Nasr 1,النصر 1,Ariana Ville,Ariana,2.23,20714,21361,9560.83,3.12,0.71,5.941,4.604,100.0,2.321,Church of St Joan of Arc,64.11,112,112,158
+12010,18 Janvier,18 جانفي,Cité Ettadhamen,Ariana,0.48,12661,13067,27281.45,3.21,1.41,8.97,7.665,100.0,1.466,St George’s Anglican Church,68.1,85,11,94
+12011,2 Mars,مارس 2,Cité Ettadhamen,Ariana,0.37,10390,10715,28851.65,3.13,1.45,9.358,8.099,100.0,1.54,St George’s Anglican Church,65.49,108,6,149
+12012,7 Novembre,7 نوفمبر,Cité Ettadhamen,Ariana,0.41,10813,11165,27254.81,3.25,1.45,9.92,8.457,100.0,2.068,St George’s Anglican Church,67.94,88,4,88
+12013,9 Avril,9 أفريل,Cité Ettadhamen,Ariana,0.68,12893,13343,19489.66,3.49,1.04,8.245,7.019,100.0,1.312,St George’s Anglican Church,66.72,98,16,98
+12014,Abou El Kacem Echebbi,أبو القاسم الشابي,Cité Ettadhamen,Ariana,0.28,8019,8268,29611.51,3.11,1.18,8.778,7.587,100.0,0.927,Church of St Joan of Arc,57.98,144,12,204
+12015,Cité Ettadhamen,حي التضامن,Cité Ettadhamen,Ariana,0.45,10957,11311,25155.3,3.22,0.97,7.862,6.826,100.0,0.54,St George’s Anglican Church,62.88,121,18,122
+12016,Ibn Khaldoun,ابن خلدون,Cité Ettadhamen,Ariana,0.25,6033,6218,24853.47,3.07,0.97,8.16,7.1,100.0,0.522,Church of St Joan of Arc,48.47,182,17,255
+12017,Kheireddine Pacha,خير الدين باشا,Cité Ettadhamen,Ariana,0.3,7696,7940,26564.55,3.17,1.37,9.243,7.998,100.0,1.279,Church of St Joan of Arc,58.59,140,10,154
+12018,Mongi Slim,المنجي سليم,Cité Ettadhamen,Ariana,0.18,5079,5243,28352.76,3.23,1.45,9.924,8.57,100.0,1.897,Church of St Joan of Arc,49.23,179,3,179
+12019,Bou Hannech,بو حناش,Kalaat El Andalous,Ariana,39.5,3499,3615,91.51,3.32,0.25,20.608,16.225,100.0,12.391,Church of St Joan of Arc,53.53,165,82,222
+12020,El Hessiane,الحسيان,Kalaat El Andalous,Ariana,30.14,1344,1403,46.56,4.41,-0.01,20.585,18.205,100.0,13.869,Church of St Joan of Arc,44.79,195,77,243
+12021,Ennahli,النحلي,Kalaat El Andalous,Ariana,8.79,3698,3807,433.11,2.95,0.62,13.732,10.169,100.0,6.547,Church of St Joan of Arc,47.55,186,186,274
+12022,Kalaat El Andalous Ouest,قلعة الأندلس الغربية,Kalaat El Andalous,Ariana,22.69,9571,9869,435.04,3.11,0.73,30.499,27.53,100.0,21.483,Church of St Joan of Arc,81.6,20,20,114
+12023,Kallat El Andalous Est,قلعة الأندلس الشرقية,Kalaat El Andalous,Ariana,59.44,6943,7169,120.6,3.26,0.75,30.788,28.001,100.0,23.096,Church of St Joan of Arc,73.62,63,49,166
+12024,Pont de Bizerte,قنطرة بنزرت,Kalaat El Andalous,Ariana,29.56,3387,3497,118.31,3.24,0.29,25.785,22.306,100.0,14.683,Church of St Joan of Arc,54.6,161,125,191
+12025,15 Octobre,15 أكتوبر,Mnihla,Ariana,3.21,18975,19655,6115.48,3.58,1.31,10.974,9.398,100.0,2.729,Church of St Joan of Arc,78.68,38,11,78
+12026,El Bassatine,البساتين,Mnihla,Ariana,0.94,16667,17159,18265.01,2.95,1.36,9.983,8.549,100.0,1.866,Church of St Joan of Arc,74.39,58,9,143
+12027,El Mnihla,المنيهلة,Mnihla,Ariana,9.07,33573,34731,3827.7,3.45,1.14,10.238,8.479,100.0,2.632,Church of St Joan of Arc,81.13,23,9,181
+12028,Ennasr,النصر 1,Mnihla,Ariana,0.5,9041,9294,18568.32,2.8,1.07,8.639,7.261,100.0,0.611,Church of St Joan of Arc,60.58,130,14,230
+12029,Errafaha,الرفاهة,Mnihla,Ariana,9.41,39281,40494,4301.15,3.09,1.18,8.199,6.854,100.0,2.293,Church of St Joan of Arc,76.38,51,49,226
+12030,Borj Touil,برج الطويل,Raoued,Ariana,17.66,11843,12232,692.79,3.29,0.61,16.982,12.983,100.0,9.406,Church of St Joan of Arc,78.53,39,27,207
+12031,El Ghazela,الغزالة,Raoued,Ariana,1.17,10190,10468,8976.31,2.73,0.95,8.721,7.286,100.0,3.276,Church of St Joan of Arc,63.34,118,74,220
+12032,El Medina El Fadhla,المدينة الفاضلة,Raoued,Ariana,6.51,29026,29871,4585.04,2.91,0.92,10.504,8.785,100.0,4.965,Church of St Joan of Arc,81.6,21,21,127
+12033,Jaafar,جعفر,Raoued,Ariana,2.67,17539,18067,6776.57,3.01,0.99,11.351,9.991,100.0,5.623,Church of St Joan of Arc,78.22,41,33,123
+12034,Nkhilet,النخيلات,Raoued,Ariana,4.06,16154,16618,4088.81,2.88,1.05,9.359,7.924,100.0,3.39,Church of St Joan of Arc,72.24,71,66,198
+12035,Raoued,رواد,Raoued,Ariana,14.37,32906,34211,2380.07,3.96,0.4,16.543,14.705,100.0,10.335,Church of St Joan of Arc,88.65,3,1,117
+12036,Sidi Bou Khtiwa,سيدي عمر بو خطيوة,Raoued,Ariana,9.47,18296,18841,1989.56,2.98,0.64,14.39,12.775,100.0,8.572,Church of St Joan of Arc,80.98,25,17,174
+12037,Bejaoua,بجاوة,Sidi Thabet,Ariana,13.74,4102,4238,308.51,3.32,0.37,20.161,17.571,100.0,6.293,St George’s Anglican Church,56.13,151,74,188
+12038,Cebalet Ben Ammar,سبالة بن عمار,Sidi Thabet,Ariana,20.58,7327,7563,367.47,3.22,0.66,15.043,12.196,100.0,7.105,Church of St Joan of Arc,65.64,107,90,241
+12039,Chorfech,شرفش,Sidi Thabet,Ariana,33.49,4269,4391,131.1,2.84,-0.01,22.854,18.674,100.0,11.674,Church of St Joan of Arc,58.59,141,139,239
+12040,Mongi Slim,المنجي سليم,Sidi Thabet,Ariana,17.55,5398,5553,316.32,2.87,0.44,21.998,17.474,100.0,8.13,Church of St Joan of Arc,63.34,117,115,219
+12041,Sidi Thabet,سيدي ثابت,Sidi Thabet,Ariana,13.04,6057,6285,481.99,3.76,0.65,21.194,16.303,100.0,9.775,Church of St Joan of Arc,66.26,102,24,161
+12042,Borj Louzir,برج الوزير,Soukra,Ariana,2.92,18229,18785,6423.3,3.05,1.0,7.502,5.872,100.0,1.574,Church of St Joan of Arc,68.25,83,83,180
+12043,Chotrana,شطرانة,Soukra,Ariana,6.55,22526,23323,3561.95,3.54,1.04,10.819,8.982,100.0,4.263,Church of St Joan of Arc,80.21,29,6,158
+12044,Dar Fadhal,دار فضال,Soukra,Ariana,2.27,16235,16762,7369.0,3.25,0.8,11.068,7.875,100.0,4.333,Church of St Joan of Arc,76.84,48,46,64
+12045,El Bassatine,البساتين,Soukra,Ariana,3.13,16471,16993,5425.07,3.17,0.99,9.78,7.962,100.0,3.57,Church of St Joan of Arc,73.62,62,58,124
+12046,Ennassim,النسيم,Soukra,Ariana,2.68,24669,25421,9476.0,3.05,0.92,8.233,6.643,100.0,1.95,Church of St Joan of Arc,74.54,57,57,134
+12047,Ettaamir,التعمير 2,Soukra,Ariana,2.05,19692,20300,9920.06,3.09,1.09,8.196,6.705,100.0,1.929,Church of St Joan of Arc,71.63,74,67,137
+12048,Soukra,سكرة,Soukra,Ariana,8.48,35286,36461,4301.5,3.33,0.97,9.487,7.259,100.0,5.778,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",79.6,31,21,184
+13001,Ben Arous Est,بن عروس الشرقية,Ben Arous,Ben Arous,0.63,4512,4660,7455.16,3.28,0.94,7.077,6.305,100.0,0.621,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),38.04,218,173,218
+13002,Ben Arous Ouest,بن عروس الغربية,Ben Arous,Ben Arous,1.08,5958,6160,5697.62,3.39,0.81,7.712,6.781,100.0,0.691,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),47.09,189,84,202
+13003,Cite El Iskane,حي الاسكان,Ben Arous,Ben Arous,1.19,3486,3603,3031.85,3.35,0.79,8.724,7.63,100.0,0.65,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),38.04,219,133,247
+13004,Cite Ibn Arafa,حي ابن عرفة,Ben Arous,Ben Arous,0.35,1984,2048,5807.86,3.22,1.0,6.767,5.809,100.0,0.613,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),24.69,273,242,276
+13005,El Mehiri,المهيري,Ben Arous,Ben Arous,2.41,8749,9013,3743.69,3.01,0.91,8.279,7.302,100.0,1.134,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),59.05,136,127,238
+13006,Sidi Ben Arous,سيدي بن عروس,Ben Arous,Ben Arous,0.82,4075,4209,5105.52,3.29,0.76,6.826,6.009,100.0,0.286,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),34.36,237,187,249
+13007,Bou Mhel,بومهل,Bou Mhel El Bassatine,Ben Arous,4.4,9234,9539,2165.79,3.29,0.93,16.525,10.212,100.0,1.954,"Church of St Augustine and St Fidelis, La Goulette",73.01,66,41,130
+13008,Chela,شالة,Bou Mhel El Bassatine,Ben Arous,5.59,9819,10125,1810.6,3.11,0.75,16.841,11.938,100.0,4.208,"Church of St Augustine and St Fidelis, La Goulette",74.85,55,55,142
+13009,El Bassatine,البساتين,Bou Mhel El Bassatine,Ben Arous,5.12,24675,25487,4978.09,3.29,0.98,15.452,9.646,100.0,2.618,"Church of St Augustine and St Fidelis, La Goulette",86.2,8,8,69
+13010,El Bassatine El Gharbya,البساتين الغربية,Bou Mhel El Bassatine,Ben Arous,5.08,6780,6989,1376.92,3.09,0.27,14.648,10.583,100.0,3.887,"Church of St Augustine and St Fidelis, La Goulette",63.19,119,110,212
+13011,Bir Kassaa,بئر القصعة,El Mourouj,Ben Arous,0.88,7574,7817,8913.46,3.2,0.82,8.281,7.102,100.0,1.462,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),55.98,152,84,152
+13012,El Mourouj (1),المروج 1,El Mourouj,Ben Arous,1.67,14098,14530,8711.41,3.07,0.93,9.125,7.39,100.0,2.161,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),69.79,77,77,150
+13013,El Mourouj (3),المروج 3,El Mourouj,Ben Arous,2.88,24808,25578,8866.1,3.1,0.91,9.891,8.594,100.0,2.463,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),78.99,36,29,100
+13014,El Mourouj (4),المروج 4,El Mourouj,Ben Arous,1.12,16183,16695,14943.8,3.16,0.77,10.613,9.294,100.0,2.838,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),75.46,53,13,90
+13015,El Mourouj (5),المروج 5,El Mourouj,Ben Arous,5.12,34064,35191,6874.63,3.31,0.81,11.686,10.223,100.0,2.199,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),84.51,11,6,59
+13016,Farhat Hached,فرحات حشاد,El Mourouj,Ben Arous,4.39,24453,25281,5760.32,3.39,0.92,11.681,10.124,100.0,1.522,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),82.52,18,12,80
+13017,18 Janvier,18جانفي,Ezzahra,Ben Arous,0.87,6352,6558,7576.89,3.23,1.08,15.024,7.885,100.0,1.788,"Church of St Augustine and St Fidelis, La Goulette",61.66,126,40,157
+13018,Borj El Louzir,برج الوزير,Ezzahra,Ben Arous,2.58,8476,8752,3387.69,3.25,1.09,13.893,8.299,100.0,2.084,"Church of St Augustine and St Fidelis, La Goulette",67.48,90,68,126
+13019,Cite El Habib,حي الحبيب,Ezzahra,Ben Arous,1.43,12173,12576,8802.22,3.3,0.96,15.973,8.665,100.0,0.837,"Church of St Augustine and St Fidelis, La Goulette",76.99,47,28,68
+13020,Ez-Zahra Ville,الزهراء المدينة,Ezzahra,Ben Arous,2.22,9521,9816,4428.95,3.1,0.9,16.696,7.807,100.0,1.088,"Church of St Augustine and St Fidelis, La Goulette",74.23,60,60,121
+13021,Chebeda,شبدّة,Fouchana,Ben Arous,8.3,9326,9600,1156.75,2.93,0.1,16.028,13.413,100.0,2.842,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),72.7,67,56,197
+13022,Cite El Mostakbel,حي المستقبل,Fouchana,Ben Arous,1.28,7695,7964,6231.38,3.49,1.28,15.087,11.251,100.0,6.618,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),67.48,91,26,92
+13023,Douar Elhouch,دوار الحوش,Fouchana,Ben Arous,3.05,3163,3250,1066.94,2.76,0.39,14.998,13.058,100.0,2.186,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),45.55,192,186,283
+13024,El Hidhab,الهضاب,Fouchana,Ben Arous,8.94,28671,29635,3316.13,3.36,0.9,13.413,10.206,100.0,5.451,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),84.82,10,8,137
+13025,El Mghira,المغيرة,Fouchana,Ben Arous,8.51,10658,10980,1290.8,3.02,0.85,12.634,8.874,100.0,5.05,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),72.09,72,72,223
+13026,Fouchana,فوشانة,Fouchana,Ben Arous,4.92,15672,16184,3286.68,3.27,1.14,14.575,11.154,100.0,6.105,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),78.83,37,36,131
+13027,Naassen,نعسان,Fouchana,Ben Arous,3.77,13417,13849,3669.69,3.22,0.43,13.42,12.088,100.0,0.796,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),76.53,50,41,116
+13028,Bir El Bey,بئر الباي,Hammam Chott,Ben Arous,6.21,5685,5872,945.38,3.28,0.96,23.348,14.103,100.0,0.541,"Church of St Augustine and St Fidelis, La Goulette",65.8,105,59,123
+13029,Borj Cedria,برج السدرية,Hammam Chott,Ben Arous,18.5,18543,19148,1035.2,3.26,0.81,26.632,15.939,100.0,1.626,"Church of St Augustine and St Fidelis, La Goulette",90.34,1,1,101
+13030,Hammem Chatt,حمام الشط,Hammam Chott,Ben Arous,1.63,13139,13552,8301.47,3.15,0.82,21.816,12.751,100.0,0.401,"Church of St Augustine and St Fidelis, La Goulette",83.59,14,14,72
+13031,Cite Mohamed Ali,حي محمد علي,Hammam Lif,Ben Arous,7.06,12528,12924,1829.54,3.16,0.81,19.936,11.509,100.0,0.613,"Church of St Augustine and St Fidelis, La Goulette",81.44,22,22,103
+13032,Farhat Hached,فرحات حشاد,Hammam Lif,Ben Arous,1.39,4722,4868,3490.68,3.1,0.97,17.259,9.686,100.0,0.537,"Church of St Augustine and St Fidelis, La Goulette",57.52,146,89,209
+13033,Hammam Lif El Malaab,حمام الانف الملعب,Hammam Lif,Ben Arous,0.83,8869,9161,11061.57,3.29,1.02,20.091,11.355,100.0,0.464,"Church of St Augustine and St Fidelis, La Goulette",75.15,54,8,73
+13034,Hammam Lif Ville,حمام الانف المدينة,Hammam Lif,Ben Arous,1.15,6702,6917,6004.78,3.2,0.96,18.439,10.232,100.0,0.365,"Church of St Augustine and St Fidelis, La Goulette",67.18,93,39,113
+13035,Hammem Lif Bou Kornine,حمام الانف بوقرنين,Hammam Lif,Ben Arous,0.65,7454,7703,11781.51,3.34,0.96,17.966,9.403,100.0,0.452,"Church of St Augustine and St Fidelis, La Goulette",69.17,80,7,111
+13036,Hammem Lif Ville 2,حمام الانف المدينة 2,Hammam Lif,Ben Arous,0.35,4009,4142,12002.69,3.32,0.96,18.995,10.486,100.0,0.649,"Church of St Augustine and St Fidelis, La Goulette",54.75,159,2,179
+13037,El Yasminet,الياسمينات,La Nouvelle Médina,Ben Arous,3.39,25064,25876,7622.2,3.24,0.69,10.359,9.101,100.0,1.24,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),80.52,28,22,66
+13038,Errabta,الرابطة,La Nouvelle Médina,Ben Arous,2.32,23733,24512,10556.53,3.28,0.9,10.253,9.211,100.0,1.973,Russian Orthodox Church of the Resurrection,79.14,35,27,35
+13039,La Nouvelle Medina(1),المدينة الجديدة 1,La Nouvelle Médina,Ben Arous,0.41,4204,4339,10598.48,3.2,1.04,9.533,8.403,100.0,1.851,Russian Orthodox Church of the Resurrection,44.02,197,41,214
+13040,La Nouvelle Medina(2),المدينة الجديدة 2,La Nouvelle Médina,Ben Arous,1.43,6550,6756,4708.91,3.15,1.01,10.71,9.11,100.0,2.509,"Church of St Augustine and St Fidelis, La Goulette",58.59,139,106,172
+13041,Sidi Mosbah,سيدي مصباح,La Nouvelle Médina,Ben Arous,0.53,8650,8919,16811.66,3.11,0.96,9.299,8.423,100.0,1.138,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),61.04,129,15,178
+13042,Jawhara,جوهرة,Megrine,Ben Arous,1.5,3705,3822,2555.75,3.15,0.71,6.587,4.773,100.0,0.918,Russian Orthodox Church of the Resurrection,31.75,246,246,293
+13043,Megrine Chaker,مقرين شاكر,Megrine,Ben Arous,3.31,8281,8546,2583.42,3.2,0.71,7.339,4.964,100.0,1.289,Russian Orthodox Church of the Resurrection,53.53,166,165,277
+13044,Megrine Riadh,مقرين الرياض,Megrine,Ben Arous,1.16,4338,4480,3853.31,3.27,0.98,6.212,5.2,100.0,0.453,Russian Orthodox Church of the Resurrection,33.59,240,210,282
+13045,Megrine Superieure,مقرين العليا,Megrine,Ben Arous,3.3,5566,5745,1738.77,3.22,0.97,7.759,6.202,100.0,0.713,Russian Orthodox Church of the Resurrection,45.86,191,188,281
+13046,Menzel Mabrouk,منزل مبروك,Megrine,Ben Arous,0.43,2681,2770,6483.26,3.3,0.73,7.382,5.519,100.0,1.088,Russian Orthodox Church of the Resurrection,29.6,259,185,262
+13047,Sidi Rezig,سيدي رزيق,Megrine,Ben Arous,0.45,2127,2198,4863.18,3.33,0.94,8.822,7.452,100.0,0.452,Russian Orthodox Church of the Resurrection,32.82,242,168,242
+13048,Sidi Rezig (2),سيدي رزيق 2,Megrine,Ben Arous,1.49,3975,4104,2752.42,3.25,0.97,8.219,6.975,100.0,0.856,Russian Orthodox Church of the Resurrection,39.11,213,200,256
+13049,Cite El Nassim,حي النسيم,Mohamedia,Ben Arous,9.87,18113,18689,1892.57,3.18,0.76,16.538,13.306,100.0,4.524,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),83.28,16,15,136
+13050,Cite Es-Saada,حي السعادة,Mohamedia,Ben Arous,10.96,15711,16265,1484.16,3.53,0.68,18.247,14.803,100.0,4.012,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),83.13,17,5,146
+13051,Mohamedia,المحمدية,Mohamedia,Ben Arous,4.15,23862,24573,5928.34,2.98,0.99,16.946,13.268,100.0,5.559,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),87.27,5,4,85
+13052,Mongi Selim,المنجي سليم,Mohamedia,Ben Arous,0.77,6544,6755,8784.73,3.22,1.2,16.373,12.15,100.0,6.492,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),63.8,115,31,115
+13053,Sidi Frej,سيدي فرج,Mohamedia,Ben Arous,71.61,18467,19084,266.5,3.34,0.53,19.523,14.967,100.0,6.578,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),86.66,6,6,211
+13054,Ain Rekad,عين رقاد,Mornag,Ben Arous,40.71,1275,1317,32.34,3.27,-0.43,35.743,29.194,100.0,11.721,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),48.77,181,132,196
+13055,Djebel Ressas,جبل الرصاص,Mornag,Ben Arous,31.18,5151,5293,169.77,2.76,0.24,26.915,23.082,100.0,12.111,"Church of St Augustine and St Fidelis, La Goulette",64.57,110,104,216
+13056,El Gounna,القنة,Mornag,Ben Arous,23.98,1351,1393,58.1,3.18,-0.31,30.958,25.787,100.0,8.562,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),48.77,180,180,206
+13057,El Kessibi,القصيبي,Mornag,Ben Arous,37.77,3870,3982,105.42,2.88,0.0,25.584,22.348,100.0,8.651,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),57.36,147,145,240
+13058,Errisala,الرسالة,Mornag,Ben Arous,39.07,5090,5254,134.47,3.22,0.29,23.903,18.451,100.0,7.769,"Church of St Augustine and St Fidelis, La Goulette",63.04,120,98,187
+13059,Essalem,السلام,Mornag,Ben Arous,26.86,5765,5965,222.08,3.46,0.15,22.93,19.246,100.0,4.393,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),66.1,104,32,182
+13060,Ez-Zaouia,الزاوية,Mornag,Ben Arous,6.95,7312,7542,1084.47,3.14,0.61,15.37,12.881,100.0,4.293,"Church of St Augustine and St Fidelis, La Goulette",65.8,106,83,209
+13061,Kabouti,الكبوطي,Mornag,Ben Arous,44.51,2539,2615,58.76,3.01,-0.15,34.584,28.643,100.0,14.4,"Church of St Augustine and St Fidelis, La Goulette",53.22,167,167,247
+13062,Khelidia,الخليدية,Mornag,Ben Arous,23.4,6103,6280,268.35,2.91,0.16,21.406,17.635,100.0,1.199,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),66.26,101,92,191
+13063,Mornag,مرناق,Mornag,Ben Arous,10.06,10547,10918,1085.53,3.52,0.74,18.868,15.342,100.0,6.556,"Church of St Augustine and St Fidelis, La Goulette",78.07,43,13,148
+13064,Mornag Ouest,مرناق الغربية,Mornag,Ben Arous,7.05,6554,6762,959.31,3.18,0.62,18.405,15.805,100.0,6.047,"Church of St Augustine and St Fidelis, La Goulette",66.56,99,88,172
+13065,Oudhna,أوذنة,Mornag,Ben Arous,31.57,2411,2512,79.56,4.19,-0.0,24.994,20.554,100.0,3.396,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),50.61,176,63,206
+13066,Sidi Saad,سيدي سعد,Mornag,Ben Arous,23.43,5843,6043,257.93,3.42,0.22,18.659,16.124,100.0,4.721,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),63.65,116,42,215
+13067,Sidi Salem El Garsi,سيدي سالم القارصي,Mornag,Ben Arous,53.54,1576,1622,30.29,2.87,-0.27,40.486,33.806,100.0,18.468,"Church of St Augustine and St Fidelis, La Goulette",51.84,173,173,266
+13068,Mongi Slim,المنجي سليم,Radès,Ben Arous,0.43,2109,2178,5026.07,3.28,0.92,10.395,5.92,100.0,0.359,"Church of St Augustine and St Fidelis, La Goulette",36.81,222,107,264
+13069,Noubou,نوبو,Radès,Ben Arous,0.42,3489,3603,8586.7,3.26,0.95,11.986,6.865,100.0,0.859,"Church of St Augustine and St Fidelis, La Goulette",45.25,193,43,225
+13070,Rades Foret,رادس الغابة,Radès,Ben Arous,4.93,7639,7863,1596.33,2.93,1.0,11.671,7.873,100.0,1.569,"Church of St Augustine and St Fidelis, La Goulette",63.96,113,113,228
+13071,Rades Meliane,رادس مليان,Radès,Ben Arous,2.91,11790,12174,4178.91,3.26,0.91,11.926,6.194,100.0,0.477,"Church of St Augustine and St Fidelis, La Goulette",73.47,64,47,116
+13072,Rades Mellaha,رادس الملاحة,Radès,Ben Arous,6.15,10989,11328,1840.81,3.08,0.81,9.664,3.431,99.98,2.128,"Church of St Augustine and St Fidelis, La Goulette",68.1,86,86,251
+13073,Rades Remada,رادس رمادة,Radès,Ben Arous,1.07,10797,11151,10395.59,3.28,0.82,10.143,5.325,100.0,0.925,"Church of St Augustine and St Fidelis, La Goulette",68.25,84,36,149
+13074,Rades Ville,رادس المدينة,Radès,Ben Arous,1.59,9905,10215,6413.27,3.14,0.92,11.137,6.544,100.0,0.518,"Church of St Augustine and St Fidelis, La Goulette",69.48,79,70,128
+13075,Taieb Mehiri,الطيب المهيري,Radès,Ben Arous,2.15,15468,16004,7432.99,3.47,0.48,9.608,4.382,100.0,1.802,"Church of St Augustine and St Fidelis, La Goulette",72.24,70,22,141
+14001,Borj El Amri,برج العامري,Borj El Amri,Manouba,33.91,8772,9048,266.85,3.15,0.18,31.739,30.129,100.0,12.819,St George’s Anglican Church,79.6,32,32,133
+14002,Borj Ennour,برج النور,Borj El Amri,Manouba,37.21,2859,2948,79.23,3.11,0.12,40.384,38.313,100.0,12.5,St George’s Anglican Church,55.83,154,152,212
+14003,El Moussadine,المساعدين,Borj El Amri,Manouba,35.23,4031,4178,118.61,3.65,0.13,36.933,34.95,100.0,12.822,St George’s Anglican Church,61.2,128,38,145
+14004,Menzel Habib,منزل حبيب,Borj El Amri,Manouba,67.61,3503,3609,53.38,3.04,-0.19,38.113,34.516,100.0,18.38,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),58.9,137,137,217
+14005,Chaouat,شواط,Djedaïda,Manouba,81.84,10568,10893,133.1,3.08,0.07,33.478,26.138,100.0,2.171,St George’s Anglican Church,83.44,15,15,149
+14006,Djedaïda,الجديدة,Djedaïda,Manouba,9.72,7317,7530,774.56,2.91,0.83,25.925,24.352,100.0,1.775,St George’s Anglican Church,73.01,65,63,157
+14007,Djedaïda Hached,الجديدة حشاد,Djedaïda,Manouba,31.58,9196,9460,299.58,2.88,0.4,28.474,24.733,100.0,1.62,St George’s Anglican Church,79.6,30,30,135
+14008,El Habibia,الحبيبية,Djedaïda,Manouba,16.85,4379,4522,268.34,3.26,0.29,24.859,21.975,100.0,4.807,St George’s Anglican Church,60.12,133,92,165
+14009,El Mansoura,المنصورة,Djedaïda,Manouba,28.33,5529,5723,201.98,3.51,0.01,30.637,27.061,100.0,6.331,St George’s Anglican Church,67.18,94,25,151
+14010,Ez - Zahra,الزهرة,Djedaïda,Manouba,14.32,13742,14241,994.77,3.63,0.56,26.75,24.937,100.0,3.046,St George’s Anglican Church,86.35,7,3,102
+14011,Cité Ech - Chabeb,حي الشباب,Douar Hicher,Manouba,4.47,22483,23261,5208.47,3.46,1.21,11.187,9.545,100.0,2.864,St George’s Anglican Church,80.83,26,10,92
+14012,Cité Ennassim,حي النسيم,Douar Hicher,Manouba,0.98,22727,23434,23929.53,3.11,1.37,10.133,8.67,100.0,2.412,St George’s Anglican Church,78.22,40,5,101
+14013,Cité Er- Riadh,حي الرياض,Douar Hicher,Manouba,1.66,19756,20375,12250.93,3.13,1.03,10.849,9.831,100.0,1.742,St George’s Anglican Church,79.29,34,19,88
+14014,Douar Hicher,,Douar Hicher,Manouba,1.52,20362,21008,13826.06,3.17,1.12,9.353,8.184,100.0,1.943,St George’s Anglican Church,75.61,52,23,81
+14015,Khaled Ibn El Oualid,خالد إبن الوليد,Douar Hicher,Manouba,0.44,8488,8769,19716.48,3.3,0.89,10.674,9.528,100.0,2.147,St George’s Anglican Church,64.26,111,1,111
+14016,Borj Ettoumi,برج التومي,El Battane,Manouba,60.33,3799,3937,65.26,3.64,-0.26,51.307,45.511,100.0,2.145,St George’s Anglican Church,61.35,127,40,150
+14017,El Aroussia,العروسية,El Battane,Manouba,26.08,3350,3463,132.8,3.38,-0.08,47.498,41.599,100.0,2.405,St George’s Anglican Church,58.44,143,51,143
+14018,El Battane,البطان,El Battane,Manouba,37.2,10970,11295,303.62,2.97,0.41,36.253,33.082,100.0,3.363,St George’s Anglican Church,85.28,9,9,110
+14019,Mehrine,المهرين,El Battane,Manouba,33.06,2914,3016,91.21,3.48,-0.12,39.517,36.065,100.0,5.608,St George’s Anglican Church,56.13,150,50,151
+14020,Den - Den,الدندان,Manouba,Manouba,0.56,5720,5905,10609.12,3.24,1.07,7.046,6.061,100.0,0.321,St George’s Anglican Church,43.25,200,87,200
+14021,Den - Den Sud,الدندان الجنوبية,Manouba,Manouba,0.71,7298,7532,10642.8,3.21,1.04,7.124,6.138,100.0,0.364,St George’s Anglican Church,50.31,177,83,177
+14022,Ksar - Said,قصر سعيد,Manouba,Manouba,2.11,10160,10491,4968.86,3.26,0.95,7.682,6.378,100.0,1.036,St George’s Anglican Church,60.43,132,89,221
+14023,Manouba,منوبة,Manouba,Manouba,1.71,15204,15672,9172.13,3.08,1.04,9.242,8.208,100.0,0.919,St George’s Anglican Church,70.55,75,61,139
+14024,Manouba Centre,منوبة الوسطى,Manouba,Manouba,0.89,8205,8472,9492.64,3.25,0.95,8.133,7.096,100.0,0.713,St George’s Anglican Church,56.13,149,77,150
+14025,Sidi Amor,سيدي عمر,Manouba,Manouba,6.07,19509,20156,3320.73,3.32,0.83,10.307,9.25,100.0,0.541,St George’s Anglican Church,77.15,46,23,192
+14026,20-mars,20 مارس,Mornaguia,Manouba,5.61,8918,9188,1638.4,3.03,0.98,18.556,17.547,100.0,8.368,St George’s Anglican Church,74.39,59,50,136
+14027,Bouragba,بورقبة,Mornaguia,Manouba,16.66,2819,2935,176.12,4.1,0.39,18.314,16.369,100.0,8.735,St George’s Anglican Church,47.7,185,67,230
+14028,El Bassatine,البساتين,Mornaguia,Manouba,27.85,5508,5682,203.98,3.16,0.11,26.97,23.739,100.0,8.946,St George’s Anglican Church,66.41,100,97,154
+14029,El Fajja,الفجة,Mornaguia,Manouba,125.25,8605,8896,71.03,3.38,0.04,30.363,27.103,100.0,16.425,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),78.07,42,18,194
+14030,Hmaïema,حميم,Mornaguia,Manouba,58.1,6438,6648,114.43,3.27,-0.03,23.215,19.483,100.0,12.314,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),69.02,81,61,208
+14031,Mornaguia,المرناقية,Mornaguia,Manouba,6.71,8732,8996,1339.83,3.02,1.06,17.459,16.473,100.0,7.279,St George’s Anglican Church,72.55,68,54,160
+14032,Mornaguia Nord,المرناقية الشمالي,Mornaguia,Manouba,1.53,3806,3928,2560.75,3.21,0.68,17.216,16.004,100.0,7.483,St George’s Anglican Church,51.84,172,105,172
+14033,Sidi Ali El Hattab,سيدي علي الحطاب,Mornaguia,Manouba,19.84,5200,5368,270.61,3.22,0.21,22.572,20.961,100.0,11.028,St George’s Anglican Church,62.88,122,104,175
+14034,Cité El Ouerd,حي الورد,Oued Ellil,Manouba,6.79,12253,12613,1858.75,2.94,0.87,17.413,16.015,100.0,4.861,St George’s Anglican Church,79.29,33,30,124
+14035,El Kobbâa,القبعة,Oued Ellil,Manouba,1.55,10836,11163,7190.43,3.02,0.67,12.32,11.383,100.0,0.916,St George’s Anglican Church,72.39,69,53,145
+14036,Ennajet,النجاة,Oued Ellil,Manouba,11.89,19779,20468,1721.09,3.48,0.73,16.01,14.053,100.0,3.751,St George’s Anglican Church,84.36,12,4,170
+14037,Er Riadh,الرياض,Oued Ellil,Manouba,6.11,4515,4661,763.18,3.24,0.61,20.301,18.644,100.0,5.556,St George’s Anglican Church,58.9,138,106,162
+14038,Es Saida,السعيدة,Oued Ellil,Manouba,4.25,5008,5176,1218.53,3.35,0.34,22.151,20.008,100.0,5.116,St George’s Anglican Church,61.81,124,48,125
+14039,Oued Ellil,وادي اللیل,Oued Ellil,Manouba,5.65,18080,18624,3298.73,3.01,0.94,14.838,13.611,100.0,2.735,St George’s Anglican Church,80.98,24,14,121
+14040,Sanhaja,صنهاجة,Oued Ellil,Manouba,21.05,9005,9334,443.42,3.65,0.66,16.408,14.769,100.0,3.294,St George’s Anglican Church,72.09,73,20,220
+14041,Banlieue de Tebourba,أحواز طبربة,Tebourba,Manouba,7.73,13398,13763,1781.19,2.72,0.47,37.276,33.956,100.0,1.304,St George’s Anglican Church,88.65,4,3,95
+14042,Echouigui,الشويقي,Tebourba,Manouba,121.97,6461,6702,54.95,3.73,-0.12,41.907,37.051,100.0,6.586,St George’s Anglican Church,73.93,61,15,163
+14043,Edkhila,الدخيلة,Tebourba,Manouba,41.91,3137,3241,77.34,3.3,0.23,55.282,47.036,100.0,10.224,St George’s Anglican Church,57.67,145,75,145
+14044,El Ansarine,الأنصارين,Tebourba,Manouba,48.66,2326,2407,49.47,3.47,-0.5,55.287,49.214,100.0,8.416,St George’s Anglican Church,54.75,160,57,160
+14045,El Mellaha,الملاحة,Tebourba,Manouba,42.53,1427,1482,34.84,3.86,-0.41,67.089,56.645,100.0,13.661,St George’s Anglican Church,52.45,170,54,170
+14046,Erraja,الرجاء,Tebourba,Manouba,18.87,15229,15754,835.0,3.45,0.4,36.674,32.957,100.0,1.474,St George’s Anglican Church,89.88,2,2,96
+14047,Tebourba,طبربة,Tebourba,Manouba,5.75,5460,5621,977.02,2.94,0.49,35.917,32.83,100.0,0.712,St George’s Anglican Church,67.64,89,81,184
+11001,Bab El Bhar,باب البحر,Bab Bhar,Tunis,0.43,3085,3184,7341.31,3.21,1.28,0.948,0.296,0.0,0.29,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),8.74,306,306,310
+11002,Habib Thameur,الحبيب ثامر,Bab Bhar,Tunis,1.88,3180,3285,1747.92,3.32,1.28,1.076,0.39,0.95,0.304,Russian Orthodox Church of the Resurrection,10.12,304,275,327
+11003,Hedi Chaker,الهادي شاكر,Bab Bhar,Tunis,0.37,4350,4487,12184.18,3.16,1.16,1.299,0.773,0.0,0.422,Church of St Joan of Arc,17.64,289,252,306
+11004,Lac De Tunis,بحيرة تونس,Bab Bhar,Tunis,5.79,9187,9484,1637.06,3.23,1.13,2.1,0.895,13.25,0.409,Russian Orthodox Church of the Resurrection,38.5,217,217,326
+11005,Les Jardins,الحدائق,Bab Bhar,Tunis,1.76,4451,4597,2616.89,3.28,1.18,1.242,0.757,0.41,0.268,Church of St Joan of Arc,17.79,287,268,324
+11006,Mongi Slim,المنجي سليم,Bab Bhar,Tunis,0.33,2822,2911,8846.77,3.15,1.33,0.577,0.252,0.0,0.369,Greek Orthodox Church of St George,6.6,313,304,321
+11007,Sidi El Bahri,سيدي البحري,Bab Bhar,Tunis,0.13,1548,1597,12094.87,3.2,1.32,0.78,0.548,0.0,0.355,St George’s Anglican Church,3.07,324,265,324
+11008,Taieb El M'Hiri,الطيب المهيري,Bab Bhar,Tunis,0.33,2767,2856,8649.53,3.22,1.13,0.887,0.248,0.0,0.243,Church of St Joan of Arc,7.06,311,305,314
+11009,Bab El Assel,باب العسل,Bab Souika,Tunis,0.18,2037,2104,11630.45,3.28,1.12,1.316,1.049,0.0,0.256,St George’s Anglican Church,6.75,312,257,313
+11010,Bab El Khadra,باب الخضراء,Bab Souika,Tunis,0.18,2572,2655,14746.24,3.25,1.16,1.026,0.787,0.0,0.2,St George’s Anglican Church,7.21,309,237,309
+11011,Bab Saadoun,باب سعدون,Bab Souika,Tunis,0.1,1274,1315,13494.51,3.16,1.21,2.303,1.172,0.0,0.407,St George’s Anglican Church,6.6,314,210,318
+11012,Bab Sidi Abdessalem,باب سيدي عبد السلام,Bab Souika,Tunis,0.08,1120,1156,15016.63,3.25,1.16,1.647,1.11,0.0,0.299,St George’s Anglican Church,3.99,320,204,320
+11013,Bab Souika,باب سويقة,Bab Souika,Tunis,0.08,922,953,12109.17,,1.21,0.837,0.614,0.0,0.492,St George’s Anglican Church,,,,
+11014,Borj Zouara,برج زوارة,Bab Souika,Tunis,1.08,9222,9521,8824.49,3.24,1.22,2.564,1.844,14.35,0.639,St George’s Anglican Church,40.03,210,194,289
+11015,El Halfaouine,الحلفاوين,Bab Souika,Tunis,0.12,1704,1760,14158.77,3.32,1.21,1.185,0.857,0.0,0.479,St George’s Anglican Church,5.52,316,235,316
+11016,Hammam El Rmimi,حمام الرميمي,Bab Souika,Tunis,0.09,953,984,10371.12,,1.23,0.511,0.431,0.0,0.404,St George’s Anglican Church,,,,
+11017,Sidi Djebali,سيدي الجبالي,Bab Souika,Tunis,0.09,1150,1186,13360.58,3.16,1.21,1.405,0.811,0.0,0.701,St George’s Anglican Church,3.99,321,234,322
+11018,Tronja,ترنجة,Bab Souika,Tunis,0.11,1655,1706,15752.81,3.13,1.26,0.435,0.215,0.0,0.633,St George’s Anglican Church,3.37,323,233,326
+11019,Zaouiet El Bekria,الزاوية البكرية,Bab Souika,Tunis,0.07,901,929,12482.99,,1.19,2.109,1.311,0.0,0.159,St George’s Anglican Church,,,,
+11020,Amilcar,أميلكار,Carthage,Tunis,0.69,3201,3303,4810.04,3.18,0.9,1.063,0.589,0.0,0.316,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",10.12,303,303,320
+11021,Carthage Byrsa,قرطاج بيرصة,Carthage,Tunis,3.43,7389,7627,2224.57,3.21,1.15,3.743,2.883,84.84,0.536,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",38.65,215,215,317
+11022,Carthage Plage,قرطاج الشاطئ,Carthage,Tunis,1.82,6838,7058,3877.08,3.22,1.01,3.504,2.866,77.55,0.324,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",36.2,224,224,314
+11023,Le Jasmin,الياسمين,Carthage,Tunis,0.16,1411,1458,9295.24,3.34,1.17,4.452,3.562,100.0,1.151,"Church of St Augustine and St Fidelis, La Goulette",15.18,297,232,297
+11024,Sidi Bou Said,سيدي بو سعيد,Carthage,Tunis,1.53,4346,4486,2928.57,3.22,0.84,1.699,0.937,2.24,0.445,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",18.87,283,283,323
+11025,حي محمد علي,حي محمد علي,Carthage,Tunis,0.57,2990,3088,5450.45,3.28,1.17,4.665,3.734,100.0,1.145,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",21.47,278,250,284
+11026,Ali Belhouane,علي بلهوان,Cité El Khadra,Tunis,0.53,2292,2370,4501.51,3.39,0.99,3.392,2.463,96.82,0.958,Church of St Joan of Arc,14.26,299,244,306
+11027,Cite El Khadra,حي الخضراء,Cité El Khadra,Tunis,0.29,1730,1789,6141.96,3.41,0.97,2.816,1.88,15.15,0.411,Church of St Joan of Arc,10.74,302,254,302
+11028,Cite Jardin,حي الحدائق,Cité El Khadra,Tunis,0.89,3767,3885,4346.35,3.14,1.05,1.671,0.881,0.0,0.348,Church of St Joan of Arc,15.34,296,296,319
+11029,Ech-Charguia,الشرقية,Cité El Khadra,Tunis,10.57,7587,7825,740.46,3.14,0.81,6.236,4.705,99.76,1.463,Church of St Joan of Arc,48.16,184,184,315
+11030,El Bouhaira,البحيرة,Cité El Khadra,Tunis,19.78,6976,7206,364.23,3.3,0.72,6.848,5.476,98.95,2.18,Church of St Joan of Arc,48.31,183,108,312
+11031,Farhat Hached,فرحات حشاد,Cité El Khadra,Tunis,0.67,2862,2959,4400.14,3.37,1.0,3.221,2.033,83.42,0.71,Church of St Joan of Arc,15.49,295,242,311
+11032,Hay Es Salem,حي السلام,Cité El Khadra,Tunis,2.8,5013,5169,1845.23,3.09,1.08,4.038,2.89,83.56,0.447,Church of St Joan of Arc,29.75,257,257,316
+11033,Khereiddine Pacha,خير الدين باشا,Cité El Khadra,Tunis,1.2,2191,2262,1881.84,3.25,1.13,1.33,0.766,4.31,0.379,Church of St Joan of Arc,7.67,308,301,325
+11034,Ali Bach-Hamba,علي باش حانبة,Djebel Jelloud,Tunis,0.17,1380,1426,8493.03,3.32,0.93,4.265,3.517,100.0,1.463,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),14.42,298,259,298
+11035,Cite El Fath,حي الفتح,Djebel Jelloud,Tunis,1.39,4706,4864,3499.43,3.35,0.87,5.697,4.817,100.0,0.799,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),34.05,238,151,295
+11036,Djebel Djeloud,جبل الجلود,Djebel Jelloud,Tunis,0.27,1582,1634,5972.67,3.31,0.93,4.61,3.902,100.0,1.572,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),16.72,292,257,292
+11037,El Afrane,الأفران,Djebel Jelloud,Tunis,0.72,2060,2120,2949.97,2.93,0.82,4.369,3.139,100.0,1.249,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),16.87,291,291,323
+11038,El Garjouma,القرجومة,Djebel Jelloud,Tunis,0.36,2607,2695,7510.57,3.38,0.93,4.566,3.819,100.0,1.091,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),19.17,282,225,282
+11039,Es-Sebkha,السبخاء,Djebel Jelloud,Tunis,1.95,5290,5451,2797.78,3.05,0.85,5.175,4.27,99.8,1.152,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),34.51,235,235,303
+11040,Sidi Fathallah,سيدي فتح الله,Djebel Jelloud,Tunis,0.41,2430,2511,6162.23,3.34,0.93,5.386,4.702,100.0,1.294,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),21.32,279,228,279
+11041,El Agba,العقبة,El Hrairia,Tunis,0.93,11651,12013,12966.34,3.11,0.83,8.464,7.473,100.0,0.645,St George’s Anglican Church,65.18,109,30,162
+11042,El Agba Superieur,العقبة العليا,El Hrairia,Tunis,2.84,22774,23521,8276.3,3.28,0.93,9.568,8.513,100.0,1.257,St George’s Anglican Church,77.3,45,35,75
+11043,El Antit,العنتيت,El Hrairia,Tunis,0.23,4518,4654,20038.26,3.03,1.07,7.357,6.383,100.0,0.702,St George’s Anglican Church,39.11,214,20,290
+11044,El Foula,الفلة,El Hrairia,Tunis,0.48,7171,7406,15524.87,3.28,0.86,7.955,7.025,100.0,0.907,St George’s Anglican Church,52.91,169,24,169
+11045,El-Hrairia,الحرايرية,El Hrairia,Tunis,0.49,7472,7715,15881.88,3.26,0.7,5.923,5.35,100.0,0.612,St George’s Anglican Church,46.17,190,49,190
+11046,Ezzahrouni,الزهروني,El Hrairia,Tunis,1.26,19403,20032,15872.41,3.24,0.79,7.484,6.815,100.0,0.475,St George’s Anglican Church,68.87,82,27,82
+11047,Ezzouhour V,الزهور الخامس,El Hrairia,Tunis,0.56,8319,8596,15469.66,3.32,0.97,7.634,7.039,100.0,0.94,St George’s Anglican Church,55.21,156,28,158
+11048,Ghedir El Golla,غدير القلة,El Hrairia,Tunis,16.74,27117,27995,1672.18,3.24,0.96,12.315,10.729,100.0,2.894,St George’s Anglican Church,84.05,13,9,216
+11049,Tarak Ibn Ziad,طارق بن زياد,El Hrairia,Tunis,0.64,11659,12027,18744.65,3.16,0.91,6.75,6.05,100.0,0.907,St George’s Anglican Church,58.59,142,26,169
+11050,Cite Ennour,حي النور,El Kabaria,Tunis,0.99,9155,9482,9551.27,3.57,0.66,6.472,5.554,100.0,0.385,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),53.07,168,56,168
+11051,El Kabaria (1),الكبارية 1,El Kabaria,Tunis,0.43,5656,5845,13547.62,3.34,0.99,4.98,4.146,100.0,0.324,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),35.43,229,95,230
+11052,El Kabaria (2),الكبارية 2,El Kabaria,Tunis,0.2,3442,3552,17782.13,3.2,1.0,5.121,4.202,100.0,0.262,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),25.0,271,51,289
+11053,El Kabaria (3),الكبارية 3,El Kabaria,Tunis,0.47,6494,6713,14326.4,3.37,0.8,5.678,4.803,100.0,0.254,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),41.72,206,68,206
+11054,El Kabaria (4),الكبارية 4,El Kabaria,Tunis,0.59,9320,9615,16373.81,3.17,0.95,5.964,5.023,100.0,0.466,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),52.15,171,45,193
+11055,El Mourouj (2),المروج 2,El Kabaria,Tunis,1.38,20077,20710,14988.15,3.15,0.78,7.523,6.378,100.0,1.291,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),70.25,76,32,115
+11056,Ibn Sina 1,ابن سينا 1,El Kabaria,Tunis,0.82,12644,13042,15949.41,3.15,0.98,5.443,4.283,100.0,0.853,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),55.37,155,56,197
+11057,Ibn Sina 2,ابن سينا 2,El Kabaria,Tunis,5.28,19604,20222,3831.67,3.15,0.93,7.079,5.505,100.0,1.581,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),67.48,92,91,267
+11058,01 Juin,جوان 01,El Menzah,Tunis,2.93,8805,9091,3103.05,3.25,1.12,2.467,1.843,24.41,1.167,Church of St Joan of Arc,38.5,216,196,321
+11059,El Fath,الفتح,El Menzah,Tunis,1.49,5967,6164,4127.24,3.3,1.0,6.223,5.171,100.0,1.629,Church of St Joan of Arc,41.26,207,138,274
+11060,El Manar,المنار,El Menzah,Tunis,3.05,15081,15559,5106.68,3.17,0.99,4.906,4.029,100.0,2.191,Church of St Joan of Arc,55.83,153,150,285
+11061,El Manar (1),المنار 1,El Menzah,Tunis,1.52,5173,5342,3505.11,3.27,0.9,5.231,4.099,100.0,0.974,Church of St Joan of Arc,34.36,236,207,296
+11062,El Menzah,المنزه,El Menzah,Tunis,1.05,4563,4711,4497.81,3.24,1.03,3.13,2.41,59.83,0.513,Church of St Joan of Arc,24.85,272,272,308
+11063,Bir Atig,بئر عتيق,El Omrane,Tunis,0.71,6154,6351,8886.03,3.2,1.07,3.438,2.556,75.91,0.331,Church of St Joan of Arc,33.13,241,241,266
+11064,Cite Des Oliviers,حي الزياتين,El Omrane,Tunis,1.1,8563,8843,8031.34,3.27,1.12,3.245,2.375,77.27,0.693,Church of St Joan of Arc,40.18,209,171,280
+11065,Djebel El Ahmar,الجبل الأحمر,El Omrane,Tunis,0.09,1329,1374,16075.06,3.4,1.12,2.894,2.01,15.58,0.97,Church of St Joan of Arc,9.2,305,119,305
+11066,El Omrane,العمران,El Omrane,Tunis,1.44,12500,12896,8928.27,3.16,1.09,2.309,1.662,11.06,0.41,St George’s Anglican Church,44.79,194,194,283
+11067,Oued El Sebai,وادي السبعي,El Omrane,Tunis,0.61,3550,3671,6018.11,3.42,1.12,2.814,1.77,26.37,1.095,Church of St Joan of Arc,17.79,288,223,299
+11068,Ras Tabia,رأس الطابية,El Omrane,Tunis,1.03,10085,10409,10106.71,3.21,0.76,4.011,3.284,100.0,0.528,St George’s Anglican Church,47.09,188,188,224
+11069,Ahmed Tlili,أحمد التليلي,El Omrane Supérieur,Tunis,0.33,5454,5631,17211.94,3.24,0.88,6.245,5.105,100.0,0.407,Church of St Joan of Arc,39.26,212,37,216
+11070,Cite El Intilaka,حي الإنطلاقة,El Omrane Supérieur,Tunis,0.5,8508,8777,17432.29,3.16,0.98,7.74,6.462,100.0,0.408,Church of St Joan of Arc,56.44,148,22,180
+11071,Cite Ibn Khaldoun I,حي بن خلدون الأول,El Omrane Supérieur,Tunis,0.37,3848,3980,10813.07,3.43,0.84,5.49,4.179,100.0,0.364,Church of St Joan of Arc,28.37,266,132,266
+11072,Cite Ibn Khaldoun Vi,حي بن خلدون السادس,El Omrane Supérieur,Tunis,0.19,3173,3275,17147.42,3.24,0.97,7.099,5.891,100.0,0.612,Church of St Joan of Arc,30.67,250,29,250
+11073,El Nassim,النسيم,El Omrane Supérieur,Tunis,0.38,5607,5791,15116.48,3.29,1.02,7.404,6.08,100.0,0.888,Church of St Joan of Arc,44.48,196,33,197
+11074,El Omrane Superieur,العمران الأعلى,El Omrane Supérieur,Tunis,0.55,7615,7852,14150.14,3.11,0.98,6.879,5.576,100.0,1.131,Church of St Joan of Arc,50.77,175,44,234
+11075,El Romana,الرمانة,El Omrane Supérieur,Tunis,0.54,6917,7147,13289.82,3.33,0.84,5.667,4.468,100.0,0.284,Church of St Joan of Arc,43.25,199,82,201
+11076,Es-Sadique,الصديق,El Omrane Supérieur,Tunis,0.4,6148,6343,16022.55,3.17,0.95,6.531,5.467,100.0,0.314,Church of St Joan of Arc,43.4,198,38,235
+11077,Bou-Gatfa,بوقطفة,El Ouardia,Tunis,0.47,4611,4760,10146.7,3.24,0.93,3.269,2.649,87.37,0.975,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),25.77,270,250,271
+11078,Cite El Izdihar,حي الإزدهار,El Ouardia,Tunis,0.43,4772,4921,11348.01,3.12,0.98,3.381,2.683,91.79,1.405,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),26.53,268,214,300
+11079,Cite Mohamed Ali,حي محمد علي,El Ouardia,Tunis,0.51,5269,5442,10671.9,3.29,1.0,4.176,3.384,100.0,0.827,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),31.13,247,199,248
+11080,El Ouardia,الوردية,El Ouardia,Tunis,1.38,5490,5673,4110.95,3.34,1.0,4.028,3.2,100.0,1.301,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),31.9,245,166,301
+11081,Sidi Belhassen,سيدي بلحسن,El Ouardia,Tunis,0.79,6059,6248,7957.29,3.12,0.88,2.72,2.076,10.33,0.709,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),29.14,262,256,296
+11082,Tahar Sfar,الطاهر صفر,El Ouardia,Tunis,0.36,3210,3316,9290.05,3.28,0.97,3.382,2.641,100.0,1.909,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),18.1,286,259,288
+11083,Ali Belhouane,علي البلهوان,Essijoumi,Tunis,0.25,4523,4667,18323.51,3.2,1.21,2.113,1.527,0.0,0.719,St George’s Anglican Church,21.32,280,125,293
+11084,Bir Anniba,بئر عنيبة,Essijoumi,Tunis,0.2,3524,3634,17910.68,3.12,0.98,2.745,1.522,29.09,1.295,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),17.33,290,108,313
+11085,Cite Des Martyrs,حي الشهداء,Essijoumi,Tunis,0.46,3966,4095,8919.82,3.24,0.93,3.37,2.255,86.03,2.138,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),21.47,277,270,281
+11086,En-Najah,النجاح,Essijoumi,Tunis,0.48,7099,7326,15378.69,3.2,1.18,2.814,1.862,28.97,0.443,St George’s Anglican Church,33.9,239,153,264
+11087,Hay Hlel,حي هلال,Essijoumi,Tunis,0.32,5674,5865,18340.08,3.37,0.98,2.966,1.793,27.87,1.422,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),28.83,263,99,265
+11088,Mellassine,الملاسين,Essijoumi,Tunis,0.28,4543,4692,16599.94,3.27,1.24,2.99,2.307,33.65,0.442,St George’s Anglican Church,24.39,274,111,274
+11089,El Hadika,الحديقة,Ettahrir,Tunis,0.49,4215,4353,8842.38,3.26,0.78,5.981,4.753,100.0,0.637,St George’s Anglican Church,32.36,243,201,243
+11090,Ettahrir (1),التحرير الأول,Ettahrir,Tunis,0.25,3415,3528,14027.17,3.31,0.86,6.516,5.484,100.0,0.682,St George’s Anglican Church,29.6,258,52,258
+11091,Ettahrir (2),التحرير الثاني,Ettahrir,Tunis,0.38,4257,4393,11613.59,3.2,0.96,6.571,5.659,100.0,0.286,St George’s Anglican Church,34.82,233,76,258
+11092,Ettahrir (3),التحرير الثالث,Ettahrir,Tunis,0.32,4778,4933,15532.54,3.24,0.83,6.019,5.039,100.0,0.499,St George’s Anglican Church,35.74,227,47,229
+11093,Ettahrir Superieur,التحرير العلوي,Ettahrir,Tunis,0.23,3924,4047,17437.92,3.14,0.97,7.121,6.159,100.0,0.292,Church of St Joan of Arc,34.82,234,25,281
+11094,Bach-Hamba,باش حانبة,Ezzouhour,Tunis,0.95,10874,11220,11849.23,3.19,1.02,5.004,4.449,100.0,0.427,St George’s Anglican Church,51.84,174,112,182
+11095,Cite Tayarane,حي الطيران,Ezzouhour,Tunis,0.43,5318,5489,12907.91,3.22,1.29,3.643,3.083,100.0,0.593,St George’s Anglican Church,29.45,260,156,270
+11096,Es-Saada,السعادة,Ezzouhour,Tunis,0.4,5761,5944,14791.34,3.18,1.28,3.154,2.578,63.72,0.862,St George’s Anglican Church,29.91,256,143,277
+11097,Es-Soumrane,السمران,Ezzouhour,Tunis,0.39,6748,6978,17675.18,3.41,1.29,3.976,3.346,100.0,0.679,St George’s Anglican Church,37.27,221,79,221
+11098,Ezzouhour,الزهور,Ezzouhour,Tunis,0.33,6029,6223,18588.09,3.21,1.29,4.601,4.018,100.0,0.763,St George’s Anglican Church,35.89,225,54,245
+11099,Ezzouhour Iv,الزهور الرابع,Ezzouhour,Tunis,0.31,5289,5457,17689.95,3.18,1.13,5.286,4.727,100.0,0.826,St George’s Anglican Church,35.12,232,48,267
+11100,Cité Essalema,حي السلامة,La Goulette,Tunis,0.21,2386,2465,12014.25,3.3,0.95,7.683,5.385,100.0,5.058,"Church of St Augustine and St Fidelis, La Goulette",30.06,254,42,270
+11101,Kheredine,خير الدين,La Goulette,Tunis,0.91,6403,6613,7242.39,3.28,1.05,2.222,1.761,17.88,0.42,"Church of St Augustine and St Fidelis, La Goulette",29.91,255,218,297
+11102,La Goulette,حلق الوادي,La Goulette,Tunis,1.76,7937,8193,4642.76,3.23,0.44,0.915,0.585,2.64,0.423,"Church of St Augustine and St Fidelis, La Goulette",30.67,249,249,322
+11103,La Goulette Casino,حلق الوادي الكازينو,La Goulette,Tunis,0.42,4049,4184,10018.21,3.35,0.97,1.26,0.955,1.81,0.208,"Church of St Augustine and St Fidelis, La Goulette",15.49,294,246,294
+11104,Taieb Mhiri,الطيب مهيري,La Goulette,Tunis,17.29,39103,40355,2333.52,3.2,1.14,8.471,5.591,98.95,4.46,"Church of St Augustine and St Fidelis, La Goulette",77.3,44,44,255
+11105,Bhar Lazreg,البحر الأزرق,La Marsa,Tunis,7.69,24102,24943,3242.6,3.49,1.04,6.184,4.617,100.0,4.076,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",66.1,103,31,294
+11106,Er-Rmila,الرميلة,La Marsa,Tunis,1.31,7088,7311,5565.23,3.15,1.04,5.116,3.758,100.0,3.063,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",42.02,205,205,275
+11107,Gammarth,قمرت,La Marsa,Tunis,6.8,13875,14329,2106.16,3.27,0.78,6.845,5.541,100.0,4.671,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",62.12,123,79,292
+11108,Gammarth Supérieur,قمرت العليا,La Marsa,Tunis,1.24,4824,4972,4017.67,3.06,1.18,3.974,2.941,91.94,2.114,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",28.68,264,260,307
+11109,La Marsa El Montazeh,المرسى المنتزه,La Marsa,Tunis,1.76,9400,9684,5499.44,3.02,1.31,2.163,1.362,13.79,1.154,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",39.88,211,211,313
+11110,La Marsa Erriadh,مرسى الرياض,La Marsa,Tunis,0.41,2922,3016,7296.72,3.19,1.19,4.007,2.947,100.0,2.193,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",18.71,284,273,299
+11111,La Marsa Hadayek,المرسى حدائق,La Marsa,Tunis,1.01,6665,6883,6822.33,3.28,1.5,3.739,2.71,93.25,2.286,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",35.74,228,185,288
+11112,La Marsa Medina,المرسى مدينة,La Marsa,Tunis,1.27,9550,9853,7730.15,3.18,1.36,2.882,1.979,41.92,1.436,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",42.33,202,202,290
+11113,La Marsa Plage,المرسى الشاطئ,La Marsa,Tunis,8.15,16935,17455,2141.24,3.07,0.79,5.782,4.394,67.17,3.559,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",60.58,131,131,300
+11114,Sidi Daoued,سيدي داود,La Marsa,Tunis,1.05,6177,6369,6044.41,3.11,1.49,4.237,3.24,100.0,2.326,"Parish of St Cyprian, La Marsa (Sidi Dhrif)",35.89,226,225,286
+11115,Bardo,عمادة باردو,Le Bardo,Tunis,0.52,6341,6542,12491.44,3.16,0.75,4.31,3.559,100.0,0.635,St George’s Anglican Church,36.5,223,128,272
+11116,Bardo Nord,باردو الشمالية,Le Bardo,Tunis,0.63,6701,6912,10928.78,3.14,0.78,5.178,4.366,100.0,0.863,St George’s Anglican Church,41.1,208,140,265
+11117,Bardo Sud,باردو الجنوبية,Le Bardo,Tunis,0.32,3393,3503,10965.57,3.23,1.29,4.502,3.823,100.0,0.421,St George’s Anglican Church,22.39,276,171,280
+11118,Bonne Résidence,اقامة جميلة,Le Bardo,Tunis,0.48,4476,4629,9697.91,3.41,1.29,3.794,2.842,97.8,0.311,St George’s Anglican Church,26.23,269,179,271
+11119,Bouchoucha,بوشوشة,Le Bardo,Tunis,0.45,5126,5288,11747.47,3.15,0.83,3.664,2.881,91.66,0.274,St George’s Anglican Church,28.53,265,189,292
+11120,El Bassatine,البساتين,Le Bardo,Tunis,0.35,4081,4212,12177.44,3.21,0.74,4.608,3.922,100.0,0.609,St George’s Anglican Church,26.84,267,118,278
+11121,El Fath,الفتح,Le Bardo,Tunis,0.37,4133,4273,11404.9,3.37,1.1,5.528,4.795,100.0,0.554,St George’s Anglican Church,30.37,252,104,252
+11122,El Hadika,الحديقة,Le Bardo,Tunis,0.31,3403,3516,11322.67,3.34,1.29,3.839,3.148,100.0,0.444,St George’s Anglican Church,20.25,281,195,281
+11123,Essaada,السعادة,Le Bardo,Tunis,0.37,4109,4244,11508.07,3.28,1.08,6.021,5.276,100.0,0.662,St George’s Anglican Church,32.06,244,91,244
+11124,Ibn Sina,ابن سينا,Le Bardo,Tunis,0.28,3100,3199,11613.46,3.22,0.96,7.333,6.302,100.0,0.648,St George’s Anglican Church,30.83,248,57,260
+11125,Khaznadar,خزندار,Le Bardo,Tunis,1.06,10733,11074,10483.17,3.17,1.14,5.858,4.695,100.0,0.336,St George’s Anglican Church,53.99,163,139,183
+11126,Ksar - Said 2,قصر سعيد 2,Le Bardo,Tunis,0.33,3281,3388,10299.35,3.27,0.86,7.041,5.838,100.0,0.966,St George’s Anglican Church,30.67,251,98,251
+11127,Ksar El Bortal,قصر البرطال,Le Bardo,Tunis,0.54,5725,5914,10964.45,3.29,0.86,6.755,5.587,100.0,1.249,St George’s Anglican Church,42.18,204,86,204
+11128,Ksar-Said,قصر سعيد,Le Bardo,Tunis,0.78,6754,6971,8932.13,3.21,0.87,5.703,4.806,100.0,0.772,St George’s Anglican Church,43.1,201,198,213
+11129,Bir El Helou,بير لحلو,Le Kram,Tunis,0.36,6309,6516,17987.74,3.27,1.14,3.996,3.298,100.0,0.741,"Church of St Augustine and St Fidelis, La Goulette",35.12,230,73,231
+11130,El Bouhaira,البحيرة,Le Kram,Tunis,4.05,26377,27208,6717.81,3.15,1.02,6.198,4.316,100.0,2.981,"Church of St Augustine and St Fidelis, La Goulette",67.18,96,96,239
+11131,Erriadh,الرياض,Le Kram,Tunis,0.91,14619,15093,16630.5,3.24,1.1,3.244,2.614,79.8,0.498,"Church of St Augustine and St Fidelis, La Goulette",49.85,178,100,178
+11132,Le Kram Est,كرم الشرقية,Le Kram,Tunis,0.58,8184,8444,14581.79,3.18,1.11,2.867,2.645,39.74,0.295,"Church of St Augustine and St Fidelis, La Goulette",37.42,220,164,256
+11133,Le Kram Ouest,الكرم الغربية,Le Kram,Tunis,0.51,6388,6598,12912.16,3.29,1.0,3.896,2.803,100.0,1.233,"Church of St Augustine and St Fidelis, La Goulette",35.12,231,144,238
+11134,Sidi Amor,سيدي عمر,Le Kram,Tunis,1.45,8738,9028,6236.93,3.32,1.05,5.085,3.518,100.0,1.682,"Church of St Augustine and St Fidelis, La Goulette",47.09,187,105,269
+11135,Sidi Fredj,سيدي فرج,Le Kram,Tunis,1.82,17388,17957,9839.76,3.28,0.98,7.401,5.372,100.0,4.485,"Church of St Augustine and St Fidelis, La Goulette",67.18,95,64,109
+11136,Bab Benat,باب البنات,Médina,Tunis,0.1,1302,1343,14101.6,3.12,1.21,1.322,0.724,0.0,1.097,St George’s Anglican Church,4.14,319,231,327
+11137,Bab Mnara,باب المنارة,Médina,Tunis,0.29,2842,2935,9971.26,3.28,1.21,2.048,1.094,0.0,1.161,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),11.5,301,272,301
+11138,El Assouak,الأسواق,Médina,Tunis,0.13,1412,1457,10837.2,3.18,1.21,1.596,0.705,0.0,0.982,St George’s Anglican Church,5.67,315,268,317
+11139,El Hafsia,الحفصية,Médina,Tunis,0.11,1209,1247,11247.22,3.2,1.21,0.687,0.304,0.0,0.8,St George’s Anglican Church,1.07,327,276,327
+11140,El Sabaghine,الصباغين,Médina,Tunis,0.08,1001,1033,12988.62,3.23,1.26,1.716,0.534,0.0,0.737,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),4.29,318,225,327
+11141,El Taoufik,التوفيق,Médina,Tunis,0.23,1570,1624,7009.98,3.42,1.21,1.7,1.043,0.0,1.048,St George’s Anglican Church,7.06,310,269,311
+11142,El Zraria,الزرارعية,Médina,Tunis,0.13,1622,1673,12881.06,3.15,1.28,0.836,0.285,0.0,0.749,St George’s Anglican Church,3.83,322,258,325
+11143,La Medina,المدينة,Médina,Tunis,0.1,1304,1346,13886.01,3.21,1.21,1.014,0.555,0.0,0.929,St George’s Anglican Church,2.61,325,246,325
+11144,Sidi Ali Azouz,سيدي علي عزوز,Médina,Tunis,0.08,793,818,10315.76,,1.3,0.66,0.478,0.0,0.674,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),,,,
+11145,Sidi Boumendil,سيدي بومنديل,Médina,Tunis,0.06,793,819,13058.05,,1.33,0.408,0.326,0.0,0.52,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),,,,
+11146,Souk El Nhes,سوق النحاس,Médina,Tunis,0.08,1006,1038,12631.63,3.2,1.21,1.188,0.492,0.0,1.046,St George’s Anglican Church,2.3,326,253,326
+11147,Tourbet El Bey,تربة الباي,Médina,Tunis,0.11,1140,1178,10737.46,3.28,1.21,1.869,0.727,0.0,0.936,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),5.06,317,264,323
+11148,Abulkacem Ech-Chebbi,أبو القاسم الشابي,Sidi El Béchir,Tunis,0.41,4213,4347,10556.9,3.17,0.93,1.822,1.128,0.0,1.183,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),18.56,285,271,303
+11149,Farhat Hached,فرحات حشاد,Sidi El Béchir,Tunis,0.69,6135,6337,9131.42,3.29,0.89,2.521,1.725,9.02,1.527,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),29.29,261,215,278
+11150,Maakel Ezzaim,معقل الزعيم,Sidi El Béchir,Tunis,0.3,3523,3634,11972.24,3.16,1.04,2.127,1.136,0.0,1.132,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),15.8,293,240,309
+11151,Saida Manoubia,السيدة المنوبية,Sidi El Béchir,Tunis,0.4,4384,4534,11198.63,3.42,0.97,2.833,1.849,25.58,1.861,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),22.55,275,195,277
+11152,Sidi El Bechir,سيدي البشير,Sidi El Béchir,Tunis,0.73,3609,3719,5062.48,3.03,1.03,1.097,0.674,5.58,0.568,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),12.88,300,300,324
+11153,Sidi Mansour,سيدي منصور,Sidi El Béchir,Tunis,0.16,2335,2410,14770.99,3.23,0.92,1.338,0.72,0.0,0.807,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),8.28,307,218,310
+11154,14 Janvier,14جانفي,Sidi Hassine,Tunis,1.41,12795,13218,9385.59,3.31,0.96,8.797,7.837,100.0,1.522,St George’s Anglican Church,67.94,87,45,87
+11155,20 Mars,20مارس,Sidi Hassine,Tunis,3.67,15862,16385,4458.92,3.3,1.06,10.395,8.473,100.0,3.359,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),74.69,56,33,138
+11156,25 Juillet,25جويلية,Sidi Hassine,Tunis,1.37,7578,7811,5718.52,3.08,1.21,10.627,8.009,100.0,3.919,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),61.66,125,97,190
+11157,Attar,عطار,Sidi Hassine,Tunis,0.95,8415,8687,9156.83,3.23,1.04,8.894,7.444,100.0,2.195,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),59.36,134,65,135
+11158,Borj Chakir,برج شكير,Sidi Hassine,Tunis,24.5,32747,33783,1379.11,3.17,0.79,10.681,9.551,100.0,2.336,St George’s Anglican Church,82.36,19,13,245
+11159,Byrine,بيرين,Sidi Hassine,Tunis,20.36,17265,17850,876.81,3.39,0.31,14.91,11.649,100.0,7.231,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),80.67,27,14,227
+11160,El Jaiara,الجيارة,Sidi Hassine,Tunis,1.14,11797,12174,10722.38,3.19,0.8,8.085,7.205,100.0,0.772,St George’s Anglican Church,63.96,114,55,122
+11161,Meghiret Inzel,المغيرة إنزال,Sidi Hassine,Tunis,9.69,13864,14308,1476.84,3.2,0.67,13.366,9.435,100.0,6.361,Reformed Church of Tunisia (Protestant Church of Christ the Redeemer),76.53,49,49,219
+11162,Sidi Hassine,سيدي حسين,Sidi Hassine,Tunis,1.36,8340,8595,6329.09,3.06,0.82,7.571,6.502,100.0,1.005,St George’s Anglican Church,54.91,158,152,232
