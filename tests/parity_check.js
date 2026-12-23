@@ -1,4 +1,4 @@
-// Checks that the New York, Singapore, Seoul, Sydney, Toronto, Dublin, Paris (English and French), Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
+// Checks that the New York, Singapore, Seoul, Sydney, Toronto, Dublin, Johannesburg, Paris (English and French), Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
 // that the London map introduced on 10, 11 and 18 December 2026:
 //   1. a × in the map legend turns the area colours off, and "No colours" is the first choice of measure;
 //   2. turning the colours off also clears a second comparison measure;
@@ -111,6 +111,25 @@ const CITIES={
   ok(await p.evaluate(()=>D.cong.every(c=>c.p!='area'||!c.a)),'no street address is shown for a church placed at its electoral division centre');
   ok(await p.evaluate(()=>!/(\+353|\b0)\s?8[35-9][\s-]?\d{3}[\s-]?\d{4}\b|@[a-z0-9-]+\.[a-z]/i.test(JSON.stringify(D.cong.map(c=>[c.n,c.a,c.dn,c.w,c.sub])))),'no mobile number or e-mail address in the church data');
   ok(await p.evaluate(()=>!/jehov|latter|new apostolic|christian science|unitarian|quaker|friends meeting/i.test(D.cong.map(c=>c.n).join('|'))),'no non-mainstream group is listed');
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}},
+ async johannesburg(b,base){const {p,errs}=await open(b,base,'/johannesburg/');
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','inf');ok(/Comparing with/.test(await text(p,'#wlegend')),'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','inf');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb','Soweto');ok(/still count all [\d,]+ churches, not only the [\d,]+ in your list/.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','unemp');ok(/not affected by your filters/.test(await text(p,'#wlegend')),'legend says census colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(/in the middle Johannesburg ward/.test(await text(p,'#card .refline')),'area card gives the middle local area');
+  ok(/Rank range/.test(await text(p,'#card')),'area card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>D.cong.every(c=>c.ti!='v'||!c.a)),'no street address is shown for a church known only from a business listing');
+  ok(await p.evaluate(()=>!/(\+27|\b0)\s?[6-8]\d[\s-]?\d{3}[\s-]?\d{4}\b|@[a-z0-9-]+\.[a-z]/i.test(JSON.stringify(D.cong.map(c=>[c.n,c.a,c.dn,c.w,c.sub])))),'no mobile number or e-mail address in the church data');
+  ok(await p.evaluate(()=>!/jehov|latter|new apostolic|old apostolic|christian science|unitarian|christadelph|shembe|nazareth baptist|iglesia ni cristo|shincheonji/i.test(D.cong.map(c=>c.n).join('|'))),'no non-mainstream group is listed');
   await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
   await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
   return {p,errs}},
