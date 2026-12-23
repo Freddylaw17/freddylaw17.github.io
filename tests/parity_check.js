@@ -1,4 +1,4 @@
-// Checks that the New York, Singapore, Seoul, Sydney, Toronto, Paris (English and French), Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Mexico City (English and Spanish), Lisbon (English and Portuguese), Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
+// Checks that the New York, Singapore, Seoul, Sydney, Toronto, Paris (English and French), Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
 // that the London map introduced on 10, 11 and 18 December 2026:
 //   1. a × in the map legend turns the area colours off, and "No colours" is the first choice of measure;
 //   2. turning the colours off also clears a second comparison measure;
@@ -110,6 +110,8 @@ const CITIES={
  async lisbon_pt(b,base){return lisbonCheck(b,base,'/lisbon/pt/','Lisboa',/continuam a contar todas as [\d\s\u00a0]+ igrejas, não só as [\d\s\u00a0]+ da sua lista/,/não mudam com os filtros/,/na freguesia mediana/,/Intervalo de posições/,/lisbon\/(#.*)?$/,/\b(churches|church list|not placed|residents|Show|Hide|Parish|Municipality|listed)\b/)},
  async madrid(b,base){return madridCheck(b,base,'/madrid/',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle area/,/Rank range/,/madrid\/es\/$/,null)},
  async madrid_es(b,base){return madridCheck(b,base,'/madrid/es/',/siguen contando las [\d.]+ iglesias, no solo las [\d.]+ de su lista/,/no cambian con los filtros/,/en la zona central/,/Intervalo de puestos/,/madrid\/$/,/\b(churches|church list|not placed|residents|Show|Hide|District|Neighbourhood|listed)\b/)},
+ async milan(b,base){return milanCheck(b,base,'/milan/',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle area/,/Rank range/,/milan\/it\/(#.*)?$/,null)},
+ async milan_it(b,base){return milanCheck(b,base,'/milan/it/',/contano comunque tutte le [\d.]+ chiese, non solo le [\d.]+ del tuo elenco/,/non cambiano con i filtri/,/nella zona centrale/,/Intervallo di posizione/,/milan\/(#.*)?$/,/\b(churches|church list|not placed|residents|Show|Hide|District|Neighbourhood|listed)\b/)},
  async mexico_city(b,base){return mexicoCheck(b,base,'/mexico-city/',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle neighbourhood/,/Rank range/,/mexico-city\/es\/#/,null)},
  async mexico_city_es(b,base){return mexicoCheck(b,base,'/mexico-city/es/',/siguen contando las [\d,]+ iglesias, no solo las [\d,]+ de su lista/,/filtros no (cambian|los cambian)/,/en la zona mediana/,/Rango de posiciones/,/mexico-city\/#/,/\b(churches|church list|not placed|residents|Show|Hide|Neighbourhood|listed)\b/)},
  async paris_fr(b,base){const {p,errs}=await open(b,base,'/paris/fr/');
@@ -307,10 +309,32 @@ async function lisbonCheck(b,base,url,mun,reAll,reFilt,reMid,reRange,reOther,reE
   await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
   return {p,errs}}
 
+async function milanCheck(b,base,url,reAll,reFilt,reMid,reRange,reOther,reEnglish){const {p,errs}=await open(b,base,url);
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','pov');ok(await p.$('#wm2off')!==null,'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','pov');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb','Municipio 4');ok(reAll.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','pov');ok(reFilt.test(await text(p,'#wlegend')),'legend says area colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(reMid.test(await text(p,'#card .refline')),'district card gives the middle district');
+  ok(reRange.test(await text(p,'#card')),'district card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>!/\+39\s?3\d{2}|\b3\d{2}[\s.]?\d{3}[\s.]?\d{3,4}\b|[\w.-]+@[\w-]+\.[a-z]{2,}/i.test(JSON.stringify(D.cong.map(c=>[c.n,c.a,c.dn,c.w])))),'no mobile number or e-mail address in the church data');
+  ok(await p.evaluate(()=>!/jehov|geova|latter|ultimi giorni|neo.?apostolic|new apostolic|christian science|scienza cristiana|nel nome di ges|ministeriale di ges|pentecostale unita|unitariani|kimbangu/i.test(D.cong.map(c=>c.n).join('|'))),'no non-mainstream group is listed');
+  ok(reOther.test(await p.$eval('#langsw',a=>a.href)),'language button links to the other version');
+  await p.evaluate(()=>location.hash='#v=map');await p.waitForTimeout(300);ok(/#/.test(await p.$eval('#langsw',a=>a.href)),'language button keeps the map view');
+  if(reEnglish){for(const v of ['map','find','about']){await p.evaluate(v=>setView(v),v);await p.waitForTimeout(200);const t=await p.evaluate(()=>document.querySelector('header').innerText+' '+document.querySelector(S.view=='map'?'.side':S.view=='find'?'#findIn':'#aboutIn').innerText);ok(!reEnglish.test(t),'no leftover English on the Italian '+v+' view'+(reEnglish.test(t)?': '+t.match(reEnglish)[0]:''))}await p.evaluate(()=>setView('map'))}
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','chiesa');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}}
+
 (async()=>{const s=await serve(),base='http://127.0.0.1:'+s.address().port,b=await chromium.launch();
  for(const [city,run] of Object.entries(CITIES)){console.log(city);
   try{const {p,errs}=await run(b,base);const ev=await events(p);
    for(const e of ['search','select_content','export_image','share'])ok(ev.includes(e),'usage event "'+e+'" is sent');
    ok(!errs.length,'no JavaScript error'+(errs.length?': '+errs[0]:''));await p.close()}
   catch(e){ok(false,city+' check stopped: '+e.message.split('\n')[0])}}
- await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Seoul (Korean and English), Sydney, Toronto, Paris, Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Mexico City (English and Spanish), Lisbon (English and Portuguese), Tokyo, Shenzhen');process.exit(fails?1:0)})();
+ await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Seoul (Korean and English), Sydney, Toronto, Paris, Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Tokyo, Shenzhen');process.exit(fails?1:0)})();
