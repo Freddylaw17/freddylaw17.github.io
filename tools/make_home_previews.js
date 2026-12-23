@@ -44,6 +44,7 @@ const CITIES={
  helsinki:{page:'helsinki/',name:'Helsinki',areas:'147 areas · 8 districts',bounds:[[60.14,24.82],[60.30,25.26]],legend:'Church Presence Gap Index',attr:'City of Helsinki · Wikidata · Overture Maps · © OpenStreetMap contributors'},
  prague:{page:'prague/',name:'Prague',areas:'131 areas · 22 districts',legend:'Church Presence Gap Index',attr:'ČSÚ · ČÚZK · Archdiocese of Prague · Overture Maps · © OpenStreetMap contributors'},
  athens:{page:'athens/',name:'Athens',areas:'102 areas · Attica',bounds:[[37.62,23.08],[38.36,24.14]],legend:'Church Presence Gap Index',attr:'ELSTAT 2021 census · Eurostat census grid · Overture Maps · Wikidata · © OpenStreetMap contributors'},
+ kyiv:{page:'kyiv/',name:'Kyiv',areas:'107 areas · 10 districts',legend:'Church Presence Gap Index',attr:'Derzhstat · WorldPop · Wikipedia list of Kyiv churches · Overture Maps · © OpenStreetMap contributors'},
  bucharest:{page:'bucharest/',name:'Bucharest',areas:'133 areas · 6 sectors and Ilfov',legend:'Church Presence Gap Index',attr:'INS · Eurostat census grid · Archdiocese of Bucharest · CIMEC · Overture Maps · © OpenStreetMap contributors'},
  budapest:{page:'budapest/',name:'Budapest',areas:'203 neighbourhoods',legend:'Church Presence Gap Index',attr:'KSH · Eurostat census grid · miserend.hu · church lists · Overture Maps · © OpenStreetMap contributors'},
  warsaw:{page:'warsaw/',name:'Warsaw',areas:'143 areas · 18 districts',legend:'Church Presence Gap Index',attr:'GUS · Archdiocese of Warsaw · Wikidata · © OpenStreetMap contributors'},
