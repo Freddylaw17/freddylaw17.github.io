@@ -113,8 +113,9 @@ wn = lambda w: w['ward_ja'] if L == 'ja' else w['ward_en']
 an = lambda k_: AFF[k_][1 if L == 'ja' else 0]
 nn = lambda c: NAT[c][1 if L == 'ja' else 0]
 lang_name = lambda l: {'Nepali': 'ネパール語', 'Burmese': 'ミャンマー語', **LANG}.get(l, l) if L == 'ja' else l
-GTAG = ("<!-- Google tag --><script async src=\"https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8\"></script><script>window.dataLayer=window.dataLayer||[];"
-        "function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script>")
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2] / 'tools'))
+from analytics import TRACK as GTAG  # site analytics rule (README "Privacy and analytics")
 FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform'
 CSS = """:root{--ink:#17192a;--muted:#555a70;--line:#dfe1ea;--accent:#3b2a8c;--bg:#f6f6fa}
 *{box-sizing:border-box}body{margin:0;font:16px/1.7 "Public Sans",system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff}
