@@ -21,6 +21,7 @@ const CITIES={
  brussels:{page:'brussels/',name:'Brussels',areas:'145 neighbourhoods',legend:'Church Presence Gap Index',attr:'Statbel · IBSA/perspective.brussels · Eurostat · WorldPop · CACPE · © OpenStreetMap contributors'},
  amsterdam:{page:'amsterdam/',name:'Amsterdam',size:66,areas:'110 districts',legend:'Church Presence Gap Index',attr:'CBS · Kadaster/PDOK · church lists · © OpenStreetMap contributors'},
  'mexico-city':{page:'mexico-city/',name:'Mexico City',areas:'2,453 neighbourhoods',legend:'Church Presence Gap Index',attr:'INEGI (Census 2020, DENUE, Marco Geoestadístico) · © OpenStreetMap contributors'},
+ lisbon:{page:'lisbon/',name:'Lisbon',areas:'118 parishes',legend:'Church Presence Gap Index',attr:'INE (Census 2021) · GCatholic.org · Overture Maps · © OpenStreetMap contributors'},
  madrid:{page:'madrid/',name:'Madrid',areas:'131 neighbourhoods',legend:'Church Presence Gap Index',attr:'Ayuntamiento de Madrid · INE · Archdiocese · RER · © OpenStreetMap contributors'},
  istanbul:{page:'istanbul/',name:'Istanbul',areas:'963 neighbourhoods',legend:'Distance to a church',attr:'TÜİK via citypopulation.de · TeK · © OpenStreetMap contributors',resOnly:true},
  toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},

@@ -1,4 +1,4 @@
-name: Map parity checks (New York, Singapore, Seoul, Sydney, Amsterdam, Brussels, Tokyo, Shenzhen)
+name: Map parity checks (New York, Singapore, Seoul, Sydney, Amsterdam, Brussels, Lisbon, Tokyo, Shenzhen)
 on:
   push:
     branches: [main]
@@ -13,6 +13,9 @@ on:
       - 'brussels/index.html'
       - 'brussels/fr/index.html'
       - 'brussels/nl/index.html'
+      - 'lisbon/index.html'
+      - 'lisbon/pt/index.html'
+      - 'lisbon/d.js'
       - 'tokyo/app.js'
       - 'tokyo/index.html'
       - 'shenzhen/index.html'
@@ -31,6 +34,9 @@ on:
       - 'brussels/index.html'
       - 'brussels/fr/index.html'
       - 'brussels/nl/index.html'
+      - 'lisbon/index.html'
+      - 'lisbon/pt/index.html'
+      - 'lisbon/d.js'
       - 'tokyo/app.js'
       - 'tokyo/index.html'
       - 'shenzhen/index.html'
