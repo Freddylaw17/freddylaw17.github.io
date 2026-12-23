@@ -18,6 +18,7 @@ Fixes (phones only, max-width 860px; desktop is pixel-identical):
  8. Side-panel tabs ("Churches abroad") stay on one line.
  9. A page with two or more language versions (Brussels) gets one globe button with a language menu.
 10. View tabs shrink their text (down to 11 px, language button to its code) until they fit, then wrap, whatever font the phone has.
+11. The notice's More/Less button is in the page language (any language missing from the list L falls back to English and fails tests/phone_check.js).
 Usage: python3 phone_fix.py path/to/index.html [...]
 """
 import re, sys
@@ -63,7 +64,7 @@ CSS = r"""<style id="phonefix">
 JS = r"""<script id="phonefix-js">
 (function(){
  var mq=matchMedia('(max-width:860px)');
- var L={en:['More','Less'],es:['Más','Menos'],tr:['Devamı','Daha az'],pt:['Mais','Menos'],fr:['Plus','Moins'],de:['Mehr','Weniger'],nl:['Meer','Minder'],it:['Altro','Meno'],ru:['Ещё','Свернуть'],id:['Lainnya','Tutup'],th:['เพิ่มเติม','ย่อ'],zh:['更多','收起']};
+ var L={en:['More','Less'],es:['Más','Menos'],tr:['Devamı','Daha az'],pt:['Mais','Menos'],fr:['Plus','Moins'],de:['Mehr','Weniger'],nl:['Meer','Minder'],it:['Altro','Meno'],ru:['Ещё','Свернуть'],id:['Lainnya','Tutup'],th:['เพิ่มเติม','ย่อ'],zh:['更多','收起'],ko:['더 보기','접기'],ja:['もっと見る','閉じる'],pl:['Więcej','Mniej'],am:['ተጨማሪ','ዝጋ'],ar:['المزيد','أقل'],sw:['Zaidi','Funga'],ms:['Lagi','Tutup'],hi:['और','कम'],vi:['Thêm','Thu gọn'],uk:['Більше','Менше'],el:['Περισσότερα','Λιγότερα'],he:['עוד','פחות'],fa:['بیشتر','کمتر'],sv:['Mer','Mindre'],da:['Mere','Mindre'],no:['Mer','Mindre'],nb:['Mer','Mindre'],fi:['Lisää','Vähemmän'],cs:['Více','Méně'],hu:['Több','Kevesebb'],ro:['Mai mult','Mai puțin'],yo:['Síwájú sí','Dín kù'],ha:['Ƙari','Rage'],zu:['Okwengeziwe','Okuncane'],af:['Meer','Minder'],tl:['Higit pa','Mas kaunti'],bn:['আরও','কম'],ur:['مزید','کم']};
  var lang=(document.documentElement.lang||'en').slice(0,2).toLowerCase(), T=L[lang]||L.en;
  // 1. compact header buttons
  document.querySelectorAll('.uxhdr a.uxcopy').forEach(function(a){
