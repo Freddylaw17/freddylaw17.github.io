@@ -804,7 +804,31 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 }
 .card button.lnk{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer;font:inherit;text-align:left}
 </style>
-<!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script><body>
+<!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script><style id="phonefix">
+@media (max-width:860px){
+ .uxhdr{display:flex;flex-wrap:nowrap!important;gap:6px;align-items:stretch}
+ .uxhdr .views{flex:1 1 auto;min-width:0}
+ .uxhdr .views button{flex:1 1 auto;padding:8px 3px;font-size:13px;min-width:0}
+ .uxhdr .uxcopy{flex:0 0 auto;min-width:40px;min-height:40px;padding:0 8px;font-size:0!important;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+ .uxhdr a.uxcopy{padding:0 6px}
+ .uxhdr a.uxcopy::before{content:attr(data-short);font-size:13px}
+ .uxhdr .views{gap:0;padding:3px}
+ .uxhdr #uxcopy::before{content:"\1F517";font-size:16px}
+ .uxhdr #uxcopy.pf-done::before{content:"\2713";font-size:16px}
+ .uxhdr #uxcopy.pf-bad::before{content:"\2715";font-size:16px}
+ .mapbtns{right:52px;flex-wrap:wrap;gap:6px}
+ .mapbtns .pill{white-space:nowrap;padding:7px 11px;font-size:13px}
+ .wlegend{overflow:auto}
+ .card{z-index:1001}
+ .zoomhint{max-width:calc(100% - 16px);white-space:normal;line-height:1.25;width:max-content}
+ .zoomhint button{white-space:nowrap;flex:0 0 auto}
+ .uxtab{white-space:nowrap;font-size:13px;padding-left:4px;padding-right:4px}
+ .notice.pf-clamp .pf-ntxt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .notice .pf-more{border:0;background:none;color:#402a00;font:inherit;font-weight:700;text-decoration:underline;padding:6px 0 0;min-height:32px;cursor:pointer}
+}
+@media (max-width:370px){ .uxhdr .views button{font-size:12px} }
+</style>
+<body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>İstanbul Kiliseleri ve İstanbul Verileri</h1><p>İstanbul’da kamuya açık bir kaynağı olan 175 kilisenin ücretsiz, açık haritası: Rum, Rus, Bulgar ve Romen Ortodoks; Ermeni, Süryani ve Kıpti; Katolik, Anglikan ve Protestan. Renkler İstanbul’un 963 mahallesini nüfusa, büyümeye ve en yakın kiliseye uzaklığa göre gösterir.</p><p>Boşlukları belirtilmiş, kaynaklı bir rehberdir; sayım değildir. Etkileşimli harita JavaScript gerektirir.</p><p><a href="/london/">Londra kilise haritası</a> · <a href="/">Church Maps</a> · Hazırlayan: Freddy Law.</p><p class="seo-links"><a href="/istanbul/tr/facts/">Temel bilgiler</a> · <a href="/istanbul/tr/churches/">Kiliselerin tam listesi</a> · <a href="/istanbul/data/istanbul_churches.csv">istanbul_churches.csv</a> · <a href="/istanbul/data/istanbul_churches.geojson">istanbul_churches.geojson</a> · <a href="/istanbul/data/istanbul_neighbourhoods.csv">istanbul_neighbourhoods.csv</a></p></div></noscript>
 <div class="shell" id="shell">
 <header class="topbar">
@@ -1168,5 +1192,50 @@ function hash(){if(!ready)return;const p=new URLSearchParams();if(S.view!='map')
 
 </script>
 <script src="../../vendor/track.js" data-map="Istanbul"></script>
+<script id="phonefix-js">
+(function(){
+ var mq=matchMedia('(max-width:860px)');
+ var L={en:['More','Less'],es:['Más','Menos'],tr:['Devamı','Daha az'],pt:['Mais','Menos'],fr:['Plus','Moins'],de:['Mehr','Weniger'],nl:['Meer','Minder'],it:['Altro','Meno'],ru:['Ещё','Свернуть'],id:['Lainnya','Tutup'],th:['เพิ่มเติม','ย่อ'],zh:['更多','收起']};
+ var lang=(document.documentElement.lang||'en').slice(0,2).toLowerCase(), T=L[lang]||L.en;
+ // 1. compact header buttons
+ document.querySelectorAll('.uxhdr a.uxcopy').forEach(function(a){
+   var h=(a.getAttribute('hreflang')||a.getAttribute('lang')||'').slice(0,2).toUpperCase();
+   a.setAttribute('data-short','\uD83C\uDF10 '+(h||a.textContent.trim().slice(0,2)));
+   if(!a.getAttribute('aria-label'))a.setAttribute('aria-label',a.textContent.trim());
+ });
+ var cp=document.getElementById('uxcopy');
+ if(cp){ var o=cp.textContent.trim(); cp.title=cp.title||o;
+   new MutationObserver(function(){var t=cp.textContent.trim(), bad=/fail|error|no se pudo|başarısız|yapılamadı/i.test(t);
+     cp.classList.toggle('pf-done',t!==o&&!bad); cp.classList.toggle('pf-bad',bad);}).observe(cp,{childList:true,characterData:true,subtree:true}); }
+ // 5. notice: 3 lines + More/Less
+ var n=document.querySelector('.notice');
+ if(n&&!n.querySelector('.pf-ntxt')){
+   var w=document.createElement('span'); w.className='pf-ntxt';
+   while(n.firstChild)w.appendChild(n.firstChild); n.appendChild(w);
+   var b=document.createElement('button'); b.type='button'; b.className='pf-more'; b.hidden=true; b.setAttribute('aria-expanded','false'); n.appendChild(b);
+   var open=false;
+   b.onclick=function(){open=!open; n.classList.toggle('pf-clamp',!open); b.textContent=open?T[1]:T[0]; b.setAttribute('aria-expanded',open); fit();};
+   var clamp=function(){ if(!mq.matches){n.classList.remove('pf-clamp');b.hidden=true;return;}
+     if(open)return; n.classList.add('pf-clamp'); b.textContent=T[0]; b.hidden=!(w.scrollHeight>w.clientHeight+2); };
+   clamp(); setTimeout(clamp,800); mq.addEventListener('change',clamp); addEventListener('resize',clamp);
+ }
+ // 3. legend above the map buttons
+ var main=document.querySelector('.main'), lg=document.querySelector('.wlegend'), mb=document.querySelector('.mapbtns');
+ function fit(){
+   if(!main||!lg||!mb)return;
+   if(!mq.matches){lg.style.bottom='';lg.style.maxHeight='';return;}
+   var M=main.getBoundingClientRect(), B=mb.getBoundingClientRect();
+   if(!B.height)return;
+   var bottom=Math.round(M.bottom-B.top+8);
+   lg.style.bottom=bottom+'px';
+   var zh=document.getElementById('zoomhint'), top=8;
+   if(zh&&!zh.hidden&&zh.offsetHeight)top=zh.getBoundingClientRect().bottom-M.top+8;
+   lg.style.maxHeight=Math.max(120,Math.round(M.height-bottom-top))+'px';
+ }
+ if(window.ResizeObserver){var ro=new ResizeObserver(fit); main&&ro.observe(main); mb&&ro.observe(mb);}
+ var zh=document.getElementById('zoomhint'); if(zh)new MutationObserver(fit).observe(zh,{attributes:true});
+ addEventListener('resize',fit); mq.addEventListener('change',fit); setTimeout(fit,300); setTimeout(fit,1500); fit();
+})();
+</script>
 </body>
 </html>
