@@ -1,0 +1,474 @@
+area_id,area,area_ar,district,district_pcode,residents_estimate_2025,area_km2,residents_per_km2,district_idp_per_100,straight_km_nearest_public_church,nearest_public_church,origin_lat,origin_lon
+S001,Al-Abhar,الأبهر,Old City,YE1301,3444,0.02,198662.4,3.1,304.2,"St Michael Church, Assab (Eritrea)",15.35181,44.21263
+S002,Al-Abzr,الأبزر,Old City,YE1301,6469,0.06,104425.7,3.1,304.9,"St Michael Church, Assab (Eritrea)",15.35443,44.22008
+S003,Al-Almi,العلمي,Old City,YE1301,3789,0.03,108406.4,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35751,44.21148
+S004,Al-Bakiria,البكيرية,Old City,YE1301,14517,0.15,95991.2,3.1,305.2,"St Michael Church, Assab (Eritrea)",15.35712,44.22013
+S005,Al-Daf'a,الدفعى,Old City,YE1301,987,0.02,60399.0,3.1,304.1,"St Michael Church, Assab (Eritrea)",15.35292,44.20792
+S006,Al-Dar al-Jadid,الدار الجديد,Old City,YE1301,1015,0.01,75193.4,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35292,44.21125
+S007,Al-Darb,الدرب,Old City,YE1301,924,0.02,57598.4,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35458,44.20958
+S008,Al-Fulayhi,الفليحي,Old City,YE1301,859,0.02,37946.4,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35708,44.21292
+S009,Al-Ghazali,الغزالي,Old City,YE1301,981,0.02,62828.2,3.1,304.4,"St Michael Church, Assab (Eritrea)",15.35542,44.20958
+S010,Al-Hamida,الحميدى,Old City,YE1301,4376,0.03,165425.8,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35249,44.21584
+S011,Al-Harqan,الحرقان,Old City,YE1301,2127,0.04,55759.4,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35916,44.20792
+S012,Al-Hasusa,الحسوسة,Old City,YE1301,2254,0.03,77226.0,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35208,44.21417
+S013,Al-Jadid,الجديد,Old City,YE1301,2321,0.01,172527.1,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35292,44.2125
+S014,Al-Jala,الجلاء,Old City,YE1301,3977,0.04,91660.0,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35663,44.21001
+S015,Al-Jarafa,الجرافة,Old City,YE1301,0,0.01,0.0,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35458,44.2122
+S016,Al-Juafa,الجوافة,Old City,YE1301,0,0.01,0.0,3.1,304.6,"St Michael Church, Assab (Eritrea)",15.35555,44.21211
+S017,Al-Kharaja,الخارجة,Old City,YE1301,4375,0.06,72973.8,3.1,305.3,"St Michael Church, Assab (Eritrea)",15.36007,44.21765
+S018,Al-Kharraz,الخراز,Old City,YE1301,0,0.02,0.0,3.1,304.4,"St Michael Church, Assab (Eritrea)",15.35482,44.21117
+S019,Al-Madhhab,المذهب,Old City,YE1301,0,0.01,0.0,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35413,44.21711
+S020,Al-Madrasa,المدرسة,Old City,YE1301,2558,0.01,193676.5,3.1,305.1,"St Michael Church, Assab (Eritrea)",15.35875,44.21666
+S021,Al-Maftun,المفتون,Old City,YE1301,991,0.01,76689.4,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35625,44.21375
+S022,Al-Mansura,المنصورة,Old City,YE1301,4393,0.03,147784.6,3.1,304.0,"St Michael Church, Assab (Eritrea)",15.35249,44.2067
+S023,Al-Masbagha,المصباغة,Old City,YE1301,0,0.01,0.0,3.1,304.8,"St Michael Church, Assab (Eritrea)",15.35485,44.21706
+S024,Al-Midan,الميدان,Old City,YE1301,3227,0.02,213204.1,3.1,304.8,"St Michael Church, Assab (Eritrea)",15.35653,44.21487
+S025,Al-Nahrayn,النهرين,Old City,YE1301,1172,0.03,43759.1,3.1,304.4,"St Michael Church, Assab (Eritrea)",15.35625,44.20875
+S026,Al-Qasimi,القاسمي,Old City,YE1301,1831,0.02,73302.6,3.1,304.1,"St Michael Church, Assab (Eritrea)",15.3509,44.21208
+S027,Al-Qazali,القزالي,Old City,YE1301,0,0.02,0.0,3.1,304.6,"St Michael Church, Assab (Eritrea)",15.35634,44.21191
+S028,Al-Shahidin,الشهيدين,Old City,YE1301,2188,0.01,200312.8,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35542,44.21503
+S029,Al-Shara'i al-Sharqi,الشراعي الشرقي,Old City,YE1301,5405,0.07,80103.8,3.1,303.8,"St Michael Church, Assab (Eritrea)",15.34994,44.20811
+S030,Al-Tabari,الطبري,Old City,YE1301,3564,0.04,87959.4,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35708,44.20788
+S031,Al-Tawashi,الطواشي,Old City,YE1301,1131,0.01,196276.5,3.1,305.0,"St Michael Church, Assab (Eritrea)",15.35792,44.21542
+S032,Al-Washali,الوشلي,Old City,YE1301,885,0.02,47691.3,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35375,44.21125
+S033,Al-Zumar,الزمر,Old City,YE1301,1923,0.02,96220.6,3.1,304.9,"St Michael Church, Assab (Eritrea)",15.35792,44.21421
+S034,Aqbl,عقبل,Old City,YE1301,0,0.01,0.0,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35495,44.21614
+S035,Aqil,عقيل,Old City,YE1301,0,0.01,0.0,3.1,304.8,"St Michael Church, Assab (Eritrea)",15.35541,44.21589
+S036,Bab Shu'ub,باب شعوب,Old City,YE1301,4398,0.03,129457.0,3.1,305.0,"St Michael Church, Assab (Eritrea)",15.35918,44.21417
+S037,Bab al-Nahrayn,باب النهرين,Old City,YE1301,0,0.01,0.0,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.3547,44.20867
+S038,Bab al-Sabah,باب السباح,Old City,YE1301,1198,0.02,68228.7,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35542,44.20708
+S039,Bab al-Sabh,باب السبح,Old City,YE1301,1222,0.02,68225.5,3.1,304.2,"St Michael Church, Assab (Eritrea)",15.35458,44.20708
+S040,Bab al-Salam,باب السلام,Old City,YE1301,5267,0.08,66968.4,3.1,304.8,"St Michael Church, Assab (Eritrea)",15.35321,44.22066
+S041,Bab al-Yaman,باب اليمن,Old City,YE1301,1122,0.02,65194.9,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35125,44.21458
+S042,Bahr Rajrj,بحر رجرج,Old City,YE1301,1111,0.02,72542.0,3.1,304.3,"St Michael Church, Assab (Eritrea)",15.35125,44.21542
+S043,Barum,بروم,Old City,YE1301,2988,0.03,90063.4,3.1,304.1,"St Michael Church, Assab (Eritrea)",15.35142,44.21042
+S044,Bir Mansur,بير منصور,Old City,YE1301,0,0.02,0.0,3.1,304.1,"St Michael Church, Assab (Eritrea)",15.3538,44.20741
+S045,Bustan Sharab,بستان شارب,Old City,YE1301,1386,0.03,40280.5,3.1,304.0,"St Michael Church, Assab (Eritrea)",15.35042,44.2108
+S046,Bustan al-Sultan,بستان السلطان,Old City,YE1301,6775,0.05,138191.7,3.1,303.9,"St Michael Church, Assab (Eritrea)",15.35127,44.20754
+S047,Dawud,داود,Old City,YE1301,2188,0.01,152754.7,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35458,44.21335
+S048,Ghurqat al-Qalis,غرقة القليس,Old City,YE1301,0,0.01,0.0,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35402,44.21796
+S049,Harat Nasir,حارة نصير,Old City,YE1301,2558,0.02,168831.6,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35292,44.21835
+S050,Harat Saba,حارة سباء,Old City,YE1301,2397,0.03,85161.5,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35375,44.21417
+S051,Harat al-Madhhab,حارة المذهب,Old City,YE1301,2456,0.02,139422.1,3.1,304.6,"St Michael Church, Assab (Eritrea)",15.35375,44.21584
+S052,Harat al-Madrasa,حارة المدرسة,Old City,YE1301,4129,0.04,93756.8,3.1,305.1,"St Michael Church, Assab (Eritrea)",15.35806,44.21806
+S053,Harat al-Maftun,حارة المفتون,Old City,YE1301,2646,0.02,167895.8,3.1,304.9,"St Michael Church, Assab (Eritrea)",15.35625,44.21668
+S054,Harat al-Tawashi,حارة الطواشي,Old City,YE1301,0,0.01,0.0,3.1,304.9,"St Michael Church, Assab (Eritrea)",15.35654,44.21596
+S055,Harat al-Tushi,حارة الطوشي,Old City,YE1301,1232,0.01,95747.2,3.1,305.1,"St Michael Church, Assab (Eritrea)",15.35792,44.21708
+S056,Khudayr,خضير,Old City,YE1301,0,0.01,0.0,3.1,305.0,"St Michael Church, Assab (Eritrea)",15.3583,44.21579
+S057,Mahmud,محمود,Old City,YE1301,1045,0.01,123492.0,3.1,304.6,"St Michael Church, Assab (Eritrea)",15.35542,44.21292
+S058,Matir,مطير,Old City,YE1301,0,0.01,0.0,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35561,44.21395
+S059,Midan al-Laqia,ميدان اللقية,Old City,YE1301,2372,0.02,132926.8,3.1,304.6,"St Michael Church, Assab (Eritrea)",15.35458,44.21502
+S060,Mu'ammar,معمر,Old City,YE1301,4137,0.06,69396.5,3.1,304.9,"St Michael Church, Assab (Eritrea)",15.35914,44.21236
+S061,Mus,موس,Old City,YE1301,0,0.01,0.0,3.1,304.6,"St Michael Church, Assab (Eritrea)",15.35325,44.21704
+S062,Musa,موسى,Old City,YE1301,0,0.01,0.0,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35197,44.21688
+S063,Nasir,نصير,Old City,YE1301,0,0.01,0.0,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.3532,44.21811
+S064,Qaba al-Mahdi,قبة المهدي,Old City,YE1301,4696,0.03,155158.2,3.1,304.1,"St Michael Church, Assab (Eritrea)",15.35277,44.20902
+S065,Sakra,سكرة,Old City,YE1301,0,0.01,0.0,3.1,304.5,"St Michael Church, Assab (Eritrea)",15.35177,44.21745
+S066,Samra,سمرة,Old City,YE1301,9533,0.08,120198.0,3.1,304.8,"St Michael Church, Assab (Eritrea)",15.35963,44.20971
+S067,Sarha al-Wadi,صرحة الوادي,Old City,YE1301,0,0.01,0.0,3.1,304.9,"St Michael Church, Assab (Eritrea)",15.35736,44.21557
+S068,Shakr,شكر,Old City,YE1301,0,0.02,0.0,3.1,304.2,"St Michael Church, Assab (Eritrea)",15.35331,44.21026
+S069,Shu'ub,شعوب,Old City,YE1301,1042,0.01,69788.4,3.1,305.1,"St Michael Church, Assab (Eritrea)",15.35958,44.21542
+S070,Suq al-Malh,سوق الملح,Old City,YE1301,0,0.01,0.0,3.1,304.7,"St Michael Church, Assab (Eritrea)",15.35413,44.21647
+S071,Talha,طلحة,Old City,YE1301,2092,0.02,104457.5,3.1,304.4,"St Michael Church, Assab (Eritrea)",15.35375,44.21253
+S072,Yasar,ياسر,Old City,YE1301,3953,0.02,205946.8,3.1,304.9,"St Michael Church, Assab (Eritrea)",15.3557,44.21764
+S073,Zabara,زبارة,Old City,YE1301,3402,0.04,95096.0,3.1,305.0,"St Michael Church, Assab (Eritrea)",15.35542,44.21947
+S074,Al-Farqan,الفرقان,Shu'ub,YE1302,11354,0.29,38951.0,2.7,306.5,"St Michael Church, Assab (Eritrea)",15.37156,44.21952
+S075,Al-Faruq,الفاروق,Shu'ub,YE1302,7725,0.22,34767.5,2.7,306.6,"St Michael Church, Assab (Eritrea)",15.37685,44.21173
+S076,Al-Ghuaras,الغوارس,Shu'ub,YE1302,33902,1.31,25798.7,2.7,308.3,"St Michael Church, Assab (Eritrea)",15.37799,44.24101
+S077,Al-Hafa,الحفا,Shu'ub,YE1302,17241,0.53,32574.7,2.7,308.6,"St Michael Church, Assab (Eritrea)",15.38961,44.22757
+S078,Al-Harqan al-Dakhali,الحرقان الداخلي,Shu'ub,YE1302,1946,0.07,26074.2,2.7,305.0,"St Michael Church, Assab (Eritrea)",15.36125,44.20989
+S079,Al-Hushayshiya (Shu'ub),الحشيشية,Shu'ub,YE1302,33573,1.29,25943.2,2.7,309.1,"St Michael Church, Assab (Eritrea)",15.40027,44.21814
+S080,Al-Jiraf al-Sharqi,الجراف الشرقي,Shu'ub,YE1302,11056,0.69,16090.9,2.7,310.0,"St Michael Church, Assab (Eritrea)",15.40895,44.21902
+S081,Al-Kharaba,الخرابة,Shu'ub,YE1302,5350,0.13,40009.3,2.7,305.9,"St Michael Church, Assab (Eritrea)",15.37262,44.20696
+S082,Al-Madla,المضلاع,Shu'ub,YE1302,29409,1.72,17134.6,2.7,309.4,"St Michael Church, Assab (Eritrea)",15.39296,44.23563
+S083,Al-Mahariq,المحاريق,Shu'ub,YE1302,15473,0.33,46439.4,2.7,306.5,"St Michael Church, Assab (Eritrea)",15.36918,44.2237
+S084,Al-Sayyah,الصياح,Shu'ub,YE1302,7280,0.19,38301.0,2.7,305.8,"St Michael Church, Assab (Eritrea)",15.36872,44.2128
+S085,Al-Taban,التبان,Shu'ub,YE1302,8060,0.19,42807.9,2.7,307.5,"St Michael Church, Assab (Eritrea)",15.38121,44.22077
+S086,Al-Wahda,الوحدة,Shu'ub,YE1302,5592,0.16,35453.2,2.7,307.8,"St Michael Church, Assab (Eritrea)",15.37659,44.23394
+S087,Al-Washah,الوشاح,Shu'ub,YE1302,1960,0.07,26350.0,2.7,305.7,"St Michael Church, Assab (Eritrea)",15.36939,44.20918
+S088,Almarawn,Almarawn,Shu'ub,YE1302,34221,0.79,43393.4,2.7,308.7,"St Michael Church, Assab (Eritrea)",15.38615,44.23417
+S089,Arhab,عرهب,Shu'ub,YE1302,12599,0.32,38896.0,2.7,309.5,"St Michael Church, Assab (Eritrea)",15.40539,44.21648
+S090,Balqis,بلقيس,Shu'ub,YE1302,3580,0.08,46843.7,2.7,305.6,"St Michael Church, Assab (Eritrea)",15.36934,44.2071
+S091,Bir Zid,بير زيد,Shu'ub,YE1302,33397,1.28,26074.3,2.7,309.1,"St Michael Church, Assab (Eritrea)",15.39588,44.22426
+S092,Bir al-Daf'i,بير الدفعي,Shu'ub,YE1302,1701,0.04,37959.6,2.7,305.4,"St Michael Church, Assab (Eritrea)",15.36666,44.20749
+S093,Bir al-Ghashm,بير الغشم,Shu'ub,YE1302,7627,0.18,42130.0,2.7,306.0,"St Michael Church, Assab (Eritrea)",15.36836,44.21711
+S094,Bir al-Qahum (Shu'ub),بئر القحوم,Shu'ub,YE1302,7447,0.18,41649.0,2.7,306.1,"St Michael Church, Assab (Eritrea)",15.37303,44.21056
+S095,Bir al-Rabu'i,بير الربوعي,Shu'ub,YE1302,14634,0.39,37232.6,2.7,307.2,"St Michael Church, Assab (Eritrea)",15.38123,44.2158
+S096,Bir al-Sabidar,بئر السبيدار,Shu'ub,YE1302,4688,0.09,51251.6,2.7,305.3,"St Michael Church, Assab (Eritrea)",15.36503,44.20906
+S097,Bir al-Sanidar (Shu'ub) 1,بير السنيدار,Shu'ub,YE1302,5937,0.15,38904.7,2.7,305.1,"St Michael Church, Assab (Eritrea)",15.36297,44.2095
+S098,Bir al-Sanidar (Shu'ub) 2,بئر السنيدار,Shu'ub,YE1302,4944,0.1,47396.9,2.7,305.5,"St Michael Church, Assab (Eritrea)",15.36676,44.2106
+S099,Bir al-Taban,بئر التبان,Shu'ub,YE1302,2233,0.07,33634.7,2.7,307.6,"St Michael Church, Assab (Eritrea)",15.38076,44.22392
+S100,Farua,فروة,Shu'ub,YE1302,12440,0.32,39052.3,2.7,305.5,"St Michael Church, Assab (Eritrea)",15.36377,44.21464
+S101,Habra,هبرة,Shu'ub,YE1302,9039,0.16,55144.7,2.7,307.3,"St Michael Church, Assab (Eritrea)",15.37848,44.22305
+S102,Harat al-Faruq al-Janubiya,حارة الفاروق الجنوبية,Shu'ub,YE1302,7174,0.21,34450.4,2.7,306.3,"St Michael Church, Assab (Eritrea)",15.37223,44.2142
+S103,Harat al-Kharaba,حارة الخرابة,Shu'ub,YE1302,6764,0.15,44790.3,2.7,306.2,"St Michael Church, Assab (Eritrea)",15.37575,44.20698
+S104,Hay Saba,حي سبأ,Shu'ub,YE1302,35126,0.88,39867.1,2.7,308.0,"St Michael Church, Assab (Eritrea)",15.38885,44.21632
+S105,Hay Zahr Hamir,حي ظهر حمير,Shu'ub,YE1302,14296,0.49,29379.5,2.7,307.1,"St Michael Church, Assab (Eritrea)",15.375,44.22395
+S106,Jama'a al-Raduan,جامعة الرضوان,Shu'ub,YE1302,9210,0.17,55262.4,2.7,308.0,"St Michael Church, Assab (Eritrea)",15.38411,44.22542
+S107,Jami' al-Raduan,جامع الرضوان,Shu'ub,YE1302,5546,0.12,45622.4,2.7,307.8,"St Michael Church, Assab (Eritrea)",15.38401,44.22242
+S108,Madinat al-Dabat,مدينة الضباط,Shu'ub,YE1302,17825,0.6,29687.5,2.7,307.2,"St Michael Church, Assab (Eritrea)",15.37275,44.23026
+S109,Musayk Wa-l-mazr'a,مسيك والمزرعة,Shu'ub,YE1302,5454,0.12,43906.3,2.7,305.7,"St Michael Church, Assab (Eritrea)",15.36444,44.218
+S110,Musayk al-Sharqiya,مسيك الشرقية,Shu'ub,YE1302,1429,0.03,54456.0,2.7,306.0,"St Michael Church, Assab (Eritrea)",15.36458,44.2218
+S111,Musayk al-Sharqiya al-Mahariq,مسيك الشرقية المحاريق,Shu'ub,YE1302,2343,0.05,51319.9,2.7,305.8,"St Michael Church, Assab (Eritrea)",15.3639,44.21993
+S112,Musayk al-Wasata,مسيك الوسطى,Shu'ub,YE1302,4567,0.09,48572.6,2.7,306.1,"St Michael Church, Assab (Eritrea)",15.36619,44.22094
+S113,Qaba Jabari,قبة جباري,Shu'ub,YE1302,9628,0.3,31853.4,2.7,306.9,"St Michael Church, Assab (Eritrea)",15.37706,44.21744
+S114,Sa'wan,سعوان,Shu'ub,YE1302,18291,0.42,43963.7,2.7,308.2,"St Michael Church, Assab (Eritrea)",15.3808,44.23492
+S115,Sad Shu'ub,سد شعوب,Shu'ub,YE1302,14839,0.33,45445.7,2.7,308.1,"St Michael Church, Assab (Eritrea)",15.38757,44.22162
+S116,Shiratun,شيراتون,Shu'ub,YE1302,22150,1.72,12893.7,2.7,307.3,"St Michael Church, Assab (Eritrea)",15.36887,44.23903
+S117,Wadi Jamil,وادي جميل,Shu'ub,YE1302,14881,0.37,40512.5,2.7,307.8,"St Michael Church, Assab (Eritrea)",15.38066,44.2283
+S118,Akma al-Zabib,أكمة الزبيب,Azal,YE1303,25640,0.3,86749.2,2.2,304.3,"St Michael Church, Assab (Eritrea)",15.34489,44.22593
+S119,Al-Falah,الفلاح,Azal,YE1303,6531,0.06,103708.6,2.2,305.6,"St Michael Church, Assab (Eritrea)",15.36088,44.22188
+S120,Al-Fuz,الفوز,Azal,YE1303,881,0.03,25285.8,2.2,306.0,"St Michael Church, Assab (Eritrea)",15.36458,44.22292
+S121,Al-Mashhd,المشهد,Azal,YE1303,7527,0.06,121867.1,2.2,305.7,"St Michael Church, Assab (Eritrea)",15.36246,44.22034
+S122,Al-Sharif,الشريف,Azal,YE1303,7208,0.09,78420.7,2.2,305.2,"St Michael Church, Assab (Eritrea)",15.35293,44.22866
+S123,Al-Ta'awn,التعاون,Azal,YE1303,28099,0.27,104674.9,2.2,304.5,"St Michael Church, Assab (Eritrea)",15.34753,44.22402
+S124,Bustan Umar,بستان عمر,Azal,YE1303,6219,0.06,102999.1,2.2,305.3,"St Michael Church, Assab (Eritrea)",15.36106,44.21684
+S125,Ghul al-Bals,غول البلس,Azal,YE1303,17817,0.32,55682.8,2.2,304.8,"St Michael Church, Assab (Eritrea)",15.34869,44.22835
+S126,Hamir,حمير,Azal,YE1303,2813,0.03,98641.9,2.2,305.9,"St Michael Church, Assab (Eritrea)",15.3632,44.22235
+S127,Harat al-Sad,حارة السد,Azal,YE1303,31804,2.6,12224.5,2.2,305.7,"St Michael Church, Assab (Eritrea)",15.35746,44.23002
+S128,Harat al-Sharif,حارة الشريف,Azal,YE1303,3968,0.05,81100.9,2.2,305.1,"St Michael Church, Assab (Eritrea)",15.35251,44.22667
+S129,In al-Faqih,عين الفقيه,Azal,YE1303,20604,3.16,6522.2,2.2,305.2,"St Michael Church, Assab (Eritrea)",15.35086,44.23147
+S130,Majal al-Amir,ماجل الأمير,Azal,YE1303,15592,0.15,107136.5,2.2,306.5,"St Michael Church, Assab (Eritrea)",15.36728,44.22673
+S131,Musayk,مسيك,Azal,YE1303,5433,0.06,96477.7,2.2,306.2,"St Michael Church, Assab (Eritrea)",15.36529,44.22441
+S132,Wadi al-Qasr,وادي القصر,Azal,YE1303,17906,0.18,101255.9,2.2,305.3,"St Michael Church, Assab (Eritrea)",15.35529,44.22597
+S133,Zahr Hamir,ظهر حمير,Azal,YE1303,20777,0.24,87623.1,2.2,306.1,"St Michael Church, Assab (Eritrea)",15.36269,44.22689
+S134,Zahr Hamir al-Fuz,ظهر حمير الفوز,Azal,YE1303,8517,0.11,75204.7,2.2,305.8,"St Michael Church, Assab (Eritrea)",15.36162,44.22461
+S135,Zahr Hamir al-Janubiya,ظهر حمير الجنوبية,Azal,YE1303,21241,0.2,108644.4,2.2,305.4,"St Michael Church, Assab (Eritrea)",15.3583,44.22329
+S136,Zahr Hamir al-Sharqiya,ظهر حمير الشرقية,Azal,YE1303,23146,1.44,16083.2,2.2,306.4,"St Michael Church, Assab (Eritrea)",15.36318,44.23145
+S137,Al-Fath al-Ausat,الفتح الأوسط,As Safiyah,YE1304,13347,0.14,96020.0,5.8,303.6,"St Michael Church, Assab (Eritrea)",15.34188,44.21765
+S138,Al-Fath al-Janubi,الفتح الجنوبي,As Safiyah,YE1304,8821,0.09,96050.6,5.8,303.2,"St Michael Church, Assab (Eritrea)",15.33734,44.21925
+S139,Al-Fath al-Shamaliya,الفتح الشمالية,As Safiyah,YE1304,12523,0.14,87500.9,5.8,303.7,"St Michael Church, Assab (Eritrea)",15.34449,44.21629
+S140,Al-Fath al-Wasata,الفتح الوسطى,As Safiyah,YE1304,11406,0.12,96271.6,5.8,303.3,"St Michael Church, Assab (Eritrea)",15.33873,44.21756
+S141,Al-Makhrsan,المخرصان,As Safiyah,YE1304,3345,0.06,59962.2,5.8,302.9,"St Michael Church, Assab (Eritrea)",15.33833,44.21167
+S142,Al-Makhrsat,المخرصات,As Safiyah,YE1304,3077,0.04,72699.7,5.8,302.7,"St Michael Church, Assab (Eritrea)",15.33646,44.21127
+S143,Al-Nur,النور,As Safiyah,YE1304,4832,0.09,55381.5,5.8,303.7,"St Michael Church, Assab (Eritrea)",15.34056,44.22188
+S144,Al-Sa'di,الصعدي,As Safiyah,YE1304,18262,0.27,66925.4,5.8,303.9,"St Michael Church, Assab (Eritrea)",15.34789,44.21427
+S145,Al-Tadaman,التضامن,As Safiyah,YE1304,9886,0.13,76635.4,5.8,302.9,"St Michael Church, Assab (Eritrea)",15.33727,44.21416
+S146,Bir Abu Zina,بير أبو زينة,As Safiyah,YE1304,2667,0.03,88965.6,5.8,303.0,"St Michael Church, Assab (Eritrea)",15.33958,44.21212
+S147,Harat al-Nur,حارة النور,As Safiyah,YE1304,35577,0.71,49798.7,5.8,303.3,"St Michael Church, Assab (Eritrea)",15.33411,44.22555
+S148,Harat al-Sha'b,حارة الشعب,As Safiyah,YE1304,13237,0.18,73581.7,5.8,303.8,"St Michael Church, Assab (Eritrea)",15.34252,44.22127
+S149,Iabn Khaldun,إبن خلدون,As Safiyah,YE1304,35332,4.63,7638.9,5.8,304.0,"St Michael Church, Assab (Eritrea)",15.34027,44.22734
+S150,Ma'adh,معاذ,As Safiyah,YE1304,10623,0.13,83854.4,5.8,303.5,"St Michael Church, Assab (Eritrea)",15.33725,44.22489
+S151,Ma'adh Ban Jabal,معاذ بن جبل,As Safiyah,YE1304,8964,0.09,98864.4,5.8,303.3,"St Michael Church, Assab (Eritrea)",15.33525,44.22382
+S152,Madrasat al-Sha'b,مدرسة الشعب,As Safiyah,YE1304,18216,0.21,84938.0,5.8,304.5,"St Michael Church, Assab (Eritrea)",15.35004,44.22091
+S153,Madrasat al-Tadaman,مدرسة التضامن,As Safiyah,YE1304,18303,0.19,95236.7,5.8,303.3,"St Michael Church, Assab (Eritrea)",15.34148,44.21419
+S154,Mahua Bab al-Yaman,محوى باب اليمن,As Safiyah,YE1304,7717,0.12,66668.0,5.8,304.2,"St Michael Church, Assab (Eritrea)",15.34807,44.21891
+S155,Shari Ta'z,شارع تعز,As Safiyah,YE1304,3786,0.07,53301.5,5.8,304.0,"St Michael Church, Assab (Eritrea)",15.34641,44.21805
+S156,Tasir,تصير,As Safiyah,YE1304,18736,0.2,92345.3,5.8,304.8,"St Michael Church, Assab (Eritrea)",15.3521,44.22211
+S157,'Attan,عطان,As Sab'in,YE1305,28551,2.26,12622.6,2.9,298.9,"St Michael Church, Assab (Eritrea)",15.31433,44.18032
+S158,Al-Asbahi,الأصبحي,As Sab'in,YE1305,35700,2.04,17536.2,2.9,299.8,"St Michael Church, Assab (Eritrea)",15.29743,44.22572
+S159,Al-Ashash,العشاش,As Sab'in,YE1305,2065,1.92,1073.8,2.9,296.0,"St Michael Church, Assab (Eritrea)",15.30105,44.15205
+S160,Al-Ashtr,الأشتر,As Sab'in,YE1305,15567,1.16,13445.1,2.9,302.1,"St Michael Church, Assab (Eritrea)",15.32849,44.21455
+S161,Al-Fardat,الفردات,As Sab'in,YE1305,3552,0.26,13407.6,2.9,302.7,"St Michael Church, Assab (Eritrea)",15.3247,44.23038
+S162,Al-Hamza al-Gharbiya,الحمزة الغربية,As Sab'in,YE1305,14135,0.3,47637.0,2.9,302.9,"St Michael Church, Assab (Eritrea)",15.33323,44.21995
+S163,Al-Hamza al-Sharqiya,الحمزة الشرقية,As Sab'in,YE1305,6218,0.14,43471.1,2.9,302.8,"St Michael Church, Assab (Eritrea)",15.3308,44.22314
+S164,Al-Hurash,الحورش,As Sab'in,YE1305,11041,0.29,38051.7,2.9,302.7,"St Michael Church, Assab (Eritrea)",15.33419,44.21497
+S165,Al-Jabjb,الجبجب,As Sab'in,YE1305,21744,0.49,43952.8,2.9,300.6,"St Michael Church, Assab (Eritrea)",15.30184,44.23193
+S166,Al-Madinat al-Saknia al-Shamaliya,المدينة السكنية الشمالية,As Sab'in,YE1305,32367,0.76,42365.8,2.9,298.7,"St Michael Church, Assab (Eritrea)",15.30278,44.19647
+S167,Al-Majd,المجد,As Sab'in,YE1305,5010,0.83,6058.1,2.9,303.2,"St Michael Church, Assab (Eritrea)",15.33136,44.2292
+S168,Al-Masla,المصلى,As Sab'in,YE1305,8024,1.89,4253.7,2.9,299.0,"St Michael Church, Assab (Eritrea)",15.30242,44.20245
+S169,Al-Nahdin,النهدين,As Sab'in,YE1305,29499,1.58,18689.1,2.9,298.0,"St Michael Church, Assab (Eritrea)",15.29586,44.19632
+S170,Al-Nasr,النصر,As Sab'in,YE1305,35705,1.32,27011.3,2.9,301.9,"St Michael Church, Assab (Eritrea)",15.33163,44.20542
+S171,Al-Qadasia,القادسية,As Sab'in,YE1305,17130,0.41,42258.0,2.9,301.1,"St Michael Church, Assab (Eritrea)",15.30796,44.23018
+S172,Al-Qadasia al-Gharbiya,القادسية الغربية,As Sab'in,YE1305,28569,2.11,13522.6,2.9,301.0,"St Michael Church, Assab (Eritrea)",15.31282,44.22093
+S173,Al-Qadasia al-Janubiya,القادسية الجنوبية,As Sab'in,YE1305,14971,0.37,40175.0,2.9,300.6,"St Michael Church, Assab (Eritrea)",15.30486,44.22668
+S174,Al-Qadasia al-Sharqiya,القادسية الشرقية,As Sab'in,YE1305,28702,0.67,42645.1,2.9,301.6,"St Michael Church, Assab (Eritrea)",15.31437,44.2287
+S175,Al-Salam,السلام,As Sab'in,YE1305,31817,1.12,28533.2,2.9,297.4,"St Michael Church, Assab (Eritrea)",15.29797,44.18189
+S176,Al-Ta'awn al-Arbi,التعاون العربي,As Sab'in,YE1305,11909,0.38,31353.3,2.9,300.8,"St Michael Church, Assab (Eritrea)",15.3012,44.23567
+S177,Al-Yaman al-Sa'id,اليمن السعيد,As Sab'in,YE1305,10332,0.91,11347.0,2.9,299.4,"St Michael Church, Assab (Eritrea)",15.28426,44.23903
+S178,Bark Ban Jamah,برك بن جماح,As Sab'in,YE1305,19705,2.35,8393.2,2.9,300.4,"St Michael Church, Assab (Eritrea)",15.31925,44.20016
+S179,Bayt Abid,بيت عبيد,As Sab'in,YE1305,2983,0.67,4470.9,2.9,296.3,"St Michael Church, Assab (Eritrea)",15.29709,44.16365
+S180,Bayt Bus,بيت بوس,As Sab'in,YE1305,15697,2.26,6934.0,2.9,298.4,"St Michael Church, Assab (Eritrea)",15.28753,44.21669
+S181,Bayt Ma'iad,بيت معياد,As Sab'in,YE1305,28474,0.85,33689.3,2.9,301.9,"St Michael Church, Assab (Eritrea)",15.32134,44.22311
+S182,Bayt al-Lahim,بيت اللهيم,As Sab'in,YE1305,3614,0.62,5863.0,2.9,296.7,"St Michael Church, Assab (Eritrea)",15.29595,44.17229
+S183,Bir Abid (As Sab'in) 1,بئر عبيد,As Sab'in,YE1305,4406,0.12,36195.7,2.9,302.7,"St Michael Church, Assab (Eritrea)",15.32555,44.22873
+S184,Bir Abid (As Sab'in) 2,بير عبيد,As Sab'in,YE1305,10608,0.57,18602.0,2.9,302.3,"St Michael Church, Assab (Eritrea)",15.32164,44.22981
+S185,Bir al-Bat,بئر البط,As Sab'in,YE1305,12389,1.16,10652.2,2.9,301.8,"St Michael Church, Assab (Eritrea)",15.30539,44.24625
+S186,Dar al-Ra'aia,دار الرعاية,As Sab'in,YE1305,7034,0.21,34200.8,2.9,302.5,"St Michael Church, Assab (Eritrea)",15.32673,44.22318
+S187,Hadda,حدة,As Sab'in,YE1305,69844,2.13,32834.9,2.9,298.3,"St Michael Church, Assab (Eritrea)",15.30532,44.18551
+S188,Hadda al-Qaryat,حدة القرية,As Sab'in,YE1305,843,0.8,1054.8,2.9,295.7,"St Michael Church, Assab (Eritrea)",15.2922,44.16174
+S189,Hamra Alb,حمراء علب,As Sab'in,YE1305,3253,5.01,648.7,2.9,302.3,"St Michael Church, Assab (Eritrea)",15.31142,44.24508
+S190,Harat Shumayla,حارة شميلة,As Sab'in,YE1305,9984,0.66,15132.6,2.9,301.7,"St Michael Church, Assab (Eritrea)",15.31047,44.23659
+S191,Harat al-Barka,حارة البركة,As Sab'in,YE1305,29007,1.25,23268.3,2.9,299.3,"St Michael Church, Assab (Eritrea)",15.31038,44.19557
+S192,Harat al-Mahndsin,حارة المهندسين,As Sab'in,YE1305,11970,1.13,10578.6,2.9,298.5,"St Michael Church, Assab (Eritrea)",15.28227,44.22722
+S193,Harf Mabarak,حرف مبارك,As Sab'in,YE1305,21880,1.58,13810.6,2.9,300.2,"St Michael Church, Assab (Eritrea)",15.32447,44.18782
+S194,Jarb al-Dhahb,جرب الذهب,As Sab'in,YE1305,13435,0.36,37154.7,2.9,302.2,"St Michael Church, Assab (Eritrea)",15.32647,44.2193
+S195,Lakma al-Wais,لكمة الويس,As Sab'in,YE1305,2121,0.25,8354.2,2.9,296.7,"St Michael Church, Assab (Eritrea)",15.29421,44.17635
+S196,Madinat al-Sab'in,مدينة السبعين,As Sab'in,YE1305,11505,0.97,11905.4,2.9,299.1,"St Michael Church, Assab (Eritrea)",15.28561,44.23235
+S197,Mathlth Bayt Bus,مثلث بيت بوس,As Sab'in,YE1305,6192,0.61,10204.0,2.9,297.9,"St Michael Church, Assab (Eritrea)",15.28084,44.21989
+S198,Qarman,قرمان,As Sab'in,YE1305,511,1.18,434.4,2.9,297.2,"St Michael Church, Assab (Eritrea)",15.31078,44.1558
+S199,Qaryat Bayt Qatran,قرية بيت قطران,As Sab'in,YE1305,7981,0.95,8407.7,2.9,297.7,"St Michael Church, Assab (Eritrea)",15.30534,44.17463
+S200,Qaryat al-Ghula,قرية الغولة,As Sab'in,YE1305,5669,1.96,2891.6,2.9,297.1,"St Michael Church, Assab (Eritrea)",15.30476,44.1654
+S201,Saba,سبأ,As Sab'in,YE1305,8697,0.36,24435.3,2.9,302.9,"St Michael Church, Assab (Eritrea)",15.32824,44.22836
+S202,Wadi al-Dabab,وادي الضباب,As Sab'in,YE1305,17871,0.79,22546.4,2.9,300.1,"St Michael Church, Assab (Eritrea)",15.29482,44.23441
+S203,Zafar,ظفار,As Sab'in,YE1305,15710,1.49,10564.8,2.9,302.2,"St Michael Church, Assab (Eritrea)",15.31641,44.23512
+S204,Abu Abid,أبو عبيد,Al Wahdah,YE1306,4176,0.14,28898.3,2.7,301.6,"St Michael Church, Assab (Eritrea)",15.33916,44.18718
+S205,Abu Abida,أبو عبيدة,Al Wahdah,YE1306,6312,0.24,26317.4,2.7,301.2,"St Michael Church, Assab (Eritrea)",15.33705,44.18348
+S206,Al-Balili,البليلي,Al Wahdah,YE1306,9801,0.23,42113.9,2.7,303.1,"St Michael Church, Assab (Eritrea)",15.34103,44.21062
+S207,Al-Kazma,الكظمة,Al Wahdah,YE1306,17102,0.77,22074.5,2.7,301.2,"St Michael Church, Assab (Eritrea)",15.33899,44.17959
+S208,Al-Madira,المديرة,Al Wahdah,YE1306,17691,0.54,32821.2,2.7,302.4,"St Michael Church, Assab (Eritrea)",15.33709,44.20542
+S209,Al-Madrasa al-Fania,المدرسة الفنية,Al Wahdah,YE1306,12192,0.45,26847.7,2.7,302.2,"St Michael Church, Assab (Eritrea)",15.34188,44.19339
+S210,Al-Qadaid,القدايد,Al Wahdah,YE1306,30617,1.43,21409.8,2.7,300.8,"St Michael Church, Assab (Eritrea)",15.32823,44.19045
+S211,Al-Qahtmi,القحطمي,Al Wahdah,YE1306,27442,0.97,28170.6,2.7,301.6,"St Michael Church, Assab (Eritrea)",15.33412,44.19505
+S212,Al-Safiya,الصافية,Al Wahdah,YE1306,7799,0.24,31969.5,2.7,302.8,"St Michael Church, Assab (Eritrea)",15.34071,44.20521
+S213,Bir Bashir,بير بشير,Al Wahdah,YE1306,4601,0.18,26041.6,2.7,303.6,"St Michael Church, Assab (Eritrea)",15.34693,44.20981
+S214,Bir Nahshl,بير نهشل,Al Wahdah,YE1306,1522,0.06,26791.0,2.7,303.6,"St Michael Church, Assab (Eritrea)",15.34559,44.21241
+S215,Jabal Asr,جبل عصر,Al Wahdah,YE1306,3868,0.44,8746.9,2.7,300.4,"St Michael Church, Assab (Eritrea)",15.33988,44.16487
+S216,Jami' Hajr,جامع حجر,Al Wahdah,YE1306,17002,0.53,32326.1,2.7,302.7,"St Michael Church, Assab (Eritrea)",15.34285,44.20039
+S217,Khalad Ban al-Walid,خالد بن الوليد,Al Wahdah,YE1306,6187,0.35,17562.9,2.7,303.2,"St Michael Church, Assab (Eritrea)",15.34431,44.2065
+S218,Madiria al-Wahda,مديرية الوحدة,Al Wahdah,YE1306,10245,0.4,25756.1,2.7,301.2,"St Michael Church, Assab (Eritrea)",15.33499,44.18692
+S219,Madrasat Baghdad,مدرسة بغداد,Al Wahdah,YE1306,6744,0.27,25326.8,2.7,301.9,"St Michael Church, Assab (Eritrea)",15.34201,44.1871
+S220,Mas'b Ban Amir,مصعب بن عمير,Al Wahdah,YE1306,15855,0.96,16588.0,2.7,300.7,"St Michael Church, Assab (Eritrea)",15.33764,44.17309
+S221,Al-Bahma,البهمة,At Tahrir,YE1307,14902,0.29,50562.7,2.6,303.3,"St Michael Church, Assab (Eritrea)",15.34869,44.20055
+S222,Al-Balqa,البلقة,At Tahrir,YE1307,14605,0.22,67693.4,2.6,302.9,"St Michael Church, Assab (Eritrea)",15.3473,44.19682
+S223,Al-Bunia,البونية,At Tahrir,YE1307,4093,0.08,53996.3,2.6,303.9,"St Michael Church, Assab (Eritrea)",15.3534,44.20344
+S224,Al-Gharuas,الغرواس,At Tahrir,YE1307,7100,0.15,48812.6,2.6,304.2,"St Michael Church, Assab (Eritrea)",15.35892,44.1996
+S225,Al-Iadha'a,الإذاعة,At Tahrir,YE1307,11180,0.2,56783.9,2.6,303.9,"St Michael Church, Assab (Eritrea)",15.36002,44.19351
+S226,Al-Kahrba,الكهرباء,At Tahrir,YE1307,10891,0.18,61609.6,2.6,302.5,"St Michael Church, Assab (Eritrea)",15.34594,44.19234
+S227,Al-Kuit,الكويت,At Tahrir,YE1307,8165,0.13,61223.1,2.6,304.1,"St Michael Church, Assab (Eritrea)",15.35999,44.19614
+S228,Al-Shara'i,الشراعي,At Tahrir,YE1307,8918,0.19,46924.1,2.6,303.7,"St Michael Church, Assab (Eritrea)",15.35121,44.20473
+S229,Al-Siad,الصياد,At Tahrir,YE1307,7705,0.13,60165.3,2.6,304.0,"St Michael Church, Assab (Eritrea)",15.35531,44.2023
+S230,Al-Suidi,السويدي,At Tahrir,YE1307,5253,0.1,52949.2,2.6,304.4,"St Michael Church, Assab (Eritrea)",15.35769,44.20587
+S231,Bab al-Rum,باب الروم,At Tahrir,YE1307,11515,0.2,58951.5,2.6,303.7,"St Michael Church, Assab (Eritrea)",15.35537,44.19784
+S232,Bir al-Azb,بير العزب,At Tahrir,YE1307,12262,0.18,69666.8,2.6,303.6,"St Michael Church, Assab (Eritrea)",15.35193,44.2008
+S233,Bir al-Suidi (At Tahrir),بئر السويدي,At Tahrir,YE1307,3458,0.1,35633.7,2.6,304.4,"St Michael Church, Assab (Eritrea)",15.35896,44.20307
+S234,Bustan al-Khir,بستان الخير,At Tahrir,YE1307,4043,0.09,45350.8,2.6,304.2,"St Michael Church, Assab (Eritrea)",15.35736,44.20262
+S235,Bustan al-Mansur,بستان المنصور,At Tahrir,YE1307,5714,0.15,36968.6,2.6,303.5,"St Michael Church, Assab (Eritrea)",15.35505,44.1946
+S236,Qa' al-Alfi,قاع العلفي,At Tahrir,YE1307,15090,0.25,60691.5,2.6,303.1,"St Michael Church, Assab (Eritrea)",15.35112,44.19357
+S237,Qa' al-Ghalfi,قاع الغلفي,At Tahrir,YE1307,10823,0.19,57708.8,2.6,302.8,"St Michael Church, Assab (Eritrea)",15.34886,44.19188
+S238,Abd al-Rahman al-Ghafaqi,عبد الرحمن الغافقي,Ma'in,YE1308,2825,0.07,41859.8,8.0,301.9,"St Michael Church, Assab (Eritrea)",15.34562,44.18138
+S239,Al-Akma,الأكمة,Ma'in,YE1308,1485,0.03,43118.7,8.0,302.4,"St Michael Church, Assab (Eritrea)",15.34931,44.18429
+S240,Al-Akma al-Gharbiya,الأكمة الغربية,Ma'in,YE1308,3395,0.07,51387.7,8.0,302.2,"St Michael Church, Assab (Eritrea)",15.34803,44.18315
+S241,Al-Aqba,العقبة,Ma'in,YE1308,6734,0.16,43254.8,8.0,303.6,"St Michael Church, Assab (Eritrea)",15.37231,44.16579
+S242,Al-Daqiq,الدقيق,Ma'in,YE1308,21751,1.56,13902.0,8.0,303.1,"St Michael Church, Assab (Eritrea)",15.36951,44.16193
+S243,Al-Dhiba,الذيبة,Ma'in,YE1308,3745,0.06,62334.8,8.0,303.0,"St Michael Church, Assab (Eritrea)",15.35323,44.18845
+S244,Al-Ghadir,الغدير,Ma'in,YE1308,3444,0.06,53741.7,8.0,303.2,"St Michael Church, Assab (Eritrea)",15.35521,44.18792
+S245,Al-Ghadir al-Sharqiya,الغدير الشرقية,Ma'in,YE1308,7368,0.15,49204.5,8.0,303.3,"St Michael Church, Assab (Eritrea)",15.35445,44.19128
+S246,Al-Habuba,الحبوبة,Ma'in,YE1308,3804,0.09,42855.6,8.0,304.0,"St Michael Church, Assab (Eritrea)",15.37604,44.16733
+S247,Al-Hamala,الحمالة,Ma'in,YE1308,5601,0.28,20249.4,8.0,304.6,"St Michael Church, Assab (Eritrea)",15.38427,44.16344
+S248,Al-Jami'a,الجامعة,Ma'in,YE1308,8565,0.72,11837.6,8.0,304.2,"St Michael Church, Assab (Eritrea)",15.36933,44.18251
+S249,Al-Khir Wa-l-salam,الخير والسلام,Ma'in,YE1308,22757,0.49,46612.4,8.0,302.4,"St Michael Church, Assab (Eritrea)",15.35773,44.16886
+S250,Al-Lakma,اللكمة,Ma'in,YE1308,1597,0.03,49676.8,8.0,302.5,"St Michael Church, Assab (Eritrea)",15.3507,44.18348
+S251,Al-Mahruqat,المحروقات,Ma'in,YE1308,1249,0.04,28638.3,8.0,301.8,"St Michael Church, Assab (Eritrea)",15.34403,44.1818
+S252,Al-Mathr Wa-l-mahruqat,المطهر والمحروقات,Ma'in,YE1308,4663,0.3,15642.3,8.0,301.7,"St Michael Church, Assab (Eritrea)",15.3467,44.17596
+S253,Al-Matrhia,المطرحية,Ma'in,YE1308,3935,0.1,40315.8,8.0,303.9,"St Michael Church, Assab (Eritrea)",15.37358,44.1699
+S254,Al-Qalisi,القليسي,Ma'in,YE1308,14625,0.28,51998.3,8.0,302.9,"St Michael Church, Assab (Eritrea)",15.3586,44.17668
+S255,Al-Rabat,الرباط,Ma'in,YE1308,10671,0.24,44698.7,8.0,303.5,"St Michael Church, Assab (Eritrea)",15.35994,44.18618
+S256,Al-Raqas,الرقاص,Ma'in,YE1308,15241,0.43,35100.0,8.0,303.2,"St Michael Church, Assab (Eritrea)",15.35922,44.1817
+S257,Al-Shukani,الشوكاني,Ma'in,YE1308,9725,0.29,33309.8,8.0,303.9,"St Michael Church, Assab (Eritrea)",15.36312,44.18814
+S258,Al-Sunayna,السنينة,Ma'in,YE1308,36219,2.44,14830.1,8.0,302.0,"St Michael Church, Assab (Eritrea)",15.35905,44.16014
+S259,Al-Tisir,التيسير,Ma'in,YE1308,18954,0.38,50052.7,8.0,302.4,"St Michael Church, Assab (Eritrea)",15.35305,44.1773
+S260,Al-Tuhid,التوحيد,Ma'in,YE1308,1407,0.05,30768.1,8.0,302.7,"St Michael Church, Assab (Eritrea)",15.35155,44.18651
+S261,Al-Wahda al-Gharbiya,الوحدة الغربية,Ma'in,YE1308,9029,0.25,36113.4,8.0,302.3,"St Michael Church, Assab (Eritrea)",15.3551,44.17307
+S262,Ali Ban Abi Talab,علي بن أبي طالب,Ma'in,YE1308,3579,0.06,55229.7,8.0,302.9,"St Michael Church, Assab (Eritrea)",15.35199,44.18838
+S263,Amar Ban Yasar,عمار بن ياسر,Ma'in,YE1308,6794,0.11,59992.3,8.0,302.5,"St Michael Church, Assab (Eritrea)",15.34838,44.1883
+S264,As'd al-Kamal,أسعد الكامل,Ma'in,YE1308,7060,0.43,16589.6,8.0,304.5,"St Michael Church, Assab (Eritrea)",15.38174,44.16514
+S265,Ataf,عاطف,Ma'in,YE1308,13187,1.31,10095.1,8.0,304.0,"St Michael Church, Assab (Eritrea)",15.3801,44.15859
+S266,Bab al-Manjl,باب المنجل,Ma'in,YE1308,18707,0.52,36159.6,8.0,304.3,"St Michael Church, Assab (Eritrea)",15.3741,44.17477
+S267,Bir Ghadr,بير غدر,Ma'in,YE1308,12888,0.61,21063.5,8.0,303.3,"St Michael Church, Assab (Eritrea)",15.36373,44.17625
+S268,Bustan Nasir,بستان ناصر,Ma'in,YE1308,4031,0.11,36622.2,8.0,303.7,"St Michael Church, Assab (Eritrea)",15.35913,44.19035
+S269,Bustan al-Nasir,بستان الناصر,Ma'in,YE1308,2597,0.11,22630.7,8.0,303.5,"St Michael Church, Assab (Eritrea)",15.35708,44.19001
+S270,Bustan al-Yaman,بستان اليمن,Ma'in,YE1308,4987,0.11,47080.5,8.0,304.0,"St Michael Church, Assab (Eritrea)",15.36181,44.19071
+S271,Hamida,حميدة,Ma'in,YE1308,8763,0.41,21242.2,8.0,303.7,"St Michael Church, Assab (Eritrea)",15.37564,44.16265
+S272,Harat Abdalarhmn al-Ghafaqi,حارة عبدالرحمن الغافقي,Ma'in,YE1308,3909,0.07,53283.2,8.0,301.9,"St Michael Church, Assab (Eritrea)",15.34447,44.18373
+S273,Harat al-Hadara,حارة الحضارة,Ma'in,YE1308,53467,2.09,25605.0,8.0,306.6,"St Michael Church, Assab (Eritrea)",15.39885,44.1736
+S274,Harat al-Lil,حارة الليل,Ma'in,YE1308,19495,0.43,45093.7,8.0,303.6,"St Michael Church, Assab (Eritrea)",15.36939,44.1706
+S275,Harat al-Ma'lmi (alamhua),حــــــارة المعــلمي (المحوى),Ma'in,YE1308,7716,0.24,32235.4,8.0,301.5,"St Michael Church, Assab (Eritrea)",15.34385,44.17773
+S276,Hay al-Salam,حي السلام,Ma'in,YE1308,25369,0.87,29100.4,8.0,305.4,"St Michael Church, Assab (Eritrea)",15.39477,44.15868
+S277,Hayil,هائل,Ma'in,YE1308,3752,0.05,68264.8,8.0,302.6,"St Michael Church, Assab (Eritrea)",15.351,44.18504
+S278,Jami' al-Husayn,جامع الحسين,Ma'in,YE1308,5932,0.1,62397.5,8.0,302.5,"St Michael Church, Assab (Eritrea)",15.35148,44.18184
+S279,Ma'in al-Gharbiya,معين الغربية,Ma'in,YE1308,9557,0.16,59864.2,8.0,302.7,"St Michael Church, Assab (Eritrea)",15.35442,44.18127
+S280,Ma'in al-Shamaliya,معين الشمالية,Ma'in,YE1308,6302,0.13,48494.8,8.0,303.1,"St Michael Church, Assab (Eritrea)",15.35561,44.18555
+S281,Ma'in al-Sharqiya,معين الشرقية,Ma'in,YE1308,5472,0.1,55789.4,8.0,302.9,"St Michael Church, Assab (Eritrea)",15.35525,44.18353
+S282,Madhbah,مذبح,Ma'in,YE1308,5875,0.2,30000.9,8.0,304.3,"St Michael Church, Assab (Eritrea)",15.37784,44.16886
+S283,Majal al-Sam,ماجل السمع,Ma'in,YE1308,11688,0.22,52012.7,8.0,302.2,"St Michael Church, Assab (Eritrea)",15.34595,44.18659
+S284,Qa' Madhbah,قاع مذبح,Ma'in,YE1308,6821,0.2,34359.0,8.0,304.3,"St Michael Church, Assab (Eritrea)",15.37938,44.16696
+S285,Qalala,قلالة,Ma'in,YE1308,1585,0.04,39638.1,8.0,302.5,"St Michael Church, Assab (Eritrea)",15.34902,44.18596
+S286,Qaryat Asr,قرية عصر,Ma'in,YE1308,29090,1.1,26527.0,8.0,301.5,"St Michael Church, Assab (Eritrea)",15.34822,44.16949
+S287,Qaryat Asr al-A'la,قرية عصر الأعلى,Ma'in,YE1308,7143,1.38,5175.3,8.0,300.2,"St Michael Church, Assab (Eritrea)",15.34322,44.15461
+S288,Qaryat Asr al-Asfl,قرية عصر الأسفل,Ma'in,YE1308,36098,1.29,28039.7,8.0,301.1,"St Michael Church, Assab (Eritrea)",15.34753,44.16322
+S289,Ruham al-Sufla,روهم السفلى,Ma'in,YE1308,28069,3.6,7793.6,8.0,307.0,"St Michael Church, Assab (Eritrea)",15.406,44.16928
+S290,Salah al-Din,صلاح الدين,Ma'in,YE1308,5015,0.13,37512.5,8.0,302.2,"St Michael Church, Assab (Eritrea)",15.34928,44.18021
+S291,Shamlan,شملان,Ma'in,YE1308,17966,0.75,24003.7,8.0,304.7,"St Michael Church, Assab (Eritrea)",15.38742,44.16002
+S292,Sharq Madhbah,شرق مذبح,Ma'in,YE1308,13089,0.64,20519.1,8.0,304.8,"St Michael Church, Assab (Eritrea)",15.37989,44.17378
+S293,Suq Madhbah,سوق مذبح,Ma'in,YE1308,3055,0.09,35406.9,8.0,304.2,"St Michael Church, Assab (Eritrea)",15.37581,44.17006
+S294,Taba Shamlan,تبة شملان,Ma'in,YE1308,12536,1.79,7022.6,8.0,304.7,"St Michael Church, Assab (Eritrea)",15.39048,44.15324
+S295,Wadi al-Anb,وادي العنب,Ma'in,YE1308,24806,0.62,40103.6,8.0,302.9,"St Michael Church, Assab (Eritrea)",15.36275,44.17005
+S296,Abd al-Qiwm,عبد القيوم,Ath Thawrah,YE1309,13583,0.5,27268.0,3.0,309.1,"St Michael Church, Assab (Eritrea)",15.40738,44.20425
+S297,Al-Amiri (Ath Thawrah),العميري,Ath Thawrah,YE1309,5717,0.41,13883.4,3.0,310.1,"St Michael Church, Assab (Eritrea)",15.41741,44.20591
+S298,Al-Aqr (Ath Thawrah),العقر,Ath Thawrah,YE1309,4073,0.19,21398.4,3.0,307.3,"St Michael Church, Assab (Eritrea)",15.39031,44.20245
+S299,Al-Asimi,العصيمي,Ath Thawrah,YE1309,3641,0.12,30017.8,3.0,305.9,"St Michael Church, Assab (Eritrea)",15.37494,44.20367
+S300,Al-Daf'i,الدفعي,Ath Thawrah,YE1309,2503,0.1,24920.5,3.0,306.9,"St Michael Church, Assab (Eritrea)",15.38461,44.20425
+S301,Al-Gharfa al-Tajaria,الغرفة التجارية,Ath Thawrah,YE1309,3968,0.19,20787.6,3.0,307.2,"St Michael Church, Assab (Eritrea)",15.38492,44.20905
+S302,Al-Hasaba al-Janubi,الحصبة الجنوبي,Ath Thawrah,YE1309,7837,0.33,23898.8,3.0,305.6,"St Michael Church, Assab (Eritrea)",15.37469,44.19884
+S303,Al-Hasaba al-Shamali,الحصبة الشمالي,Ath Thawrah,YE1309,6327,0.31,20344.7,3.0,306.8,"St Michael Church, Assab (Eritrea)",15.38845,44.19667
+S304,Al-Hasaba al-Shamaliya,الحصبة الشمالية,Ath Thawrah,YE1309,8227,0.35,23447.2,3.0,307.6,"St Michael Church, Assab (Eritrea)",15.39316,44.20208
+S305,Al-Jiraf,الجراف,Ath Thawrah,YE1309,2481,0.08,31399.9,3.0,309.1,"St Michael Church, Assab (Eritrea)",15.40405,44.21121
+S306,Al-Khir,الخير,Ath Thawrah,YE1309,8594,0.62,13923.8,3.0,310.0,"St Michael Church, Assab (Eritrea)",15.41314,44.21189
+S307,Al-Kula,الكولة,Ath Thawrah,YE1309,30569,2.04,15017.0,3.0,309.5,"St Michael Church, Assab (Eritrea)",15.41705,44.19483
+S308,Al-Lajna al-Da'ma,اللجنة الدائمة,Ath Thawrah,YE1309,7631,0.23,33195.4,3.0,306.4,"St Michael Church, Assab (Eritrea)",15.37926,44.20557
+S309,Al-Madinat al-Libia,المدينة الليبية,Ath Thawrah,YE1309,27178,3.26,8349.6,3.0,306.3,"St Michael Church, Assab (Eritrea)",15.39122,44.18289
+S310,Al-Mithaq,الميثاق,Ath Thawrah,YE1309,5177,0.15,34169.7,3.0,304.5,"St Michael Church, Assab (Eritrea)",15.36622,44.19371
+S311,Al-Nahda,النهضة,Ath Thawrah,YE1309,29116,1.41,20676.8,3.0,306.5,"St Michael Church, Assab (Eritrea)",15.39297,44.18239
+S312,Al-Sabagh,الصباغ,Ath Thawrah,YE1309,7577,0.19,39368.4,3.0,304.5,"St Michael Church, Assab (Eritrea)",15.36282,44.19806
+S313,Al-Talfziwn,التلفزيون,Ath Thawrah,YE1309,9627,0.79,12162.0,3.0,308.5,"St Michael Church, Assab (Eritrea)",15.40414,44.2007
+S314,Bir Abu Shamla,بير أبو شملة,Ath Thawrah,YE1309,2963,0.1,28879.8,3.0,304.6,"St Michael Church, Assab (Eritrea)",15.36158,44.2026
+S315,Bir Dahman,بير دهمان,Ath Thawrah,YE1309,3816,0.07,51037.2,3.0,305.0,"St Michael Church, Assab (Eritrea)",15.36676,44.20158
+S316,Bir Khiran,بير خيران,Ath Thawrah,YE1309,5333,0.12,42735.7,3.0,304.7,"St Michael Church, Assab (Eritrea)",15.36462,44.19982
+S317,Bir Na'im,بير نعيم,Ath Thawrah,YE1309,1765,0.05,33400.4,3.0,305.0,"St Michael Church, Assab (Eritrea)",15.3674,44.19976
+S318,Bir Yaqut,بير ياقوت,Ath Thawrah,YE1309,3314,0.08,40055.2,3.0,304.9,"St Michael Church, Assab (Eritrea)",15.36316,44.20472
+S319,Bir al-Abiri,بير العبيري,Ath Thawrah,YE1309,5875,0.19,30437.4,3.0,305.0,"St Michael Church, Assab (Eritrea)",15.37086,44.19427
+S320,Bir al-Asimi,بير العصيمي,Ath Thawrah,YE1309,2122,0.08,27087.5,3.0,305.5,"St Michael Church, Assab (Eritrea)",15.37069,44.20238
+S321,Bir al-Balsa (Ath Thawrah) 1,بئر البلسة,Ath Thawrah,YE1309,5539,0.2,27205.7,3.0,309.3,"St Michael Church, Assab (Eritrea)",15.40742,44.20912
+S322,Bir al-Balsa (Ath Thawrah) 2,بير البلسة,Ath Thawrah,YE1309,6483,0.21,30369.1,3.0,309.4,"St Michael Church, Assab (Eritrea)",15.40662,44.2127
+S323,Bir al-Dar,بير الدار,Ath Thawrah,YE1309,7935,0.21,37489.3,3.0,305.0,"St Michael Church, Assab (Eritrea)",15.36535,44.20369
+S324,Bir al-Qa'shla,بير القعشلة,Ath Thawrah,YE1309,5187,0.12,43205.8,3.0,305.3,"St Michael Church, Assab (Eritrea)",15.3698,44.20067
+S325,Bir al-Qahum (Ath Thawrah),بير القحوم,Ath Thawrah,YE1309,3174,0.08,39130.2,3.0,305.7,"St Michael Church, Assab (Eritrea)",15.37281,44.20254
+S326,Bir al-Sha'f,بير الشائف,Ath Thawrah,YE1309,6460,0.34,19273.2,3.0,304.5,"St Michael Church, Assab (Eritrea)",15.36822,44.18885
+S327,Bir al-Suidi (Ath Thawrah),بير السويدي,Ath Thawrah,YE1309,2741,0.1,27556.9,3.0,304.8,"St Michael Church, Assab (Eritrea)",15.3619,44.20649
+S328,Bir al-Tarki,بير التركي,Ath Thawrah,YE1309,3081,0.11,27430.8,3.0,305.0,"St Michael Church, Assab (Eritrea)",15.36839,44.19752
+S329,Harat Dabsh,حارة دبش,Ath Thawrah,YE1309,2129,0.08,27687.8,3.0,307.0,"St Michael Church, Assab (Eritrea)",15.38765,44.20088
+S330,Harat Sanhub,حارة سنهوب,Ath Thawrah,YE1309,11140,1.31,8533.0,3.0,306.1,"St Michael Church, Assab (Eritrea)",15.38376,44.19135
+S331,Harat al-Asimi,حارة العصيمي,Ath Thawrah,YE1309,4772,0.14,35157.0,3.0,305.5,"St Michael Church, Assab (Eritrea)",15.37035,44.20462
+S332,Harat al-Kabsi,حارة الكبسي,Ath Thawrah,YE1309,15165,0.54,28160.3,3.0,308.6,"St Michael Church, Assab (Eritrea)",15.39944,44.2101
+S333,Harat al-Tuqi,حارة الطوقي,Ath Thawrah,YE1309,17978,0.81,22213.1,3.0,307.7,"St Michael Church, Assab (Eritrea)",15.39102,44.20844
+S334,Jami' Athrb,جامع عثرب,Ath Thawrah,YE1309,7165,0.19,37008.8,3.0,304.8,"St Michael Church, Assab (Eritrea)",15.36865,44.19363
+S335,Khaza'n al-Mathr,خزائن المطهر,Ath Thawrah,YE1309,5570,0.29,19299.7,3.0,308.1,"St Michael Church, Assab (Eritrea)",15.39915,44.20121
+S336,Ma'hd al-Qada,معهد القضاء,Ath Thawrah,YE1309,6109,0.28,21887.9,3.0,306.2,"St Michael Church, Assab (Eritrea)",15.37887,44.20133
+S337,Markz al-Atraf,مركز الأطراف,Ath Thawrah,YE1309,1959,0.06,31579.6,3.0,306.7,"St Michael Church, Assab (Eritrea)",15.38456,44.20086
+S338,Masakan Sufan,مساكن صوفان,Ath Thawrah,YE1309,7083,0.48,14609.3,3.0,307.5,"St Michael Church, Assab (Eritrea)",15.39479,44.19802
+S339,Masakan al-Aqal,مساكن العاقل,Ath Thawrah,YE1309,12909,1.2,10793.7,3.0,307.0,"St Michael Church, Assab (Eritrea)",15.39509,44.18822
+S340,Mashru al-Mia,مشروع المياة,Ath Thawrah,YE1309,3763,0.14,26228.9,3.0,306.6,"St Michael Church, Assab (Eritrea)",15.38266,44.20264
+S341,Mazada,مازدا,Ath Thawrah,YE1309,4420,0.12,38170.3,3.0,307.0,"St Michael Church, Assab (Eritrea)",15.38692,44.20313
+S342,Rab'in,ربعين,Ath Thawrah,YE1309,5452,0.23,23806.3,3.0,308.6,"St Michael Church, Assab (Eritrea)",15.40156,44.20586
+S343,Raslan Quarter,Raslan quarter,Ath Thawrah,YE1309,7593,0.57,13289.3,3.0,309.7,"St Michael Church, Assab (Eritrea)",15.41401,44.20462
+S344,Sadr al-Shams,صدر الشمس,Ath Thawrah,YE1309,9842,0.31,32064.7,3.0,306.8,"St Michael Church, Assab (Eritrea)",15.38073,44.21037
+S345,Shari Mazada,شارع مازداء,Ath Thawrah,YE1309,4860,0.15,32167.6,3.0,307.0,"St Michael Church, Assab (Eritrea)",15.38483,44.20635
+S346,Suad Hansh,سواد حنش,Ath Thawrah,YE1309,12774,0.87,14735.2,3.0,305.3,"St Michael Church, Assab (Eritrea)",15.37397,44.19384
+S347,Wadi Fatama,وادي فاطمة,Ath Thawrah,YE1309,2044,0.08,25754.8,3.0,304.3,"St Michael Church, Assab (Eritrea)",15.36379,44.19371
+S348,Wadi al-Ma'qr,وادي المعقر,Ath Thawrah,YE1309,5187,0.24,21253.5,3.0,306.5,"St Michael Church, Assab (Eritrea)",15.38406,44.19831
+S349,Al-Abad,العابد,Bani al-Harith,YE1310,158,3.55,44.6,13.5,333.0,"St Michael Church, Assab (Eritrea)",15.5553,44.38179
+S350,Al-Adhra,العذرة,Bani al-Harith,YE1310,138,1.51,91.6,13.5,328.0,"St Michael Church, Assab (Eritrea)",15.56962,44.266
+S351,Al-Adua,العضوة,Bani al-Harith,YE1310,0,1.14,0.0,13.5,326.6,"St Michael Church, Assab (Eritrea)",15.55698,44.26337
+S352,Al-Amiri (Bani al-Harith),العميري,Bani al-Harith,YE1310,7383,1.94,3807.7,13.5,313.0,"St Michael Church, Assab (Eritrea)",15.4701,44.16624
+S353,Al-Aqr (Bani al-Harith),العقر,Bani al-Harith,YE1310,7716,1.53,5038.4,13.5,310.5,"St Michael Church, Assab (Eritrea)",15.41287,44.22149
+S354,Al-Arabi,العرابي,Bani al-Harith,YE1310,27,1.86,14.5,13.5,332.1,"St Michael Church, Assab (Eritrea)",15.54899,44.37672
+S355,Al-Arasi,العراسي,Bani al-Harith,YE1310,900,0.71,1268.3,13.5,309.8,"St Michael Church, Assab (Eritrea)",15.45339,44.13476
+S356,Al-Asha,العشة,Bani al-Harith,YE1310,3452,4.94,698.3,13.5,321.5,"St Michael Church, Assab (Eritrea)",15.49357,44.28042
+S357,Al-Dafa,الدفاع,Bani al-Harith,YE1310,2642,1.63,1625.6,13.5,315.9,"St Michael Church, Assab (Eritrea)",15.46897,44.22135
+S358,Al-Dahra,الضهرة,Bani al-Harith,YE1310,1712,5.77,296.5,13.5,323.7,"St Michael Church, Assab (Eritrea)",15.51855,44.27705
+S359,Al-Dair,الداير,Bani al-Harith,YE1310,2351,0.12,19095.7,13.5,317.0,"St Michael Church, Assab (Eritrea)",15.47547,44.23072
+S360,Al-Darb al-Sharqiya,الدرب الشرقية,Bani al-Harith,YE1310,25919,1.51,17200.2,13.5,312.7,"St Michael Church, Assab (Eritrea)",15.43654,44.21962
+S361,Al-Darb al-Wasata,الدرب الوسطى,Bani al-Harith,YE1310,13655,1.08,12680.1,13.5,311.5,"St Michael Church, Assab (Eritrea)",15.42514,44.21761
+S362,Al-Faqih Tahir,الفقيه طاهر,Bani al-Harith,YE1310,1305,1.8,725.2,13.5,325.0,"St Michael Church, Assab (Eritrea)",15.54711,44.25209
+S363,Al-Fath,الفتح,Bani al-Harith,YE1310,4623,0.31,15066.5,13.5,316.9,"St Michael Church, Assab (Eritrea)",15.47236,44.23339
+S364,Al-Ghafar,الغفار,Bani al-Harith,YE1310,125,2.68,46.7,13.5,331.3,"St Michael Church, Assab (Eritrea)",15.54981,44.35999
+S365,Al-Gharza,الغرزة,Bani al-Harith,YE1310,6092,2.08,2932.1,13.5,316.4,"St Michael Church, Assab (Eritrea)",15.46459,44.2378
+S366,Al-Hadn,الحضن,Bani al-Harith,YE1310,7628,1.48,5147.2,13.5,311.7,"St Michael Church, Assab (Eritrea)",15.45942,44.16049
+S367,Al-Hajab,الحاجب,Bani al-Harith,YE1310,375,1.24,303.2,13.5,309.7,"St Michael Church, Assab (Eritrea)",15.44963,44.14052
+S368,Al-Hama Maqlb al-Qamama,الحمة مقلب القمامة,Bani al-Harith,YE1310,1099,1.81,607.6,13.5,313.0,"St Michael Church, Assab (Eritrea)",15.47474,44.15693
+S369,Al-Hanbsi,الحنبصي,Bani al-Harith,YE1310,807,1.05,770.1,13.5,323.6,"St Michael Church, Assab (Eritrea)",15.53741,44.24208
+S370,Al-Hanq,الحنق,Bani al-Harith,YE1310,388,0.67,581.2,13.5,327.1,"St Michael Church, Assab (Eritrea)",15.569,44.25136
+S371,Al-Hatarish,الحتارش,Bani al-Harith,YE1310,6155,4.56,1349.0,13.5,319.3,"St Michael Church, Assab (Eritrea)",15.47407,44.27383
+S372,Al-Hurra,الحرة,Bani al-Harith,YE1310,64,0.35,185.2,13.5,332.6,"St Michael Church, Assab (Eritrea)",15.55188,44.38031
+S373,Al-Hushayshiya (Bani al-Harith),الحشيشية,Bani al-Harith,YE1310,26037,6.15,4233.4,13.5,313.5,"St Michael Church, Assab (Eritrea)",15.44787,44.21514
+S374,Al-Jinniya,الجنية,Bani al-Harith,YE1310,302,0.27,1136.1,13.5,320.2,"St Michael Church, Assab (Eritrea)",15.49553,44.25457
+S375,Al-Jua,الجوة,Bani al-Harith,YE1310,883,0.88,999.6,13.5,310.5,"St Michael Church, Assab (Eritrea)",15.4555,44.14399
+S376,Al-Khazaraj,الخزارج,Bani al-Harith,YE1310,24156,1.38,17480.8,13.5,311.0,"St Michael Church, Assab (Eritrea)",15.42511,44.20894
+S377,Al-Ma'lma,المعلمة,Bani al-Harith,YE1310,330,0.23,1443.1,13.5,320.6,"St Michael Church, Assab (Eritrea)",15.52511,44.20853
+S378,Al-Mahjl,المحجل,Bani al-Harith,YE1310,277,3.95,70.2,13.5,324.4,"St Michael Church, Assab (Eritrea)",15.51627,44.29343
+S379,Al-Majm al-Sakni,المجمع السكني,Bani al-Harith,YE1310,1031,0.34,3049.4,13.5,320.5,"St Michael Church, Assab (Eritrea)",15.51985,44.21643
+S380,Al-Maqarab,المقارب,Bani al-Harith,YE1310,3021,5.33,566.3,13.5,310.1,"St Michael Church, Assab (Eritrea)",15.4433,44.15944
+S381,Al-Mastusaf,المستوصف,Bani al-Harith,YE1310,2478,0.09,26174.7,13.5,317.3,"St Michael Church, Assab (Eritrea)",15.47628,44.23381
+S382,Al-Matin,المتين,Bani al-Harith,YE1310,0,0.28,0.0,13.5,326.8,"St Michael Church, Assab (Eritrea)",15.56178,44.25881
+S383,Al-Mu'ammar,المعمر,Bani al-Harith,YE1310,121,0.43,281.0,13.5,323.0,"St Michael Church, Assab (Eritrea)",15.5472,44.21302
+S384,Al-Nabi Ayyub,النبي أيوب,Bani al-Harith,YE1310,0,4.88,0.0,13.5,334.1,"St Michael Church, Assab (Eritrea)",15.55549,44.40049
+S385,Al-Qashm,القشم,Bani al-Harith,YE1310,5318,3.51,1513.1,13.5,321.4,"St Michael Church, Assab (Eritrea)",15.51864,44.23497
+S386,Al-Qusayr,القصير,Bani al-Harith,YE1310,1716,15.86,108.2,13.5,332.9,"St Michael Church, Assab (Eritrea)",15.58997,44.32121
+S387,Al-Ra'i,الراعي,Bani al-Harith,YE1310,59,0.84,70.4,13.5,332.7,"St Michael Church, Assab (Eritrea)",15.55508,44.37711
+S388,Al-Rab'i,الربعي,Bani al-Harith,YE1310,1908,0.13,14855.2,13.5,316.7,"St Michael Church, Assab (Eritrea)",15.47388,44.22781
+S389,Al-Rabu'i,الربوعي,Bani al-Harith,YE1310,947,2.81,337.1,13.5,332.3,"St Michael Church, Assab (Eritrea)",15.5558,44.3679
+S390,Al-Rahba,الرحبه,Bani al-Harith,YE1310,2082,2.39,872.4,13.5,323.2,"St Michael Church, Assab (Eritrea)",15.53093,44.24735
+S391,Al-Rawda,الروضة,Bani al-Harith,YE1310,12317,0.89,13912.3,13.5,312.6,"St Michael Church, Assab (Eritrea)",15.43247,44.22513
+S392,Al-Rian,الريان,Bani al-Harith,YE1310,4962,0.99,5011.8,13.5,317.4,"St Michael Church, Assab (Eritrea)",15.48146,44.22759
+S393,Al-Rud,الروض,Bani al-Harith,YE1310,641,0.36,1802.6,13.5,308.9,"St Michael Church, Assab (Eritrea)",15.44762,44.12807
+S394,Al-Sabira,الصبيرة,Bani al-Harith,YE1310,251,0.27,944.7,13.5,320.8,"St Michael Church, Assab (Eritrea)",15.52436,44.21381
+S395,Al-Saghira,الصغيرة,Bani al-Harith,YE1310,22937,1.45,15829.6,13.5,309.8,"St Michael Church, Assab (Eritrea)",15.4229,44.19131
+S396,Al-Sharqi,الشرقي,Bani al-Harith,YE1310,4012,0.79,5093.5,13.5,317.3,"St Michael Church, Assab (Eritrea)",15.47298,44.23973
+S397,Al-Uruq,العروق,Bani al-Harith,YE1310,1642,2.48,662.4,13.5,320.9,"St Michael Church, Assab (Eritrea)",15.49778,44.26295
+S398,Al-Wadi,الوادي,Bani al-Harith,YE1310,9565,4.02,2378.0,13.5,319.0,"St Michael Church, Assab (Eritrea)",15.49551,44.23124
+S399,Al-Wahda al-Yamania,الوحدة اليمنية,Bani al-Harith,YE1310,20892,3.47,6022.7,13.5,310.2,"St Michael Church, Assab (Eritrea)",15.42956,44.18534
+S400,Alman,علمان,Bani al-Harith,YE1310,1272,2.61,487.2,13.5,311.1,"St Michael Church, Assab (Eritrea)",15.46223,44.14294
+S401,Ashr,عشر,Bani al-Harith,YE1310,952,1.99,479.1,13.5,309.7,"St Michael Church, Assab (Eritrea)",15.45621,44.12786
+S402,Atiq al-Batat,عتيق البتات,Bani al-Harith,YE1310,1291,7.32,176.3,13.5,330.4,"St Michael Church, Assab (Eritrea)",15.58906,44.27752
+S403,Bani Athrb,بني عثرب,Bani al-Harith,YE1310,983,4.48,219.3,13.5,327.0,"St Michael Church, Assab (Eritrea)",15.5549,44.27422
+S404,Bani Huat,بني حوات,Bani al-Harith,YE1310,3858,2.89,1336.0,13.5,316.8,"St Michael Church, Assab (Eritrea)",15.48021,44.21812
+S405,Bani Maslm,بني مسلم,Bani al-Harith,YE1310,337,0.69,490.7,13.5,326.6,"St Michael Church, Assab (Eritrea)",15.56459,44.24954
+S406,Bayt Abia,بيت عبية,Bani al-Harith,YE1310,658,0.38,1725.4,13.5,320.3,"St Michael Church, Assab (Eritrea)",15.52106,44.21058
+S407,Bayt Ajlan,بيت عجلان,Bani al-Harith,YE1310,39210,4.16,9417.1,13.5,311.8,"St Michael Church, Assab (Eritrea)",15.43578,44.20543
+S408,Bayt Baqla,بيت بقلة,Bani al-Harith,YE1310,179,0.14,1239.6,13.5,322.1,"St Michael Church, Assab (Eritrea)",15.53954,44.20974
+S409,Bayt Dahman,بيت دهمان,Bani al-Harith,YE1310,4487,0.9,4971.7,13.5,317.7,"St Michael Church, Assab (Eritrea)",15.47816,44.23882
+S410,Bayt Dahra,بيت دهرة,Bani al-Harith,YE1310,1076,8.93,120.4,13.5,333.5,"St Michael Church, Assab (Eritrea)",15.57294,44.36122
+S411,Bayt Hada Qis,بيت هادى قيس,Bani al-Harith,YE1310,783,3.03,258.4,13.5,317.5,"St Michael Church, Assab (Eritrea)",15.49915,44.19804
+S412,Bayt Halli,بيت حللي,Bani al-Harith,YE1310,754,2.38,316.5,13.5,319.4,"St Michael Church, Assab (Eritrea)",15.50514,44.22191
+S413,Bayt Haluan,بيت حلوان,Bani al-Harith,YE1310,35,0.06,595.9,13.5,322.2,"St Michael Church, Assab (Eritrea)",15.54023,44.21147
+S414,Bayt Hamran,بيت حمران,Bani al-Harith,YE1310,9757,6.7,1457.1,13.5,315.3,"St Michael Church, Assab (Eritrea)",15.44442,44.25268
+S415,Bayt Hanzl,بيت حنظل,Bani al-Harith,YE1310,608,1.06,574.7,13.5,320.1,"St Michael Church, Assab (Eritrea)",15.52375,44.20251
+S416,Bayt Haran,بيت هران,Bani al-Harith,YE1310,644,0.83,772.4,13.5,321.0,"St Michael Church, Assab (Eritrea)",15.52168,44.22186
+S417,Bayt Harun,بيت هارون,Bani al-Harith,YE1310,328,0.55,597.3,13.5,322.9,"St Michael Church, Assab (Eritrea)",15.54438,44.21686
+S418,Bayt Ja'uan,بيت جعوان,Bani al-Harith,YE1310,341,0.22,1532.8,13.5,321.8,"St Michael Church, Assab (Eritrea)",15.53691,44.21049
+S419,Bayt Khamis,بيت خميس,Bani al-Harith,YE1310,895,1.1,813.0,13.5,321.8,"St Michael Church, Assab (Eritrea)",15.52959,44.22393
+S420,Bayt Madhkur,بيت مذكور,Bani al-Harith,YE1310,6028,4.36,1382.5,13.5,320.2,"St Michael Church, Assab (Eritrea)",15.5018,44.24288
+S421,Bayt Mansr,بيت منصر,Bani al-Harith,YE1310,25131,3.06,8214.0,13.5,311.7,"St Michael Church, Assab (Eritrea)",15.45399,44.17003
+S422,Bayt Qahim,بيت قحيم,Bani al-Harith,YE1310,669,0.7,952.5,13.5,320.0,"St Michael Church, Assab (Eritrea)",15.51545,44.2157
+S423,Bayt Raw,بيت راوع,Bani al-Harith,YE1310,13949,1.52,9171.0,13.5,318.0,"St Michael Church, Assab (Eritrea)",15.48425,44.23431
+S424,Bayt Salih,بيت صالح,Bani al-Harith,YE1310,372,0.86,432.4,13.5,326.0,"St Michael Church, Assab (Eritrea)",15.55763,44.25057
+S425,Bayt Sanhub,بيت سنهوب,Bani al-Harith,YE1310,250,0.32,788.6,13.5,321.3,"St Michael Church, Assab (Eritrea)",15.52838,44.21592
+S426,Bayt Sara,بيت سرة,Bani al-Harith,YE1310,668,0.69,968.9,13.5,325.4,"St Michael Church, Assab (Eritrea)",15.55305,44.24729
+S427,Bayt Sua,بيت سواء,Bani al-Harith,YE1310,101,0.43,233.9,13.5,323.5,"St Michael Church, Assab (Eritrea)",15.5496,44.21846
+S428,Bayt Tahir,بيت طاهر,Bani al-Harith,YE1310,828,1.1,751.9,13.5,319.5,"St Michael Church, Assab (Eritrea)",15.51569,44.20508
+S429,Bayt Uthman,بيت عثمان,Bani al-Harith,YE1310,566,0.5,1128.6,13.5,321.5,"St Michael Church, Assab (Eritrea)",15.53565,44.20561
+S430,Bayt Wahas,بيت وهاس,Bani al-Harith,YE1310,610,1.28,475.1,13.5,326.9,"St Michael Church, Assab (Eritrea)",15.54881,44.28298
+S431,Bayt Zahir,بيت زهير,Bani al-Harith,YE1310,547,1.21,451.0,13.5,322.9,"St Michael Church, Assab (Eritrea)",15.53484,44.23366
+S432,Bayt al-Ashul,بيت الأشول,Bani al-Harith,YE1310,137,0.57,239.6,13.5,322.5,"St Michael Church, Assab (Eritrea)",15.54396,44.20958
+S433,Bayt al-Auzari,بيت الأوزري,Bani al-Harith,YE1310,274,0.43,642.9,13.5,324.0,"St Michael Church, Assab (Eritrea)",15.54861,44.23051
+S434,Bayt al-Barti,بيت البرطي,Bani al-Harith,YE1310,418,0.79,528.2,13.5,322.5,"St Michael Church, Assab (Eritrea)",15.53618,44.224
+S435,Bayt al-Bata,بيت البطة,Bani al-Harith,YE1310,180,1.28,140.7,13.5,323.8,"St Michael Church, Assab (Eritrea)",15.55192,44.21996
+S436,Bayt al-Busi,بيت البوصي,Bani al-Harith,YE1310,258,0.33,792.6,13.5,323.0,"St Michael Church, Assab (Eritrea)",15.54214,44.2237
+S437,Bayt al-Dali,بيت الدالي,Bani al-Harith,YE1310,106,0.21,499.4,13.5,322.2,"St Michael Church, Assab (Eritrea)",15.53777,44.21582
+S438,Bayt al-Habili,بيت الحبيلي,Bani al-Harith,YE1310,26741,3.61,7402.3,13.5,314.6,"St Michael Church, Assab (Eritrea)",15.44917,44.233
+S439,Bayt al-Hadi,بيت الهادي,Bani al-Harith,YE1310,303,0.29,1042.6,13.5,321.4,"St Michael Church, Assab (Eritrea)",15.53217,44.2099
+S440,Bayt al-Hamzi,بيت الحمزي,Bani al-Harith,YE1310,105,0.14,774.5,13.5,322.1,"St Michael Church, Assab (Eritrea)",15.53591,44.21644
+S441,Bayt al-Hayasi,بيت الحياسي,Bani al-Harith,YE1310,497,3.08,161.5,13.5,327.6,"St Michael Church, Assab (Eritrea)",15.55409,44.28685
+S442,Bayt al-Hazura,بيت الحزورة,Bani al-Harith,YE1310,769,5.24,146.7,13.5,327.9,"St Michael Church, Assab (Eritrea)",15.54778,44.30274
+S443,Bayt al-Hima,بيت الحيمى,Bani al-Harith,YE1310,1626,0.17,9774.2,13.5,315.9,"St Michael Church, Assab (Eritrea)",15.46538,44.22818
+S444,Bayt al-Ja'idi,بيت الجعيدي,Bani al-Harith,YE1310,960,4.29,223.6,13.5,326.5,"St Michael Church, Assab (Eritrea)",15.53762,44.29614
+S445,Bayt al-Jariza,بيت الجريزع,Bani al-Harith,YE1310,176,0.36,491.2,13.5,323.4,"St Michael Church, Assab (Eritrea)",15.54368,44.22713
+S446,Bayt al-Mansr,بيت المنصر,Bani al-Harith,YE1310,1283,1.05,1223.1,13.5,324.5,"St Michael Church, Assab (Eritrea)",15.54225,44.25134
+S447,Bayt al-Maslul,بيت المسلول,Bani al-Harith,YE1310,6578,0.98,6734.7,13.5,316.3,"St Michael Church, Assab (Eritrea)",15.47184,44.22469
+S448,Bayt al-Qashm,بيت القشم,Bani al-Harith,YE1310,220,0.53,415.1,13.5,324.1,"St Michael Church, Assab (Eritrea)",15.54628,44.23658
+S449,Bayt al-Rafiq,بيت الرفيق,Bani al-Harith,YE1310,2823,2.15,1315.5,13.5,320.0,"St Michael Church, Assab (Eritrea)",15.48779,44.2632
+S450,Bayt al-Rashadi,بيت الراشدي,Bani al-Harith,YE1310,1296,4.71,275.4,13.5,325.2,"St Michael Church, Assab (Eritrea)",15.53353,44.27824
+S451,Bayt al-Saidi,بيت الصايدي,Bani al-Harith,YE1310,3099,4.07,762.0,13.5,318.3,"St Michael Church, Assab (Eritrea)",15.47585,44.25433
+S452,Bayt al-Shami,بيت الشامي,Bani al-Harith,YE1310,78,0.11,688.3,13.5,322.3,"St Michael Church, Assab (Eritrea)",15.54006,44.21326
+S453,Bayt al-Sid,بيت السيد,Bani al-Harith,YE1310,272,0.17,1570.6,13.5,321.8,"St Michael Church, Assab (Eritrea)",15.53394,44.21513
+S454,Bayt al-Washah,بيت الوشاح,Bani al-Harith,YE1310,10052,3.97,2531.6,13.5,315.5,"St Michael Church, Assab (Eritrea)",15.46189,44.22714
+S455,Bir Zahar,بئر زاهر,Bani al-Harith,YE1310,4685,4.65,1007.3,13.5,322.6,"St Michael Church, Assab (Eritrea)",15.52217,44.2514
+S456,Bir al-Arshi,بئر العرشي,Bani al-Harith,YE1310,1025,0.63,1625.0,13.5,324.6,"St Michael Church, Assab (Eritrea)",15.54711,44.2441
+S457,Bir al-Jadida,بير الجديدة,Bani al-Harith,YE1310,7091,0.49,14481.1,13.5,316.3,"St Michael Church, Assab (Eritrea)",15.4674,44.23095
+S458,Bir al-Nashaf,بير الناشف,Bani al-Harith,YE1310,138,1.32,104.4,13.5,325.0,"St Michael Church, Assab (Eritrea)",15.55682,44.23435
+S459,Bir al-Ulya,بئر العلياء,Bani al-Harith,YE1310,2330,1.35,1720.7,13.5,319.3,"St Michael Church, Assab (Eritrea)",15.49054,44.24709
+S460,Darb Azua,درب عزوة,Bani al-Harith,YE1310,536,0.35,1522.4,13.5,321.0,"St Michael Church, Assab (Eritrea)",15.52951,44.2088
+S461,Duahi al-Qaryat,ضواحي القرية,Bani al-Harith,YE1310,990,0.46,2161.6,13.5,309.1,"St Michael Church, Assab (Eritrea)",15.4487,44.13146
+S462,Hajal,حجال,Bani al-Harith,YE1310,415,0.81,512.2,13.5,308.6,"St Michael Church, Assab (Eritrea)",15.44008,44.13686
+S463,Hajra Bani Jarmuz,هجرة بني جرموز,Bani al-Harith,YE1310,1240,13.61,91.1,13.5,331.1,"St Michael Church, Assab (Eritrea)",15.5757,44.31278
+S464,Hay al-Mahndsin,حي المهندسين,Bani al-Harith,YE1310,13915,4.98,2795.5,13.5,309.4,"St Michael Church, Assab (Eritrea)",15.427,44.17671
+S465,Jadr,جدر,Bani al-Harith,YE1310,2319,0.95,2431.6,13.5,313.1,"St Michael Church, Assab (Eritrea)",15.464,44.17903
+S466,Jadr al-A'la,جدر الأعلى,Bani al-Harith,YE1310,5346,2.47,2162.6,13.5,312.4,"St Michael Church, Assab (Eritrea)",15.4578,44.17741
+S467,Jadr al-Asfl,جدر الأسفل,Bani al-Harith,YE1310,5757,8.03,717.0,13.5,314.1,"St Michael Church, Assab (Eritrea)",15.46962,44.18778
+S468,Maragh,مراغ,Bani al-Harith,YE1310,2732,9.85,277.3,13.5,331.6,"St Michael Church, Assab (Eritrea)",15.55804,44.35245
+S469,Qa' al-Gharas,قاع الغراس,Bani al-Harith,YE1310,4196,11.73,357.7,13.5,327.5,"St Michael Church, Assab (Eritrea)",15.52984,44.32705
+S470,Qaryat al-Qabal,قرية القابل,Bani al-Harith,YE1310,335,0.45,739.9,13.5,308.6,"St Michael Church, Assab (Eritrea)",15.44596,44.12556
+S471,Sabsb,سبسب,Bani al-Harith,YE1310,2609,1.42,1842.9,13.5,311.5,"St Michael Church, Assab (Eritrea)",15.46182,44.15128
+S472,Salih Qasam,صالح قاسم,Bani al-Harith,YE1310,608,2.47,246.0,13.5,319.3,"St Michael Church, Assab (Eritrea)",15.50811,44.21504
+S473,Shanan,شنان,Bani al-Harith,YE1310,21667,6.13,3533.1,13.5,312.3,"St Michael Church, Assab (Eritrea)",15.42452,44.23279
