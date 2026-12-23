@@ -1,0 +1,34 @@
+name: Karachi map checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'karachi/**'
+      - 'vendor/track.js'
+      - 'tests/karachi_check.js'
+      - '.github/workflows/check-karachi.yml'
+  pull_request:
+    paths:
+      - 'karachi/**'
+      - 'vendor/track.js'
+      - 'tests/karachi_check.js'
+      - '.github/workflows/check-karachi.yml'
+permissions:
+  contents: read
+jobs:
+  karachi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Legend controls, union council cards, usage events, privacy and safety
+        run: node tests/karachi_check.js
