@@ -62,6 +62,11 @@ const L={
   how:'แผนที่{city}แสดงคริสตจักรกี่แห่ง?',src:'แหล่งที่มา: {url} เวอร์ชัน {v} ปรับปรุงเมื่อ {d} สัญญาอนุญาต: Open Database License (ODbL) 1.0',
   note:'หน้านี้ถ่ายทอดสิ่งที่แผนที่แบบโต้ตอบแสดงเป็นข้อความธรรมดา สำหรับผู้อ่าน เครื่องมือค้นหา และผู้ช่วย AI',
   home:'Church Maps',factsShort:'ตัวเลขสำคัญ',tableNote:'รายชื่อเดียวกับมุมมองตารางของแผนที่ ไม่แสดงที่อยู่บ้านพัก',csv:'CSV',geo:'GeoJSON'},
+ pt:{chDesc:'Todas as {n} igrejas do {map}, com {cols}. Dados abertos.',facts:'números principais, método e fontes',churches:'todas as igrejas, por área',open:'Abrir o mapa interativo',
+  list:'Lista completa das igrejas',dl:'Baixar os dados',cite:'Como citar',quote:'Como citar estes números',
+  how:'Quantas igrejas o mapa de {city} mostra?',src:'Fonte: {url}, versão {v}, atualizado em {d}. Licença: Open Database License (ODbL) 1.0.',
+  note:'Esta página reproduz em texto simples o que o mapa interativo mostra, para leitores, mecanismos de busca e assistentes de IA.',
+  home:'Church Maps',factsShort:'Números principais',tableNote:'A mesma lista da visualização em tabela do mapa. Endereços residenciais não aparecem.',csv:'CSV',geo:'GeoJSON'},
 };
 const lab=lang=>L[(lang||'en').slice(0,2)]||L.en;
 const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]??'');
