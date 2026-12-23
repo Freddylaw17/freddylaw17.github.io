@@ -135,6 +135,8 @@
   <url><loc>https://churchmaps.org/karachi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/khartoum/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/algiers/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/niamey/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/niamey/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dhaka/</loc><lastmod>2026-12-23</lastmod></url>
@@ -174,6 +176,8 @@
   <url><loc>https://churchmaps.org/bogota/es/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/lima/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/lima/es/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/caracas/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/caracas/es/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/mexico-city/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/mexico-city/es/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/luxembourg/</loc><lastmod>2026-12-23</lastmod></url>
@@ -209,6 +213,7 @@
   <url><loc>https://churchmaps.org/dar-es-salaam/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/sw/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kampala/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/accra/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/</loc><lastmod>2026-12-23</lastmod></url>
@@ -548,6 +553,8 @@
   <url><loc>https://churchmaps.org/nyc/family/african-initiated-aladura/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://churchmaps.org/nyc/family/</loc><lastmod>2026-12-16</lastmod></url>
   <!-- seo_pages:start -->
+  <url><loc>https://churchmaps.org/accra/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/accra/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/am/facts/</loc><lastmod>2026-12-23</lastmod></url>
@@ -600,6 +607,14 @@
   <url><loc>https://churchmaps.org/cairo/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/cairo/ar/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/cairo/ar/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/caracas/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/caracas/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/caracas/es/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/caracas/es/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/fr/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/fr/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/copenhagen/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/copenhagen/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/copenhagen/da/facts/</loc><lastmod>2026-12-23</lastmod></url>
