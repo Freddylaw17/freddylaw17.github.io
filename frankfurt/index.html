@@ -1221,7 +1221,7 @@ $('#uxlang').onclick=e=>{e.preventDefault();const p=new URLSearchParams(location
 <script id="phonefix-js">
 (function(){
  var mq=matchMedia('(max-width:860px)');
- var L={en:['More','Less'],es:['Más','Menos'],tr:['Devamı','Daha az'],pt:['Mais','Menos'],fr:['Plus','Moins'],de:['Mehr','Weniger'],nl:['Meer','Minder'],it:['Altro','Meno'],ru:['Ещё','Свернуть'],id:['Lainnya','Tutup'],th:['เพิ่มเติม','ย่อ'],zh:['更多','收起']};
+ var L={en:['More','Less'],es:['Más','Menos'],tr:['Devamı','Daha az'],pt:['Mais','Menos'],fr:['Plus','Moins'],de:['Mehr','Weniger'],nl:['Meer','Minder'],it:['Altro','Meno'],ru:['Ещё','Свернуть'],id:['Lainnya','Tutup'],th:['เพิ่มเติม','ย่อ'],zh:['更多','收起'],ko:['더 보기','접기'],ja:['もっと見る','閉じる'],pl:['Więcej','Mniej'],am:['ተጨማሪ','ዝጋ'],ar:['المزيد','أقل'],sw:['Zaidi','Funga'],ms:['Lagi','Tutup'],hi:['और','कम'],vi:['Thêm','Thu gọn'],uk:['Більше','Менше'],el:['Περισσότερα','Λιγότερα'],he:['עוד','פחות'],fa:['بیشتر','کمتر'],sv:['Mer','Mindre'],da:['Mere','Mindre'],no:['Mer','Mindre'],nb:['Mer','Mindre'],fi:['Lisää','Vähemmän'],cs:['Více','Méně'],hu:['Több','Kevesebb'],ro:['Mai mult','Mai puțin'],yo:['Síwájú sí','Dín kù'],ha:['Ƙari','Rage'],zu:['Okwengeziwe','Okuncane'],af:['Meer','Minder'],tl:['Higit pa','Mas kaunti'],bn:['আরও','কম'],ur:['مزید','کم']};
  var lang=(document.documentElement.lang||'en').slice(0,2).toLowerCase(), T=L[lang]||L.en;
  // 1. compact header buttons
  document.querySelectorAll('.uxhdr a.uxcopy').forEach(function(a){
