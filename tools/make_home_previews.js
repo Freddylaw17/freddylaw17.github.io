@@ -30,6 +30,7 @@ const CITIES={
  mumbai:{page:'mumbai/',name:'Mumbai',areas:'227 electoral wards',legend:'Church Presence Gap Index',attr:'Census of India 2011 · DataMeet · Archdiocese of Bombay · © OpenStreetMap contributors'},
  'sao-paulo':{page:'sao-paulo/',name:'São Paulo',areas:'96 districts',legend:'Church Presence Gap Index',dotR:.9,noStroke:true,attr:'IBGE Census 2022 · GeoSampa · Overture Maps · © OpenStreetMap contributors'},
  dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
+ moscow:{page:'moscow/',name:'Moscow',areas:'132 districts · 12 okrugs',legend:'Church Presence Gap Index',attr:'Rosstat via citypopulation.de · Moscow City Diocese · Wikidata · © OpenStreetMap contributors'},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
