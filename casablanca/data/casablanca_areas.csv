@@ -1,0 +1,34 @@
+area,area_ar,kind,district,prefecture_or_province,area_km2,residents_2004_census,residents_2014_census,residents_2024_census,residents_per_km2,growth_2014_2024_pct,relative_wealth_index,road_km_nearest_church,straight_km_nearest_church,pct_residents_over_3km_road,km_nearest_tram_stop,nearest_church,distance_gap,gap_rank,gap_rank_best,gap_rank_worst
+Al Fida,الفداء,arrondissement,Al Fida-Mers Sultan,Casablanca,3.82,186754,158667,125933,33006.45,-20.63,1.05,3.426,2.638,70.25,0.442,Church of the Annunciation,40.62,25,10,28
+Mers Sultan,مرس السلطان,arrondissement,Al Fida-Mers Sultan,Casablanca,3.71,145928,129759,98139,26427.44,-24.37,1.11,1.914,1.38,9.16,0.362,Church of the Annunciation,26.56,31,22,31
+Aïn Chock,عين الشق,arrondissement,Aïn Chock,Casablanca,39.61,253600,377744,374707,9458.86,-0.8,0.95,5.421,4.006,96.45,1.816,Carmel Saint-Joseph,62.5,6,6,26
+Aïn Sebaâ,عين السبع,arrondissement,Aïn Sebaâ-Hay Mohammadi,Casablanca,15.64,155489,171452,155828,9961.0,-9.11,0.97,6.691,5.92,99.72,1.036,"Evangelical Church in Morocco, Casablanca temple",57.81,10,10,19
+Hay Mohammadi,الحي المحمدي,arrondissement,Aïn Sebaâ-Hay Mohammadi,Casablanca,4.18,156501,138760,104232,24925.47,-24.88,0.97,4.441,3.831,94.49,0.467,Saint-François d’Assise,37.5,27,11,29
+Roches Noires,الصخور السوداء,arrondissement,Aïn Sebaâ-Hay Mohammadi,Casablanca,7.39,104310,115704,104775,14171.55,-9.45,0.82,2.772,2.274,36.81,0.412,Saint-François d’Assise,32.81,29,25,30
+Ben M'Sick,ابن امسيك,arrondissement,Ben M'sick,Casablanca,3.12,163052,131883,105612,33801.28,-19.92,1.01,5.535,4.329,100.0,0.563,Church of the Annunciation,45.31,22,4,25
+Sbata,سباتة,arrondissement,Ben M'sick,Casablanca,7.2,122827,116255,101640,14119.87,-12.57,0.74,8.268,6.853,100.0,1.021,Church of the Annunciation,48.44,20,8,24
+Anfa,أنفا,arrondissement,Casablanca-Anfa,Casablanca,17.0,95539,94504,66202,3894.34,-29.95,1.12,2.908,2.142,40.28,1.797,Notre-Dame de Guadalupe,20.31,32,32,32
+Maârif,المعاريف,arrondissement,Casablanca-Anfa,Casablanca,12.46,180394,170689,139669,11207.73,-18.17,1.22,1.512,1.02,0.56,0.683,Carmel Saint-Joseph,37.5,26,26,30
+Méchouar de Casablanca,المشور الدار البيضاء,commune,Casablanca-Anfa,Casablanca,0.42,3365,2645,2101,4949.12,-20.57,1.37,1.133,0.821,0.0,0.43,Church of the Annunciation,0.0,33,33,33
+Sidi Belyout,سيدي بليوط,arrondissement,Casablanca-Anfa,Casablanca,10.28,218918,189715,138294,13447.87,-27.1,1.24,1.356,0.838,3.0,0.783,St John the Evangelist,34.38,28,26,30
+Hay Hassani,الحي الحسني,arrondissement,Hay Hassani,Casablanca,40.9,323944,468542,537509,13141.97,14.72,0.98,4.772,3.714,76.41,1.626,Notre-Dame de Guadalupe,62.5,7,5,21
+Moulay Rachid,مولاي رشيد,arrondissement,Moulay Rachid,Casablanca,7.12,207624,245484,245139,34416.98,-0.14,1.04,7.637,6.729,100.0,0.469,Saint-François d’Assise,65.62,5,1,11
+Sidi Othmane,سيدي عثمان,arrondissement,Moulay Rachid,Casablanca,6.29,176983,220047,211894,33711.02,-3.71,1.0,6.54,5.61,100.0,0.408,Church of the Annunciation,60.94,8,5,15
+Sidi Bernoussi,سيدي البرنوصي,arrondissement,Sidi Bernoussi,Casablanca,12.7,165324,173189,154919,12202.3,-10.55,0.92,10.715,9.913,100.0,1.619,"Evangelical Church in Morocco, Casablanca temple",67.19,4,3,16
+Sidi Moumen,سيدي مومن,arrondissement,Sidi Bernoussi,Casablanca,25.9,289253,454779,551443,21293.03,21.26,1.12,10.69,9.596,100.0,1.386,Saint-François d’Assise,79.69,2,1,3
+Aïn Harrouda,عين حرودة,commune,Mohammédia,Mohammédia,30.64,41853,62420,60804,1984.4,-2.59,0.74,10.731,9.185,100.0,6.337,"Saint-Jacques, Mohammédia",43.75,24,17,25
+Bni Yakhlef,بني يخلف,commune,Mohammédia,Mohammédia,59.56,29723,48338,117653,1975.21,143.4,0.37,7.848,6.19,100.0,16.194,"Saint-Jacques, Mohammédia",53.12,16,8,28
+Chellalate,الشلالات,commune,Mohammédia,Mohammédia,49.8,40311,53503,98015,1968.08,83.2,0.36,13.618,11.685,100.0,6.43,"Saint-Jacques, Mohammédia",56.25,14,9,20
+Mohammédia,المحمدية,commune,Mohammédia,Mohammédia,35.25,188619,208612,194358,5513.78,-6.83,0.88,4.173,3.107,77.53,14.37,"Saint-Jacques, Mohammédia",50.0,17,13,29
+Sidi Moussa Ben Ali,سيدي موسى بن علي,commune,Mohammédia,Mohammédia,63.49,9368,11445,12973,204.33,13.35,-0.13,19.859,16.33,100.0,11.452,"Saint-Jacques, Mohammédia",48.44,18,18,23
+Sidi Moussa El Majdoub,سيدي موسى المجدوب,commune,Mohammédia,Mohammédia,41.87,12412,20330,30254,722.62,48.81,0.04,9.219,7.569,100.0,13.52,"Saint-Jacques, Mohammédia",31.25,30,22,31
+El Majjatia Ouled Taleb,المجاطية أولاد طالب,commune,Médiouna,Médiouna,88.55,23322,32286,95457,1078.03,195.66,0.31,17.414,14.531,100.0,8.798,Carmel Saint-Joseph,60.94,9,4,15
+Lahraouyine,الهراويين,commune,Médiouna,Médiouna,16.55,52862,64821,87977,5315.28,35.72,0.96,10.62,9.382,100.0,2.064,Church of the Annunciation,45.31,23,14,23
+Médiouna,مديونة,commune,Médiouna,Médiouna,4.42,14712,22442,29972,6776.98,33.55,0.55,18.58,16.082,100.0,10.433,Carmel Saint-Joseph,48.44,19,2,21
+Sidi Hajjaj Oued Hassar,سيدي حجاج واد حصار,commune,Médiouna,Médiouna,107.91,20245,20349,76362,707.64,275.26,0.2,18.156,16.406,100.0,8.265,Saint-François d’Assise,57.81,11,5,19
+Tit Mellil,تيط مليل,commune,Médiouna,Médiouna,11.22,11710,32782,56019,4992.29,70.88,0.66,13.775,12.313,100.0,4.032,Saint-François d’Assise,46.88,21,9,22
+Bouskoura,بوسكورة,commune,Nouaceur,Nouaceur,110.01,92259,103026,200359,1821.2,94.47,0.55,12.224,9.964,100.0,7.199,Carmel Saint-Joseph,75.0,3,2,24
+Dar Bouazza,دار بوعزة,commune,Nouaceur,Nouaceur,45.04,115367,151373,302970,6726.61,100.15,0.7,14.1,12.417,100.0,9.759,Notre-Dame de Guadalupe,84.38,1,1,6
+Nouaceur,النواصر,commune,Nouaceur,Nouaceur,88.21,12696,23802,36326,411.83,52.62,0.53,24.767,20.081,100.0,17.404,Carmel Saint-Joseph,56.25,12,8,12
+Oulad Azzouz,أولاد عزوز,commune,Nouaceur,Nouaceur,71.64,,40372,81048,1131.39,100.75,0.32,15.682,13.907,100.0,10.561,Notre-Dame de Guadalupe,56.25,13,7,13
+Oulad Salah,أولاد صالح,commune,Nouaceur,Nouaceur,191.89,15797,15031,51621,269.01,243.43,0.24,22.685,19.575,100.0,16.881,Carmel Saint-Joseph,56.25,15,6,18
