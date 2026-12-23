@@ -807,12 +807,22 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 </style>
 <!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script>
 <style id="phonefix">
+.pf-lang,.pf-langmenu{display:none}
 @media (max-width:860px){
+ .views .lg{display:none}
+ .uxhdr{position:relative}
+ .uxhdr.pf-multi a.uxcopy{display:none!important}
+ .uxhdr.pf-multi .pf-lang{display:inline-flex}
+ .uxhdr .pf-lang::before{content:attr(data-short);font-size:16px}
+ .pf-langmenu:not([hidden]){display:flex;flex-direction:column;position:absolute;right:0;top:calc(100% + 6px);z-index:2000;background:var(--panel,#fff);border:1px solid var(--line,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:6px;min-width:170px}
+ .pf-langmenu button{border:0;background:none;text-align:left;padding:10px 12px;min-height:40px;font:inherit;font-weight:600;color:var(--accent,#2a2a8a);border-radius:8px;cursor:pointer}
+ .pf-langmenu button:hover,.pf-langmenu button:focus{background:var(--bg,#f2f2f6)}
  .uxhdr{display:flex;flex-wrap:nowrap!important;gap:6px;align-items:stretch}
  .uxhdr .views{flex:1 1 auto;min-width:0}
  .uxhdr .views button{flex:1 1 auto;padding:8px 3px;font-size:13px;min-width:0}
  .uxhdr .uxcopy{flex:0 0 auto;min-width:40px;min-height:40px;padding:0 8px;font-size:0!important;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
- .uxhdr a.uxcopy{padding:0 6px}
+ .uxhdr a.uxcopy{padding:0 6px;margin:0}
+ .uxhdr a.uxcopy::after{content:none!important}
  .uxhdr a.uxcopy::before{content:attr(data-short);font-size:13px}
  .uxhdr .views{gap:0;padding:3px}
  .uxhdr #uxcopy::before{content:"\1F517";font-size:16px}
@@ -822,6 +832,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
  .mapbtns .pill{white-space:nowrap;padding:7px 11px;font-size:13px}
  .wlegend{overflow:auto}
  .card{z-index:1001}
+ .title .pv{white-space:nowrap}
  .zoomhint{max-width:calc(100% - 16px);white-space:normal;line-height:1.25;width:max-content}
  .zoomhint button{white-space:nowrap;flex:0 0 auto}
  .uxtab{white-space:nowrap;font-size:13px;padding-left:4px;padding-right:4px}
@@ -1205,9 +1216,23 @@ function hash(){const p=new URLSearchParams();if(S.view!='map')p.set('v',S.view)
    a.setAttribute('data-short','\uD83C\uDF10 '+(h||a.textContent.trim().slice(0,2)));
    if(!a.getAttribute('aria-label'))a.setAttribute('aria-label',a.textContent.trim());
  });
+ // several language versions: one globe button with a menu on phones
+ var langs=[].slice.call(document.querySelectorAll('.uxhdr a.uxcopy')), hdr=document.querySelector('.uxhdr');
+ var NM={en:'English',fr:'Français',nl:'Nederlands',de:'Deutsch',es:'Español',pt:'Português',it:'Italiano',tr:'Türkçe',ru:'Русский',id:'Bahasa Indonesia',th:'ไทย',zh:'中文',ko:'한국어',ja:'日本語',pl:'Polski'};
+ if(hdr&&langs.length>1&&!hdr.querySelector('.pf-lang')){
+   hdr.classList.add('pf-multi');
+   var g=document.createElement('button'); g.type='button'; g.className='uxcopy pf-lang'; g.setAttribute('data-short','\uD83C\uDF10');
+   g.setAttribute('aria-haspopup','true'); g.setAttribute('aria-expanded','false'); g.setAttribute('aria-label',langs.map(function(a){return a.title||a.textContent.trim()}).join(' / '));
+   var menu=document.createElement('div'); menu.className='pf-langmenu'; menu.hidden=true;
+   langs.forEach(function(a){var it=document.createElement('button'); it.type='button'; var h=(a.getAttribute('hreflang')||'').slice(0,2); it.textContent=NM[h]||a.textContent.trim(); it.lang=h; it.onclick=function(){a.click()}; menu.appendChild(it)});
+   var cpy=document.getElementById('uxcopy'); hdr.insertBefore(g,cpy||null); hdr.appendChild(menu);
+   g.onclick=function(e){e.stopPropagation(); menu.hidden=!menu.hidden; g.setAttribute('aria-expanded',!menu.hidden)};
+   document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.target)){menu.hidden=true;g.setAttribute('aria-expanded','false')}});
+   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){menu.hidden=true;g.setAttribute('aria-expanded','false');g.focus()}});
+ }
  var cp=document.getElementById('uxcopy');
  if(cp){ var o=cp.textContent.trim(); cp.title=cp.title||o;
-   new MutationObserver(function(){var t=cp.textContent.trim(), bad=/fail|error|no se pudo|başarısız|yapılamadı/i.test(t);
+   new MutationObserver(function(){var t=cp.textContent.trim(), bad=/fail|error|no se pudo|non riuscit|falha|não foi|gagal|fehlgeschlagen|mislukt|kopyalanamad|nie uda|échec|не удалось|ไม่สำเร็จ|失敗|실패/i.test(t);
      cp.classList.toggle('pf-done',t!==o&&!bad); cp.classList.toggle('pf-bad',bad);}).observe(cp,{childList:true,characterData:true,subtree:true}); }
  // 5. notice: 3 lines + More/Less
  var n=document.querySelector('.notice');

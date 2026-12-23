@@ -53,6 +53,28 @@ of these breaks, including a facts page made from an older version of its map:
 `node tests/seo_check.js`. Bing and other IndexNow engines are told about changes by
 `.github/workflows/indexnow.yml` after each publish.
 
+## Phone layout (rule set 23 Dec 2026)
+
+Every map must work on a phone as well as on a computer. Maps built on the city template (the page has
+`.mapbtns`) carry one phone block, written by `tools/phone_fix.py`; it changes nothing on a computer.
+When a map is added or rebuilt, **after** the page is written and before `node tools/seo_pages.js <city>`:
+
+1. **Run `python3 tools/phone_fix.py <city>/index.html <city>/<lang>/index.html`** for the page and each
+   language version. It is safe to run again; it replaces the old block. When the fix itself is changed,
+   run it on every page: `python3 tools/phone_fix.py $(grep -l 'class="mapbtns"' */index.html */*/index.html)`.
+2. **Run `node tests/phone_check.js <city>`** (no argument = every map on the home page). It opens each page
+   and language version at 360 and 390 px wide as a phone and fails if the page is wider than the phone,
+   a header button runs off the screen, a view tab or the "Version" badge breaks, a map button sits outside
+   the map, under the +/- zoom control or on another button, the open legend covers the map buttons, the
+   "Zoom in" pill is wider than the screen, or a template page lacks the current block from `tools/phone_fix.py`.
+
+What the block does on phones: language link and "Copy link" become small icon buttons (one globe button
+with a menu when there are two or more language versions), so the view tabs fit one row; map buttons keep
+clear of the zoom control; the open legend sits above the map buttons and scrolls; the card sits above the
+zoom control; the yellow notice shows three lines with More / Less; the "Zoom in" pill wraps.
+
+`.github/workflows/check-phone.yml` runs `tests/phone_check.js` on every pull request.
+
 ## Home page cards (rule set 22 Dec 2026)
 
 Every city on the home page gets one card in the London / New York style, and the cards are

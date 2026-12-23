@@ -805,6 +805,41 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 }
 </style>
 <!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY36GE11P8');</script>
+<style id="phonefix">
+.pf-lang,.pf-langmenu{display:none}
+@media (max-width:860px){
+ .views .lg{display:none}
+ .uxhdr{position:relative}
+ .uxhdr.pf-multi a.uxcopy{display:none!important}
+ .uxhdr.pf-multi .pf-lang{display:inline-flex}
+ .uxhdr .pf-lang::before{content:attr(data-short);font-size:16px}
+ .pf-langmenu:not([hidden]){display:flex;flex-direction:column;position:absolute;right:0;top:calc(100% + 6px);z-index:2000;background:var(--panel,#fff);border:1px solid var(--line,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:6px;min-width:170px}
+ .pf-langmenu button{border:0;background:none;text-align:left;padding:10px 12px;min-height:40px;font:inherit;font-weight:600;color:var(--accent,#2a2a8a);border-radius:8px;cursor:pointer}
+ .pf-langmenu button:hover,.pf-langmenu button:focus{background:var(--bg,#f2f2f6)}
+ .uxhdr{display:flex;flex-wrap:nowrap!important;gap:6px;align-items:stretch}
+ .uxhdr .views{flex:1 1 auto;min-width:0}
+ .uxhdr .views button{flex:1 1 auto;padding:8px 3px;font-size:13px;min-width:0}
+ .uxhdr .uxcopy{flex:0 0 auto;min-width:40px;min-height:40px;padding:0 8px;font-size:0!important;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+ .uxhdr a.uxcopy{padding:0 6px;margin:0}
+ .uxhdr a.uxcopy::after{content:none!important}
+ .uxhdr a.uxcopy::before{content:attr(data-short);font-size:13px}
+ .uxhdr .views{gap:0;padding:3px}
+ .uxhdr #uxcopy::before{content:"\1F517";font-size:16px}
+ .uxhdr #uxcopy.pf-done::before{content:"\2713";font-size:16px}
+ .uxhdr #uxcopy.pf-bad::before{content:"\2715";font-size:16px}
+ .mapbtns{right:52px;flex-wrap:wrap;gap:6px}
+ .mapbtns .pill{white-space:nowrap;padding:7px 11px;font-size:13px}
+ .wlegend{overflow:auto}
+ .card{z-index:1001}
+ .title .pv{white-space:nowrap}
+ .zoomhint{max-width:calc(100% - 16px);white-space:normal;line-height:1.25;width:max-content}
+ .zoomhint button{white-space:nowrap;flex:0 0 auto}
+ .uxtab{white-space:nowrap;font-size:13px;padding-left:4px;padding-right:4px}
+ .notice.pf-clamp .pf-ntxt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .notice .pf-more{border:0;background:none;color:#402a00;font:inherit;font-weight:700;text-decoration:underline;padding:6px 0 0;min-height:32px;cursor:pointer}
+}
+@media (max-width:370px){ .uxhdr .views button{font-size:12px} }
+</style>
 </head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Grand Genève Churches and Data</h1><p>A free, open map of 350 churches with a public source in Grand Genève, the cross-border Geneva area: the canton of Geneva, the district of Nyon (Vaud) and the French Genevois in Ain and Haute-Savoie. 124 are listed in a church directory or register (Catholic Church in Geneva, Swiss Evangelical Network, INSEE Sirene, church websites) and 226 come from OpenStreetMap only, across 224 communes and City of Geneva sectors. Area colours show residents, need, growth, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. <a href="/geneva/fr/" hreflang="fr" lang="fr">Version française</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/geneva/facts/">Key facts</a> · <a href="/geneva/churches/">Full list of churches</a> · <a href="/geneva/data/grand_geneve_areas.csv">grand_geneve_areas.csv</a> · <a href="/geneva/data/grand_geneve_churches.csv">grand_geneve_churches.csv</a> · <a href="/geneva/data/grand_geneve_churches.geojson">grand_geneve_churches.geojson</a></p></div></noscript>
@@ -1166,5 +1201,64 @@ function hash(){const p=new URLSearchParams();if(S.view!='map')p.set('v',S.view)
 
 </script>
 <script src="/vendor/track.js" data-map="Geneva"></script>
+<script id="phonefix-js">
+(function(){
+ var mq=matchMedia('(max-width:860px)');
+ var L={en:['More','Less'],es:['Más','Menos'],tr:['Devamı','Daha az'],pt:['Mais','Menos'],fr:['Plus','Moins'],de:['Mehr','Weniger'],nl:['Meer','Minder'],it:['Altro','Meno'],ru:['Ещё','Свернуть'],id:['Lainnya','Tutup'],th:['เพิ่มเติม','ย่อ'],zh:['更多','收起']};
+ var lang=(document.documentElement.lang||'en').slice(0,2).toLowerCase(), T=L[lang]||L.en;
+ // 1. compact header buttons
+ document.querySelectorAll('.uxhdr a.uxcopy').forEach(function(a){
+   var h=(a.getAttribute('hreflang')||a.getAttribute('lang')||'').slice(0,2).toUpperCase();
+   a.setAttribute('data-short','\uD83C\uDF10 '+(h||a.textContent.trim().slice(0,2)));
+   if(!a.getAttribute('aria-label'))a.setAttribute('aria-label',a.textContent.trim());
+ });
+ // several language versions: one globe button with a menu on phones
+ var langs=[].slice.call(document.querySelectorAll('.uxhdr a.uxcopy')), hdr=document.querySelector('.uxhdr');
+ var NM={en:'English',fr:'Français',nl:'Nederlands',de:'Deutsch',es:'Español',pt:'Português',it:'Italiano',tr:'Türkçe',ru:'Русский',id:'Bahasa Indonesia',th:'ไทย',zh:'中文',ko:'한국어',ja:'日本語',pl:'Polski'};
+ if(hdr&&langs.length>1&&!hdr.querySelector('.pf-lang')){
+   hdr.classList.add('pf-multi');
+   var g=document.createElement('button'); g.type='button'; g.className='uxcopy pf-lang'; g.setAttribute('data-short','\uD83C\uDF10');
+   g.setAttribute('aria-haspopup','true'); g.setAttribute('aria-expanded','false'); g.setAttribute('aria-label',langs.map(function(a){return a.title||a.textContent.trim()}).join(' / '));
+   var menu=document.createElement('div'); menu.className='pf-langmenu'; menu.hidden=true;
+   langs.forEach(function(a){var it=document.createElement('button'); it.type='button'; var h=(a.getAttribute('hreflang')||'').slice(0,2); it.textContent=NM[h]||a.textContent.trim(); it.lang=h; it.onclick=function(){a.click()}; menu.appendChild(it)});
+   var cpy=document.getElementById('uxcopy'); hdr.insertBefore(g,cpy||null); hdr.appendChild(menu);
+   g.onclick=function(e){e.stopPropagation(); menu.hidden=!menu.hidden; g.setAttribute('aria-expanded',!menu.hidden)};
+   document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.target)){menu.hidden=true;g.setAttribute('aria-expanded','false')}});
+   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){menu.hidden=true;g.setAttribute('aria-expanded','false');g.focus()}});
+ }
+ var cp=document.getElementById('uxcopy');
+ if(cp){ var o=cp.textContent.trim(); cp.title=cp.title||o;
+   new MutationObserver(function(){var t=cp.textContent.trim(), bad=/fail|error|no se pudo|non riuscit|falha|não foi|gagal|fehlgeschlagen|mislukt|kopyalanamad|nie uda|échec|не удалось|ไม่สำเร็จ|失敗|실패/i.test(t);
+     cp.classList.toggle('pf-done',t!==o&&!bad); cp.classList.toggle('pf-bad',bad);}).observe(cp,{childList:true,characterData:true,subtree:true}); }
+ // 5. notice: 3 lines + More/Less
+ var n=document.querySelector('.notice');
+ if(n&&!n.querySelector('.pf-ntxt')){
+   var w=document.createElement('span'); w.className='pf-ntxt';
+   while(n.firstChild)w.appendChild(n.firstChild); n.appendChild(w);
+   var b=document.createElement('button'); b.type='button'; b.className='pf-more'; b.hidden=true; b.setAttribute('aria-expanded','false'); n.appendChild(b);
+   var open=false;
+   b.onclick=function(){open=!open; n.classList.toggle('pf-clamp',!open); b.textContent=open?T[1]:T[0]; b.setAttribute('aria-expanded',open); fit();};
+   var clamp=function(){ if(!mq.matches){n.classList.remove('pf-clamp');b.hidden=true;return;}
+     if(open)return; n.classList.add('pf-clamp'); b.textContent=T[0]; b.hidden=!(w.scrollHeight>w.clientHeight+2); };
+   clamp(); setTimeout(clamp,800); mq.addEventListener('change',clamp); addEventListener('resize',clamp);
+ }
+ // 3. legend above the map buttons
+ var main=document.querySelector('.main'), lg=document.querySelector('.wlegend'), mb=document.querySelector('.mapbtns');
+ function fit(){
+   if(!main||!lg||!mb)return;
+   if(!mq.matches){lg.style.bottom='';lg.style.maxHeight='';return;}
+   var M=main.getBoundingClientRect(), B=mb.getBoundingClientRect();
+   if(!B.height)return;
+   var bottom=Math.round(M.bottom-B.top+8);
+   lg.style.bottom=bottom+'px';
+   var zh=document.getElementById('zoomhint'), top=8;
+   if(zh&&!zh.hidden&&zh.offsetHeight)top=zh.getBoundingClientRect().bottom-M.top+8;
+   lg.style.maxHeight=Math.max(120,Math.round(M.height-bottom-top))+'px';
+ }
+ if(window.ResizeObserver){var ro=new ResizeObserver(fit); main&&ro.observe(main); mb&&ro.observe(mb);}
+ var zh=document.getElementById('zoomhint'); if(zh)new MutationObserver(fit).observe(zh,{attributes:true});
+ addEventListener('resize',fit); mq.addEventListener('change',fit); setTimeout(fit,300); setTimeout(fit,1500); fit();
+})();
+</script>
 </body>
 </html>
