@@ -95,7 +95,8 @@ def world_map(cards, cities):
         m = cities[c['slug']]
         x, y = (m['lon'] + 180) / 360 * W, (LAT0 - m['lat']) / 360 * W
         name = html.unescape(c['name'])
-        lab = html.escape(f"{name}, {m['country']}: {COV_LABEL[m['coverage']].lower()}")
+        place = name if m['country'] in name else f"{name}, {m['country']}"
+        lab = html.escape(f"{place}: {COV_LABEL[m['coverage']].lower()}")
         dots.append(f'<a href="#c-{c["slug"]}" aria-label="{lab}" data-city="{c["slug"]}"><circle class="d-{m["coverage"]}" cx="{x:.1f}" cy="{y:.1f}" r="5"><title>{lab}</title></circle></a>')
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"><path fill="#8a86a3" fill-opacity=".28" d="{land["d"]}"/></svg>\n')
     lf = ROOT / 'previews/world-land.svg'
