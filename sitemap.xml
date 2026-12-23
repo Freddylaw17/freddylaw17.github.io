@@ -136,7 +136,11 @@
   <url><loc>https://churchmaps.org/khartoum/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/tunis/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/algiers/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/niamey/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/phnom-penh/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/niamey/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dhaka/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/tehran/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/riyadh/</loc><lastmod>2026-12-23</lastmod></url>
@@ -214,6 +218,8 @@
   <url><loc>https://churchmaps.org/accra/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/fr/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/luanda/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/luanda/pt/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/am/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/cairo/</loc><lastmod>2026-12-23</lastmod></url>
@@ -609,6 +615,10 @@
   <url><loc>https://churchmaps.org/caracas/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/caracas/es/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/caracas/es/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/fr/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/casablanca/fr/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/copenhagen/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/copenhagen/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/copenhagen/da/facts/</loc><lastmod>2026-12-23</lastmod></url>
@@ -683,6 +693,10 @@
   <url><loc>https://churchmaps.org/lisbon/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/lisbon/pt/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/lisbon/pt/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/luanda/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/luanda/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/luanda/pt/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/luanda/pt/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/luxembourg/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/luxembourg/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/luxembourg/fr/facts/</loc><lastmod>2026-12-23</lastmod></url>
@@ -713,6 +727,8 @@
   <url><loc>https://churchmaps.org/nairobi/sw/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/niamey/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/niamey/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/niamey/fr/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/niamey/fr/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/oslo/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/oslo/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/oslo/no/facts/</loc><lastmod>2026-12-23</lastmod></url>
@@ -721,6 +737,8 @@
   <url><loc>https://churchmaps.org/paris/churches/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/paris/fr/facts/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/paris/fr/churches/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://churchmaps.org/phnom-penh/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/phnom-penh/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/prague/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/prague/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/prague/cs/facts/</loc><lastmod>2026-12-23</lastmod></url>
