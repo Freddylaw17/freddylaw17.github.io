@@ -39,6 +39,7 @@ const CITIES={
  moscow:{page:'moscow/',name:'Moscow',areas:'132 districts · 12 okrugs',legend:'Church Presence Gap Index',attr:'Rosstat via citypopulation.de · Moscow City Diocese · Wikidata · © OpenStreetMap contributors'},
  taipei:{page:'taipei/',name:'Taipei',areas:'1,495 villages',bounds:[[24.86,121.32],[25.24,121.74]],legend:'Church Presence Gap Index',attr:'MOI · MOF · CCNDA · GCatholic · © OpenStreetMap contributors'},
  johannesburg:{page:'johannesburg/',name:'Johannesburg',size:66,areas:'135 wards',legend:'Church Presence Gap Index',attr:'Stats SA Census 2011 · 2022 · Kontur · Overture Maps · © OpenStreetMap contributors'},
+ nairobi:{page:'nairobi/',name:'Nairobi',areas:'85 wards',legend:'Church Presence Gap Index',attr:'KNBS Census 2019 · WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[-1.445,36.66],[-1.16,37.11]]},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
