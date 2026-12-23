@@ -63,6 +63,8 @@ async function check(b,base,pg,[w,h]){
       for(const e of document.querySelectorAll('.topbar button,.topbar a,.uxhdr button,.uxhdr a'))if(vis(e)){const q=e.getBoundingClientRect();if(q.right>W+1||q.left<-1)o.push('header control off screen: '+nm(e))}
       for(const e of document.querySelectorAll('.views button'))if(vis(e)&&e.scrollWidth>e.clientWidth+1)o.push('view tab text cut: '+nm(e));
       const pv=document.querySelector('.title .pv');if(vis(pv)&&pv.getClientRects().length>1)o.push('"Version" badge breaks over two lines');
+      const mo=document.querySelector('.notice .pf-more'),lg=(document.documentElement.lang||'en').slice(0,2).toLowerCase();
+      if(lg!=='en'&&vis(mo)&&/^(More|Less)$/.test(mo.textContent.trim()))o.push('notice "'+mo.textContent.trim()+'" button not in the page language ('+lg+'): add it to L in tools/phone_fix.py');
       const zh=document.getElementById('zoomhint');if(vis(zh)){const q=zh.getBoundingClientRect();if(q.left<-1||q.right>W+1)o.push('zoom hint wider than the screen')}
       const main=document.querySelector('.main'),mb=[...document.querySelectorAll('.mapbtns .pill,.mapbtns button')].filter(vis);
       const template=!!document.querySelector('.mapbtns');
