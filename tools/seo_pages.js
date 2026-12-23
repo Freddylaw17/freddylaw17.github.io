@@ -189,7 +189,8 @@ function patchMap(p,id,lb,files){
   ds.subjectOf={'@type':'WebPage',url:SITE+p+'facts/'};
   if(!ds.keywords)ds.keywords=['churches','church map','church planting','mission','census','open data'];
   return '<script type="application/ld+json">'+JSON.stringify(o).replace(/</g,'\\u003c')+'</script>'});
- const links=`<p class="seo-links"><a href="/${p}facts/">${esc(lb.factsShort)}</a> · <a href="/${p}churches/">${esc(lb.list)}</a>${files.map(x=>` · <a href="/${x.file}">${esc(x.name)}</a>`).join('')}</p>`;
+ const areas=p===id+'/'&&fs.existsSync(path.join(ROOT,id,'areas','index.html'))?` · <a href="/${id}/areas/">High-gap areas</a>`:'';
+ const links=`<p class="seo-links"><a href="/${p}facts/">${esc(lb.factsShort)}</a> · <a href="/${p}churches/">${esc(lb.list)}</a>${areas}${files.map(x=>` · <a href="/${x.file}">${esc(x.name)}</a>`).join('')}</p>`;
  if(h.includes('<p class="seo-links">'))h=h.replace(/<p class="seo-links">[\s\S]*?<\/p>/,links);
  else h=h.replace(/(<noscript>[\s\S]*?)(<\/div><\/noscript>)/,(m,a,b)=>a+links+b);
  if(h!==before)wr(f,h);
@@ -217,7 +218,7 @@ function factsPage(p,id,g,lb,alts,files,image){
  const body=`<nav class="crumb"><a href="/">${lb.home}</a> › <a href="/${p}">${esc(city)}</a> › ${esc(lb.factsShort)}</nav>
 <h1>${esc(city)}: ${esc(lb.facts)}</h1>
 <p class="note">${esc(lb.note)} ${esc(fill(lb.src,{url:map,v,d}))}</p>
-<p><a class="cta" href="/${p}">${esc(lb.open)}</a> &nbsp; <a href="/${p}churches/">${esc(lb.list)}</a></p>
+<p><a class="cta" href="/${p}">${esc(lb.open)}</a> &nbsp; <a href="/${p}churches/">${esc(lb.list)}</a>${p===id+'/'&&fs.existsSync(path.join(ROOT,id,'areas','index.html'))?' · <a href="/'+id+'/areas/">High-gap areas, one page each</a>':''}</p>
 <section>${g.find}</section>
 ${quote}
 <section>${g.about}</section>
