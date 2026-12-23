@@ -67,6 +67,11 @@ const L={
   how:'แผนที่{city}แสดงคริสตจักรกี่แห่ง?',src:'แหล่งที่มา: {url} เวอร์ชัน {v} ปรับปรุงเมื่อ {d} สัญญาอนุญาต: Open Database License (ODbL) 1.0',
   note:'หน้านี้ถ่ายทอดสิ่งที่แผนที่แบบโต้ตอบแสดงเป็นข้อความธรรมดา สำหรับผู้อ่าน เครื่องมือค้นหา และผู้ช่วย AI',
   home:'Church Maps',factsShort:'ตัวเลขสำคัญ',tableNote:'รายชื่อเดียวกับมุมมองตารางของแผนที่ ไม่แสดงที่อยู่บ้านพัก',csv:'CSV',geo:'GeoJSON'},
+ zh:{chDesc:'{map}全部 {n} 間教會的完整名單，附{cols}，以及每間教會的資料來源。開放資料，可下載 CSV 及 GeoJSON。',facts:'重點數據、方法與來源',churches:'全部教會（按地區）',open:'開啟互動地圖',
+  list:'完整教會名單',dl:'下載資料',cite:'引用方式',quote:'如何引用這些數字',
+  how:'{city}地圖顯示多少間教會？',src:'來源：{url}，版本 {v}，更新於 {d}。授權：Open Database License (ODbL) 1.0。',
+  note:'本頁以純文字呈現互動地圖的內容，方便讀者、搜尋引擎及 AI 助理閱讀。',
+  home:'Church Maps',factsShort:'重點數據',tableNote:'與地圖表格檢視相同的名單。不顯示住宅地址。',csv:'CSV',geo:'GeoJSON'},
  pt:{chDesc:'Todas as {n} igrejas do {map}, com {cols}. Dados abertos.',facts:'números principais, método e fontes',churches:'todas as igrejas, por área',open:'Abrir o mapa interativo',
   list:'Lista completa das igrejas',dl:'Baixar os dados',cite:'Como citar',quote:'Como citar estes números',
   how:'Quantas igrejas o mapa de {city} mostra?',src:'Fonte: {url}, versão {v}, atualizado em {d}. Licença: Open Database License (ODbL) 1.0.',
@@ -131,7 +136,7 @@ async function grab(page,port,p){
   const ld=[...document.querySelectorAll('script[type="application/ld+json"]')].map(s=>{try{return JSON.parse(s.textContent)}catch(e){return null}}).filter(Boolean);
   const graph=ld.flatMap(x=>x['@graph']||[x]);
   return {find:clean(document.getElementById('findIn')),about:clean(document.getElementById('aboutIn')),
-   head,rows,lang:document.documentElement.lang||'en',h1:document.title.split(/\s*[:：|]\s+/)[0].trim(),
+   head,rows,lang:document.documentElement.lang||'en',h1:document.title.split(/\s*(?:[:|]\s+|：\s*)/)[0].trim(),
    title:document.title,dataset:graph.find(g=>g['@type']==='Dataset')||null};
  });
 }
