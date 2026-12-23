@@ -56,6 +56,7 @@ const CITIES={
  taipei:{page:'taipei/',name:'Taipei',areas:'1,495 villages',bounds:[[24.86,121.32],[25.24,121.74]],legend:'Church Presence Gap Index',attr:'MOI · MOF · CCNDA · GCatholic · © OpenStreetMap contributors'},
  johannesburg:{page:'johannesburg/',name:'Johannesburg',size:66,areas:'135 wards',legend:'Church Presence Gap Index',attr:'Stats SA Census 2011 · 2022 · Kontur · Overture Maps · © OpenStreetMap contributors'},
  'dar-es-salaam':{page:'dar-es-salaam/',name:'Dar es Salaam',areas:'102 wards',legend:'Church Presence Gap Index',attr:'NBS Census 2022 · WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[-7.15,39.03],[-6.58,39.50]]},
+ accra:{page:'accra/',name:'Accra',areas:'583 areas · 29 districts',legend:'Church Presence Gap Index',attr:'GSS Census 2021 · WorldPop · Overture Maps · © OpenStreetMap contributors',bounds:[[5.50,-0.40],[5.78,0.05]]},
  kampala:{page:'kampala/',name:'Kampala',areas:'96 parishes',legend:'Church Presence Gap Index',attr:'UBOS Census 2024 · WorldPop · Overture Maps · © OpenStreetMap contributors',bounds:[[0.235,32.52],[0.405,32.67]]},
  nairobi:{page:'nairobi/',name:'Nairobi',areas:'85 wards',legend:'Church Presence Gap Index',attr:'KNBS Census 2019 · WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[-1.445,36.66],[-1.16,37.11]]},
  kinshasa:{page:'kinshasa/',name:'Kinshasa',areas:'404 health areas',legend:'Church Presence Gap Index',attr:'GRID3 · WorldPop · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[-4.56,15.15],[-4.30,15.52]]},
