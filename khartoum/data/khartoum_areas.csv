@@ -1,0 +1,615 @@
+area_id,area,area_arabic,locality,area_km2,residents_2025_prewar_model,residents_per_km2,churches_per_10000,residents_per_church_15min,no_church_15min_pct,avg_walk_to_nearest_church_m
+a001,Hillat Khor Mosa (1),هلّة خور موس,Bahri (Khartoum North),5.66,2251,397.86,0.0,,100.0,92401
+a002,Hillat Khor Mosa (2),هلّة خور موس,Bahri (Khartoum North),5.66,3431,606.35,0.0,,100.0,93332
+a003,Hillat Khor Mosa (3),هلّة خور موس,Bahri (Khartoum North),4.24,5665,1336.9,0.0,,100.0,88960
+a004,Hillat Khor Mosa (4),هلّة خور موس,Bahri (Khartoum North),5.66,2351,415.56,0.0,,100.0,89507
+a005,Qoz Nafisa (1),قوز نفس,Bahri (Khartoum North),5.66,4203,743.18,0.0,,100.0,86046
+a006,Qoz Nafisa (2),قوز نفس,Bahri (Khartoum North),5.65,9241,1634.23,0.0,,100.0,83197
+a007,Dabak (1),دبك,Bahri (Khartoum North),5.65,1209,213.94,0.0,,100.0,84052
+a008,Dabak (2),دبك,Bahri (Khartoum North),5.65,4014,710.1,0.0,,100.0,80226
+a009,Dabak (3),هلّة دبك,Bahri (Khartoum North),0.84,1164,1386.56,0.0,,100.0,79418
+a010,Dabak (4),دبك,Bahri (Khartoum North),5.65,1293,228.7,0.0,,100.0,79872
+a011,Wanna (1),ونّ,Bahri (Khartoum North),5.65,6821,1206.95,0.0,,100.0,77656
+a012,Hillat ed Dareisa (1),الضريسة,Bahri (Khartoum North),5.65,1528,270.44,0.0,,100.0,77180
+a013,Hillat ed Dareisa (2),الضريسة,Bahri (Khartoum North),5.65,9148,1619.58,0.0,,100.0,77449
+a014,Hillat ed Dareisa (3),الضريسة,Bahri (Khartoum North),5.65,7632,1351.41,0.0,,100.0,77656
+a015,Hillat ed Dareisa (4),الضريسة,Bahri (Khartoum North),5.64,1379,244.41,0.0,,100.0,81052
+a016,Wanna (2),ونّ,Bahri (Khartoum North),5.65,2052,363.32,0.0,,100.0,74288
+a017,Hillat ed Dareisa (5),الضريسة,Bahri (Khartoum North),5.65,1818,321.91,0.0,,100.0,74625
+a018,Hillat ed Dareisa (6),الضريسة,Bahri (Khartoum North),5.65,1747,309.39,0.0,,100.0,75867
+a019,Hillat ed Dareisa (7),الضريسة,Bahri (Khartoum North),5.64,10519,1863.37,0.0,,100.0,75789
+a020,En Nikhela (1) · Hillat en Nikhela,النخيلة,Bahri (Khartoum North),5.65,1854,328.18,0.0,,100.0,70681
+a021,En Nikhela (2),النخيلة,Bahri (Khartoum North),5.65,1939,343.33,0.0,,100.0,70921
+a022,Hillat ed Dareisa (8),الضريسة,Bahri (Khartoum North),5.65,1182,209.31,0.0,,100.0,70674
+a023,Hillat ed Dareisa (9),الضريسة,Bahri (Khartoum North),5.65,1302,230.67,0.0,,100.0,72189
+a024,Hillat ed Dareisa (10),الضريسة,Bahri (Khartoum North),5.64,1376,243.92,0.0,,100.0,74302
+a025,Wawissi (1) · Wad Ramli,واوسي,Bahri (Khartoum North),3.94,5091,1291.3,0.0,,100.0,68269
+a026,Wawissi Hillat el Wadi (1),قرية الوادي,Bahri (Khartoum North),5.65,3791,671.5,0.0,,100.0,68526
+a027,Wawissi (2),واوسي,Bahri (Khartoum North),5.65,3254,576.5,0.0,,100.0,64776
+a028,Wawissi Hillat el Wadi (2) · El Wadi,قرية الوادي,Bahri (Khartoum North),5.64,9744,1726.49,0.0,,100.0,64463
+a029,Wawissi Hillat el Wadi (3),قرية الوادي,Bahri (Khartoum North),5.64,1362,241.38,0.0,,100.0,65102
+a030,Esh Shekh Abd El Qad,الشيخ القادر,Bahri (Khartoum North),5.64,3294,583.69,0.0,,100.0,61104
+a031,Wawissi Hillat el Wadi (4),قرية الوادي,Bahri (Khartoum North),5.64,3811,675.59,0.0,,100.0,62369
+a032,Hillat ed Dom (1) · Wawissi Hillat esh Shekh Abd el Qadir,الدوم,Bahri (Khartoum North),5.64,8950,1586.73,0.0,,100.0,58844
+a033,Hillat ed Dom (2),الدوم,Bahri (Khartoum North),5.64,14166,2511.99,0.0,,100.0,54991
+a034,Hillat ed Dom (3),الدوم,Bahri (Khartoum North),5.64,3909,693.38,0.0,,100.0,55695
+a035,Hillat ed Dom (4),الدوم,Bahri (Khartoum North),5.64,11816,2096.07,0.0,,100.0,52671
+a036,Hillat ed Dom (5),الدوم,Bahri (Khartoum North),5.64,1170,207.65,0.0,,100.0,52681
+a037,Sheikh at Tayjib (1),,Bahri (Khartoum North),5.64,2034,360.9,0.0,,100.0,50249
+a038,Sururab East (1),السروراب شرق,Bahri (Khartoum North),5.63,2350,417.07,0.0,,100.0,49666
+a039,Sheikh at Tayjib (2),,Bahri (Khartoum North),3.59,1034,287.88,0.0,,100.0,47098
+a040,Sururab East (2),السروراب شرق,Bahri (Khartoum North),5.63,5259,933.55,0.0,,100.0,46682
+a041,Saqqai (1),سقّإ,Bahri (Khartoum North),3.55,9291,2614.14,0.0,,100.0,43309
+a042,Saqqai (2),سقّإ,Bahri (Khartoum North),5.63,6777,1203.48,0.0,,100.0,43428
+a043,Saqqai (3),سقّإ,Bahri (Khartoum North),5.63,2736,485.96,0.0,,100.0,40237
+a044,Saqqai (4),سقّإ,Bahri (Khartoum North),5.63,3422,607.92,0.0,,100.0,41054
+a045,El Kabbashi,كبّش,Bahri (Khartoum North),5.63,6119,1087.24,0.0,,100.0,36831
+a046,Qubba (1),قبة,Bahri (Khartoum North),5.63,1880,334.04,0.0,,100.0,37921
+a047,Qubba (2),قبة,Bahri (Khartoum North),5.63,1024,182.09,0.0,,100.0,39614
+a048,Qubba (3),قبة,Bahri (Khartoum North),5.63,6527,1160.09,0.0,,100.0,34935
+a049,Qubba (4),قبة,Bahri (Khartoum North),5.63,1045,185.84,0.0,,100.0,34018
+a050,Al-Faki Hashim (1),الفكي هاشم,Bahri (Khartoum North),5.63,2906,516.53,0.0,,100.0,31087
+a051,Sileitat Junction (1),تقاطع السليت,Bahri (Khartoum North),5.62,4859,863.92,0.0,,100.0,31788
+a052,Al-Faki Hashim (2),الفكي هاشم,Bahri (Khartoum North),3.75,5800,1547.83,0.0,,100.0,28216
+a053,Al-Faki Hashim (3),الفكي هاشم,Bahri (Khartoum North),5.62,6708,1192.88,0.0,,100.0,27562
+a054,Sileitat Junction (2),تقاطع السليت,Bahri (Khartoum North),5.62,2922,519.75,0.0,,100.0,27764
+a055,Al-Khojlab (1),الخوجلاب,Bahri (Khartoum North),5.62,5163,918.27,0.0,,100.0,25274
+a056,Al-Khojlab (2),الخوجلاب,Bahri (Khartoum North),5.62,4996,888.78,0.0,,100.0,25383
+a057,Sileitat Junction (3),تقاطع السليت,Bahri (Khartoum North),5.62,7745,1378.24,0.0,,100.0,25614
+a058,Sileitat Junction (4),تقاطع السليت,Bahri (Khartoum North),5.62,2360,419.96,0.0,,100.0,26601
+a059,Al-Khojlab (3),الخوجلاب,Bahri (Khartoum North),5.62,11263,2004.19,0.0,,100.0,22469
+a060,Abu Halima (1),ابو حليمة,Bahri (Khartoum North),5.62,12957,2306.14,0.0,,100.0,22467
+a061,Abu Halima (2),ابو حليمة,Bahri (Khartoum North),5.62,1550,275.96,0.0,,100.0,25244
+a062,Sileitat Junction (5),تقاطع السليت,Bahri (Khartoum North),5.61,1323,235.6,0.0,,100.0,26152
+a063,Abu Halima (3),ابو حليمة,Bahri (Khartoum North),4.95,2133,430.63,0.0,,100.0,19064
+a064,Abu Halima (4),ابو حليمة,Bahri (Khartoum North),5.62,11441,2036.77,0.0,,100.0,18754
+a065,Abu Halima (5),ابو حليمة,Bahri (Khartoum North),5.62,20652,3677.23,0.0,,100.0,19303
+a066,Abu Halima (6),ابو حليمة,Bahri (Khartoum North),5.61,3760,669.79,0.0,,100.0,22866
+a067,Kadaro (1),كدرو,Bahri (Khartoum North),5.61,5279,940.6,0.0,,100.0,24364
+a068,Hillat Uzeirqab,الأزيرقاب,Bahri (Khartoum North),5.62,5776,1028.39,0.0,,100.0,15591
+a069,Kadaro (2),كدرو,Bahri (Khartoum North),5.62,71187,12677.89,0.0,,100.0,16470
+a070,Kadaro (3),كدرو,Bahri (Khartoum North),5.61,9491,1690.58,0.0,,100.0,17460
+a071,Kadaro (4),كدرو,Bahri (Khartoum North),5.61,3067,546.41,0.0,,100.0,19962
+a072,Kadaro (5),كدرو,Bahri (Khartoum North),5.61,4695,836.61,0.0,,100.0,21201
+a073,Kadaro (6),كدرو,Bahri (Khartoum North),5.61,1503,267.97,0.0,,100.0,21796
+a074,Kadaro (7) · Hillat Uzeirqab,كدرو,Bahri (Khartoum North),5.61,65622,11689.21,0.0,,100.0,13242
+a075,Kadaro (8),كدرو,Bahri (Khartoum North),5.61,19610,3493.94,0.0,,100.0,13931
+a076,Ed Doroshab (1),الدروشاب,Bahri (Khartoum North),5.61,3161,563.31,0.0,,100.0,16262
+a077,Ed Doroshab (2),الدروشاب,Bahri (Khartoum North),5.61,2979,531.03,0.0,,100.0,18780
+a078,Ed Doroshab (3),الدروشاب,Bahri (Khartoum North),5.61,5075,904.81,0.0,,100.0,18296
+a079,Id Babiker (1),عد بابكر,Bahri (Khartoum North),5.61,1793,319.74,0.0,,100.0,19292
+a080,Uzeirqab,لزيرقاب,Bahri (Khartoum North),5.61,31245,5566.79,0.0,,100.0,9582
+a081,Ed Doroshab (4),الدروشاب,Bahri (Khartoum North),5.61,83124,14812.94,0.0,,100.0,10586
+a082,Ed Doroshab (5),الدروشاب,Bahri (Khartoum North),5.61,42608,7594.55,0.0,,100.0,11910
+a083,Id Babiker (2),عد بابكر,Bahri (Khartoum North),3.32,5995,1803.99,0.0,,100.0,16447
+a084,Ed Doroshab (6),الدروشاب,Bahri (Khartoum North),5.61,7820,1394.07,0.0,,100.0,13926
+a085,Ed Doroshab (7),الدروشاب,Bahri (Khartoum North),5.24,1608,307.09,0.0,,100.0,15526
+a086,Halfia Elmouluk (1),حلفاية الملوك,Bahri (Khartoum North),5.41,19021,3515.92,0.0,,100.0,6600
+a087,Halfia Elmouluk (2),حلفاية الملوك,Bahri (Khartoum North),5.61,42677,7606.68,0.0,,100.0,7280
+a088,Ed Doroshab (8),الدروشاب,Bahri (Khartoum North),5.61,74130,13215.83,0.0,,100.0,9024
+a089,Ed Doroshab (9),الدروشاب,Bahri (Khartoum North),5.61,20094,3583.17,0.0,,100.0,11172
+a090,Ed Doroshab (10),الدروشاب,Bahri (Khartoum North),5.61,45044,8033.73,0.0,,100.0,12697
+a091,Ed Doroshab (11),الدروشاب,Bahri (Khartoum North),1.85,1121,606.57,0.0,,100.0,9384
+a092,Ed Doroshab (12),الدروشاب,Bahri (Khartoum North),1.33,1704,1282.37,0.0,,100.0,11159
+a093,East Nile,شرق النيل,Bahri (Khartoum North),0.44,1536,3527.42,0.0,,100.0,10839
+a094,Shambat (1),شمبات,Bahri (Khartoum North),4.67,1767,378.7,0.0,,100.0,4624
+a095,Shambat Al Aradi (1),شمبات الأراضي,Bahri (Khartoum North),5.61,42927,7652.88,0.0,,100.0,3786
+a096,Halfia Elmouluk (3),حلفاية الملوك,Bahri (Khartoum North),5.37,14578,2715.71,0.0,,100.0,4651
+a097,Shambat Al Hilla,شمبات الحلة,Bahri (Khartoum North),2.02,2318,1150.3,0.0,,100.0,4049
+a098,"Shambat (2) · Shambat Al Hilla, Shambat Al Aradi",شمبات,Bahri (Khartoum North),5.61,59036,10526.89,0.17,110125.68,72.57,1639
+a099,Shambat Al Aradi (2),شمبات الأراضي,Bahri (Khartoum North),5.61,51305,9150.32,0.0,170729.54,82.31,2244
+a100,Kafouri Block 8 (1),كافوري مربع 8,Bahri (Khartoum North),2.87,21366,7437.51,0.0,,100.0,4566
+a101,Al Shabiyya · Al Sababi,الشعبية,Bahri (Khartoum North),5.54,51218,9245.49,0.0,,100.0,3203
+a102,"Al Mazad · Al Safia, Bahri",المزاد,Bahri (Khartoum North),5.61,59577,10627.82,0.0,364568.46,91.71,2305
+a103,Kafouri Block 9 · Kafouri Block 8,كافوري مربع 9,Bahri (Khartoum North),5.6,53436,9534.34,0.0,,100.0,4425
+a104,Kafouri Block 8 (2),كافوري مربع 8,Bahri (Khartoum North),0.67,4506,6764.8,0.0,,100.0,6149
+a105,Al Sababi,الصبابي,Bahri (Khartoum North),2.83,1692,597.54,0.0,,100.0,2500
+a106,Al Danagla · Al Khatmiyya,الدناقلة,Bahri (Khartoum North),5.41,69904,12928.92,0.43,22919.04,46.98,1170
+a107,"Kafouri Block 14 · Kafouri Block 12, Kafouri Block 11",كافوري مربع 14,Bahri (Khartoum North),2.76,21018,7625.12,0.0,,100.0,6051
+a108,Kobar,كوبر,Bahri (Khartoum North),4.55,46712,10267.43,0.0,,100.0,3350
+a109,Rest of Bahri (Khartoum North),,Bahri (Khartoum North),2670.03,40126,15.03,0.0,73806073.61,99.98,62298
+a110,Ali Abu Deleiq (1),علي أبو دليق,East Nile,5.57,2143,384.41,0.0,,100.0,180262
+a111,Ali Abu Deleiq (2),علي أبو دليق,East Nile,5.57,1776,318.71,0.0,,100.0,183113
+a112,Abu Delelq (1),ابو دليق,East Nile,5.57,3311,594.21,0.0,,100.0,178122
+a113,Abu Delelq (2),ابو دليق,East Nile,5.57,4977,893.39,0.0,,100.0,180463
+a114,Hassunab,حسناب,East Nile,5.58,1060,189.93,0.0,,100.0,117876
+a115,Id Babiker (1),عد بابكر,East Nile,4.35,2096,481.23,0.0,,100.0,16425
+a116,Id Babiker (2),عد بابكر,East Nile,2.28,5988,2622.21,0.0,,100.0,14872
+a117,Id Babiker (3),عد بابكر,East Nile,5.14,4281,832.87,0.0,,100.0,13104
+a118,Id Babiker (4),عد بابكر,East Nile,5.6,8034,1433.5,0.0,,100.0,13674
+a119,Id Babiker (5),عد بابكر,East Nile,5.6,11932,2129.43,0.0,,100.0,14905
+a120,Id Babiker (6),عد بابكر,East Nile,5.6,3842,685.82,0.0,,100.0,16247
+a121,Kafouri Block 8 (1),كافوري مربع 8,East Nile,3.76,2930,779.42,0.0,,100.0,8725
+a122,East Nile (1),شرق النيل,East Nile,4.28,10750,2513.47,0.0,,100.0,9484
+a123,East Nile (2),شرق النيل,East Nile,5.17,11870,2296.44,0.0,,100.0,9304
+a124,Id Babiker (7),عد بابكر,East Nile,5.6,13496,2409.07,0.0,,100.0,11461
+a125,Id Babiker (8),عد بابكر,East Nile,5.6,11707,2090.24,0.0,,100.0,14110
+a126,Kafouri Block 8 (2),كافوري مربع 8,East Nile,5.6,27134,4841.46,0.0,,100.0,7675
+a127,East Nile (3),شرق النيل,East Nile,5.6,70625,12604.2,0.0,,100.0,6794
+a128,East Nile (4),شرق النيل,East Nile,5.6,3700,660.39,0.0,,100.0,5627
+a129,Id Babiker (9),عد بابكر,East Nile,5.6,18333,3273.16,0.0,,100.0,7972
+a130,Id Babiker (10),عد بابكر,East Nile,5.6,9476,1692.19,0.0,,100.0,10181
+a131,Kalamun (1),كلامن,East Nile,5.6,1137,203.14,0.0,,100.0,17383
+a132,Kafouri Block 8 (3),كافوري مربع 8,East Nile,4.94,1820,368.68,0.0,,100.0,7175
+a133,Kuku (1),حلة كوكو,East Nile,5.6,84267,15041.75,0.0,,100.0,5428
+a134,East Nile (5),شرق النيل,East Nile,5.6,64658,11544.03,0.0,,100.0,3523
+a135,Hag Yusuf (1),حاج يوسف,East Nile,5.6,36832,6577.32,0.0,,100.0,4001
+a136,Id Babiker (11),عد بابكر,East Nile,5.6,28298,5054.58,0.0,,100.0,6978
+a137,Id Babiker (12),عد بابكر,East Nile,5.6,3138,560.67,0.0,,100.0,9851
+a138,Id Babiker (13),عد بابكر,East Nile,5.6,2122,379.24,0.0,,100.0,12709
+a139,Kafouri Block 12,كافوري مربع 12,East Nile,1.29,7356,5684.05,0.0,,100.0,7444
+a140,Kuku (2),حلة كوكو,East Nile,5.6,54471,9725.13,0.0,,100.0,5737
+a141,East Nile (6),شرق النيل,East Nile,5.6,83822,14968.66,0.0,650740.31,95.39,2784
+a142,Hag Yusuf (2),حاج يوسف,East Nile,5.6,74926,13382.87,0.13,74021.39,59.8,1481
+a143,Ed Babikir (1),عد بابكر,East Nile,5.6,42735,7634.72,0.0,,100.0,4298
+a144,Ed Babikir (2),عد بابكر,East Nile,5.6,38335,6850.21,0.0,,100.0,7379
+a145,Id Babiker (14),عد بابكر,East Nile,5.6,26901,4808.03,0.0,,100.0,11111
+a146,Shaykh Abd Ar Rahman (1),الشيخ عبد الرحمن,East Nile,5.59,5021,897.64,0.0,,100.0,13766
+a147,Kalamun (2),كلامن,East Nile,5.59,3317,593.05,0.0,,100.0,17892
+a148,Kalamun (3),كلامن,East Nile,5.59,3302,590.49,0.0,,100.0,21472
+a149,Nuba,نوبة,East Nile,5.59,2366,423.22,0.0,,100.0,24732
+a150,Hag Jurayf (1),حاج يوسف,East Nile,1.59,1775,1118.73,0.0,,100.0,6642
+a151,Hag Jurayf (2),حاج يوسف,East Nile,5.6,78203,13968.01,0.0,,100.0,5139
+a152,East Nile (7),شرق النيل,East Nile,5.6,65657,11729.72,0.0,163426.82,82.47,2065
+a153,Hag Yusuf (3),حاج يوسف,East Nile,5.6,36329,6491.56,0.28,79455.61,64.07,1600
+a154,Ed Babikir (3),عد بابكر,East Nile,5.6,4594,821.15,0.0,,100.0,5422
+a155,Ed Babikir (4),عد بابكر,East Nile,5.59,5972,1067.53,0.0,,100.0,9300
+a156,Shaykh Abd Ar Rahman (2),الشيخ عبد الرحمن,East Nile,5.59,8562,1530.97,0.0,,100.0,12239
+a157,Shaykh Abd Ar Rahman (3),الشيخ عبد الرحمن,East Nile,5.59,6850,1225.03,0.0,,100.0,16099
+a158,Magharba,مغاربة,East Nile,5.59,1644,294.04,0.0,,100.0,18892
+a159,Karkawj (1),كركوج,East Nile,3.45,35719,10353.82,0.0,,100.0,5445
+a160,Karkawj (2),كركوج,East Nile,5.6,47469,8482.2,0.0,,100.0,5160
+a161,Hag Yusuf (4),حاج يوسف,East Nile,5.6,23286,4161.75,0.0,,100.0,3395
+a162,Wad Tarraf (1),ودطريفي,East Nile,5.59,2836,507.03,0.0,,100.0,4359
+a163,Umm Dannun (1),أم عششوش,East Nile,5.59,2222,397.23,0.0,,100.0,7958
+a164,Shaykh Abd Ar Rahman (4),الشيخ عبد الرحمن,East Nile,5.59,1605,287.17,0.0,,100.0,14908
+a165,Karkawj (3),كركوج,East Nile,2.07,7583,3665.21,0.0,,100.0,5881
+a166,Shaykh Al Amin,الشيخ الأمين,East Nile,5.59,3805,681.26,0.0,,100.0,28527
+a167,Umm Dawm (1),أم دوم,East Nile,5.59,4430,791.88,0.0,,100.0,7112
+a168,Wad Tarraf (2),ودطريفي,East Nile,5.59,12625,2257.29,0.0,,100.0,6945
+a169,Shaykh Abd Ar Rahman (5),الشيخ عبد الرحمن,East Nile,5.59,2931,524.33,0.0,,100.0,14075
+a170,Umm Dawm (2),أم دوم,East Nile,2.24,4853,2169.44,0.0,,100.0,8140
+a171,Umm Dawm (3),أم دوم,East Nile,5.59,14021,2507.43,0.0,,100.0,8590
+a172,Wad Tarraf (3),ودطريفي,East Nile,5.59,4997,893.89,0.0,,100.0,9454
+a173,Umm Dannun (2),أم عششوش,East Nile,5.59,28144,5035.33,0.0,,100.0,11940
+a174,Umm Dannun (3),أم عششوش,East Nile,5.59,11315,2024.94,0.0,,100.0,14065
+a175,Umm Dannun (4),أم عششوش,East Nile,5.59,2706,484.39,0.0,,100.0,16307
+a176,Umm Dawm (4),أم دوم,East Nile,0.53,1115,2097.93,0.0,,100.0,7444
+a177,Hillat Ash Sheikh Abu Qoron (1),أبوقرون,East Nile,5.58,1566,280.69,0.0,,100.0,32336
+a178,Soba East,سوبا شرق,East Nile,4.46,6821,1529.68,0.0,,100.0,12716
+a179,Sawba at Tayyib,سوبا الطيّب,East Nile,5.59,29945,5359.84,0.0,,100.0,13948
+a180,Wad Hasoba (1),ود حسيب,East Nile,5.59,7019,1256.57,0.0,,100.0,17993
+a181,Abu Betchia (1),أبو بتشيا,East Nile,5.58,5670,1015.28,0.0,,100.0,19777
+a182,Damboya (1),دامبويا,East Nile,5.58,6073,1087.64,0.0,,100.0,23928
+a183,Hillat al Fadnya (1),هلّة الفدني,East Nile,5.58,2727,488.58,0.0,,100.0,25920
+a184,Hillat al Fadnya (2),هلّة الفدني,East Nile,5.58,4688,840.09,0.0,,100.0,28274
+a185,Hillat Ash Shekh Mustafa al Fadni (1),حلة الشيخ مصطفى الفدني,East Nile,4.64,14122,3044.31,0.0,,100.0,13121
+a186,Wad Hasoba (2),ود حسيب,East Nile,5.58,5254,940.83,0.0,,100.0,15085
+a187,Abu Betchia (2),أبو بتشيا,East Nile,5.58,3973,711.54,0.0,,100.0,19625
+a188,Abu Betchia (3),أبو بتشيا,East Nile,5.58,1866,334.27,0.0,,100.0,22478
+a189,El Hamra (1),الحمراء,East Nile,5.56,1103,198.35,0.0,,100.0,93131
+a190,Damboya (2),دامبويا,East Nile,5.58,7561,1354.74,0.0,,100.0,25242
+a191,Hillat al Fadnya (3),هلّة الفدني,East Nile,5.58,4862,871.43,0.0,,100.0,28542
+a192,Hillat al Bakrab,هلّة البكرب,East Nile,5.58,2912,522.01,0.0,,100.0,31560
+a193,Hillat Ash Shekh Mustafa al Fadni (2),حلة الشيخ مصطفى الفدني,East Nile,1.11,1140,1025.05,0.0,,100.0,13549
+a194,Hillat Ash Sheikh Abu Qoron (2),أبوقرون,East Nile,5.58,12420,2226.97,0.0,,100.0,34810
+a195,Hillat Ash Sheikh Abu Qoron (3),أبوقرون,East Nile,5.58,1357,243.32,0.0,,100.0,38249
+a196,Butry,بتري,East Nile,4.73,1820,384.87,0.0,,100.0,18002
+a197,Abu Betchia (4),أبو بتشيا,East Nile,5.58,4329,775.68,0.0,,100.0,20865
+a198,Damboya (3),دامبويا,East Nile,5.58,2186,391.78,0.0,,100.0,24466
+a199,Damboya (4),دامبويا,East Nile,5.58,2565,459.71,0.0,,100.0,28470
+a200,El Keranis (1),كرنوس,East Nile,5.58,7248,1299.51,0.0,,100.0,31126
+a201,El Keranis (2),كرنوس,East Nile,5.58,2369,424.91,0.0,,100.0,34784
+a202,Hillat Ash Sheikh Abu Qoron (4),أبوقرون,East Nile,5.57,2680,480.77,0.0,,100.0,38054
+a203,Al 'Aylafun (1),العيلفون,East Nile,5.58,21612,3873.18,0.0,,100.0,19948
+a204,Al 'Aylafun (2),العيلفون,East Nile,5.58,3141,562.99,0.0,,100.0,22607
+a205,El Hamra (2),الحمراء,East Nile,5.56,5289,951.96,0.0,,100.0,92922
+a206,Dakkam (1),دكام,East Nile,5.58,1842,330.19,0.0,,100.0,26570
+a207,Giberein (1),جيبريين,East Nile,5.55,1049,188.91,0.0,,100.0,94988
+a208,Dakkam (2),دكام,East Nile,5.58,6170,1106.51,0.0,,100.0,29871
+a209,Giberein (2),جيبريين,East Nile,5.55,1142,205.56,0.0,,100.0,99887
+a210,Um Dawaban (1),أم ضواًبان,East Nile,5.58,10341,1854.93,0.0,,100.0,33898
+a211,Um Dawaban (2),أم ضواًبان,East Nile,5.57,14042,2519.31,0.0,,100.0,36608
+a212,Um Dawaban (3),أم ضواًبان,East Nile,5.57,1455,261.07,0.0,,100.0,39874
+a213,Al 'Aylafun (3),العيلفون,East Nile,2.65,4946,1869.51,0.0,,100.0,19681
+a214,Al 'Aylafun (4),العيلفون,East Nile,5.58,19191,3440.87,0.0,,100.0,20987
+a215,AlHudaybah (1),الهضيبة,East Nile,5.58,1163,208.56,0.0,,100.0,24767
+a216,Dakkam (3),دكام,East Nile,5.58,1185,212.47,0.0,,100.0,29575
+a217,Dakkam (4),دكام,East Nile,5.57,2880,516.76,0.0,,100.0,32385
+a218,Um Dawaban (4),أم ضواًبان,East Nile,5.57,21277,3818.1,0.0,,100.0,35839
+a219,Um Dawaban (5),أم ضواًبان,East Nile,5.57,4715,846.31,0.0,,100.0,38242
+a220,Al 'Aylafun (5),العيلفون,East Nile,1.73,2740,1585.17,0.0,,100.0,21445
+a221,AlHudaybah (2),الهضيبة,East Nile,3.1,3301,1065.66,0.0,,100.0,24499
+a222,AlHudaybah (3),الهضيبة,East Nile,5.57,1084,194.4,0.0,,100.0,28011
+a223,Hawila (1),الحويلة,East Nile,5.57,1285,230.62,0.0,,100.0,35004
+a224,Hawila (2),الحويلة,East Nile,5.57,2402,431.29,0.0,,100.0,37516
+a225,Ad Dibeba al Hiwe,دبيبة,East Nile,5.57,5647,1013.93,0.0,,100.0,41471
+a226,Al Baqer al Qidami (1),باقير القدّامي,East Nile,4.99,1402,281.1,0.0,,100.0,29684
+a227,Hawila (3),الحويلة,East Nile,5.57,1091,195.84,0.0,,100.0,37209
+a228,Al Qowez (1),قويز,East Nile,5.57,1278,229.54,0.0,,100.0,41569
+a229,Al ‘Iselat · Iselat Wad Sarar,العسيلات,East Nile,5.57,16984,3051.05,0.0,,100.0,43343
+a230,Ad Doma,الدوم,East Nile,5.57,2877,516.96,0.0,,100.0,47864
+a231,Al Baqer al Qidami (2),باقير القدّامي,East Nile,4.13,3217,778.21,0.0,,100.0,34478
+a232,Al Qowez (2),قويز,East Nile,5.57,6147,1104.44,0.0,,100.0,42807
+a233,Al Qlabat al Hassanab (1),القلبة الهسّنب,East Nile,5.56,4022,722.89,0.0,,100.0,46278
+a234,Gedid,الجديد ١,East Nile,2.85,3068,1076.23,0.0,,100.0,36466
+a235,Al Mahas Tayba (1),المهس تيب,East Nile,5.56,1221,219.65,0.0,,100.0,66105
+a236,Mesellemiya,مسيلمية,East Nile,5.41,1187,219.3,0.0,,100.0,100501
+a237,Al Qlabat al Hassanab (2),القلبة الهسّنب,East Nile,5.56,1790,321.75,0.0,,100.0,46552
+a238,Al Qlabat al Hassanab (3),القلبة الهسّنب,East Nile,5.56,1722,309.52,0.0,,100.0,47587
+a239,Al Mahas Tayba (2),المهس تيب,East Nile,5.56,6558,1179.91,0.0,,100.0,54958
+a240,Al Mahas Tayba (3),المهس تيب,East Nile,5.56,2772,498.81,0.0,,100.0,57894
+a241,Umm Maghat (1),أم مغات,East Nile,5.55,1415,254.79,0.0,,100.0,68101
+a242,Al Mahas Kutranj (1),المهس كترنج,East Nile,5.56,3709,667.61,0.0,,100.0,58942
+a243,Umm Maghat (2),أم مغات,East Nile,5.55,1722,310.09,0.0,,100.0,68229
+a244,Al Mahas Kutranj (2),المهس كترنج,East Nile,5.34,4674,875.09,0.0,,100.0,59987
+a245,Alti,التي,East Nile,3.28,1112,338.57,0.0,,100.0,66627
+a246,Al Mahas Kutranj (3),المهس كترنج,East Nile,5.04,6442,1277.75,0.0,,100.0,63842
+a247,Rest of East Nile,,East Nile,8830.3,107313,12.15,0.0,,100.0,75207
+a248,Al Mamura,المعمورة,Jebel Awliya,2.72,43893,16130.29,0.0,,100.0,5434
+a249,Hugeirat (1),حجارات,Jebel Awliya,2.31,22137,9574.42,0.0,,100.0,4226
+a250,Al Sahafa Center,الصحافة وسط,Jebel Awliya,1.11,12865,11632.51,0.0,,100.0,7680
+a251,Gabra Block 19,جبرة مربع 19,Jebel Awliya,5.43,49129,9052.53,0.0,,100.0,9342
+a252,Gabra South,جبرة جنوب,Jebel Awliya,4.11,12585,3064.59,0.0,,100.0,11115
+a253,Al Kalaka AlAqalaa,الكلاكلة القلعة,Jebel Awliya,3.05,38608,12651.86,0.0,,100.0,13431
+a254,Wad Husayn (1),ود حسين,Jebel Awliya,5.59,80227,14347.36,0.0,,100.0,5902
+a255,Wad Husayn (2),ود حسين,Jebel Awliya,5.59,82677,14788.75,0.0,978390.46,97.63,2978
+a256,Hugeirat (2),حجارات,Jebel Awliya,4.19,24336,5803.36,0.0,106086.22,78.11,1886
+a257,Al Kalakla Al Monawara · Al Kalaka AlAqalaa,الكلاكلة المنورة,Jebel Awliya,5.59,50857,9091.07,0.0,,100.0,16078
+a258,Faki Gadullah · Abu Adam,فكي جاداللة,Jebel Awliya,5.59,58556,10469.6,0.0,,100.0,14613
+a259,Al Kalakla Wad Amara (1),الكلاكلة شرق ود عمارة,Jebel Awliya,5.59,40015,7155.98,0.0,,100.0,10628
+a260,Mayo,مايو,Jebel Awliya,5.59,81422,14564.1,0.0,,100.0,7620
+a261,Wad Husayn (3),ود حسين,Jebel Awliya,5.59,67964,12159.46,0.0,,100.0,4374
+a262,Wad Husayn (4),ود حسين,Jebel Awliya,5.59,38359,6864.32,0.26,55909.48,58.46,1350
+a263,Sooba Laoota (1),سوبا اللعوتة,Jebel Awliya,5.36,8887,1658.57,0.0,,100.0,2526
+a264,Sooba Laoota (2),سوبا اللعوتة,Jebel Awliya,2.83,2223,784.44,0.0,,100.0,6666
+a265,Al Kalakla Al Qubba,الكلاكلة القبة,Jebel Awliya,5.59,43967,7861.15,0.0,,100.0,19461
+a266,Butry (1),بتري,Jebel Awliya,4.46,12327,2762.67,0.0,,100.0,14100
+a267,Hillat Ash Shekh Mustafa al Fadni,حلة الشيخ مصطفى الفدني,Jebel Awliya,2.92,8723,2986.83,0.0,,100.0,10129
+a268,Al Kalakla · ِAl Kalakla AlQateeya,الكلاكلة,Jebel Awliya,5.59,87310,15613.92,0.0,,100.0,17029
+a269,Al Kalakla Wad Amara (2),الكلاكلة شرق ود عمارة,Jebel Awliya,5.59,53733,9611.21,0.0,,100.0,14172
+a270,Butry (2),بتري,Jebel Awliya,0.85,1190,1392.0,0.0,,100.0,15923
+a271,Mandela (1) · Angola,,Jebel Awliya,5.59,63235,11313.41,0.0,,100.0,10249
+a272,Angola,,Jebel Awliya,5.59,14788,2646.22,0.0,,100.0,7354
+a273,Wad Husayn (5),ود حسين,Jebel Awliya,5.59,3110,556.69,0.0,,100.0,5125
+a274,Sooba Laoota (3),سوبا اللعوتة,Jebel Awliya,5.59,1158,207.24,0.0,,100.0,4774
+a275,Sooba Laoota (4),سوبا اللعوتة,Jebel Awliya,5.58,17729,3174.66,0.0,,100.0,7041
+a276,Sooba Laoota (5),سوبا اللعوتة,Jebel Awliya,5.58,14634,2621.0,0.0,,100.0,9323
+a277,Butry (3),بتري,Jebel Awliya,5.58,5278,945.5,0.0,,100.0,12252
+a278,Butry (4),بتري,Jebel Awliya,5.28,4439,841.37,0.0,,100.0,15700
+a279,Turayat Al Masid,تريعة المسيد,Jebel Awliya,5.59,52641,9415.98,0.0,,100.0,19934
+a280,Al Kalakla Al Wehda (1) · Al Kalakla Sangaat,الكلاكلة الوحدة,Jebel Awliya,5.59,87119,15586.38,0.0,,100.0,16556
+a281,Al Kalakla Al Wehda (2),الكلاكلة الوحدة,Jebel Awliya,5.59,36085,6457.3,0.0,,100.0,13640
+a282,Mandela (2),,Jebel Awliya,5.59,44147,7901.56,0.0,,100.0,10915
+a283,Sooba Laoota (6),سوبا اللعوتة,Jebel Awliya,5.58,7611,1363.06,0.0,,100.0,8097
+a284,Sooba Laoota (7),سوبا اللعوتة,Jebel Awliya,5.58,14723,2637.46,0.0,,100.0,9139
+a285,Butry (5),بتري,Jebel Awliya,5.58,3867,692.79,0.0,,100.0,12547
+a286,Butry (6),بتري,Jebel Awliya,5.58,5442,975.32,0.0,,100.0,15101
+a287,Hag Muhammad Ibrahim (1),حاج محمد ابراهيم,Jebel Awliya,5.59,39517,7071.42,0.0,,100.0,19329
+a288,Hillat Ash Shiqelab (1),الشقيلاب,Jebel Awliya,5.59,37508,6713.26,0.0,,100.0,17213
+a289,Mandela (3),,Jebel Awliya,5.59,7241,1296.32,0.0,,100.0,13431
+a290,Mandela (4),,Jebel Awliya,5.58,5412,969.0,0.0,,100.0,12467
+a291,Sooba Laoota (8),سوبا اللعوتة,Jebel Awliya,5.58,2193,392.99,0.0,,100.0,10537
+a292,Hag Muhammad Ibrahim (2),حاج محمد ابراهيم,Jebel Awliya,1.81,1028,568.31,0.0,,100.0,21201
+a293,Al 'Aylafun (1),العيلفون,Jebel Awliya,5.58,12310,2206.56,0.0,,100.0,14821
+a294,Al 'Aylafun (2),العيلفون,Jebel Awliya,1.41,1126,796.86,0.0,,100.0,20442
+a295,Al 'Aylafun (3),العيلفون,Jebel Awliya,5.58,1745,312.82,0.0,,100.0,18259
+a296,Hillat Ash Shiqelab (2) · Hag Muhammad Ibrahim,الشقيلاب,Jebel Awliya,5.56,52838,9497.5,0.0,,100.0,19643
+a297,Umar (1),عمر,Jebel Awliya,5.58,18079,3237.17,0.0,,100.0,18712
+a298,Umar (2),عمر,Jebel Awliya,5.58,1465,262.45,0.0,,100.0,15542
+a299,Baqayr AlWarrani (1),باقير الورّاني,Jebel Awliya,5.58,6251,1120.99,0.0,,100.0,19347
+a300,Baqayr AlWarrani (2),باقير الورّاني,Jebel Awliya,4.31,1440,334.28,0.0,,100.0,20685
+a301,Shegeilab,شغيلاب,Jebel Awliya,5.58,42000,7522.06,0.0,,100.0,20588
+a302,Umar (3),عمر,Jebel Awliya,5.58,12384,2218.42,0.0,,100.0,19937
+a303,Na`em (1),نِعيم,Jebel Awliya,5.58,1552,278.17,0.0,,100.0,17210
+a304,Umar (4),عمر,Jebel Awliya,5.58,19833,3553.51,0.0,,100.0,22043
+a305,Uthman El Imam (1),عثما الامام,Jebel Awliya,5.58,25293,4532.66,0.0,,100.0,21871
+a306,Uthman El Imam (2),عثما الامام,Jebel Awliya,5.58,1769,317.05,0.0,,100.0,20618
+a307,Uthman El Imam (3),عثما الامام,Jebel Awliya,5.58,3914,701.72,0.0,,100.0,19583
+a308,Uthman El Imam (4),عثما الامام,Jebel Awliya,5.58,26657,4778.21,0.0,,100.0,24520
+a309,Uthman El Imam (5),عثما الامام,Jebel Awliya,5.58,3994,716.06,0.0,,100.0,24127
+a310,Uthman El Imam (6),عثما الامام,Jebel Awliya,5.58,3138,562.78,0.0,,100.0,23080
+a311,Wad el Balla (1),ود البلة,Jebel Awliya,5.58,2045,366.84,0.0,,100.0,22491
+a312,Na`em (2),نِعيم,Jebel Awliya,5.57,1579,283.21,0.0,,100.0,23353
+a313,Qaryat al Salamanea Sharq,السليمانية شرق,Jebel Awliya,5.58,30034,5385.81,0.0,,100.0,26738
+a314,Shukrullah (1),شكرالله,Jebel Awliya,5.58,7911,1418.92,0.0,,100.0,26967
+a315,Wad el Balla (2),ود البلة,Jebel Awliya,5.57,1497,268.63,0.0,,100.0,25638
+a316,Wad el Balla (3) · Na`em,ود البلة,Jebel Awliya,5.57,1551,278.34,0.0,,100.0,25712
+a317,Qaryat al Ledea (1) · Qaryat al Salamanea Sharq,الإدَيّة,Jebel Awliya,5.57,34909,6262.55,0.0,,100.0,29414
+a318,Shukrullah (2),شكرالله,Jebel Awliya,5.57,2701,484.61,0.0,,100.0,29249
+a319,Arak Salih (1),أراك صالح,Jebel Awliya,5.57,1956,351.27,0.0,,100.0,31651
+a320,Umm Qaraqir (1),ام قراقر,Jebel Awliya,5.57,5575,1000.41,0.0,,100.0,32732
+a321,Qaryat al Ledea (2),الإدَيّة,Jebel Awliya,5.57,8163,1465.11,0.0,,100.0,32144
+a322,Al Rasheed (1),الرشيد,Jebel Awliya,5.57,2133,382.85,0.0,,100.0,31520
+a323,Arak Salih (2) · Al Katib,أراك صالح,Jebel Awliya,3.9,1190,305.37,0.0,,100.0,33066
+a324,Umm Qaraqir (2),ام قراقر,Jebel Awliya,5.57,4172,748.74,0.0,,100.0,36573
+a325,Umm Qaraqir (3),ام قراقر,Jebel Awliya,5.57,5220,937.07,0.0,,100.0,35490
+a326,Al Rasheed (2),الرشيد,Jebel Awliya,5.57,7892,1416.98,0.0,,100.0,35889
+a327,Al Rasheed (3),الرشيد,Jebel Awliya,5.57,2451,440.16,0.0,,100.0,35558
+a328,Jebel Aulia (1),جبل أولياء,Jebel Awliya,4.79,16796,3505.48,0.0,,100.0,40059
+a329,Jebel Aulia (2),جبل أولياء,Jebel Awliya,5.57,36882,6622.04,0.0,,100.0,38890
+a330,Al Rasheed (4),الرشيد,Jebel Awliya,5.57,13414,2408.96,0.0,,100.0,38451
+a331,Al Rasheed (5),الرشيد,Jebel Awliya,5.57,5168,928.21,0.0,,100.0,36623
+a332,Jebel Aulia (3),جبل أولياء,Jebel Awliya,5.57,50387,9048.76,0.0,,100.0,42022
+a333,Jebel Aulia (4),جبل أولياء,Jebel Awliya,5.57,29743,5342.47,0.0,,100.0,41863
+a334,Al Rasheed (6),الرشيد,Jebel Awliya,5.57,1070,192.2,0.0,,100.0,41162
+a335,Jebel Aulia (5),جبل أولياء,Jebel Awliya,1.19,1279,1077.79,0.0,,100.0,44354
+a336,Jebel Aulia (6),جبل أولياء,Jebel Awliya,3.93,12227,3108.08,0.0,,100.0,44172
+a337,Jebel Aulia (7),جبل أولياء,Jebel Awliya,5.56,18405,3307.4,0.0,,100.0,43997
+a338,Rest of Jebel Awliya,,Jebel Awliya,327.34,21811,66.63,0.0,,100.0,23374
+a339,Hillat Khor Mosa (1),هلّة خور موس,Karari,5.66,1684,297.26,0.0,,100.0,98426
+a340,Hillat Khor Mosa (2),هلّة خور موس,Karari,5.33,2659,498.58,0.0,,100.0,95446
+a341,Hillat Khor Mosa (3),هلّة خور موس,Karari,5.66,1911,337.63,0.0,,100.0,92311
+a342,Qoz Nafisa (1),قوز نفس,Karari,5.66,6614,1168.71,0.0,,100.0,89356
+a343,Qoz Nafisa (2),قوز نفس,Karari,5.66,1882,332.6,0.0,,100.0,85444
+a344,Qoz Nafisa (3),قوز نفس,Karari,5.66,3686,651.53,0.0,,100.0,82561
+a345,Qoz Nafisa (4),قوز نفس,Karari,3.94,1560,396.04,0.0,,100.0,84306
+a346,Hillat Wad Abu Reda,حلة ود ابو رضا,Karari,5.66,2235,395.17,0.0,,100.0,80326
+a347,Hillat el Bir,,Karari,5.45,1063,195.25,0.0,,100.0,77045
+a348,Ash Shubrab,الشبرب,Karari,5.65,1529,270.49,0.0,,100.0,73920
+a349,Hillat el Wadi el Labyad,حلّة الوادي الأبيض,Karari,5.65,2767,489.55,0.0,,100.0,71377
+a350,Um Katti (1),أم كتّ,Karari,5.65,1430,253.15,0.0,,100.0,67169
+a351,Um Katti (2),أم كتّ,Karari,5.65,2894,512.48,0.0,,100.0,65793
+a352,Esh Shihenab (1),الشهينب,Karari,5.65,6351,1125.02,0.0,,100.0,62139
+a353,Esh Shihenab (2),الشهينب,Karari,5.64,1280,226.85,0.0,,100.0,59312
+a354,Esh Shihenab (3),الشهينب,Karari,5.64,7929,1405.13,0.0,,100.0,58981
+a355,Hillat El Kirera (1),حلة الكيرار,Karari,5.64,1302,230.74,0.0,,100.0,56523
+a356,Hillat El Kirera (2),حلة الكيرار,Karari,5.64,1284,227.75,0.0,,100.0,52971
+a357,Sheikh at Tayjib (1),,Karari,5.64,1331,236.11,0.0,,100.0,49788
+a358,Sheikh at Tayjib (2),,Karari,4.91,3834,780.03,0.0,,100.0,49000
+a359,Sheikh at Tayjib (3),,Karari,5.64,5826,1033.67,0.0,,100.0,47058
+a360,Sururab West (1),السروراب غرب,Karari,5.63,3979,706.21,0.0,,100.0,43915
+a361,Sururab West (2),السروراب غرب,Karari,5.63,13965,2478.9,0.0,,100.0,43315
+a362,Sururab West (3),السروراب غرب,Karari,5.63,11581,2056.01,0.0,,100.0,40619
+a363,Ghaliya (1),,Karari,5.64,1245,220.79,0.0,,100.0,45438
+a364,Nofalab (1),نوفلاب,Karari,5.63,3674,652.43,0.0,,100.0,37714
+a365,En Nuba,النوبة,Karari,4.84,9664,1996.3,0.0,,100.0,37523
+a366,Ghaliya (2),,Karari,5.64,2151,381.46,0.0,,100.0,44451
+a367,Ghaliya (3),,Karari,5.64,3864,685.3,0.0,,100.0,42932
+a368,Nofalab (2),نوفلاب,Karari,5.63,1785,317.0,0.0,,100.0,34943
+a369,Nofalab (3) · En Nuba,نوفلاب,Karari,5.63,24441,4341.86,0.0,,100.0,34817
+a370,Ghaliya (4),,Karari,5.64,1928,342.01,0.0,,100.0,42086
+a371,Ghaliya (5),,Karari,5.64,1012,179.48,0.0,,100.0,39080
+a372,Nofalab (4),نوفلاب,Karari,5.63,6923,1230.09,0.0,,100.0,31662
+a373,Nofalab (5),نوفلاب,Karari,5.42,8618,1591.15,0.0,,100.0,31583
+a374,Al-Faki Hashim,الفكي هاشم,Karari,5.63,9894,1758.77,0.0,,100.0,28752
+a375,Ghaliya (6),,Karari,5.63,1872,332.44,0.0,,100.0,32266
+a376,Ghaliya (7),,Karari,5.63,3295,585.14,0.0,,100.0,29849
+a377,Ghaliya (8),,Karari,5.63,1552,275.76,0.0,,100.0,28635
+a378,Hillat Karari (1),هلّة كرر,Karari,4.06,2893,712.57,0.0,,100.0,25647
+a379,Ghaliya (9),,Karari,4.72,2753,583.23,0.0,,100.0,30821
+a380,Ghaliya (10),,Karari,5.63,9515,1690.29,0.0,,100.0,28521
+a381,Ghaliya (11),,Karari,5.63,15171,2695.69,0.0,,100.0,26554
+a382,Ghaliya (12),,Karari,5.63,28642,5090.29,0.0,,100.0,24892
+a383,Hillat Karari (2),هلّة كرر,Karari,5.62,1070,190.22,0.0,,100.0,23353
+a384,Hillat Karari (3),هلّة كرر,Karari,5.62,2567,456.64,0.0,,100.0,22687
+a385,Hillat Karari (4),هلّة كرر,Karari,2.8,2126,760.22,0.0,,100.0,21665
+a386,Ghaliya (13),,Karari,4.68,4615,986.9,0.0,,100.0,27620
+a387,Ghaliya (14),,Karari,5.55,17612,3171.66,0.0,,100.0,25583
+a388,Ghaliya (15),,Karari,4.95,17951,3627.39,0.0,,100.0,23723
+a389,Ghaliya (16),,Karari,4.87,14516,2983.72,0.0,,100.0,22523
+a390,Qalat El Hauwa (1),حلة الحواء,Karari,5.62,1775,315.68,0.0,,100.0,19358
+a391,Qalat El Hauwa (2),حلة الحواء,Karari,5.62,2719,483.62,0.0,,100.0,18885
+a392,Ghaliya (17),,Karari,1.16,1265,1087.04,0.0,,100.0,25510
+a393,Hillat Karari (5),هلّة كرر,Karari,5.62,9269,1649.28,0.0,,100.0,19694
+a394,Qalat El Hauwa (3),حلة الحواء,Karari,4.45,25491,5727.81,0.0,,100.0,17681
+a395,Qalat El Hauwa (4),حلة الحواء,Karari,5.62,19092,3396.63,0.0,,100.0,16615
+a396,Qalat El Hauwa (5),حلة الحواء,Karari,5.62,21653,3852.91,0.0,,100.0,16344
+a397,Hillat Karari (6),هلّة كرر,Karari,5.62,12207,2172.55,0.0,,100.0,15875
+a398,Hillat Karari (7),هلّة كرر,Karari,3.65,15342,4204.56,0.0,,100.0,15818
+a399,Qalat El Hauwa (6),حلة الحواء,Karari,0.89,5175,5793.11,0.0,,100.0,15755
+a400,Qalat El Hauwa (7),حلة الحواء,Karari,5.62,31135,5540.25,0.0,,100.0,14648
+a401,Qalat El Hauwa (8),حلة الحواء,Karari,5.62,46021,8190.78,0.0,,100.0,13781
+a402,Qalat El Hauwa (9),حلة الحواء,Karari,5.62,9489,1689.13,0.0,,100.0,13629
+a403,Uzeirqab (1),لزيرقاب,Karari,5.62,35907,6393.44,0.0,,100.0,13996
+a404,Qalat El Hauwa (10),حلة الحواء,Karari,3.4,11761,3457.63,0.0,,100.0,12276
+a405,Qalat El Hauwa (11),حلة الحواء,Karari,5.62,67549,12024.73,0.0,,100.0,11365
+a406,Qalat El Hauwa (12),حلة الحواء,Karari,5.62,71187,12674.96,0.0,,100.0,10567
+a407,Uzeirqab (2),لزيرقاب,Karari,5.62,37683,6711.04,0.0,,100.0,10396
+a408,Uzeirqab (3),لزيرقاب,Karari,3.74,37036,9897.65,0.0,,100.0,10688
+a409,Omdurman Industrial Area (1),المنطقة الصناعية امدرمان,Karari,5.5,41774,7594.37,0.0,,100.0,9324
+a410,Al Mahadia (1),الثورة الحارة الخامسة,Karari,5.62,80613,14356.31,0.0,,100.0,7910
+a411,Al Mahadia (2),الثورة الحارة الخامسة,Karari,5.61,79566,14172.87,0.0,,100.0,7794
+a412,Al Mahadia (3),الثورة الحارة الخامسة,Karari,5.53,73216,13234.53,0.0,,100.0,8393
+a413,Omdurman Industrial Area (2),المنطقة الصناعية امدرمان,Karari,0.95,8822,9307.09,0.0,,100.0,8435
+a414,Omdurman Industrial Area (3),المنطقة الصناعية امدرمان,Karari,2.72,33497,12300.92,0.0,,100.0,6558
+a415,Al Mahadia (4),الثورة الحارة الخامسة,Karari,5.61,88877,15834.66,0.0,,100.0,4665
+a416,Al Mahadia (5),الثورة الحارة الخامسة,Karari,5.61,77389,13790.85,0.0,,100.0,5453
+a417,Al Mahadia (6),الثورة الحارة الخامسة,Karari,0.88,4100,4675.33,0.0,,100.0,4645
+a418,Al Mahadia (7),الثورة الحارة الخامسة,Karari,1.96,29378,15009.42,0.0,10327236.41,99.71,2714
+a419,Omdurman Industrial Area (4),المنطقة الصناعية امدرمان,Karari,1.97,25224,12834.73,0.0,,100.0,2837
+a420,Rest of Karari,,Karari,2533.93,30075,11.87,0.0,,100.0,57155
+a421,Al-Murada,الموردة,Khartoum,2.07,17632,8516.76,0.0,,100.0,2874
+a422,Burri Al Mahas,بري المحس,Khartoum,1.05,2361,2240.44,0.0,,100.0,2600
+a423,Kafouri Block 14,كافوري مربع 14,Khartoum,1.55,1484,956.16,0.0,,100.0,5644
+a424,Abu Seid,ابو سعد,Khartoum,2.01,2519,1252.64,0.0,,100.0,2744
+a425,Khartoum city centre (1),وسط الخرطوم,Khartoum,5.18,39157,7557.61,0.51,16980.2,34.43,1016
+a426,Khartoum city centre (2),وسط الخرطوم,Khartoum,5.55,52703,9501.07,0.76,14376.11,22.2,836
+a427,Burri Al Drayssa · Burri Al Mahas,بري الدرايسة,Khartoum,5.6,59997,10711.65,0.0,,100.0,3788
+a428,Burri Al Shreef · Al Manshiya,بري الشريف,Khartoum,4.01,32165,8014.88,0.0,,100.0,5270
+a429,Industrial Area,المنطقة الصناعية,Khartoum,4.01,3811,950.68,0.0,,100.0,3248
+a430,"Khartoum 3 · Industrial Area, Al Sajana",الخرطوم 3,Khartoum,5.6,76639,13682.78,0.0,186679.24,86.96,2142
+a431,Al Amarat,العمارات,Khartoum,5.6,42612,7609.38,0.7,15624.38,11.49,748
+a432,Riyadh · Al Jerif West Al Galaa,الرياض,Khartoum,5.6,78116,13952.38,0.0,617958.25,94.45,2680
+a433,Al Jerif West Al Galaa,الجريف غرب القلعة,Khartoum,2.15,1813,844.11,0.0,,100.0,3701
+a434,"Al Remila · Gooz, Rumaylah",الرميلة,Khartoum,5.6,58727,10486.96,0.0,,100.0,4981
+a435,Al Lamab (1),اللاماب,Khartoum,1.64,1525,929.15,0.0,,100.0,7220
+a436,"Khartoum · Al Diyum West, Al Diyum East",الخرطوم,Khartoum,5.6,70110,12522.4,0.0,133492.32,83.79,2150
+a437,Al Taif,الطائف,Khartoum,5.6,54807,9791.24,0.36,74945.79,59.49,1369
+a438,"Al Jerif West Al Sheta · Al Firdous South, Al Firdous North",الجريف غرب الشيطة,Khartoum,5.6,72042,12872.97,0.0,160038.98,78.56,1958
+a439,Karkawj,كركوج,Khartoum,3.53,7757,2199.67,0.0,,100.0,4569
+a440,Al Lamab (2) · Lamab,اللاماب,Khartoum,5.6,52455,9368.98,0.0,,100.0,8264
+a441,Al Ushara · Al Nuzha,العشرة,Khartoum,5.6,52435,9367.33,0.0,,100.0,5476
+a442,"Al Emtidad · Al Sahafa Center, Al Sahafa",الامتداد,Khartoum,5.6,79338,14176.54,0.0,,100.0,4312
+a443,Arkaweet,اركويت,Khartoum,5.6,79132,14142.71,0.0,,100.0,3641
+a444,Al Mamura (1),المعمورة,Khartoum,5.59,62429,11159.93,0.0,,100.0,4854
+a445,Umm Dawm,أم دوم,Khartoum,3.36,3264,972.63,0.0,,100.0,6644
+a446,Dubasiyin · Al Shajara,دباسين,Khartoum,3.64,19885,5466.26,0.0,,100.0,10926
+a447,"Al Doha Gabra · Gabra Al Shariqa, New Hammadab",الدوحة جبرة,Khartoum,5.6,81018,14476.6,0.0,,100.0,9201
+a448,Al Mamura (2),المعمورة,Khartoum,2.87,22191,7727.45,0.0,,100.0,5872
+a449,Al Sahafa East,الصحافة شرق,Khartoum,4.49,50639,11283.07,0.0,,100.0,6513
+a450,"Gabra Block 19 (1) · Al Sahafa South, Gabra Blok 18",جبرة مربع 19,Khartoum,5.56,89739,16129.3,0.0,,100.0,7542
+a451,Hugeirat (1),حجارات,Khartoum,3.28,11075,3376.86,0.0,,100.0,5254
+a452,Hugeirat (2),حجارات,Khartoum,5.06,8119,1604.94,0.0,,100.0,5260
+a453,Gabra Block 19 (2),جبرة مربع 19,Khartoum,0.17,1809,10908.84,0.0,,100.0,8473
+a454,Gabra South,جبرة جنوب,Khartoum,1.49,21236,14275.7,0.0,,100.0,10008
+a455,Al Ozozab · Wad Agib,العزوزاب,Khartoum,2.54,31158,12249.2,0.0,,100.0,11972
+a456,Soba West (1),سوبا غرب,Khartoum,3.72,10490,2816.19,0.0,,100.0,7593
+a457,Soba East,سوبا شرق,Khartoum,1.13,1201,1063.82,0.0,,100.0,10046
+a458,Hugeirat (3),حجارات,Khartoum,1.4,5546,3973.53,0.0,,100.0,3528
+a459,Sooba Laoota (1) · Soba West,سوبا اللعوتة,Khartoum,5.57,38649,6935.02,0.0,,100.0,5613
+a460,Soba West (2),سوبا غرب,Khartoum,5.59,20681,3701.71,0.0,,100.0,8357
+a461,Sooba Laoota (2),سوبا اللعوتة,Khartoum,2.75,5201,1890.2,0.0,,100.0,7033
+a462,Hillat Ash Shekh Mustafa al Fadni,حلة الشيخ مصطفى الفدني,Khartoum,2.66,3292,1235.46,0.0,,100.0,10097
+a463,Rest of Khartoum,,Khartoum,1.87,1126,603.04,0.0,174552.6,95.05,8078
+a464,Al-Omda,العمدة,Omdurman,3.65,39667,10858.19,0.0,79872.08,68.32,1666
+a465,Wad al-Bana,ود البنا,Omdurman,2.72,22584,8311.73,0.0,,100.0,3596
+a466,Omdurman Industrial Area,المنطقة الصناعية امدرمان,Omdurman,1.29,15262,11837.11,0.0,648326.96,95.37,2004
+a467,"Omdurman (1) · Hay al Arab, Al Busta South",أم درمان,Omdurman,5.54,80549,14541.3,0.25,66031.66,62.5,1602
+a468,"Beit al-Mal · Wad al-Bana, Wad Nubawi",بيت المال,Omdurman,5.47,72226,13198.21,0.14,69579.38,51.52,1377
+a469,Arda South,العرضة جنوب,Omdurman,2.0,23686,11852.09,0.0,,100.0,3980
+a470,Al-Murada,الموردة,Omdurman,5.61,73478,13104.69,0.0,335364.23,89.51,2447
+a471,Abu Seid (1),ابو سعد,Omdurman,5.39,75511,14001.5,0.0,,100.0,6051
+a472,Omdurman (2),أمّ درمان,Omdurman,3.51,43719,12444.79,0.0,,100.0,8465
+a473,Abu Seid (2),ابو سعد,Omdurman,3.59,7699,2142.35,0.0,,100.0,4657
+a474,Omdurman (3),أمّ درمان,Omdurman,1.79,17107,9573.42,0.0,,100.0,11985
+a475,Omdurman (4),أمّ درمان,Omdurman,0.31,1690,5420.48,0.0,,100.0,14774
+a476,Hillat Baroka (1),هلّة بروك,Omdurman,2.94,4095,1394.15,0.0,,100.0,29943
+a477,Hillat Baroka (2),هلّة بروك,Omdurman,3.12,1631,523.34,0.0,,100.0,27862
+a478,Sani Shaykh Ahmad (1),ثاني شيخ احمد,Omdurman,3.92,2646,675.16,0.0,,100.0,19751
+a479,Sani Shaykh Ahmad (2),ثاني شيخ احمد,Omdurman,4.6,6925,1504.58,0.0,,100.0,17414
+a480,Hillat Jaden (1),جادين,Omdurman,5.52,9794,1773.89,0.0,,100.0,13599
+a481,Feteiaab (1),فتيحاب,Omdurman,5.61,45008,8028.7,0.0,,100.0,11302
+a482,Abu Seid (3),ابو سعد,Omdurman,5.6,79042,14102.89,0.0,,100.0,9208
+a483,Abu Seid (4),ابو سعد,Omdurman,5.6,23372,4171.04,0.0,,100.0,7386
+a484,El Wobri (1),الووبر,Omdurman,5.61,12876,2294.54,0.0,,100.0,32146
+a485,Hillat Baroka (3),هلّة بروك,Omdurman,5.61,9985,1779.76,0.0,,100.0,29653
+a486,Hillat Baroka (4),هلّة بروك,Omdurman,5.61,1312,233.92,0.0,,100.0,26551
+a487,Sani Shaykh Ahmad (3),ثاني شيخ احمد,Omdurman,5.61,1430,255.03,0.0,,100.0,23542
+a488,Sani Shaykh Ahmad (4),ثاني شيخ احمد,Omdurman,5.61,2318,413.39,0.0,,100.0,20451
+a489,Hillat Jaden (2),جادين,Omdurman,5.61,7314,1304.66,0.0,,100.0,17987
+a490,Alsalha (1),الصالحة,Omdurman,5.6,2360,421.04,0.0,,100.0,15210
+a491,Feteiaab (2),فتيحاب,Omdurman,5.6,18006,3213.43,0.0,,100.0,12489
+a492,Feteiaab (3),فتيحاب,Omdurman,5.6,16184,2888.85,0.0,,100.0,9926
+a493,El Wobri (2),الووبر,Omdurman,5.61,1098,195.65,0.0,,100.0,39132
+a494,Hillat Baroka (5),هلّة بروك,Omdurman,5.61,1201,214.05,0.0,,100.0,32462
+a495,Hillat Baroka (6),هلّة بروك,Omdurman,5.61,2167,386.42,0.0,,100.0,26681
+a496,Hillat esh Shibelab (1),الشبيلاب,Omdurman,5.61,1951,347.98,0.0,,100.0,24090
+a497,Hillat esh Shibelab (2),الشبيلاب,Omdurman,5.6,16790,2995.68,0.0,,100.0,20943
+a498,Hillat Jaden (3),جادين,Omdurman,5.6,40121,7159.9,0.0,,100.0,19000
+a499,Alsalha (2) · Hillat Salha,الصالحة,Omdurman,5.6,49092,8762.82,0.0,,100.0,16171
+a500,Hillat al Oshara,هلّة الوشر,Omdurman,5.6,20942,3738.94,0.0,,100.0,13630
+a501,Hillat Baroka (7),هلّة بروك,Omdurman,5.6,1430,255.21,0.0,,100.0,27763
+a502,Hillat esh Shibelab (3),الشبيلاب,Omdurman,5.6,2685,479.12,0.0,,100.0,23926
+a503,Hillat Jaden (4),جادين,Omdurman,5.6,22624,4038.28,0.0,,100.0,21555
+a504,Hillat al Hijeleja · Hillat al Widay,الهجيليجة,Omdurman,5.6,66688,11906.0,0.0,,100.0,19193
+a505,Hillat Salha,هلّة سله,Omdurman,5.6,38049,6794.53,0.0,,100.0,17026
+a506,Hillat Baroka (8),هلّة بروك,Omdurman,5.6,1234,220.14,0.0,,100.0,30812
+a507,Hillat al Qamarab (1),هلّة القمرب,Omdurman,5.6,1667,297.51,0.0,,100.0,28456
+a508,Hillat al Qamarab (2),هلّة القمرب,Omdurman,5.6,3156,563.46,0.0,,100.0,24487
+a509,Hillat al Widay (1),هلّة الودي,Omdurman,5.6,25693,4588.08,0.0,,100.0,22393
+a510,Idd Al Qeia,القيعة,Omdurman,5.6,28316,5057.52,0.0,,100.0,19772
+a511,Hillat al Qamarab (3),هلّة القمرب,Omdurman,5.6,5195,927.79,0.0,,100.0,26025
+a512,Hillat al Widay (2),هلّة الودي,Omdurman,5.6,9017,1610.91,0.0,,100.0,23337
+a513,Hillat Kiday (1),هلّة كدي,Omdurman,5.6,1291,230.6,0.0,,100.0,35448
+a514,Hillat Kiday (2) · Hillat al Qamarab,هلّة كدي,Omdurman,5.6,2015,359.94,0.0,,100.0,29098
+a515,Hillat al Qamarab (4),هلّة القمرب,Omdurman,5.6,2284,408.04,0.0,,100.0,27320
+a516,Hillat Kiday (3),هلّة كدي,Omdurman,5.6,1637,292.47,0.0,,100.0,35718
+a517,Hillat Kiday (4),هلّة كدي,Omdurman,5.6,2052,366.68,0.0,,100.0,30085
+a518,Hillat Kiday (5),هلّة كدي,Omdurman,5.59,1521,271.84,0.0,,100.0,28899
+a519,Hillat Kiday (6),هلّة كدي,Omdurman,5.59,3869,691.79,0.0,,100.0,31249
+a520,Hillat Kiday (7),هلّة كدي,Omdurman,5.59,1392,248.96,0.0,,100.0,34454
+a521,Hillat Kiday (8),هلّة كدي,Omdurman,5.59,2275,406.98,0.0,,100.0,32073
+a522,Hillat Kiday (9),هلّة كدي,Omdurman,5.59,3228,577.46,0.0,,100.0,34819
+a523,Hillat el Gharaza (1),الغرزة,Omdurman,5.59,7750,1386.79,0.0,,100.0,32454
+a524,Hillat el Gharaza (2),الغرزة,Omdurman,5.59,1199,214.52,0.0,,100.0,30659
+a525,Et Tireis,التريس,Omdurman,5.59,4535,811.88,0.0,,100.0,27104
+a526,Hillat Kiday (10),هلّة كدي,Omdurman,5.59,2381,426.19,0.0,,100.0,35300
+a527,Hillat el Gharaza (3),الغرزة,Omdurman,5.59,6876,1231.03,0.0,,100.0,31741
+a528,Umm Owena (1) · Hillat Umm Owena,أم عوينة,Omdurman,5.58,1453,260.28,0.0,,100.0,27829
+a529,Hillat Kiday (11),هلّة كدي,Omdurman,5.59,1224,219.15,0.0,,100.0,39106
+a530,Bi'r Ar Rashadab (1),بئر الرشاداب,Omdurman,5.58,2028,363.17,0.0,,100.0,32985
+a531,Umm Owena (2),أم عوينة,Omdurman,5.58,1176,210.66,0.0,,100.0,29582
+a532,Bi'r Ar Rashadab (2),بئر الرشاداب,Omdurman,5.58,1638,293.5,0.0,,100.0,35902
+a533,Bi'r Ar Rashadab (3),بئر الرشاداب,Omdurman,5.58,2674,479.02,0.0,,100.0,35241
+a534,Hillat Jibel at Tena (1),جبيل الطينة,Omdurman,5.58,4744,850.12,0.0,,100.0,31333
+a535,Hillat `Amor (1),هلّة عمور,Omdurman,5.58,1545,276.82,0.0,,100.0,36774
+a536,Hillat Jibel at Tena (2),جبيل الطينة,Omdurman,5.58,7818,1401.57,0.0,,100.0,32965
+a537,Hillat `Amor (2),هلّة عمور,Omdurman,5.58,2212,396.54,0.0,,100.0,39228
+a538,Hillat Jibel at Tena (3) · Hillat `Amor,جبيل الطينة,Omdurman,5.58,5907,1059.31,0.0,,100.0,36783
+a539,Hillat Ed al Had,إيد الحد,Omdurman,5.58,1050,188.35,0.0,,100.0,42511
+a540,Mugdab (1) · Hillat Ed al Had,مقداب,Omdurman,5.58,6217,1115.14,0.0,,100.0,40676
+a541,Mugdab (2),مقداب,Omdurman,5.57,1397,250.64,0.0,,100.0,39847
+a542,Hillat al Moqdab (1),هلّة الموقدب,Omdurman,5.57,3385,607.19,0.0,,100.0,43819
+a543,Hillat al Moqdab (2),هلّة الموقدب,Omdurman,5.57,11020,1977.32,0.0,,100.0,42600
+a544,Hillat esh Sheikh al Basher (1),الشيخ البشير,Omdurman,5.57,2417,433.68,0.0,,100.0,47404
+a545,Hillat esh Sheikh al Basher (2),الشيخ البشير,Omdurman,5.57,7184,1289.35,0.0,,100.0,46233
+a546,Hillat esh Sheikh al Basher (3),الشيخ البشير,Omdurman,5.57,3220,578.05,0.0,,100.0,49365
+a547,Baga (1),بغأ,Omdurman,5.57,2644,474.72,0.0,,100.0,52754
+a548,Baga (2),بغأ,Omdurman,1.68,1137,675.54,0.0,,100.0,55685
+a549,Rest of Omdurman,,Omdurman,786.9,30066,38.21,0.0,,100.0,38955
+a550,Ghaliya (1),,Um Badda,5.61,1050,187.12,0.0,,100.0,33381
+a551,Ghaliya (2),,Um Badda,5.63,1613,286.4,0.0,,100.0,32900
+a552,Ghaliya (3),,Um Badda,5.62,2183,388.63,0.0,,100.0,30067
+a553,Ghaliya (4),,Um Badda,5.63,1145,203.44,0.0,,100.0,30113
+a554,Ghaliya (5),,Um Badda,5.63,3541,629.27,0.0,,100.0,26913
+a555,Ghaliya (6),,Um Badda,5.52,1690,306.14,0.0,,100.0,22605
+a556,Ghaliya (7),,Um Badda,4.46,1848,414.2,0.0,,100.0,24661
+a557,Ghaliya (8),,Um Badda,5.62,2302,409.42,0.0,,100.0,20199
+a558,Gimiab (1),جميعاب,Um Badda,5.63,1124,199.74,0.0,,100.0,29991
+a559,Ghaliya (9),,Um Badda,5.63,3490,620.29,0.0,,100.0,26655
+a560,Ghaliya (10),,Um Badda,5.62,5085,904.04,0.0,,100.0,24653
+a561,Qalat El Hauwa (1),حلة الحواء,Um Badda,4.73,16150,3416.03,0.0,,100.0,16380
+a562,Gimiab (2),جميعاب,Um Badda,5.62,1365,242.66,0.0,,100.0,27855
+a563,Ghaliya (11),,Um Badda,5.62,1659,295.02,0.0,,100.0,24650
+a564,Ghaliya (12),,Um Badda,5.62,3304,587.69,0.0,,100.0,20539
+a565,Ghaliya (13),,Um Badda,5.62,1124,199.98,0.0,,100.0,18014
+a566,Qalat El Hauwa (2),حلة الحواء,Um Badda,2.22,1026,462.55,0.0,,100.0,13422
+a567,Gimiab (3),جميعاب,Um Badda,5.62,1290,229.43,0.0,,100.0,27971
+a568,Gimiab (4),جميعاب,Um Badda,5.62,2633,468.24,0.0,,100.0,24170
+a569,Ghaliya (14),,Um Badda,5.62,6871,1222.44,0.0,,100.0,21356
+a570,Ghaliya (15),,Um Badda,5.62,3913,696.27,0.0,,100.0,18884
+a571,Gimiab (5),جميعاب,Um Badda,5.62,1226,218.07,0.0,,100.0,28811
+a572,Omdurman (1),أمّ درمان,Um Badda,5.62,1279,227.59,0.0,,100.0,21916
+a573,Omdurman (2),أمّ درمان,Um Badda,5.62,2778,494.41,0.0,,100.0,19272
+a574,Omdurman (3),أمّ درمان,Um Badda,5.62,3662,651.98,0.0,,100.0,11220
+a575,Omdurman Industrial Area (1),المنطقة الصناعية امدرمان,Um Badda,4.67,39598,8484.28,0.0,,100.0,8526
+a576,Omdurman Industrial Area (2),المنطقة الصناعية امدرمان,Um Badda,2.89,40990,14178.81,0.0,,100.0,5798
+a577,Gimiab (6),جميعاب,Um Badda,5.62,1283,228.26,0.0,,100.0,27298
+a578,Sani Shaykh Ahmad (1),ثاني شيخ احمد,Um Badda,5.62,4047,720.35,0.0,,100.0,23887
+a579,Omdurman (4),أمّ درمان,Um Badda,5.62,4803,854.94,0.0,,100.0,19699
+a580,Omdurman (5),أمّ درمان,Um Badda,5.62,32436,5775.21,0.0,,100.0,16620
+a581,Omdurman (6),أمّ درمان,Um Badda,5.62,11861,2112.32,0.0,,100.0,14057
+a582,Omdurman (7),أمّ درمان,Um Badda,5.61,50134,8930.08,0.0,,100.0,9438
+a583,Omdurman Industrial Area (3),المنطقة الصناعية امدرمان,Um Badda,5.61,82926,14774.25,0.0,,100.0,6282
+a584,Omdurman Industrial Area (4),المنطقة الصناعية امدرمان,Um Badda,2.36,35641,15121.49,0.0,,100.0,3746
+a585,Gimiab (7),جميعاب,Um Badda,5.62,5058,900.22,0.0,,100.0,28890
+a586,Sani Shaykh Ahmad (2),ثاني شيخ احمد,Um Badda,5.62,3426,609.93,0.0,,100.0,25961
+a587,Sani Shaykh Ahmad (3),ثاني شيخ احمد,Um Badda,5.62,2417,430.32,0.0,,100.0,21557
+a588,Sani Shaykh Ahmad (4),ثاني شيخ احمد,Um Badda,5.62,43483,7743.83,0.0,,100.0,18267
+a589,Omdurman (8),أمّ درمان,Um Badda,5.61,62840,11193.31,0.0,,100.0,15199
+a590,Omdurman (9),أمّ درمان,Um Badda,5.61,38265,6817.43,0.0,,100.0,11332
+a591,Omdurman (10),أمّ درمان,Um Badda,5.61,77536,13816.94,0.0,,100.0,8096
+a592,Omdurman Industrial Area (5),المنطقة الصناعية امدرمان,Um Badda,5.61,86391,15412.42,0.0,,100.0,4721
+a593,Gimiab (8),جميعاب,Um Badda,5.62,1109,197.38,0.0,,100.0,30846
+a594,Sani Shaykh Ahmad (5),ثاني شيخ احمد,Um Badda,5.62,9824,1749.24,0.0,,100.0,27526
+a595,Sani Shaykh Ahmad (6),ثاني شيخ احمد,Um Badda,5.62,16371,2915.53,0.0,,100.0,24326
+a596,Sani Shaykh Ahmad (7),ثاني شيخ احمد,Um Badda,5.61,27735,4940.33,0.0,,100.0,20751
+a597,Sani Shaykh Ahmad (8),ثاني شيخ احمد,Um Badda,5.61,59380,10579.23,0.0,,100.0,17462
+a598,Omdurman (11),أمّ درمان,Um Badda,5.61,56241,10022.02,0.0,,100.0,14386
+a599,Omdurman (12),أمّ درمان,Um Badda,5.61,67560,12041.69,0.0,,100.0,10736
+a600,Omdurman (13),أمّ درمان,Um Badda,5.61,84366,15040.27,0.0,,100.0,7761
+a601,Arda South,العرضة جنوب,Um Badda,3.61,55767,15449.23,0.0,,100.0,5445
+a602,Sani Shaykh Ahmad (9),ثاني شيخ احمد,Um Badda,5.61,6682,1190.26,0.0,,100.0,26362
+a603,Sani Shaykh Ahmad (10),ثاني شيخ احمد,Um Badda,5.61,24319,4332.76,0.0,,100.0,23664
+a604,Sani Shaykh Ahmad (11),ثاني شيخ احمد,Um Badda,5.61,24227,4317.22,0.0,,100.0,20152
+a605,Omdurman (14),أمّ درمان,Um Badda,2.09,30593,14610.27,0.0,,100.0,7902
+a606,Sani Shaykh Ahmad (12),ثاني شيخ احمد,Um Badda,5.61,28385,5059.27,0.0,,100.0,16543
+a607,Omdurman (15),أمّ درمان,Um Badda,3.82,50370,13181.41,0.0,,100.0,10651
+a608,Omdurman (16),أمّ درمان,Um Badda,5.3,49240,9294.94,0.0,,100.0,13852
+a609,Abu Seid,ابو سعد,Um Badda,0.21,3508,16483.82,0.0,,100.0,6169
+a610,Sani Shaykh Ahmad (13),ثاني شيخ احمد,Um Badda,2.49,1411,565.6,0.0,,100.0,25875
+a611,Sani Shaykh Ahmad (14),ثاني شيخ احمد,Um Badda,2.11,2374,1125.53,0.0,,100.0,22586
+a612,Sani Shaykh Ahmad (15),ثاني شيخ احمد,Um Badda,1.69,1531,905.94,0.0,,100.0,19750
+a613,Sani Shaykh Ahmad (16),ثاني شيخ احمد,Um Badda,1.01,4554,4528.13,0.0,,100.0,16510
+a614,Rest of Um Badda,,Um Badda,3177.79,33839,10.65,0.0,,100.0,53942
