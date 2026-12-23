@@ -58,6 +58,7 @@ const CITIES={
  jerusalem:{page:'jerusalem/',name:'Jerusalem',size:80,areas:'200 census areas · 28 quarters',legend:'No church within 15 min walk',attr:'Israel CBS Census 2022 · WorldPop · Overture Maps · © OpenStreetMap contributors',bounds:[[31.695,35.10],[31.895,35.27]]},
  'addis-ababa':{page:'addis-ababa/',name:'Addis Ababa',size:74,areas:'116 woredas · 11 sub-cities',legend:'Church Presence Gap Index',attr:'WorldPop · SSGI · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[8.83,38.64],[9.10,38.91]]},
  cairo:{page:'cairo/',name:'Cairo',areas:'445 shiakhas · 64 districts',legend:'Church Presence Gap Index',attr:'WorldPop · CAPMAS/OCHA · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[29.86,31.05],[30.20,31.55]]},
+ karachi:{page:'karachi/',name:'Karachi',areas:'184 union councils',legend:'No church within 15 min walk',attr:'WorldPop · Alhasan Systems · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[24.80,66.92],[25.06,67.25]]},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
