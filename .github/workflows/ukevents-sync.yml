@@ -31,7 +31,7 @@ jobs:
         if: steps.cfg.outputs.url != ''
         run: |
           git add -A ukevents
-          if git diff --cached --quiet -- ukevents/data/public.csv; then echo "Sheet unchanged"; exit 0; fi
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git config user.name "churchmaps-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "UK events: nightly update from the sheet"

@@ -17,7 +17,10 @@ GitHub Action ukevents-sync.yml, every morning 05:20 UTC ◄──────�
 ```
 
 - `tools/ukevents_build.py` builds `index.html`, `about/index.html`, one page per event under `event/<slug>/`,
-  and `data/events.json`, `data/public.csv`, `data/report.json`. Never edit those by hand.
+  and `data/events.json`, `data/events.csv` (downloads), `data/source.csv` (accepted rows, the build input) and
+  `data/report.json`. Never edit those by hand. Research notes such as "(CCNI, check)" are stripped before publishing.
+- `tools/ukevents_logos.py` saves each organiser's own site icon (from its website, never photos) into `logos/`;
+  organisers without one show their initials.
 - Every row is screened: dates, length limits, a real web link, a UK place, a known date status, and no HTML,
   phone numbers or e-mail addresses in any public field. A failing row is left out and listed in
   `data/report.json`; the rest still publish. If the sheet suddenly has fewer than 70% of the last build's events,
