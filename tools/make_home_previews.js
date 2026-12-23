@@ -44,6 +44,7 @@ const CITIES={
  helsinki:{page:'helsinki/',name:'Helsinki',areas:'147 areas · 8 districts',bounds:[[60.14,24.82],[60.30,25.26]],legend:'Church Presence Gap Index',attr:'City of Helsinki · Wikidata · Overture Maps · © OpenStreetMap contributors'},
  prague:{page:'prague/',name:'Prague',areas:'131 areas · 22 districts',legend:'Church Presence Gap Index',attr:'ČSÚ · ČÚZK · Archdiocese of Prague · Overture Maps · © OpenStreetMap contributors'},
  bucharest:{page:'bucharest/',name:'Bucharest',areas:'133 areas · 6 sectors and Ilfov',legend:'Church Presence Gap Index',attr:'INS · Eurostat census grid · Archdiocese of Bucharest · CIMEC · Overture Maps · © OpenStreetMap contributors'},
+ budapest:{page:'budapest/',name:'Budapest',areas:'203 neighbourhoods',legend:'Church Presence Gap Index',attr:'KSH · Eurostat census grid · miserend.hu · church lists · Overture Maps · © OpenStreetMap contributors'},
  warsaw:{page:'warsaw/',name:'Warsaw',areas:'143 areas · 18 districts',legend:'Church Presence Gap Index',attr:'GUS · Archdiocese of Warsaw · Wikidata · © OpenStreetMap contributors'},
  moscow:{page:'moscow/',name:'Moscow',areas:'132 districts · 12 okrugs',legend:'Church Presence Gap Index',attr:'Rosstat via citypopulation.de · Moscow City Diocese · Wikidata · © OpenStreetMap contributors'},
  taipei:{page:'taipei/',name:'Taipei',areas:'1,495 villages',bounds:[[24.86,121.32],[25.24,121.74]],legend:'Church Presence Gap Index',attr:'MOI · MOF · CCNDA · GCatholic · © OpenStreetMap contributors'},
