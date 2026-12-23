@@ -30,6 +30,7 @@ const CITIES={
  'kuala-lumpur':{page:'kuala-lumpur/',name:'Kuala Lumpur',size:58,areas:'52 constituencies',legend:'Church Presence Gap Index',attr:'DOSM (CC BY 4.0) · WorldPop · church directories · © OpenStreetMap contributors'},
  luxembourg:{page:'luxembourg/',name:'Luxembourg',size:74,areas:'99 communes · 24 quartiers',legend:'Church Presence Gap Index',attr:'STATEC · Ville de Luxembourg · ACT · Wikidata · © OpenStreetMap contributors'},
  vienna:{page:'vienna/',name:'Vienna',areas:'250 census districts',legend:'Church Presence Gap Index',attr:'Stadt Wien – data.wien.gv.at (CC BY 4.0) · Wikidata · © OpenStreetMap contributors'},
+ lagos:{page:'lagos/',name:'Lagos',areas:'376 wards',legend:'Church Presence Gap Index',dotR:1.2,noStroke:true,attr:'WorldPop · GRID3 · Archdiocese of Lagos · Overture Maps · © OpenStreetMap contributors'},
  mumbai:{page:'mumbai/',name:'Mumbai',areas:'227 electoral wards',legend:'Church Presence Gap Index',attr:'Census of India 2011 · DataMeet · Archdiocese of Bombay · © OpenStreetMap contributors'},
  'sao-paulo':{page:'sao-paulo/',name:'São Paulo',areas:'96 districts',legend:'Church Presence Gap Index',dotR:.9,noStroke:true,attr:'IBGE Census 2022 · GeoSampa · Overture Maps · © OpenStreetMap contributors'},
  dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
