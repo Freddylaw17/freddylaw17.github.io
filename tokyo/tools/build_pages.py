@@ -289,7 +289,7 @@ def build_facts():
     faq = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': T(q, qj), 'acceptedAnswer': {'@type': 'Answer', 'text': T(a, aj)}} for q, qj, a, aj in QA]}
     ds = {'@type': 'Dataset', 'name': T('Church Maps Tokyo: church listings and ward statistics', 'Church Maps 東京：教会の掲載と区別統計'), 'url': BASE + 'tokyo.json',
           'description': T(f'{N} church listings in Tokyo’s 23 special wards with service records and ward statistics. A working index, not a census.', f'東京23区の教会{N}件の掲載、礼拝情報、区別統計。全数調査ではありません。'),
-          'dateModified': REVIEW, 'spatialCoverage': 'Tokyo 23 special wards, Japan', 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
+          'dateModified': REVIEW, 'spatialCoverage': 'Tokyo 23 special wards, Japan', 'license': 'https://opendatacommons.org/licenses/odbl/1-0/', 'isAccessibleForFree': True, 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
           'distribution': DIST}
     return page('facts/', T(f'Tokyo churches: key facts and figures ({REVIEW}) | Church Maps', f'東京23区のキリスト教会：データの要点（{REVIEW}）｜Church Maps'),
                 T(f'{N} church listings in Tokyo’s 23 wards, not a full count: coverage, worship languages, daytime population and 2045 projections in 20 questions.',
@@ -397,7 +397,7 @@ def patch_shell():
          'hasPart': [{'@type': 'WebPage', 'url': BASE + 'facts/', 'name': 'Key facts'}, {'@type': 'WebPage', 'url': BASE + 'ward/', 'name': 'The 23 wards'}, {'@type': 'WebPage', 'url': BASE + 'ja/facts/', 'name': 'データの要点', 'inLanguage': 'ja'}, {'@type': 'WebPage', 'url': BASE + 'ja/ward/', 'name': '23区の一覧', 'inLanguage': 'ja'}]},
         {'@type': 'Dataset', 'name': 'Church Maps Tokyo: church listings and ward statistics', 'url': BASE + 'tokyo.json', 'dateModified': REVIEW,
          'description': f'{N} listings ({DIR} from directories or church websites, {REG} from the Tokyo register of religious corporations of {REG_DATE}), {len(S)} service records and statistics for 23 wards. Not a full count of churches.',
-         'spatialCoverage': 'Tokyo 23 special wards, Japan', 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
+         'spatialCoverage': 'Tokyo 23 special wards, Japan', 'license': 'https://opendatacommons.org/licenses/odbl/1-0/', 'isAccessibleForFree': True, 'creator': {'@type': 'Person', 'name': 'Freddy Law'},
          'distribution': DIST}]}
     s = re.sub(r'<noscript>.*?</noscript>', lambda m: ns, s, count=1, flags=re.S)
     tag = '<script type="application/ld+json" id="ld">' + json.dumps(ld, ensure_ascii=False) + '</script>'
