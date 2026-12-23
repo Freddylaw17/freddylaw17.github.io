@@ -26,6 +26,7 @@ const CITIES={
  'kuala-lumpur':{page:'kuala-lumpur/',name:'Kuala Lumpur',size:58,areas:'52 constituencies',legend:'Church Presence Gap Index',attr:'DOSM (CC BY 4.0) · WorldPop · church directories · © OpenStreetMap contributors'},
  vienna:{page:'vienna/',name:'Vienna',areas:'250 census districts',legend:'Church Presence Gap Index',attr:'Stadt Wien – data.wien.gv.at (CC BY 4.0) · Wikidata · © OpenStreetMap contributors'},
  mumbai:{page:'mumbai/',name:'Mumbai',areas:'227 electoral wards',legend:'Church Presence Gap Index',attr:'Census of India 2011 · DataMeet · Archdiocese of Bombay · © OpenStreetMap contributors'},
+ 'sao-paulo':{page:'sao-paulo/',name:'São Paulo',areas:'96 districts',legend:'Church Presence Gap Index',dotR:.9,noStroke:true,attr:'IBGE Census 2022 · GeoSampa · Overture Maps · © OpenStreetMap contributors'},
  dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
@@ -58,7 +59,7 @@ c.save();c.beginPath();c.rect(460,0,740,630);c.clip();c.setTransform(s,0,0,s,ox,
 const shape=new Path2D;for(const p of P){const q=new Path2D;for(const r of p.r){r.forEach(([x,y],i)=>i?q.lineTo(X(x),Y(y)):q.moveTo(X(x),Y(y)));q.closePath()}c.fillStyle=p.c;c.fill(q,'evenodd');shape.addPath(q)}
 c.strokeStyle='#fff';c.lineWidth=1.1/s;c.lineJoin='round';c.stroke(shape);
 const R=${cfg.dotR||0}||Math.max(1.7,Math.min(4.2,4.2/Math.sqrt(Q.length/450)));
-for(const [x,y] of Q){c.beginPath();c.arc(X(x),Y(y),R/s,0,7);c.fillStyle='#3b2a8c';c.fill();c.lineWidth=(R>2.5?1.3:.7)/s;c.strokeStyle='#fff';c.stroke()}
+for(const [x,y] of Q){c.beginPath();c.arc(X(x),Y(y),R/s,0,7);c.fillStyle='#3b2a8c';c.fill();if(!${!!cfg.noStroke}){c.lineWidth=(R>2.5?1.3:.7)/s;c.strokeStyle='#fff';c.stroke()}}
 c.restore();
 document.title='done'</script>`;
 }
