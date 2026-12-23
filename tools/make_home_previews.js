@@ -27,6 +27,7 @@ const CITIES={
  milan:{page:'milan/',name:'Milan',areas:'88 neighbourhoods',legend:'Church Presence Gap Index',attr:'Comune di Milano open data · MEF · Archdiocese of Milan · © OpenStreetMap contributors'},
  istanbul:{page:'istanbul/',name:'Istanbul',areas:'963 neighbourhoods',legend:'Distance to a church',attr:'TÜİK via citypopulation.de · TeK · © OpenStreetMap contributors',resOnly:true},
  toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},
+ manila:{page:'manila/',name:'Manila',areas:'1,710 barangays',legend:'Church Presence Gap Index',attr:'PSA Census 2020 via HDX · GCatholic.org · Overture Maps · © OpenStreetMap contributors'},
  'kuala-lumpur':{page:'kuala-lumpur/',name:'Kuala Lumpur',size:58,areas:'52 constituencies',legend:'Church Presence Gap Index',attr:'DOSM (CC BY 4.0) · WorldPop · church directories · © OpenStreetMap contributors'},
  luxembourg:{page:'luxembourg/',name:'Luxembourg',size:74,areas:'99 communes · 24 quartiers',legend:'Church Presence Gap Index',attr:'STATEC · Ville de Luxembourg · ACT · Wikidata · © OpenStreetMap contributors'},
  vienna:{page:'vienna/',name:'Vienna',areas:'250 census districts',legend:'Church Presence Gap Index',attr:'Stadt Wien – data.wien.gv.at (CC BY 4.0) · Wikidata · © OpenStreetMap contributors'},
