@@ -11,7 +11,8 @@ const errs=[];const bad=(where,msg)=>errs.push(`${where}: ${msg}`);
 const unesc=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 const head=h=>h.slice(0,Math.max(0,h.search(/<\/head>/i))||h.length);
 const meta=(h,re)=>{const m=head(h).match(re);return m?unesc(m[1]):null};
-const words=s=>s.replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length;
+// Chinese and Japanese have no spaces between words: count two CJK characters as one word.
+const words=s=>{const t=s.replace(/<[^>]+>/g,' '),cjk=(t.match(/[\u3040-\u30ff\u3400-\u9fff]/g)||[]).length;return t.replace(/[\u3040-\u30ff\u3400-\u9fff]/g,' ').split(/\s+/).filter(Boolean).length+Math.round(cjk/2)};
 // every typed object in the page's JSON-LD, nested ones included
 function jsonld(h,where){const out=[];const walk=o=>{if(Array.isArray(o))return o.forEach(walk);if(o&&typeof o==='object'){if(o['@type'])out.push(o);Object.values(o).forEach(walk)}};
  for(const m of h.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)){
