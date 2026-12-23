@@ -68,6 +68,7 @@ const CITIES={
  dhaka:{page:'dhaka/',name:'Dhaka',areas:'110 areas · 41 thanas',legend:'Church Presence Gap Index',attr:'BBS Census 2022 · WorldPop · Meta RWI · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[23.67,90.33],[23.90,90.51]]},
  tehran:{page:'tehran/',name:'Tehran',areas:'374 neighbourhoods',legend:'Distance to a church',attr:'WorldPop · Wikidata · © OpenStreetMap contributors',bounds:[[35.55,50.98],[35.85,51.62]]},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
+ kabul:{page:'kabul/',name:'Kabul',areas:'22 districts · 1,278 cells',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'WorldPop R2025A · NSIA · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
 async function grab(page,cfg){
