@@ -20,6 +20,7 @@ const CITIES={
  bangkok:{page:'bangkok/',name:'Bangkok',areas:'169 subdistricts',legend:'Church Presence Gap Index',attr:'NSO 2025 Census · WorldPop · Overture Maps · © OpenStreetMap contributors'},
  brussels:{page:'brussels/',name:'Brussels',areas:'145 neighbourhoods',legend:'Church Presence Gap Index',attr:'Statbel · IBSA/perspective.brussels · Eurostat · WorldPop · CACPE · © OpenStreetMap contributors'},
  amsterdam:{page:'amsterdam/',name:'Amsterdam',size:66,areas:'110 districts',legend:'Church Presence Gap Index',attr:'CBS · Kadaster/PDOK · church lists · © OpenStreetMap contributors'},
+ santiago:{page:'santiago/',name:'Santiago',areas:'1,660 census zones',legend:'Church Presence Gap Index',dotR:1.1,noStroke:true,bounds:[[-33.68,-70.86],[-33.21,-70.42]],attr:'INE Censo 2024 · Archdiocese of Santiago · GCatholic · Overture Maps · © OpenStreetMap contributors'},
  bogota:{page:'bogota/',name:'Bogotá',areas:'1,230 cadastral sectors',legend:'Church Presence Gap Index',dotR:1.1,noStroke:true,bounds:[[4.46,-74.23],[4.84,-73.99]],attr:'DANE Census 2018 · Catastro/IDECA · Archdiocese of Bogotá · Overture Maps · © OpenStreetMap contributors'},
  'mexico-city':{page:'mexico-city/',name:'Mexico City',areas:'2,453 neighbourhoods',legend:'Church Presence Gap Index',attr:'INEGI (Census 2020, DENUE, Marco Geoestadístico) · © OpenStreetMap contributors'},
  dublin:{page:'dublin/',name:'Dublin',areas:'322 electoral divisions',legend:'Church Presence Gap Index',attr:'CSO Census 2022 · Tailte Éireann · church lists · © OpenStreetMap contributors'},
