@@ -1,0 +1,34 @@
+name: Yangon map checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'yangon/**'
+      - 'vendor/track.js'
+      - 'tests/yangon_check.js'
+      - '.github/workflows/check-yangon.yml'
+  pull_request:
+    paths:
+      - 'yangon/**'
+      - 'vendor/track.js'
+      - 'tests/yangon_check.js'
+      - '.github/workflows/check-yangon.yml'
+permissions:
+  contents: read
+jobs:
+  yangon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Legend controls, ward cards, usage events, privacy and safety
+        run: node tests/yangon_check.js

@@ -129,8 +129,11 @@
   <url><loc>https://churchmaps.org/seoul/ko/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/dubai/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/doha/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/yangon/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/baghdad/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/karachi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/algiers/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/dhaka/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/riyadh/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/istanbul/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/istanbul/tr/</loc><lastmod>2026-12-22</lastmod></url>
@@ -558,6 +561,8 @@
   <url><loc>https://churchmaps.org/athens/el/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/auckland/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/auckland/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/baghdad/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/baghdad/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/bangkok/facts/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/bangkok/churches/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/bangkok/th/facts/</loc><lastmod>2026-12-22</lastmod></url>
@@ -596,6 +601,8 @@
   <url><loc>https://churchmaps.org/dar-es-salaam/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/sw/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/sw/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/dhaka/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/dhaka/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/doha/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/doha/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dubai/facts/</loc><lastmod>2026-12-22</lastmod></url>
@@ -730,5 +737,7 @@
   <url><loc>https://churchmaps.org/warsaw/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/warsaw/pl/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/warsaw/pl/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/yangon/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/yangon/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <!-- seo_pages:end -->
 </urlset>
