@@ -21,6 +21,12 @@ GitHub Action ukevents-sync.yml, every morning 05:20 UTC ◄──────�
   `data/report.json`. Never edit those by hand. Research notes such as "(CCNI, check)" are stripped before publishing.
 - `tools/ukevents_logos.py` saves each organiser's own site icon (from its website, never photos) into `logos/`;
   organisers without one show their initials.
+- Location: every card shows the venue, the list has a List / Map switch, and every event page has a map with
+  Google Maps, OpenStreetMap and Directions links. Pins come from `data/places.json`, filled by
+  `tools/ukevents_geocode.py` (postcodes.io, then OpenStreetMap Nominatim; the nightly sync runs it for new venues).
+  Venues that are not one place ("Churches across the UK", "Venue TBC") get no pin and say so. Check every new
+  match with `python3 tools/ukevents_geocode.py --list`; fix a wrong one in `places.json` ("how": "checked by hand").
+  Map tiles: Esri World Street Map (attribution shown). Leaflet is served from `/vendor/leaflet/`.
 - Every row is screened: dates, length limits, a real web link, a UK place, a known date status, and no HTML,
   phone numbers or e-mail addresses in any public field. A failing row is left out and listed in
   `data/report.json`; the rest still publish. If the sheet suddenly has fewer than 70% of the last build's events,

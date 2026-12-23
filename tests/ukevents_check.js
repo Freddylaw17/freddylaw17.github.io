@@ -17,6 +17,13 @@ const rd = f => fs.readFileSync(f, 'utf8');
 // ---------- 1. data and pages
 const data = JSON.parse(rd(path.join(U, 'data/events.json')));
 const evs = data.events;
+// Location (Freddy 23 Dec: "Event needs location showing"): every event has a place; pinned ones sit inside the UK.
+for (const e of evs) {
+  const g = e.place || {};
+  if (!['one', 'area', 'many', 'tbc'].includes(g.kind)) bad('place ' + e.slug, 'no place kind');
+  else if ((g.kind === 'one' || g.kind === 'area') && !(g.lat > 49.8 && g.lat < 60.9 && g.lon > -8.7 && g.lon < 1.8)) bad('place ' + e.slug, 'pin outside the UK: ' + g.lat + ',' + g.lon);
+}
+const pinned = evs.filter(e => e.place && e.place.lat != null);
 if (evs.length < 50) bad('events.json', 'only ' + evs.length + ' events');
 const ESTIMATE = 'Estimate from past pattern';
 const pages = [path.join(U, 'index.html'), path.join(U, 'about/index.html')];
@@ -77,14 +84,15 @@ fs.rmSync(tmp, { recursive: true, force: true });
   const srv = http.createServer((q, s) => {
     let p = decodeURIComponent(q.url.split(/[?#]/)[0]); if (p.endsWith('/')) p += 'index.html';
     const f = path.join(R, p); if (!f.startsWith(R) || !fs.existsSync(f)) { s.writeHead(404); return s.end(); }
-    s.writeHead(200, { 'content-type': f.endsWith('.html') ? 'text/html' : f.endsWith('.json') ? 'application/json' : 'text/plain' }); s.end(fs.readFileSync(f));
+    s.writeHead(200, { 'content-type': f.endsWith('.html') ? 'text/html' : f.endsWith('.json') ? 'application/json' : f.endsWith('.js') ? 'text/javascript' : f.endsWith('.css') ? 'text/css' : f.endsWith('.png') ? 'image/png' : 'text/plain' }); s.end(fs.readFileSync(f));
   }).listen(0);
   const base = 'http://localhost:' + srv.address().port;
   const b = await chromium.launch();
   const urls = ['/ukevents/', '/ukevents/about/', '/ukevents/event/' + evs[0].slug + '/', '/ukevents/event/' + evs.find(e => e.status === ESTIMATE).slug + '/'];
   for (const w of [360, 390, 1280]) {
     const p = await b.newPage({ viewport: { width: w, height: 800 } });
-    await p.route(/googletagmanager/, r => r.abort());
+    await p.route(/googletagmanager|arcgisonline|tile/, r => r.abort());
+    const errs = []; p.on('pageerror', e => errs.push(e.message));
     for (const u of urls) {
       await p.goto(base + u);
       const sw = await p.evaluate(() => document.documentElement.scrollWidth);
@@ -115,6 +123,21 @@ fs.rmSync(tmp, { recursive: true, force: true });
     const sc = await p.$$eval('.ev', l => l.filter(x => !x.hidden && x.offsetParent !== null).length);
     const wantSc = evs.filter(e => /Scotland|^UK|Great Britain/.test(e.nation)).length;
     if (sc !== wantSc) bad('filters @' + w, `Scotland shows ${sc}, want ${wantSc}`);
+    // location: card line, map view, event-page map
+    await p.goto(base + '/ukevents/'); await p.reload();
+    if (!(await p.$$eval('.ev', l => l.every(x => x.querySelector('.where')))) ) bad('location @' + w, 'every card must show a location line');
+    await p.click('#v-map'); await p.waitForSelector('#map .leaflet-interactive', { timeout: 10000 }).catch(() => {});
+    const places = new Set(pinned.map(e => e.place.lat + ',' + e.place.lon)).size;
+    const mk = await p.$$eval('#map .leaflet-interactive', l => l.length);
+    if (mk !== places) bad('map @' + w, `map shows ${mk} pins, want ${places} places`);
+    if (!/v=map/.test(p.url())) bad('map @' + w, 'map view not kept in the address');
+    const one = evs.find(e => e.place.kind === 'one');
+    await p.goto(base + '/ukevents/event/' + one.slug + '/'); await p.waitForSelector('.evmap .leaflet-interactive', { timeout: 10000 }).catch(() => {});
+    if (!(await p.$('.evmap .leaflet-interactive'))) bad('event map @' + w, one.slug + ' has no pin');
+    if (!(await p.$('a[href*="google.com/maps"]'))) bad('event map @' + w, one.slug + ' has no Google Maps link');
+    const many = evs.find(e => e.place.kind === 'many');
+    if (many) { await p.goto(base + '/ukevents/event/' + many.slug + '/'); if (!(await p.$('.nopin'))) bad('event map @' + w, many.slug + ' should explain why there is no pin'); }
+    if (errs.length) bad('errors @' + w, errs.slice(0, 3).join(' | '));
     await p.close();
   }
   await b.close(); srv.close(); done();

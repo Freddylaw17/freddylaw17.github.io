@@ -19,7 +19,7 @@ Writes: ukevents/index.html, ukevents/about/index.html, ukevents/event/<slug>/in
 ukevents/data/events.json, events.csv (download), source.csv (accepted rows, build input), report.json.
 Never edit those files by hand; change the sheet or this script and rebuild.
 """
-import argparse, csv, datetime as dt, html, io, json, os, re, shutil, sys, urllib.request
+import argparse, csv, datetime as dt, html, io, json, os, re, shutil, sys, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.environ.get('UKEVENTS_OUT') or os.path.join(ROOT, 'ukevents')
@@ -28,6 +28,22 @@ GA = 'G-SY36GE11P8'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ukevents_logos import org_site, host  # noqa: E402
 LOGOS = {}
+PLACES = {}
+PIN = ('<svg class="pin" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" '
+       'd="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>')
+TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}"
+TILE_ATTR = 'Tiles &copy; Esri. Sources: Esri, HERE, Garmin, &copy; OpenStreetMap contributors and others'
+
+
+def geo(ev):
+    return PLACES.get(ev['venue'] + (' | ' + ev['postcode'] if ev.get('postcode') else ''), {})
+
+
+def place_note(g):
+    k = g.get('kind')
+    return {'many': 'Many places: see the organiser’s page for one near you',
+            'tbc': 'Venue to be announced', 'area': 'Exact venue to be announced; pin shows the city',
+            }.get(k, '')
 
 
 def logo(ev, size=32):
@@ -255,7 +271,20 @@ ol.evs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .ev h3{font-size:18px;margin:0 0 2px;line-height:1.3}
 .ev h3 a{color:var(--ink);text-decoration:none}
 .ev h3 a:hover{text-decoration:underline}
-.ev .where{color:var(--muted);font-size:15px;margin:0 0 2px}
+.ev .where{display:flex;gap:6px;align-items:flex-start;color:var(--ink);font-size:15px;font-weight:500;margin:2px 0 2px}
+.pin{flex:none;color:var(--accent);margin-top:3px}
+.pn{color:var(--muted);font-weight:400}
+.views{display:inline-flex;border:1px solid var(--accent);border-radius:10px;overflow:hidden}
+.views button{font:inherit;font-weight:650;min-height:44px;padding:8px 18px;border:0;background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.views button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+#map,.evmap{height:min(70vh,560px);border:1px solid var(--line);border-radius:14px;margin:6px 0 12px;z-index:0}
+.evmap{height:260px}
+.nopin{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px}
+.nopin ul{margin:6px 0 0;padding-left:20px}
+.leaflet-popup-content{font:14px/1.4 system-ui,sans-serif}
+.leaflet-popup-content a{font-weight:650}
+.maplinks{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.maplinks a{display:inline-flex;align-items:center;min-height:44px}
 .ev .org{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;margin:4px 0 8px}
 .logo{flex:none;border-radius:8px;object-fit:contain;background:#fff;border:1px solid var(--line);padding:3px}
 .logo.ini{display:inline-flex;align-items:center;justify-content:center;background:var(--chip);color:var(--accent);font-weight:700;font-size:13px;padding:0}
@@ -334,7 +363,8 @@ def card(ev):
     attrs = {
         'data-start': ev['start'], 'data-end': ev['end'], 'data-cat': ev['category'],
         'data-nat': '|'.join(ev['nations']), 'data-open': int(ev['open']), 'data-free': int(ev['free']),
-        'data-first': ev['first'], 'data-org': ev['organiser'], 'data-est': int(not STATUS[ev['status']][3]), 'data-rank': ev['rank'] or 9999,
+        'data-first': ev['first'], 'data-org': ev['organiser'],
+        **({'data-lat': geo(ev)['lat'], 'data-lon': geo(ev)['lon']} if 'lat' in geo(ev) else {}), 'data-est': int(not STATUS[ev['status']][3]), 'data-rank': ev['rank'] or 9999,
         'data-text': ' '.join([ev['title'], ev['venue'], ev['organiser'], ev['tradition'], ev['why']]).lower(),
     }
     a = ' '.join(f'{k}="{E(v)}"' for k, v in attrs.items())
@@ -342,7 +372,7 @@ def card(ev):
     return f"""<li class="ev" {a}>
 <div><div class="when">{E(fmt_range(ev['start'], ev['end']))}</div><span class="badge {cls}" title="{E(expl)}">{E(label)}</span></div>
 <div><h3><a href="/ukevents/event/{ev['slug']}/">{E(ev['title'])}</a></h3>
-<p class="where">{E(ev['venue'])} · {E(ev['nation'])}</p>
+<p class="where">{PIN}<span><span class="vh">Location: </span>{E(ev['venue'])} · {E(ev['nation'])}{(' <span class="pn">(' + E(place_note(geo(ev))) + ')</span>') if geo(ev).get('kind') in ('many', 'tbc') else ''}</span></p>
 <p class="org">{logo(ev)}<span><span class="vh">Organiser: </span>{E(ev['organiser'])}</span></p>
 <ul class="chips" aria-label="Key facts">{''.join(f'<li>{E(c)}</li>' for c in chips if c)}</ul>
 <p class="how"><strong>How to join:</strong> {E(ev['how'] or 'See the organiser’s page.')}</p>
@@ -391,7 +421,8 @@ def render_index(events, cfg, built):
 </fieldset>
 </div></details>
 </form>
-<div class="bar"><p id="count" aria-live="polite" style="margin:0">Showing all {len(events)} events</p><button type="button" id="reset">Clear filters</button></div>
+<div class="bar"><p id="count" aria-live="polite" style="margin:0">Showing all {len(events)} events</p><span class="views" role="group" aria-label="View"><button type="button" id="v-list" aria-pressed="true">List</button><button type="button" id="v-map" aria-pressed="false">Map</button></span><button type="button" id="reset">Clear filters</button></div>
+<div id="mapview" hidden><div id="map" role="region" aria-label="Map of the events shown"></div><div class="nopin" id="nopin"></div></div>
 <div id="list">{''.join(sections)}</div>
 <p class="empty" id="empty" hidden>No events match these filters. <button type="button" onclick="document.getElementById('reset').click()">Clear filters</button></p>
 </main>
@@ -400,6 +431,29 @@ def render_index(events, cfg, built):
 var $=function(i){{return document.getElementById(i)}};
 var list=$('list'),items=[].slice.call(list.querySelectorAll('.ev')),secs=[].slice.call(list.querySelectorAll('.mon'));
 var ids=['q','m','n','c','o','s','open','free','first','conf','past'];
+var view='list',map=null,layer=null;
+var lq=null;
+function loadLeaflet(cb){{if(window.L)return cb();if(lq)return lq.push(cb);lq=[cb];var c=document.createElement('link');c.rel='stylesheet';c.href='/vendor/leaflet/leaflet.css';document.head.appendChild(c);
+ var s=document.createElement('script');s.src='/vendor/leaflet/leaflet.js';s.onload=function(){{var q=lq;lq=[];q.forEach(function(f){{f()}})}};document.head.appendChild(s);}}
+function esc(t){{return String(t).replace(/[&<>"]/g,function(ch){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[ch]}})}}
+function drawMap(){{
+ var vis=items.filter(function(li){{return !li.hidden}}),pts=[],none=[];
+ vis.forEach(function(li){{(li.dataset.lat?pts:none).push(li)}});
+ $('nopin').innerHTML=none.length?'<strong>'+none.length+' of these events have no single place</strong> (many places, or venue not yet announced):<ul>'+none.map(function(li){{var a=li.querySelector('h3 a');return '<li><a href="'+a.getAttribute('href')+'">'+esc(a.textContent)+'</a> · '+esc(li.querySelector('.when').textContent)+'</li>'}}).join('')+'</ul>':'';
+ $('nopin').hidden=!none.length;
+ loadLeaflet(function(){{
+  if(!map){{map=L.map('map',{{scrollWheelZoom:false}}).setView([54.5,-3],5);L.tileLayer('{TILES}',{{maxZoom:19,attribution:'{TILE_ATTR}'}}).addTo(map);layer=L.featureGroup().addTo(map);}}
+  layer.clearLayers();
+  var byPlace={{}};
+  pts.forEach(function(li){{var k=li.dataset.lat+','+li.dataset.lon;(byPlace[k]=byPlace[k]||[]).push(li)}});
+  Object.keys(byPlace).forEach(function(k){{var g=byPlace[k],ll=k.split(',').map(Number);
+   var html=g.map(function(li){{var a=li.querySelector('h3 a');return '<div style="margin:0 0 8px"><a href="'+a.getAttribute('href')+'">'+esc(a.textContent)+'</a><br>'+esc(li.querySelector('.when').textContent)+'<br>'+esc(li.querySelector('.where').textContent.replace('Location: ',''))+'</div>'}}).join('');
+   L.circleMarker(ll,{{radius:g.length>1?10:8,color:'#fff',weight:2,fillColor:'#3b2a8c',fillOpacity:.9}}).bindPopup(html,{{maxWidth:260}}).bindTooltip(g.length>1?g.length+' events':g[0].querySelector('h3 a').textContent).addTo(layer);}});
+  setTimeout(function(){{map.invalidateSize();if(pts.length)map.fitBounds(layer.getBounds(),{{padding:[30,30],maxZoom:11}});else map.setView([54.5,-3],5);}},0);
+ }});
+}}
+function setView(v,push){{view=v;$('v-list').setAttribute('aria-pressed',v==='list');$('v-map').setAttribute('aria-pressed',v==='map');
+ $('mapview').hidden=v!=='map';list.hidden=v==='map';if(v==='map')drawMap();if(push!==false)apply();}}
 var today=new Date();today=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
 var flat=document.createElement('ol');flat.className='evs';flat.hidden=true;list.appendChild(flat);
 var homes=items.map(function(li){{return li.parentNode}});
@@ -424,13 +478,16 @@ function apply(push){{
   secs.forEach(function(x){{x.hidden=!x.querySelector('.ev:not([hidden])')}});}}
  $('count').textContent=shown===items.length?'Showing all '+shown+' events':'Showing '+shown+' of '+items.length+' events';
  $('empty').hidden=shown>0;
+ if(view==='map')drawMap();
  var na=ids.filter(function(k){{var v=val(k);return k!=='q'&&k!=='s'&&v}}).length;$('nf').textContent=na?' ('+na+' on)':'';
  if(na)$('more').open=true;
- var h=ids.map(function(k){{var v=val(k);return v===true?k+'=1':(v&&v!==false&&!(k==='s'&&v==='date')?k+'='+encodeURIComponent(v):'')}}).filter(Boolean).join('&');
+ var h=ids.map(function(k){{var v=val(k);return v===true?k+'=1':(v&&v!==false&&!(k==='s'&&v==='date')?k+'='+encodeURIComponent(v):'')}}).filter(Boolean).concat(view==='map'?['v=map']:[]).join('&');
  if(push!==false)history.replaceState(null,'',h?'#'+h:location.pathname);
 }}
 function load(){{var p={{}};location.hash.slice(1).split('&').forEach(function(x){{var i=x.indexOf('=');if(i>0)p[x.slice(0,i)]=decodeURIComponent(x.slice(i+1))}});
- ids.forEach(function(k){{var el=$('f-'+k);if(el.type==='checkbox')el.checked=p[k]==='1';else el.value=p[k]||(k==='s'?'date':'')}});apply(false);}}
+ ids.forEach(function(k){{var el=$('f-'+k);if(el.type==='checkbox')el.checked=p[k]==='1';else el.value=p[k]||(k==='s'?'date':'')}});
+ view=p.v==='map'?'map':'list';setView(view,false);apply(false);}}
+$('v-list').addEventListener('click',function(){{setView('list')}});$('v-map').addEventListener('click',function(){{setView('map')}});
 ids.forEach(function(k){{$('f-'+k).addEventListener(k==='q'?'input':'change',function(){{apply()}})}});
 $('reset').addEventListener('click',function(){{ids.forEach(function(k){{var el=$('f-'+k);if(el.type==='checkbox')el.checked=false;else el.value=k==='s'?'date':''}});apply();}});
 load();
@@ -460,6 +517,23 @@ def jsonld(ev):
             offer.update({"price": 0, "priceCurrency": "GBP"})
         d['offers'] = offer
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
+
+
+def event_map(ev):
+    g = geo(ev)
+    if 'lat' not in g:
+        return f'<p class="nopin">{PIN} {E(place_note(g) or "No map: the venue is not a single place.")}</p>'
+    lat, lon = g['lat'], g['lon']
+    q = urllib.parse.quote(ev['venue'] if g['kind'] == 'one' else f"{lat},{lon}")
+    note = f'<p class="pn">{E(place_note(g))}</p>' if place_note(g) else ''
+    return f'''<h2 style="font-size:20px;margin:22px 0 6px">Location</h2>
+<p class="where" style="display:flex;gap:6px">{PIN}<span>{E(ev['venue'])} · {E(ev['nation'])}</span></p>{note}
+<div class="evmap" id="evmap" role="region" aria-label="Map showing {E(ev['venue'])}"></div>
+<p class="maplinks"><a href="https://www.google.com/maps/search/?api=1&amp;query={lat},{lon}" rel="noopener" target="_blank">Open in Google Maps<span class="vh"> (new tab)</span> ↗</a><a href="https://www.openstreetmap.org/?mlat={lat}&amp;mlon={lon}#map=16/{lat}/{lon}" rel="noopener" target="_blank">OpenStreetMap<span class="vh"> (new tab)</span> ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination={lat},{lon}" rel="noopener" target="_blank">Directions<span class="vh"> (new tab)</span> ↗</a></p>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css"><script src="/vendor/leaflet/leaflet.js"></script>
+<script>(function(){{var m=L.map('evmap',{{scrollWheelZoom:false}}).setView([{lat},{lon}],{15 if g['kind'] == 'one' else 11});
+L.tileLayer('{TILES}',{{maxZoom:19,attribution:'{TILE_ATTR}'}}).addTo(m);
+L.circleMarker([{lat},{lon}],{{radius:10,color:'#fff',weight:3,fillColor:'#3b2a8c',fillOpacity:.95}}).addTo(m);}})();</script>'''
 
 
 def render_event(ev, cfg, built, n):
@@ -495,6 +569,7 @@ def render_event(ev, cfg, built, n):
 <p class="lead">{E(ev['why'])}</p>
 <div class="actions"><a class="btn" href="{E(ev['link'])}" data-out="{E(ev['title'])}" rel="noopener" target="_blank">Book or find out more<span class="vh"> (opens the organiser’s page in a new tab)</span> ↗</a></div>
 <dl class="facts">{''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows)}</dl>
+{event_map(ev)}
 <p>Is something wrong or out of date? <a href="{href}" {tgt}>Send a correction</a> (choose “Correction to a listing”).</p>
 </main>
 """
@@ -534,6 +609,7 @@ def render_about(cfg, built, n):
 <h2 id="privacy">Privacy</h2>
 <p>The form asks for your name, your e-mail address and your role so we can check the listing with you. These are never published, never shared and never used for marketing. They are kept in a private spreadsheet only ChurchMaps can see and deleted 24 months after the event. The legal basis is legitimate interest: checking that a listing is genuine. To see or delete your details, use the form and choose “Remove my details”. Only the event facts you give (name, date, place, cost, who can come, how to join, organiser and links) are published.</p>
 <p>This site uses Google Analytics to count visits and clicks on organiser links. It does not record who you are.</p>
+<p>Maps load their background tiles from Esri, so Esri sees your browser's address, as with any web map. Map pins show event venues only, never anyone's home.</p>
 <h2 id="data">Data</h2>
 <p>The whole list can be downloaded as <a href="/ukevents/data/events.json">JSON</a> or <a href="/ukevents/data/events.csv">CSV</a> and reused with credit to churchmaps.org (CC BY 4.0).</p>
 </main>
@@ -571,6 +647,12 @@ def main():
     lp = os.path.join(OUT, 'logos', 'index.json')
     if os.path.exists(lp):
         LOGOS.update(json.load(open(lp)))
+    pp = os.path.join(OUT, 'data', 'places.json')
+    if os.path.exists(pp):
+        PLACES.update(json.load(open(pp)))
+    for e in events:
+        g = geo(e)
+        e['place'] = {k: g[k] for k in ('kind', 'lat', 'lon') if k in g} if g else {}
     built = today.isoformat()
     pub = [{k: v for k, v in e.items() if k not in ('nations', '_row')} for e in events]
     if os.path.exists(prev):
