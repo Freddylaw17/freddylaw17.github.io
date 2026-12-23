@@ -44,6 +44,7 @@ const CITIES={
  nairobi:{page:'nairobi/',name:'Nairobi',areas:'85 wards',legend:'Church Presence Gap Index',attr:'KNBS Census 2019 · WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[-1.445,36.66],[-1.16,37.11]]},
  kinshasa:{page:'kinshasa/',name:'Kinshasa',areas:'404 health areas',legend:'Church Presence Gap Index',attr:'GRID3 · WorldPop · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[-4.56,15.15],[-4.30,15.52]]},
  'addis-ababa':{page:'addis-ababa/',name:'Addis Ababa',size:74,areas:'116 woredas · 11 sub-cities',legend:'Church Presence Gap Index',attr:'WorldPop · SSGI · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[8.83,38.64],[9.10,38.91]]},
+ cairo:{page:'cairo/',name:'Cairo',areas:'445 shiakhas · 64 districts',legend:'Church Presence Gap Index',attr:'WorldPop · CAPMAS/OCHA · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[29.86,31.05],[30.20,31.55]]},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
