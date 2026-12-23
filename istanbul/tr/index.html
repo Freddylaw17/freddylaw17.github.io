@@ -818,6 +818,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
  .uxhdr{display:flex;flex-wrap:nowrap!important;gap:6px;align-items:stretch}
  .uxhdr .views{flex:1 1 auto;min-width:0}
  .uxhdr .views button{flex:1 1 auto;padding:8px 3px;font-size:13px;min-width:0}
+ .uxhdr.pf-tight a.uxcopy::before{content:attr(data-code)}
+ .uxhdr .views.pf-wrap button{white-space:normal;line-height:1.1;hyphens:auto;-webkit-hyphens:auto;padding:4px 2px}
  .uxhdr .uxcopy{flex:0 0 auto;min-width:40px;min-height:40px;padding:0 8px;font-size:0!important;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
  .uxhdr a.uxcopy{padding:0 6px;margin:0}
  .uxhdr a.uxcopy::after{content:none!important}
@@ -1212,6 +1214,7 @@ function hash(){if(!ready)return;const p=new URLSearchParams();if(S.view!='map')
  document.querySelectorAll('.uxhdr a.uxcopy').forEach(function(a){
    var h=(a.getAttribute('hreflang')||a.getAttribute('lang')||'').slice(0,2).toUpperCase();
    a.setAttribute('data-short','\uD83C\uDF10 '+(h||a.textContent.trim().slice(0,2)));
+   a.setAttribute('data-code',h||a.textContent.trim().slice(0,2));
    if(!a.getAttribute('aria-label'))a.setAttribute('aria-label',a.textContent.trim());
  });
  // several language versions: one globe button with a menu on phones
@@ -1232,6 +1235,21 @@ function hash(){if(!ready)return;const p=new URLSearchParams();if(S.view!='map')
  if(cp){ var o=cp.textContent.trim(); cp.title=cp.title||o;
    new MutationObserver(function(){var t=cp.textContent.trim(), bad=/fail|error|no se pudo|non riuscit|falha|não foi|gagal|fehlgeschlagen|mislukt|kopyalanamad|nie uda|échec|не удалось|ไม่สำเร็จ|失敗|실패/i.test(t);
      cp.classList.toggle('pf-done',t!==o&&!bad); cp.classList.toggle('pf-bad',bad);}).observe(cp,{childList:true,characterData:true,subtree:true}); }
+ // view tabs: shrink the text until every tab fits (fonts differ between phones), then allow two lines
+ var vw=document.querySelector('.uxhdr .views');
+ function fitTabs(){
+   if(!vw)return; var bs=[].slice.call(vw.querySelectorAll('button'));
+   var hd=vw.parentNode; vw.classList.remove('pf-wrap'); hd.classList.remove('pf-tight'); bs.forEach(function(b){b.style.fontSize=''});
+   if(!mq.matches)return;
+   var cut=function(){return bs.some(function(b){return b.offsetWidth&&b.scrollWidth>b.clientWidth+1})};
+   for(var f=12.5;f>=11.5&&cut();f-=0.5)bs.forEach(function(b){b.style.fontSize=f+'px'});
+   if(cut())hd.classList.add('pf-tight');
+   if(cut())bs.forEach(function(b){b.style.fontSize='11px'});
+   if(cut())vw.classList.add('pf-wrap');
+ }
+ fitTabs(); addEventListener('resize',fitTabs); addEventListener('load',fitTabs); mq.addEventListener('change',fitTabs);
+ setTimeout(fitTabs,500); setTimeout(fitTabs,2000);
+ if(document.fonts){if(document.fonts.ready)document.fonts.ready.then(fitTabs); if(document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fitTabs);}
  // 5. notice: 3 lines + More/Less
  var n=document.querySelector('.notice');
  if(n&&!n.querySelector('.pf-ntxt')){
