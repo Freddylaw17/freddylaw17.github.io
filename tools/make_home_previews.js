@@ -23,6 +23,7 @@ const CITIES={
  'mexico-city':{page:'mexico-city/',name:'Mexico City',areas:'2,453 neighbourhoods',legend:'Church Presence Gap Index',attr:'INEGI (Census 2020, DENUE, Marco Geoestadístico) · © OpenStreetMap contributors'},
  lisbon:{page:'lisbon/',name:'Lisbon',areas:'118 parishes',legend:'Church Presence Gap Index',attr:'INE (Census 2021) · GCatholic.org · Overture Maps · © OpenStreetMap contributors'},
  madrid:{page:'madrid/',name:'Madrid',areas:'131 neighbourhoods',legend:'Church Presence Gap Index',attr:'Ayuntamiento de Madrid · INE · Archdiocese · RER · © OpenStreetMap contributors'},
+ milan:{page:'milan/',name:'Milan',areas:'88 neighbourhoods',legend:'Church Presence Gap Index',attr:'Comune di Milano open data · MEF · Archdiocese of Milan · © OpenStreetMap contributors'},
  istanbul:{page:'istanbul/',name:'Istanbul',areas:'963 neighbourhoods',legend:'Distance to a church',attr:'TÜİK via citypopulation.de · TeK · © OpenStreetMap contributors',resOnly:true},
  toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},
  'kuala-lumpur':{page:'kuala-lumpur/',name:'Kuala Lumpur',size:58,areas:'52 constituencies',legend:'Church Presence Gap Index',attr:'DOSM (CC BY 4.0) · WorldPop · church directories · © OpenStreetMap contributors'},
