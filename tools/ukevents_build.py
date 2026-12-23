@@ -25,6 +25,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.environ.get('UKEVENTS_OUT') or os.path.join(ROOT, 'ukevents')
 SITE = 'https://churchmaps.org/ukevents/'
 GA = 'G-SY36GE11P8'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from analytics import TRACK as GTAG  # site analytics rule (README "Privacy and analytics")
 
 HEADER = ["Rank", "Event", "Start", "End", "Date status", "Who can attend", "Cost",
           "Good first event for non-Christians?", "How to join", "Category", "Tradition / denomination",
@@ -262,7 +264,7 @@ def head(title, desc, canonical, extra=''):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA}');</script>
+{GTAG}
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc[:160])}">
 <meta name="robots" content="noindex">
