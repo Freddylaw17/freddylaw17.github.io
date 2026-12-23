@@ -24,6 +24,13 @@ jobs:
       - name: Rebuild from the sheet
         if: steps.cfg.outputs.url != ''
         run: python3 tools/ukevents_build.py --fetch
+      - name: Find map pins for new venues
+        if: steps.cfg.outputs.url != ''
+        # Looks up only venues not yet in ukevents/data/places.json (postcodes.io, then OpenStreetMap Nominatim),
+        # then rebuilds so the new pins appear. A failed lookup leaves the event without a pin, never stops the run.
+        run: |
+          python3 tools/ukevents_geocode.py || echo "geocode failed; events without a pin stay listed"
+          python3 tools/ukevents_build.py
       - name: Check before publishing
         if: steps.cfg.outputs.url != ''
         run: SKIP_BROWSER=1 node tests/ukevents_check.js
