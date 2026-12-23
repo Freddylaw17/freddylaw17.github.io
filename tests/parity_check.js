@@ -114,6 +114,25 @@ const CITIES={
   await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
   await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
   return {p,errs}},
+ async auckland(b,base){const {p,errs}=await open(b,base,'/auckland/');
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','chr');ok(/Comparing with/.test(await text(p,'#wlegend')),'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','chr');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb','Manurewa');ok(/still count all [\d,]+ churches, not only the [\d,]+ in your list/.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','dep');ok(/not affected by your filters/.test(await text(p,'#wlegend')),'legend says census colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(/in the middle Auckland statistical area/.test(await text(p,'#card .refline')),'area card gives the middle local area');
+  ok(/Rank range/.test(await text(p,'#card')),'area card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>D.cong.every(c=>c.p!='area'||!c.a)),'no street address is shown for a church placed at its statistical area centre');
+  ok(await p.evaluate(()=>!/(\+64|\b0)\s?2[0-9][\s-]?\d{3}[\s-]?\d{3,5}\b|@[a-z0-9-]+\.[a-z]/i.test(JSON.stringify(D.cong.map(c=>[c.n,c.a,c.dn,c.w,c.sub])))),'no mobile number or e-mail address in the church data');
+  ok(await p.evaluate(()=>!/jehov|latter|new apostolic|christian science|unitarian|quaker|friends meeting|ratana|ringatu|true jesus/i.test(D.cong.map(c=>c.n).join('|'))),'no non-mainstream group is listed');
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','grace');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}},
  async johannesburg(b,base){const {p,errs}=await open(b,base,'/johannesburg/');
   ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
   await setSel(p,'#wm2','inf');ok(/Comparing with/.test(await text(p,'#wlegend')),'legend names the second measure');
@@ -454,4 +473,4 @@ async function milanCheck(b,base,url,reAll,reFilt,reMid,reRange,reOther,reEnglis
    for(const e of ['search','select_content','export_image','share'])ok(ev.includes(e),'usage event "'+e+'" is sent');
    ok(!errs.length,'no JavaScript error'+(errs.length?': '+errs[0]:''));await p.close()}
   catch(e){ok(false,city+' check stopped: '+e.message.split('\n')[0])}}
- await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Bogotá (English and Spanish), Santiago (English and Spanish), Seoul (Korean and English), Sydney, Toronto, Dublin, Paris, Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Buenos Aires (English and Spanish), Tokyo, Shenzhen');process.exit(fails?1:0)})();
+ await b.close();s.close();console.log(fails?fails+' FAILED':'PASS parity_check: New York, Singapore, Bogotá (English and Spanish), Santiago (English and Spanish), Seoul (Korean and English), Sydney, Toronto, Dublin, Auckland, Paris, Grand Genève (English and French), Amsterdam (English and Dutch), Brussels (English, French and Dutch), Luxembourg (English and French), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Buenos Aires (English and Spanish), Tokyo, Shenzhen');process.exit(fails?1:0)})();
