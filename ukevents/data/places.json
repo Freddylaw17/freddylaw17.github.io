@@ -86,6 +86,13 @@
   "how": "OpenStreetMap search",
   "matched": "Cliff College, Baslow Road, Curbar CP, Baslow, Derbyshire Dales, Derbyshire, East Midlands, England, S32 3XG, United Kingdom"
  },
+ "Clonard Monastery, Belfast": {
+  "kind": "one",
+  "lat": 54.59989,
+  "lon": -5.95699,
+  "how": "OpenStreetMap search",
+  "matched": "Church of the Most Holy Redeemer (Clonard Monastery), Clonard Gardens, Edenderry, Clonard, Belfast City District, County Antrim, Northern Ireland / Tuaisceart É"
+ },
  "Congress Theatre, Eastbourne": {
   "kind": "one",
   "lat": 50.76279,
@@ -198,12 +205,33 @@
   "how": "OpenStreetMap search, checked by hand",
   "matched": "Magdalen College, Mesopotamia Walk, Oxford, Oxfordshire, England, OX3 0EG, United Kingdom"
  },
+ "Newark Showground, Nottinghamshire": {
+  "kind": "one",
+  "lat": 53.09881,
+  "lon": -0.76701,
+  "how": "OpenStreetMap search",
+  "matched": "Newark Showground, Lincoln Road, Winthorpe, Newark on Trent, Newark and Sherwood, Nottinghamshire, East Midlands, England, NG24 2NY, United Kingdom"
+ },
  "OVO Arena Wembley, London": {
   "kind": "one",
   "lat": 51.558,
   "lon": -0.28279,
   "how": "OpenStreetMap search",
   "matched": "OVO Arena Wembley, Engineers Way, Preston, Wembley, Greater London, England, HA9 0AA, United Kingdom"
+ },
+ "Padley Chapel, Grindleford, Derbyshire": {
+  "kind": "one",
+  "lat": 53.30697,
+  "lon": -1.63113,
+  "how": "OpenStreetMap search",
+  "matched": "Padley Chapel, Main Road, Upper Padley, Grindleford, Derbyshire Dales, Derbyshire, East Midlands, England, S32 2HE, United Kingdom"
+ },
+ "Portglenone, County Antrim": {
+  "kind": "one",
+  "lat": 54.87339,
+  "lon": -6.47515,
+  "how": "OpenStreetMap search",
+  "matched": "Portglenone, Mid and East Antrim District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT44 8AD, United Kingdom"
  },
  "Portstewart, Co. Londonderry": {
   "kind": "one",
@@ -392,5 +420,12 @@
   "lon": -2.22081,
   "how": "OpenStreetMap search",
   "matched": "Cathedral Church of Christ and the Blessed Mary, the Virgin of Worcester, College Yard, Diglis, Worcester, Worcestershire, England, WR1 2LA, United Kingdom"
+ },
+ "Yarnfield Park, Staffordshire": {
+  "kind": "one",
+  "lat": 52.89483,
+  "lon": -2.19759,
+  "how": "OpenStreetMap search",
+  "matched": "Yarnfield Park, Yarnfield and Cold Meece, Yarnfield, Stafford, Staffordshire, England, United Kingdom"
  }
 }
