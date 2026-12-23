@@ -50,6 +50,8 @@ async function check(b,base,pg,[w,h]){
   const ctx=await b.newContext({viewport:{width:w,height:h},isMobile:true,hasTouch:true,deviceScaleFactor:1});
   const p=await ctx.newPage();
   await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+  // Web fonts are blocked here and phones differ, so test with a wide fallback font (worst case).
+  await p.addInitScript(()=>document.addEventListener('DOMContentLoaded',()=>{const s=document.createElement('style');s.textContent='body,button,input,select{font-family:"DejaVu Sans",Verdana,sans-serif!important}';document.head.appendChild(s)}));
   try{
     await p.goto(base+pg,{waitUntil:'load',timeout:60000});await p.waitForTimeout(1500);
     const r=await p.evaluate(()=>{
