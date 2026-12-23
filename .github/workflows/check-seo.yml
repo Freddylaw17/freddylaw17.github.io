@@ -1,0 +1,22 @@
+name: Search and AI visibility checks
+# Runs on every pull request and push, whatever it changes: a new city map, a rebuilt page,
+# sitemap.xml, llms.txt or robots.txt can each break a rule in README "Search and AI visibility".
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Titles, descriptions, canonical, hreflang, Dataset markup, facts pages, sitemap, llms.txt, privacy
+        run: node tests/seo_check.js
