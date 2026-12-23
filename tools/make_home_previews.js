@@ -25,6 +25,7 @@ const CITIES={
  istanbul:{page:'istanbul/',name:'Istanbul',areas:'963 neighbourhoods',legend:'Distance to a church',attr:'TÜİK via citypopulation.de · TeK · © OpenStreetMap contributors',resOnly:true},
  toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},
  'kuala-lumpur':{page:'kuala-lumpur/',name:'Kuala Lumpur',size:58,areas:'52 constituencies',legend:'Church Presence Gap Index',attr:'DOSM (CC BY 4.0) · WorldPop · church directories · © OpenStreetMap contributors'},
+ luxembourg:{page:'luxembourg/',name:'Luxembourg',size:74,areas:'99 communes · 24 quartiers',legend:'Church Presence Gap Index',attr:'STATEC · Ville de Luxembourg · ACT · Wikidata · © OpenStreetMap contributors'},
  vienna:{page:'vienna/',name:'Vienna',areas:'250 census districts',legend:'Church Presence Gap Index',attr:'Stadt Wien – data.wien.gv.at (CC BY 4.0) · Wikidata · © OpenStreetMap contributors'},
  mumbai:{page:'mumbai/',name:'Mumbai',areas:'227 electoral wards',legend:'Church Presence Gap Index',attr:'Census of India 2011 · DataMeet · Archdiocese of Bombay · © OpenStreetMap contributors'},
  'sao-paulo':{page:'sao-paulo/',name:'São Paulo',areas:'96 districts',legend:'Church Presence Gap Index',dotR:.9,noStroke:true,attr:'IBGE Census 2022 · GeoSampa · Overture Maps · © OpenStreetMap contributors'},
