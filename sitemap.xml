@@ -155,6 +155,8 @@
   <url><loc>https://churchmaps.org/luxembourg/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/moscow/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/moscow/ru/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/warsaw/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/warsaw/pl/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/lisbon/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/lisbon/pt/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/shenzhen/</loc><lastmod>2026-12-11</lastmod></url>
@@ -577,5 +579,9 @@
   <url><loc>https://churchmaps.org/vienna/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/vienna/de/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/vienna/de/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/warsaw/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/warsaw/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/warsaw/pl/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/warsaw/pl/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <!-- seo_pages:end -->
 </urlset>
