@@ -1,0 +1,190 @@
+district_id,district,district_ar,sector,residents_estimate,area_km2,residents_per_km2,road_km_nearest_public_church,nearest_public_church_by_road,straight_km_nearest_public_church,km_nearest_metro_station,pct_residents_within_1km_metro,origin_lat,origin_lon
+10100003001,Al Amal,حي العمل,Central,12341,1.26,9798.2,463.5,"Sacred Heart Church, Manama (Bahrain)",415.6,0.99,100.0,24.64417,46.72599
+10100003002,Al Namudhajiyah,حي النموذجية,Central,19657,2.75,7136.8,464.6,"Sacred Heart Church, Manama (Bahrain)",417.9,2.12,0.0,24.65527,46.69517
+10100003003,Al Jarradiyah,حي الجرادية,Central,10304,1.33,7741.6,468.3,"Sacred Heart Church, Manama (Bahrain)",419.1,0.56,100.0,24.615,46.70185
+10100003004,Al Sinaiyah,حي الصناعية,Central,57395,5.5,10434.3,464.2,"Sacred Heart Church, Manama (Bahrain)",413.8,0.78,59.3,24.64184,46.74643
+10100003005,Manfuha Al Jadidah,حي منفوحة الجديدة,Central,13009,1.92,6790.1,467.8,"Sacred Heart Church, Manama (Bahrain)",417.8,1.68,0.0,24.61236,46.71748
+10100003006,Al Fakhiriyah,حي الفاخرية,Central,21061,1.86,11328.9,466.3,"Sacred Heart Church, Manama (Bahrain)",419.7,2.76,0.0,24.6397,46.68381
+10100003007,Al Dirah,حي الديرة,Central,17997,1.58,11421.0,465.3,"Sacred Heart Church, Manama (Bahrain)",417.5,0.71,100.0,24.63372,46.70989
+10100003008,East Umm Al Hamam,حي ام الحمام الشرقي,North,21877,3.13,7000.1,465.6,"Sacred Heart Church, Manama (Bahrain)",419.9,2.71,0.0,24.68615,46.65947
+10100003009,Al Sharafiyah,حي الشرفية,Central,5384,1.57,3426.6,465.2,"Sacred Heart Church, Manama (Bahrain)",420.3,3.27,0.0,24.65565,46.67001
+10100003010,Al Hada,حي الهدا,West,65810,13.82,4760.9,469.3,"Sacred Heart Church, Manama (Bahrain)",422.5,5.43,0.0,24.66216,46.64284
+10100003011,North Mathar,حي المعذر الشمالي,North,21267,3.83,5545.9,465.5,"Sacred Heart Church, Manama (Bahrain)",418.9,1.66,0.0,24.69126,46.6683
+10100003012,West Umm Al Hamam,حي ام الحمام الغربي,West,27106,3.94,6879.7,467.0,"Sacred Heart Church, Manama (Bahrain)",421.0,2.56,0.0,24.6932,46.64544
+10100003013,Ar Rahmaniyah,حي الرحمانية,North,28266,3.74,7551.5,465.1,"Sacred Heart Church, Manama (Bahrain)",418.7,0.99,50.5,24.71601,46.65931
+10100003014,Laban,حي لبن,West,38019,24.92,1525.4,472.9,"Sacred Heart Church, Manama (Bahrain)",426.8,4.95,0.0,24.63294,46.61019
+10100003015,Ar Rafiah,حي الرفيعة,Central,35125,5.51,6369.4,466.9,"Sacred Heart Church, Manama (Bahrain)",421.6,3.46,0.0,24.63859,46.66421
+10100003016,Al Shohda,حي الشهداء,North,27250,4.01,6800.7,451.2,"Sacred Heart Church, Manama (Bahrain)",408.5,0.75,67.6,24.78963,46.7357
+10100003017,King Fahd,حي الملك فهد,North,30302,4.82,6288.1,461.7,"Sacred Heart Church, Manama (Bahrain)",416.7,0.75,86.8,24.74056,46.66942
+10100003018,Al Suwaidi,حي السويدي,Central,25986,6.19,4194.9,472.6,"Sacred Heart Church, Manama (Bahrain)",423.1,2.31,0.0,24.59186,46.66987
+10100003019,Al Hazm,حي الحزم,South,41364,10.7,3866.6,479.7,"Sacred Heart Church, Manama (Bahrain)",427.6,5.88,0.0,24.53814,46.6474
+10100003020,Utayqah,حي عتيقة,Central,7480,1.9,3945.4,469.7,"Sacred Heart Church, Manama (Bahrain)",419.6,2.44,0.0,24.59737,46.70472
+10100003021,Al Murabba,حي المربع,Central,54182,4.87,11134.5,462.7,"Sacred Heart Church, Manama (Bahrain)",416.5,0.82,88.9,24.6583,46.70976
+10100003022,Al Falah,حي الفلاح,North,22325,4.0,5584.6,455.4,"Sacred Heart Church, Manama (Bahrain)",410.8,1.06,68.8,24.79769,46.70783
+10100003023,Al Nada,حي الندى,North,11234,4.0,2805.7,457.9,"Sacred Heart Church, Manama (Bahrain)",412.9,1.45,0.0,24.80567,46.68248
+10100003024,Al Mursalat,حي المرسلات,North,38721,4.09,9462.3,460.7,"Sacred Heart Church, Manama (Bahrain)",414.5,1.1,42.9,24.7488,46.68974
+10100003025,Al Nuzha,حي النزهة,North,22861,4.1,5577.6,457.7,"Sacred Heart Church, Manama (Bahrain)",412.5,1.15,32.2,24.75724,46.70696
+10100003026,Al Woroud,حي الورود,North,36128,4.47,8089.5,463.0,"Sacred Heart Church, Manama (Bahrain)",416.8,0.6,86.5,24.72301,46.67683
+10100003027,King Faisal,حي الملك فيصل,North,23192,5.17,4488.8,451.8,"Sacred Heart Church, Manama (Bahrain)",406.0,1.56,48.0,24.76029,46.7753
+10100003028,2nd Industrial City,المدينة الصناعية الثانية,East,99071,33.71,2938.9,471.9,"Sacred Heart Church, Manama (Bahrain)",404.1,12.85,0.0,24.54291,46.90194
+10100003029,Al Aziziyah,حي العزيزية,East,111871,20.77,5384.9,470.2,"Sacred Heart Church, Manama (Bahrain)",414.2,0.71,13.4,24.58782,46.76783
+10100003030,Al Mansurah,حي المنصورة,Central,32857,5.9,5564.9,467.9,"Sacred Heart Church, Manama (Bahrain)",415.5,2.85,0.0,24.60803,46.74432
+10100003031,Ghobairah,حي غبيرة,Central,21656,1.75,12369.4,466.1,"Sacred Heart Church, Manama (Bahrain)",415.7,1.98,0.0,24.61923,46.73643
+10100003032,Al Farooq,حي الفاروق,Central,22783,5.66,4028.6,462.6,"Sacred Heart Church, Manama (Bahrain)",410.5,2.51,0.0,24.65492,46.77511
+10100003033,Al Faisaliyah,حي الفيصلية,Central,67667,9.6,7048.2,463.3,"Sacred Heart Church, Manama (Bahrain)",410.9,4.1,0.0,24.63813,46.77931
+10100003034,Al Khalidiyah,حي الخالدية,Central,26516,3.84,6899.2,466.8,"Sacred Heart Church, Manama (Bahrain)",413.8,2.55,0.0,24.625,46.7538
+10100003035,Al Jazeerah,حي الجزيرة,East,45291,8.82,5133.6,459.1,"Sacred Heart Church, Manama (Bahrain)",408.1,2.34,17.3,24.66504,46.79685
+10100003036,Al Saadah,حي السعادة,East,57504,9.25,6219.0,454.8,"Sacred Heart Church, Manama (Bahrain)",402.9,1.23,25.1,24.69543,46.83832
+10100003037,Al Nasiriyah,حي الناصرية,Central,18108,2.29,7911.5,464.5,"Sacred Heart Church, Manama (Bahrain)",419.3,2.85,0.0,24.6515,46.68231
+10100003038,Al Manakh,حي المناخ,East,75766,18.18,4168.0,470.6,"Sacred Heart Church, Manama (Bahrain)",410.1,4.84,0.0,24.60674,46.80373
+10100003039,Al Difaa,حي الدفاع,East,21298,6.99,3047.4,471.3,"Sacred Heart Church, Manama (Bahrain)",408.0,6.72,0.0,24.58636,46.8362
+10100003040,Al Noor,حي النور,East,29734,8.68,3424.0,462.0,"Sacred Heart Church, Manama (Bahrain)",408.2,6.28,0.0,24.63154,46.81219
+10100003041,King Abdullah,حي الملك عبدالله,North,38383,8.54,4494.9,456.1,"Sacred Heart Church, Manama (Bahrain)",410.2,3.02,20.9,24.73193,46.74359
+10100003042,Al Wahah,حي الواحة,North,12679,3.32,3821.4,458.0,"Sacred Heart Church, Manama (Bahrain)",412.1,0.76,59.4,24.74299,46.71732
+10100003043,Salahuddin,حي صلاح الدين,North,28962,3.42,8465.3,460.7,"Sacred Heart Church, Manama (Bahrain)",414.3,0.63,100.0,24.73372,46.69841
+10100003044,King Abdulaziz,حي الملك عبدالعزيز,North,65621,16.76,3914.2,461.9,"Sacred Heart Church, Manama (Bahrain)",412.3,1.44,27.1,24.71567,46.72765
+10100003045,Al Wizarat,حي الوزارات,Central,31111,2.29,13586.5,459.9,"Sacred Heart Church, Manama (Bahrain)",415.1,0.51,100.0,24.67893,46.71523
+10100003046,Skirinah,حي سكيرينة,Central,0,0.34,0.0,467.3,"Sacred Heart Church, Manama (Bahrain)",417.6,1.3,,24.61627,46.718
+10100003047,Ar Rabwah,حي الربوة,North,66351,11.36,5839.9,456.8,"Sacred Heart Church, Manama (Bahrain)",410.5,2.35,5.1,24.69394,46.75713
+10100003048,Jareer,حي جرير,Central,19205,2.61,7356.0,459.4,"Sacred Heart Church, Manama (Bahrain)",411.9,1.13,24.1,24.67733,46.75023
+10100003049,Al Mathar,حي المعذر,Central,25848,3.19,8101.8,464.8,"Sacred Heart Church, Manama (Bahrain)",419.5,2.36,0.0,24.66732,46.67292
+10100003050,As Salhiyah,حي الصالحية,Central,9058,0.67,13482.4,464.4,"Sacred Heart Church, Manama (Bahrain)",415.0,0.63,100.0,24.63348,46.73684
+10100003051,Al Malaz,حي الملز,Central,60797,8.74,6954.2,461.4,"Sacred Heart Church, Manama (Bahrain)",414.1,1.03,64.3,24.66023,46.73431
+10100003052,Manfuhah,حي منفوحة,Central,11839,2.46,4815.4,469.2,"Sacred Heart Church, Manama (Bahrain)",417.4,3.4,0.0,24.59948,46.72748
+10100003053,Olaishah,حي عليشة,Central,14913,2.22,6702.3,467.1,"Sacred Heart Church, Manama (Bahrain)",419.7,1.84,0.0,24.63202,46.68745
+10100003054,Al Nahdah,حي النهضة,North,52566,10.74,4895.4,448.0,"Sacred Heart Church, Manama (Bahrain)",402.3,2.5,10.8,24.7593,46.81485
+10100003055,Al Khaleej,حي الخليج,North,76967,10.32,7454.5,447.7,"Sacred Heart Church, Manama (Bahrain)",402.8,1.14,37.2,24.77499,46.80241
+10100003056,Al Dhubbat,حي الضباط,Central,19975,2.31,8639.5,459.9,"Sacred Heart Church, Manama (Bahrain)",414.4,0.57,100.0,24.67557,46.72397
+10100003057,West Suwaidi,حي السويدي الغربي,West,30801,5.45,5651.9,477.8,"Sacred Heart Church, Manama (Bahrain)",428.0,1.51,30.1,24.57271,46.62568
+10100003058,Dirab,حي ديراب,South,18924,14.38,1315.7,484.3,"Sacred Heart Church, Manama (Bahrain)",431.6,9.05,0.0,24.50073,46.62289
+10100003059,Ohod,حي احد,South,15409,6.93,2222.7,485.8,"Sacred Heart Church, Manama (Bahrain)",431.3,10.55,0.0,24.48828,46.63219
+10100003060,Namar,حي نمار,South,24845,7.74,3211.1,474.9,"Sacred Heart Church, Manama (Bahrain)",422.8,4.76,0.0,24.57223,46.68237
+10100003061,Al Shifa,حي الشفا,South,50019,9.05,5524.0,474.2,"Sacred Heart Church, Manama (Bahrain)",421.8,5.71,0.0,24.56451,46.69734
+10100003062,Al Muhammadiyah,حي المحمدية,North,17337,4.25,4074.5,463.8,"Sacred Heart Church, Manama (Bahrain)",418.7,0.95,56.3,24.73199,46.65219
+10100003063,Al Sulaimaniyah,حي السليمانية,North,63558,8.04,7900.5,460.2,"Sacred Heart Church, Manama (Bahrain)",415.3,1.39,54.1,24.69764,46.70413
+10100003064,Al Marwah,حي المروة,South,43935,6.16,7136.7,478.7,"Sacred Heart Church, Manama (Bahrain)",425.1,7.64,0.0,24.53798,46.675
+10100003065,Okaz,حي عكاظ,South,25953,16.15,1606.9,481.3,"Sacred Heart Church, Manama (Bahrain)",426.9,8.6,0.0,24.51935,46.66468
+10100003066,Shubra,حي شبرا,Central,31177,4.67,6674.8,473.4,"Sacred Heart Church, Manama (Bahrain)",423.0,3.55,0.0,24.58196,46.67612
+10100003067,Al Zahrah,حي الزهرة,West,35535,4.93,7207.0,475.9,"Sacred Heart Church, Manama (Bahrain)",425.8,2.56,0.0,24.57777,46.64734
+10100003068,Siyah,حي صياح,Central,5007,0.95,5263.8,469.3,"Sacred Heart Church, Manama (Bahrain)",419.1,1.32,0.0,24.60862,46.70531
+10100003069,Sultanah,حي سلطانة,Central,21877,2.98,7339.3,470.5,"Sacred Heart Church, Manama (Bahrain)",421.0,1.45,13.5,24.60191,46.68766
+10100003070,Al Yamamah,حي اليمامة,Central,26823,2.69,9966.2,469.8,"Sacred Heart Church, Manama (Bahrain)",418.7,2.93,0.0,24.59691,46.71468
+10100003071,Al Badiah,حي البديعة,Central,31071,3.69,8420.5,468.8,"Sacred Heart Church, Manama (Bahrain)",420.7,0.45,49.5,24.61801,46.68352
+10100003072,Al Masani,حي المصانع,South,71870,19.09,3765.1,475.7,"Sacred Heart Church, Manama (Bahrain)",417.4,2.82,0.0,24.56718,46.74391
+10100003073,Al Qadisiyah,حي القادسية,North,37113,11.78,3149.9,444.4,"Sacred Heart Church, Manama (Bahrain)",399.2,3.32,0.0,24.82067,46.82098
+10100003074,Al Safa,حي الصفا,East,16187,5.36,3021.5,461.0,"Sacred Heart Church, Manama (Bahrain)",410.5,0.68,88.9,24.67187,46.76699
+10100003075,Al Olaya,حي العليا,North,78687,10.84,7259.5,462.8,"Sacred Heart Church, Manama (Bahrain)",417.4,0.4,80.0,24.69292,46.68395
+10100003076,Al Duraihemiyah,حي الدريهمية,Central,5057,1.69,2999.3,472.1,"Sacred Heart Church, Manama (Bahrain)",420.8,3.21,0.0,24.58762,46.69665
+10100003077,Al Iskan,حي الاسكان,East,34885,6.76,5159.0,469.2,"Sacred Heart Church, Manama (Bahrain)",407.4,7.51,0.0,24.57566,46.84862
+10100003078,Al Salam,حي السلام,East,30743,5.62,5468.4,452.9,"Sacred Heart Church, Manama (Bahrain)",405.0,1.8,19.3,24.70657,46.81065
+10100003079,Al Manar,حي المنار,North,21705,4.13,5251.6,450.4,"Sacred Heart Church, Manama (Bahrain)",405.4,1.44,32.6,24.72494,46.79713
+10100003080,East Naseem,حي النسيم الشرقي,East,69454,13.7,5069.3,447.7,"Sacred Heart Church, Manama (Bahrain)",400.6,2.39,27.6,24.73654,46.84364
+10100003081,Al Quds,حي القدس,North,34358,5.22,6577.0,454.2,"Sacred Heart Church, Manama (Bahrain)",408.3,1.55,23.1,24.75532,46.7526
+10100003082,Al Wadi,حي الوادي,North,20435,3.99,5115.6,456.5,"Sacred Heart Church, Manama (Bahrain)",412.7,1.43,16.7,24.78943,46.69109
+10100003083,Al Nafel,حي النفل,North,18833,3.99,4719.4,458.5,"Sacred Heart Church, Manama (Bahrain)",414.5,1.67,15.5,24.78116,46.6758
+10100003084,Al Maseef,حي المصيف,North,26618,4.02,6619.0,457.9,"Sacred Heart Church, Manama (Bahrain)",414.8,2.81,0.0,24.76447,46.67994
+10100003085,Al Taawun,حي التعاون,North,12133,4.01,3024.6,455.6,"Sacred Heart Church, Manama (Bahrain)",412.7,3.08,0.0,24.77381,46.69821
+10100003086,Al Ezdihar,حي الازدهار,North,31772,4.01,7929.4,455.2,"Sacred Heart Church, Manama (Bahrain)",410.6,1.39,25.3,24.77929,46.71786
+10100003087,Al Andalus,حي الاندلس,North,23789,4.32,5510.3,450.2,"Sacred Heart Church, Manama (Bahrain)",405.4,0.9,55.0,24.74276,46.78992
+10100003088,Al Rawdah,حي الروضة,North,51713,8.73,5921.0,453.1,"Sacred Heart Church, Manama (Bahrain)",407.9,3.27,0.0,24.73479,46.76692
+10100003089,Al Rawabi,حي الروابي,East,45014,7.18,6272.7,455.6,"Sacred Heart Church, Manama (Bahrain)",407.7,1.13,43.4,24.69336,46.78808
+10100003090,Al Rayan,حي الريان,North,36885,5.96,6185.6,452.8,"Sacred Heart Church, Manama (Bahrain)",407.6,3.42,0.0,24.7129,46.77915
+10100003091,Dhahrat Al Badeah,حي ظهرة البديعة,West,48229,7.46,6461.2,473.7,"Sacred Heart Church, Manama (Bahrain)",425.2,0.46,54.8,24.59652,46.6446
+10100003092,Al Nadheem,حي النظيم,North,82812,150.59,549.9,433.5,"Sacred Heart Church, Manama (Bahrain)",386.9,12.12,0.0,24.84549,46.94169
+10100003093,Al Rimayah,حي الرماية,East,63349,21.56,2938.0,445.6,"Sacred Heart Church, Manama (Bahrain)",396.8,4.83,0.0,24.76378,46.87235
+10100003094,Al Bariyah,حي البرية,East,57666,78.07,738.7,471.7,"Sacred Heart Church, Manama (Bahrain)",400.8,15.0,0.0,24.5687,46.92429
+10100003095,Taybah,حي طيبة,East,13427,25.42,528.1,474.3,"Sacred Heart Church, Manama (Bahrain)",410.2,5.4,0.0,24.55313,46.82912
+10100003096,Mansuriyah,حي المنصورية,South,37941,27.16,1396.8,480.0,"Sacred Heart Church, Manama (Bahrain)",414.9,4.05,0.0,24.52639,46.79162
+10100003097,Dahiyat Namar,حي ضاحية نمار,South,38636,133.92,288.5,500.4,"Sacred Heart Church, Manama (Bahrain)",436.6,9.66,0.0,24.49736,46.56983
+10100003098,Al Misfat,حي المصفاة,East,69350,97.25,713.1,482.4,"Sacred Heart Church, Manama (Bahrain)",405.2,16.38,0.0,24.48977,46.91854
+10100003099,Assafarat,حي السفارات,West,35987,8.73,4122.8,469.6,"Sacred Heart Church, Manama (Bahrain)",423.5,3.4,0.0,24.67989,46.62401
+10100003100,Khashm Al An,خشم العان,East,202452,117.16,1728.0,454.3,"Sacred Heart Church, Manama (Bahrain)",399.0,3.95,1.6,24.69212,46.88236
+10100003101,Qurtubah,حي قرطبة,North,76327,14.06,5429.8,451.3,"Sacred Heart Church, Manama (Bahrain)",407.3,2.98,3.5,24.81609,46.73714
+10100003102,Tuwaiq,حي طويق,West,273358,60.49,4519.3,485.6,"Sacred Heart Church, Manama (Bahrain)",435.8,2.53,16.7,24.56771,46.54428
+10100003103,Al Awaly,حي العوالي,West,86633,16.09,5385.1,481.0,"Sacred Heart Church, Manama (Bahrain)",430.4,2.66,0.0,24.55896,46.6068
+10100003104,Ar Rabie,حي الربيع,North,23274,5.67,4107.4,461.7,"Sacred Heart Church, Manama (Bahrain)",415.4,1.07,16.8,24.79594,46.65951
+10100003105,Al Mughrazat,حي المغرزات,North,16506,4.02,4102.5,455.9,"Sacred Heart Church, Manama (Bahrain)",410.4,0.94,41.5,24.76297,46.72694
+10100003106,Al Sulay,حي السلي,East,121258,34.61,3503.5,458.1,"Sacred Heart Church, Manama (Bahrain)",404.4,5.21,0.0,24.6553,46.84107
+10100003107,Al Aqeeq,حي العقيق,North,41255,7.99,5161.9,464.4,"Sacred Heart Church, Manama (Bahrain)",419.1,1.65,17.0,24.7753,46.62912
+10100003108,Al Nakheel,حي النخيل,North,55937,9.77,5724.2,463.9,"Sacred Heart Church, Manama (Bahrain)",420.4,2.83,8.7,24.74245,46.62966
+10100003109,Al Ghadeer,حي الغدير,North,20933,4.6,4546.7,460.6,"Sacred Heart Church, Manama (Bahrain)",416.8,1.3,50.9,24.77409,46.65381
+10100003110,Al Muruj,حي المروج,North,30704,4.72,6503.8,460.4,"Sacred Heart Church, Manama (Bahrain)",417.0,0.61,60.9,24.75653,46.65999
+10100003111,Al Oud,حي العود,Central,11782,2.12,5567.7,465.9,"Sacred Heart Church, Manama (Bahrain)",416.3,0.82,78.8,24.62638,46.72668
+10100003112,Thulaim,حي ثليم,Central,0,0.83,0.0,463.6,"Sacred Heart Church, Manama (Bahrain)",415.5,0.59,,24.64134,46.72854
+10100003113,Al Shumaisi,حي الشميسي,Central,10473,1.47,7108.4,467.2,"Sacred Heart Church, Manama (Bahrain)",418.9,0.79,51.9,24.62546,46.69865
+10100003114,Al Wisham,حي الوشام,Central,13159,1.17,11266.3,464.9,"Sacred Heart Church, Manama (Bahrain)",418.1,1.41,0.0,24.64244,46.69954
+10100003115,Salam Park,منتزه سلام,Central,0,0.36,0.0,467.0,"Sacred Heart Church, Manama (Bahrain)",418.2,0.7,,24.62164,46.70828
+10100003116,Al Dubiyah,حي الدوبية,Central,5361,0.25,21628.2,467.2,"Sacred Heart Church, Manama (Bahrain)",417.7,0.63,100.0,24.62117,46.71353
+10100003117,Meakal,حي معكال,Central,0,0.2,0.0,466.3,"Sacred Heart Church, Manama (Bahrain)",417.6,0.41,,24.62348,46.71414
+10100003118,Jabrah,حي جبرة,Central,0,0.35,0.0,466.3,"Sacred Heart Church, Manama (Bahrain)",417.1,0.43,,24.62548,46.71843
+10100003119,Al Qura,حي القرى,Central,0,0.04,0.0,465.6,"Sacred Heart Church, Manama (Bahrain)",417.2,0.05,,24.6284,46.71593
+10100003120,Al Marqab,حي المرقب,Central,12318,0.89,13767.7,464.4,"Sacred Heart Church, Manama (Bahrain)",416.0,0.16,100.0,24.63578,46.72565
+10100003121,Al Futah,حي الفوطة,Central,5567,1.11,4995.2,464.6,"Sacred Heart Church, Manama (Bahrain)",417.4,0.69,100.0,24.6424,46.7071
+10100003122,Umm Saleem,حي ام سليم,Central,0,0.92,0.0,466.2,"Sacred Heart Church, Manama (Bahrain)",418.6,1.61,,24.63393,46.69841
+10100003123,Al Sahafah,حي الصحافة,North,37390,7.89,4736.6,465.6,"Sacred Heart Church, Manama (Bahrain)",417.1,2.06,8.1,24.79862,46.6403
+10100003125,Al Raed,حي الرائد,North,19063,5.0,3809.5,466.9,"Sacred Heart Church, Manama (Bahrain)",421.1,0.85,66.7,24.70926,46.6367
+10100003126,West Oraija,حي العريجاء الغربي,West,69671,16.17,4308.7,477.3,"Sacred Heart Church, Manama (Bahrain)",429.3,1.7,26.7,24.59242,46.60242
+10100003127,Al Uraija,حي العريجاء,Central,10486,4.39,2390.0,472.2,"Sacred Heart Church, Manama (Bahrain)",422.9,1.95,0.0,24.62406,46.65646
+10100003128,Middle Oraija,حي العريجاء الوسطى,West,40092,8.63,4643.2,473.6,"Sacred Heart Church, Manama (Bahrain)",425.7,1.07,39.0,24.60616,46.63517
+10100003129,Al Hamra,حي الحمراء,North,40143,8.27,4854.7,453.4,"Sacred Heart Church, Manama (Bahrain)",407.1,0.9,56.6,24.77556,46.75655
+10100003130,Al Dar Al Baida,حي الدار البيضاء,South,70716,15.28,4627.5,473.3,"Sacred Heart Church, Manama (Bahrain)",413.5,1.31,22.7,24.56272,46.78893
+10100003131,Al Butaiha,حي البطيحا,Central,0,0.08,0.0,466.7,"Sacred Heart Church, Manama (Bahrain)",417.1,0.89,,24.62159,46.72007
+10100003132,Al Zahra,حي الزهراء,Central,15904,1.75,9099.9,458.2,"Sacred Heart Church, Manama (Bahrain)",413.4,1.17,31.2,24.68693,46.72977
+10100003133,Al Fayha,حي الفيحاء,East,35170,5.41,6504.7,456.5,"Sacred Heart Church, Manama (Bahrain)",406.1,1.69,10.8,24.6803,46.81146
+10100003134,Al Mutamarat,حي المؤتمرات,Central,13820,1.84,7529.8,463.6,"Sacred Heart Church, Manama (Bahrain)",418.1,1.02,61.6,24.66791,46.6878
+10100003135,Al Wusayta,حي الوسيطاء,Central,0,0.14,0.0,466.2,"Sacred Heart Church, Manama (Bahrain)",417.4,0.45,,24.62421,46.71579
+10100003136,Al Janadriyah,حي الجنادرية,North,64271,76.93,835.4,438.4,"Sacred Heart Church, Manama (Bahrain)",390.4,9.58,0.0,24.85793,46.89893
+10100003137,Ishbiliyah,حي اشبيلية,North,63594,9.38,6778.2,449.0,"Sacred Heart Church, Manama (Bahrain)",403.3,1.24,51.6,24.79266,46.79023
+10100003138,Al Maizalah,حي المعيزلة,North,30390,14.11,2154.1,441.9,"Sacred Heart Church, Manama (Bahrain)",398.4,0.6,31.6,24.79317,46.84238
+10100003139,Al Yarmuk,حي اليرموك,North,56980,9.19,6202.8,446.7,"Sacred Heart Church, Manama (Bahrain)",403.4,2.43,5.8,24.80782,46.78205
+10100003140,Al Munisiyah,حي المونسية,North,66601,16.51,4034.8,448.1,"Sacred Heart Church, Manama (Bahrain)",404.0,4.08,0.0,24.82798,46.7672
+10100003141,Al Khuzama,حي الخزامى,West,27108,6.28,4313.9,470.3,"Sacred Heart Church, Manama (Bahrain)",423.8,2.18,0.0,24.71134,46.60684
+10100003142,Irqah,عرقة,West,47658,16.87,2825.8,472.4,"Sacred Heart Church, Manama (Bahrain)",426.6,4.88,0.0,24.68665,46.58762
+10100003143,Dhahrat Laban,حي ظهرة لبن,West,129953,38.52,3373.3,479.6,"Sacred Heart Church, Manama (Bahrain)",433.3,4.3,0.0,24.63025,46.54228
+10100003144,Hiteen,حي حطين,North,68509,18.18,3768.0,467.9,"Sacred Heart Church, Manama (Bahrain)",422.4,4.31,0.0,24.75837,46.60157
+10100003145,Al Malqa,حي الملقا,North,73868,21.85,3380.9,469.3,"Sacred Heart Church, Manama (Bahrain)",420.7,2.7,9.4,24.79973,46.60239
+10100003146,Al Qairawan,حي القيروان,North,86565,75.49,1146.8,477.2,"Sacred Heart Church, Manama (Bahrain)",421.3,7.34,0.0,24.85716,46.57308
+10100003147,Al Yasmeen,حي الياسمين,North,61024,12.72,4797.3,464.0,"Sacred Heart Church, Manama (Bahrain)",415.9,2.14,13.2,24.82198,46.64356
+10100003148,Al Arid,حي العارض,North,129065,67.17,1921.3,471.0,"Sacred Heart Church, Manama (Bahrain)",416.4,7.94,0.0,24.88227,46.61461
+10100003149,King Khalid International Airport,مطار الملك خالد,North,141930,234.05,606.4,463.1,"Sacred Heart Church, Manama (Bahrain)",407.7,4.15,21.5,24.89673,46.69972
+10100003150,Al Narjis,حي النرجس,North,99152,48.82,2030.8,466.9,"Sacred Heart Church, Manama (Bahrain)",412.9,4.61,0.0,24.86221,46.65884
+10100003151,Imam Muhammed Bin Saud Islamic University,جامعة الامام محمد بن سعود الاسلامية,North,28570,4.6,6215.0,456.2,"Sacred Heart Church, Manama (Bahrain)",410.9,1.04,77.5,24.81207,46.7006
+10100003152,Banban,حي بنبان,North,65097,147.2,442.2,486.4,"Sacred Heart Church, Manama (Bahrain)",419.3,16.34,0.0,24.99608,46.5415
+10100003153,Al Rimal,حي الرمال,North,113846,170.29,668.6,444.1,"Sacred Heart Church, Manama (Bahrain)",398.1,8.6,0.0,24.86963,46.81257
+10100003155,Ghirnatah,حي غرناطة,North,21281,3.96,5372.4,449.7,"Sacred Heart Church, Manama (Bahrain)",406.9,1.64,10.7,24.79528,46.75071
+10100003156,Al Dahou,حي الدحو,Central,6769,0.08,82906.0,465.9,"Sacred Heart Church, Manama (Bahrain)",417.3,0.24,100.0,24.62962,46.71398
+10100003157,Al Ammajiyah,حي العماجية,East,2080,0.62,3355.9,492.4,"Sacred Heart Church, Manama (Bahrain)",402.6,24.15,0.0,24.43976,46.97496
+10100003158,Hyt,حي هيت,East,23653,28.8,821.4,483.7,"Sacred Heart Church, Manama (Bahrain)",400.2,22.65,0.0,24.47653,46.98054
+10100003159,Al Haer,حي الحائر,South,82251,151.33,543.5,495.5,"Sacred Heart Church, Manama (Bahrain)",414.5,16.05,0.0,24.43127,46.84787
+10100003161,Umm Al Shaal,حي ام الشعال,South,1178,17.08,69.0,499.9,"Sacred Heart Church, Manama (Bahrain)",407.6,28.99,0.0,24.3631,46.96394
+10100003162,Al Ghannamiyah,حي الغنامية,South,17702,12.74,1389.4,486.0,"Sacred Heart Church, Manama (Bahrain)",416.3,10.2,0.0,24.47216,46.80493
+10100003163,Oraid,حي عريض,South,33066,176.21,187.7,494.5,"Sacred Heart Church, Manama (Bahrain)",422.6,12.22,0.0,24.45372,46.74594
+10100003164,Badr,حي بدر,South,107400,50.82,2113.2,479.5,"Sacred Heart Church, Manama (Bahrain)",421.2,6.44,0.0,24.53322,46.71995
+10100003165,Al Mahdiyah,حي المهدية,West,36544,24.68,1480.8,480.4,"Sacred Heart Church, Manama (Bahrain)",434.8,7.44,0.0,24.65325,46.51501
+10100003166,King Saud University,جامعة الملك سعود,North,66170,9.83,6728.8,467.4,"Sacred Heart Church, Manama (Bahrain)",421.8,1.36,32.3,24.72171,46.62382
+10100003167,West Naseem,حي النسيم الغربي,East,61517,12.65,4862.7,449.6,"Sacred Heart Church, Manama (Bahrain)",402.8,1.44,30.8,24.72565,46.82507
+10100003168,Al Mishael,حي المشاعل,East,74263,31.75,2339.2,464.2,"Sacred Heart Church, Manama (Bahrain)",404.2,10.67,0.0,24.61046,46.8661
+10100003169,Al Nadwah,حي الندوة,North,13878,4.03,3442.7,439.6,"Sacred Heart Church, Manama (Bahrain)",395.3,3.89,0.0,24.7939,46.87494
+10100003171,Al Rabiyah,حي الرابية,North,53761,70.64,761.0,426.1,"Sacred Heart Church, Manama (Bahrain)",378.8,24.49,0.0,24.97482,46.97352
+10100003172,Wady Laban,حي وادي لبن,West,25933,43.04,602.5,486.1,"Sacred Heart Church, Manama (Bahrain)",438.3,3.7,7.8,24.59068,46.507
+10100003174,Al Sidrah,حي السدرة,South,0,0.79,0.0,489.1,"Sacred Heart Church, Manama (Bahrain)",410.6,16.21,,24.44931,46.88043
+10100003175,Al Tadamun,حي التضامن,North,284,44.58,6.4,443.9,"Sacred Heart Church, Manama (Bahrain)",364.4,41.05,,25.1051,47.0752
+10100003176,King Abdullah City For Energy,مدينة الملك عبدالله للطاقة,West,326,55.13,5.9,496.3,"Sacred Heart Church, Manama (Bahrain)",447.9,13.04,,24.54635,46.42468
+10100003177,Al Basatin,حي البساتين,North,289,121.59,2.4,449.9,"Sacred Heart Church, Manama (Bahrain)",359.0,46.46,,25.11873,47.12756
+10100003178,Al Rehab,حي الرحاب,East,13,20.28,0.6,404.2,"Sacred Heart Church, Manama (Bahrain)",347.8,53.94,,25.09917,47.25145
+10100003179,Al Majd,حي المجد,East,5,19.25,0.3,401.6,"Sacred Heart Church, Manama (Bahrain)",345.5,54.74,,25.06294,47.29043
+10100003180,Al Danah,حي الدانة,East,17,12.58,1.4,403.4,"Sacred Heart Church, Manama (Bahrain)",350.0,52.09,,25.09745,47.2292
+10100003182,Al Risalah,حي الرسالة,East,77,13.45,5.7,394.8,"Sacred Heart Church, Manama (Bahrain)",351.6,48.56,,25.03775,47.23532
+10100003183,Al Khair,حي الخير,North,7988,42.77,186.8,515.2,"Sacred Heart Church, Manama (Bahrain)",428.0,27.94,0.0,25.04095,46.43609
+10100003184,Al Fursan,حي الفرسان,East,15063,30.38,495.8,397.7,"Sacred Heart Church, Manama (Bahrain)",357.1,42.72,0.0,25.00062,47.19292
+10100003185,Al Sholah,حي الشعلة,North,68,37.08,1.8,449.2,"Sacred Heart Church, Manama (Bahrain)",360.5,42.68,,25.07065,47.12872
+10100003186,Al Rayah,حي الراية,East,40,13.68,3.0,446.7,"Sacred Heart Church, Manama (Bahrain)",353.8,46.68,,25.03815,47.21229
+10100003187,Al Zahour,حي الزهور,North,10,16.56,0.6,452.1,"Sacred Heart Church, Manama (Bahrain)",352.7,49.85,,25.09497,47.20197
+10100003188,Al Zaher,حي الزاهر,North,2069,52.43,39.5,430.9,"Sacred Heart Church, Manama (Bahrain)",368.9,34.63,0.0,25.03341,47.05486
+10100003189,Al Marjan,حي المرجان,North,26331,22.6,1164.8,433.8,"Sacred Heart Church, Manama (Bahrain)",389.2,16.32,0.0,24.93446,46.87982
+10100003190,Al Bayan,حي البيان,North,30168,16.14,1869.6,438.4,"Sacred Heart Church, Manama (Bahrain)",393.1,9.86,0.0,24.87876,46.86141
+10100003191,Al Ula,حي العلا,North,3269,49.98,65.4,437.9,"Sacred Heart Church, Manama (Bahrain)",363.3,37.54,0.0,25.00648,47.12481
+10100003192,Al Mashriq,حي المشرق,North,24096,32.3,746.1,432.8,"Sacred Heart Church, Manama (Bahrain)",371.7,29.8,0.0,24.98288,47.04504
+10100003193,Al Nakhbah,حي النخبة,East,338,43.55,7.8,401.6,"Sacred Heart Church, Manama (Bahrain)",349.5,50.01,,25.01764,47.26603
+10100003194,Al Sahab,حي السحاب,North,10312,23.08,446.9,423.4,"Sacred Heart Church, Manama (Bahrain)",377.5,24.19,0.0,24.95696,46.99417
+10100003195,Al Wasam,حي الوسام,North,5465,13.18,414.6,434.1,"Sacred Heart Church, Manama (Bahrain)",390.0,13.26,0.0,24.90413,46.88426
