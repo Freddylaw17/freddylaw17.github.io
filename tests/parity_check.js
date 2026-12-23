@@ -1,4 +1,4 @@
-// Checks that the New York, Singapore, Seoul, Sydney, Toronto, Dublin, Johannesburg, Paris (English and French), Grand Genève (English and French), Amsterdam (English and Dutch), Bogotá (English and Spanish), Santiago (English and Spanish), Brussels (English, French and Dutch), Luxembourg (English and French), Buenos Aires (English and Spanish), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Buenos Aires (English and Spanish), Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
+// Checks that the New York, Singapore, Seoul, Sydney, Toronto, Dublin, Johannesburg, Paris (English and French), Grand Genève (English and French), Amsterdam (English and Dutch), Bogotá (English and Spanish), Lima (English and Spanish), Santiago (English and Spanish), Brussels (English, French and Dutch), Luxembourg (English and French), Buenos Aires (English and Spanish), Madrid (English and Spanish), Milan (English and Italian), Mexico City (English and Spanish), Lisbon (English and Portuguese), Buenos Aires (English and Spanish), Tokyo and Shenzhen maps keep the legend, filter and usage-count behaviour
 // that the London map introduced on 10, 11 and 18 December 2026:
 //   1. a × in the map legend turns the area colours off, and "No colours" is the first choice of measure;
 //   2. turning the colours off also clears a second comparison measure;
@@ -156,6 +156,8 @@ const CITIES={
  async santiago_es(b,base){return santiagoCheck(b,base,'/santiago/es/',/siguen contando las [\d.]+ iglesias, no solo las [\d.]+ de su lista/,/filtros no (cambian|los cambian)/,/en la zona mediana/,/Rango de posiciones/,/santiago\/#/,/\b(churches|church list|not placed|residents|Show|Hide|Neighbourhood|listed|near|zone)\b/)},
  async bogota(b,base){return bogotaCheck(b,base,'/bogota/',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle neighbourhood/,/Rank range/,/bogota\/es\/#/,null)},
  async bogota_es(b,base){return bogotaCheck(b,base,'/bogota/es/',/siguen contando las [\d.]+ iglesias, no solo las [\d.]+ de su lista/,/filtros no (cambian|los cambian)/,/en el sector mediano/,/Rango de posiciones/,/bogota\/#/,/\b(churches|church list|not placed|residents|Show|Hide|Neighbourhood|listed)\b/)},
+ async lima(b,base){return limaCheck(b,base,'/lima/',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle area/,/Rank range/,/lima\/es\/#/,null)},
+ async lima_es(b,base){return limaCheck(b,base,'/lima/es/',/siguen contando las [\d,]+ iglesias, no solo las [\d,]+ de su lista/,/filtros no (cambian|los cambian)/,/en la zona mediana/,/Rango de posiciones/,/lima\/#/,/\b(churches|church list|not placed|residents|Show|Hide|Neighbourhood|Area|listed)\b/)},
  async mexico_city(b,base){return mexicoCheck(b,base,'/mexico-city/',/still count all [\d,]+ churches, not only the [\d,]+ in your list/,/not affected by your filters/,/in the middle neighbourhood/,/Rank range/,/mexico-city\/es\/#/,null)},
  async mexico_city_es(b,base){return mexicoCheck(b,base,'/mexico-city/es/',/siguen contando las [\d,]+ iglesias, no solo las [\d,]+ de su lista/,/filtros no (cambian|los cambian)/,/en la zona mediana/,/Rango de posiciones/,/mexico-city\/#/,/\b(churches|church list|not placed|residents|Show|Hide|Neighbourhood|listed)\b/)},
  async paris_fr(b,base){const {p,errs}=await open(b,base,'/paris/fr/');
@@ -324,6 +326,31 @@ async function bogotaCheck(b,base,url,reAll,reFilt,reMid,reRange,reOther,reEngli
   ok(await p.evaluate(()=>D.cong.filter(c=>c.ti=='v').every(c=>!c.a)),'no online-listing address is shown');
   ok(await p.evaluate(()=>!D.cong.some(c=>/\b(apto|apartamento|depto|piso|oficina|of\.)\b|\bint\.\s*\w|\binterior\s+\d/i.test(c.a))),'no shown address gives a flat or interior number');
   ok(await p.evaluate(()=>!/testigos de jehov|sal[oó]n (el |del )?reino|latter|[uú]ltimos d[ií]as|mormon|luz del mundo|pentecostal unida|ministerial de jesucristo|universal del reino de dios|ni cristo|espiritualista|santa muerte|israelita|\bipuc\b|pentecost[eé]s unida/i.test(D.cong.map(c=>c.n+' '+c.rs).join('|'))),'no non-mainstream group is shown');
+  const lang=()=>p.evaluate(()=>{const a=document.querySelector('#uxlang');a.addEventListener('click',e=>e.preventDefault(),{once:true});a.click();return a.href});
+  await p.evaluate(()=>location.hash='#v=map');await p.waitForTimeout(300);ok(reOther.test(await lang()),'language button links to the other version and keeps the map view');
+  if(reEnglish){for(const v of ['map','find','about']){await p.evaluate(v=>setView(v),v);await p.waitForTimeout(200);const t=await p.evaluate(()=>document.querySelector('header').innerText+' '+document.querySelector(S.view=='map'?'.side':S.view=='find'?'#findIn':'#aboutIn').innerText);const m=t.match(reEnglish);ok(!m,'no English words left in the '+v+' view'+(m?': '+m[0]:''))}await p.evaluate(()=>setView('map'))}
+  await p.evaluate(()=>openCong(D.cong[0],true));await p.fill('#q','iglesia');await p.waitForTimeout(1800);
+  await click(p,'#uxcopy');const [d]=await Promise.all([p.waitForEvent('download',{timeout:8000}).catch(()=>null),click(p,'#bexp')]);ok(!!d,'Export image downloads a picture');
+  return {p,errs}}
+
+async function limaCheck(b,base,url,reAll,reFilt,reMid,reRange,reOther,reEnglish){const {p,errs}=await open(b,base,url);
+  ok((await p.$eval('#wm',s=>s.options[0].value))==='none','first measure choice is "No colour"');
+  await setSel(p,'#wm2','pov');ok(await p.$('#wm2off')!==null,'legend names the second measure');
+  await click(p,'#wm2off');ok((await p.$eval('#wm2',s=>s.value))==='','× in the legend removes the second measure');
+  await setSel(p,'#wm2','pov');await click(p,'#wmoff');
+  ok((await p.$eval('#wm',s=>s.value))==='none'&&(await p.$eval('#wm2',s=>s.value))==='','× turns colours off and clears the second measure');
+  await setSel(p,'#wm','ch');await click(p,'.ramp button[data-c="3"]');
+  ok((await p.$$eval('.ramp button',a=>a.map(x=>x.getAttribute('aria-pressed')).join())).split(',')[3]==='true','legend colour is pressed after a click');
+  await click(p,'.ramp button[data-c="3"]');ok(!(await p.$$eval('.ramp button',a=>a.some(x=>x.getAttribute('aria-pressed')==='true'))),'second click clears the highlight');
+  await setSel(p,'#fb','Carabayllo');ok(reAll.test(await text(p,'#wlegend')),'legend says church colours count all churches while filtered');
+  await setSel(p,'#wm','pov');ok(reFilt.test(await text(p,'#wlegend')),'legend says area colours ignore filters');
+  await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(reMid.test(await text(p,'#card .refline')),'area card gives the middle area');
+  ok(reRange.test(await text(p,'#card')),'area card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>!/\+?51[\s.-]?9\d{2}[\s.-]?\d{3}|\b9\d{2}[\s.-]?\d{3}[\s.-]?\d{3}\b|\(01\)\s?\d{3}|[\w.-]+@[\w-]+\.[a-z]{2,}/i.test(JSON.stringify(D.cong.map(c=>[c.n,c.a,c.dn,c.rs,c.w])))),'no phone number or e-mail address in the church data');
+  ok(await p.evaluate(()=>D.cong.filter(c=>c.p=='area').every(c=>!c.a)),'no address is shown for a church placed at its neighbourhood centre');
+  ok(await p.evaluate(()=>D.cong.filter(c=>c.ti=='v').every(c=>!c.a)),'no online-listing address is shown');
+  ok(await p.evaluate(()=>!D.cong.some(c=>/\b(apto|apartamento|depto|piso|oficina|of\.)\b|\bint\.\s*\w|\binterior\s+\d/i.test(c.a))),'no shown address gives a flat or interior number');
+  ok(await p.evaluate(()=>!/testigos de jehov|sal[oó]n (el |del )?reino|latter|[uú]ltimos d[ií]as|mormon|luz del mundo|pentecostal unida|ministerial de jesucristo|universal del reino de dios|ni cristo|espiritualista|santa muerte|israelita|\bipuc\b|pentecost[eé]s unida|aeminpu|nuevo pacto universal|sociedad misionera mundial|watv/i.test(D.cong.map(c=>c.n+' '+c.rs).join('|'))),'no non-mainstream group is shown');
   const lang=()=>p.evaluate(()=>{const a=document.querySelector('#uxlang');a.addEventListener('click',e=>e.preventDefault(),{once:true});a.click();return a.href});
   await p.evaluate(()=>location.hash='#v=map');await p.waitForTimeout(300);ok(reOther.test(await lang()),'language button links to the other version and keeps the map view');
   if(reEnglish){for(const v of ['map','find','about']){await p.evaluate(v=>setView(v),v);await p.waitForTimeout(200);const t=await p.evaluate(()=>document.querySelector('header').innerText+' '+document.querySelector(S.view=='map'?'.side':S.view=='find'?'#findIn':'#aboutIn').innerText);const m=t.match(reEnglish);ok(!m,'no English words left in the '+v+' view'+(m?': '+m[0]:''))}await p.evaluate(()=>setView('map'))}
