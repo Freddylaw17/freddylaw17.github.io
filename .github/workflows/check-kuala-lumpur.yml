@@ -1,0 +1,34 @@
+name: Kuala Lumpur map checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'kuala-lumpur/**'
+      - 'vendor/track.js'
+      - 'tests/kuala_lumpur_check.js'
+      - '.github/workflows/check-kuala-lumpur.yml'
+  pull_request:
+    paths:
+      - 'kuala-lumpur/**'
+      - 'vendor/track.js'
+      - 'tests/kuala_lumpur_check.js'
+      - '.github/workflows/check-kuala-lumpur.yml'
+permissions:
+  contents: read
+jobs:
+  kuala-lumpur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Legend controls, constituency cards, usage events, privacy and scope
+        run: node tests/kuala_lumpur_check.js
