@@ -1,0 +1,1242 @@
+hex_code,area,parish,municipality,residential,residents_2026_model,residents_per_hectare,municipality_aged_under_15_pct_2011,municipality_aged_65_plus_pct_2011,churches_per_10000,residents_per_church_15min_walk,no_church_15min_walk_pct,gap_index,gap_rank,gap_rank_p5,gap_rank_p95,gap_part_residents_per_church,gap_part_residents_beyond_walk,gap_robust_top_fifth,churches_on_map
+8867412081fffff,"La Pastora, outer area (1)",La Pastora,Libertador,0,77,1.21,21.72,8.21,,191.76,14.29,,,,,,,0,1
+8867412083fffff-0101,Barrio El Cardón (2),Altagracia,Libertador,0,13,1.17,21.72,8.21,,,100.0,,,,,,,0,0
+8867412083fffff-0111,Barrio El Cardón (2),La Pastora,Libertador,0,58,1.11,21.72,8.21,,59467.3,60.0,,,,,,,0,0
+8867412085fffff-0121,Altos de Cútira (2),Sucre,Libertador,0,21,1.57,21.72,8.21,,114.22,0.0,,,,,,,0,0
+8867412085fffff-0111,Altos de Cútira (2),La Pastora,Libertador,1,101,2.01,21.72,8.21,,153.29,0.0,,,,,,,0,1
+8867412087fffff,Altos de Lídice (2),La Pastora,Libertador,1,353,5.55,21.72,8.21,,1488.49,14.29,,,,,,,0,0
+886741208dfffff-0121,"Sucre, outer area (3)",Sucre,Libertador,0,10,0.91,21.72,8.21,,149.35,0.0,,,,,,,0,0
+886741208dfffff-0111,"La Pastora, outer area (2)",La Pastora,Libertador,0,65,1.24,21.72,8.21,,128.66,0.0,,,,,,,0,1
+8867412091fffff-0115,Cotiza,San Bernardino,Libertador,1,4028,82.4,21.72,8.21,0.0,20957.52,0.0,50.5,191,133,215,73,28,0,0
+8867412091fffff-0116,Cotiza,San José,Libertador,1,3077,209.62,21.72,8.21,3.25,28175.02,0.0,53.0,183,113,209,78,28,0,1
+8867412093fffff,San Bernardino (1),San Bernardino,Libertador,1,9292,146.18,21.72,8.21,1.08,10319.19,0.0,42.0,240,210,251,56,28,0,1
+8867412095fffff-0116,El Retiro,San José,Libertador,1,1878,149.86,21.72,8.21,0.0,17276.15,0.0,48.8,201,148,220,69,28,0,0
+8867412095fffff-0101,Barrio El Cardón (1),Altagracia,Libertador,1,6437,152.1,21.72,8.21,1.55,13227.45,0.0,46.7,215,171,232,65,28,0,1
+8867412095fffff-0111,Barrio El Cardón (1),La Pastora,Libertador,1,1188,136.24,21.72,8.21,0.0,11687.55,0.0,44.5,226,186,239,61,28,0,0
+8867412097fffff-0115,San Bernardino (4),San Bernardino,Libertador,1,560,154.07,21.72,8.21,0.0,12069.02,0.0,,,,,,,0,0
+8867412097fffff-0116,San José (1),San José,Libertador,1,22769,391.45,21.72,8.21,0.44,9722.64,0.0,41.1,246,220,257,54,28,0,1
+8867412097fffff-0101,Altagracia (3),Altagracia,Libertador,1,705,397.31,21.72,8.21,0.0,5407.72,0.0,,,,,,,0,0
+8867412099fffff,Clavelitos (1),San Bernardino,Libertador,0,2,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+886741209bfffff,San Bernardino (3),San Bernardino,Libertador,1,569,8.95,21.72,8.21,0.0,229073.82,85.71,,,,,,,0,0
+886741209dfffff-0115,Clavelitos (2),San Bernardino,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+886741209dfffff-0116,Clavelitos (1),San José,Libertador,0,6,0.16,21.72,8.21,,70437.55,60.0,,,,,,,0,0
+886741209dfffff-0101,Barrio El Cardón (3),Altagracia,Libertador,0,4,0.19,21.72,8.21,,,100.0,,,,,,,0,0
+88674120a1fffff,Barrio El Resplandor,Sucre,Libertador,1,1374,21.6,21.72,8.21,0.0,26750.31,28.57,68.2,143,109,185,77,59,0,0
+88674120a3fffff-0121,Ruperto Lugo,Sucre,Libertador,1,16719,287.18,21.72,8.21,0.6,10484.72,0.0,42.5,238,207,249,57,28,0,1
+88674120a3fffff-0111,Barrio Obrero,La Pastora,Libertador,1,2026,376.49,21.72,8.21,0.0,6526.12,0.0,34.0,304,284,308,40,28,0,0
+88674120a5fffff,Barrio Fidel Castro Ruz,Sucre,Libertador,1,3114,48.96,21.72,8.21,0.0,52113.85,71.43,85.6,57,54,77,84,88,1,0
+88674120a7fffff,Barrio La Unidad,Sucre,Libertador,1,12359,194.3,21.72,8.21,2.43,6218.01,0.0,32.8,312,295,315,37,28,0,3
+88674120a9fffff,Altos de Cútira (3),Sucre,Libertador,0,9,0.14,21.72,8.21,,26405.4,85.71,,,,,,,0,0
+88674120abfffff-0121,Altos de Cútira (1),Sucre,Libertador,1,1474,63.65,21.72,8.21,0.0,5994.67,0.0,32.2,317,299,319,36,28,0,0
+88674120abfffff-0111,Altos de Cútira (1),La Pastora,Libertador,1,3374,83.46,21.72,8.21,0.0,4298.53,0.0,24.7,377,367,377,21,28,0,0
+88674120adfffff,Antiguo Barrio Marigüitar (1),Sucre,Libertador,1,164,2.58,21.72,8.21,,,100.0,,,,,,,0,0
+88674120b1fffff-0122,Barrio Las Canarias,23 de Enero,Libertador,1,1143,290.05,21.72,8.21,0.0,7645.37,0.0,37.1,274,252,281,46,28,0,0
+88674120b1fffff-0101,Barrio La Hacienda,Altagracia,Libertador,1,1337,344.29,21.72,8.21,0.0,11873.51,0.0,44.9,224,184,237,62,28,0,0
+88674120b1fffff-0111,La Pastora,La Pastora,Libertador,1,17167,308.09,21.72,8.21,0.58,8735.53,0.0,39.1,259,237,267,50,28,0,1
+88674120b3fffff-0105,Caño Amarillo,Catedral,Libertador,1,4293,121.92,21.72,8.21,4.66,4301.09,0.0,24.8,376,366,376,22,28,0,2
+88674120b3fffff-0122,Barrio Colombia,23 de Enero,Libertador,1,438,265.28,21.72,8.21,,12240.3,0.0,,,,,,,0,0
+88674120b3fffff-0101,Caño Amarillo,Altagracia,Libertador,1,7908,314.41,21.72,8.21,1.26,4938.3,0.0,27.8,351,338,351,28,28,0,1
+88674120b5fffff-0122,Barrio Sucre,23 de Enero,Libertador,1,4327,239.55,21.72,8.21,2.31,5293.94,0.0,29.2,341,326,341,30,28,0,1
+88674120b5fffff-0121,Gato Negro,Sucre,Libertador,1,4299,194.1,21.72,8.21,2.33,6889.99,0.0,35.3,291,269,296,42,28,0,1
+88674120b5fffff-0111,La Ceiba,La Pastora,Libertador,1,5953,254.52,21.72,8.21,3.36,7064.59,0.0,35.5,289,267,294,43,28,0,2
+88674120b7fffff-0105,Barrio El Descanso,Catedral,Libertador,1,404,152.9,21.72,8.21,,15685.44,0.0,,,,,,,0,0
+88674120b7fffff-0122,Zona A,23 de Enero,Libertador,1,20242,332.45,21.72,8.21,0.49,11177.62,0.0,43.7,233,198,244,59,28,0,1
+88674120b9fffff,Los Mecedores,La Pastora,Libertador,1,16161,254.18,21.72,8.21,1.24,11924.15,0.0,45.2,223,183,236,62,28,0,2
+88674120bbfffff-0101,Altagracia (1),Altagracia,Libertador,1,12743,323.24,21.72,8.21,0.0,5685.12,0.0,31.0,327,311,328,34,28,0,0
+88674120bbfffff-0111,Sabana de Blanco,La Pastora,Libertador,1,6771,289.39,21.72,8.21,1.48,7068.32,0.0,35.6,288,266,293,43,28,0,1
+88674120bdfffff,Altos de Lídice (1),La Pastora,Libertador,1,16049,252.38,21.72,8.21,1.25,10347.69,0.0,42.2,239,209,250,56,28,0,2
+88674120d1fffff-0115,Los Venados (3),San Bernardino,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+88674120d1fffff-0116,Clavelitos (2),San José,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674120d3fffff,Los Venados (1),San Bernardino,Libertador,0,10,0.16,21.72,8.21,,,100.0,,,,,,,0,0
+88674120d9fffff-0115,"San Bernardino, outer area (2)",San Bernardino,Libertador,0,3,0.06,21.72,8.21,,,100.0,,,,,,,0,0
+88674120e1fffff-0121,"Sucre, outer area (4)",Sucre,Libertador,0,7,0.62,21.72,8.21,,,100.0,,,,,,,0,0
+88674120e3fffff,"Sucre, outer area (1)",Sucre,Libertador,0,27,0.42,21.72,8.21,,714.17,71.43,,,,,,,0,0
+88674120e7fffff-0121,Antiguo Barrio Marigüitar (2),Sucre,Libertador,0,10,0.18,21.72,8.21,,,100.0,,,,,,,0,0
+88674120ebfffff-0121,"Sucre, outer area (2)",Sucre,Libertador,0,17,0.41,21.72,8.21,,,100.0,,,,,,,0,0
+88674120ebfffff-0111,"La Pastora, outer area (3)",La Pastora,Libertador,0,2,1.01,21.72,8.21,,,100.0,,,,,,,0,0
+8867412117fffff-0121,Salto Boquerón (3),Sucre,Libertador,0,6,0.12,21.72,8.21,,,100.0,,,,,,,0,0
+8867412131fffff-0121,Salto Boquerón (4),Sucre,Libertador,0,3,0.06,21.72,8.21,,,100.0,,,,,,,0,0
+8867412133fffff,Salto Boquerón (1),Sucre,Libertador,0,24,0.38,21.72,8.21,,,100.0,,,,,,,0,0
+8867412135fffff-0121,"Sucre, outer area (6)",Sucre,Libertador,0,4,0.26,21.72,8.21,,,100.0,,,,,,,0,0
+886741213bfffff-0121,Salto Boquerón (2),Sucre,Libertador,0,7,0.13,21.72,8.21,,,100.0,,,,,,,0,0
+8867412181fffff,El Paují,Sucre,Libertador,1,3530,55.48,21.72,8.21,0.0,19322.64,28.57,69.9,137,126,145,71,69,0,0
+8867412183fffff,Barrio Santa Eduvigis,Sucre,Libertador,1,8343,131.12,21.72,8.21,1.2,10043.34,0.0,41.6,243,215,254,55,28,0,1
+8867412185fffff,El Araguaney (1),Sucre,Libertador,1,990,15.56,21.72,8.21,0.0,53382.0,71.43,,,,,,,0,0
+8867412187fffff,Casco de Tacagua,Sucre,Libertador,1,12121,190.47,21.72,8.21,0.83,10143.53,0.0,41.7,242,213,253,55,28,0,1
+8867412189fffff,La Toma,Sucre,Libertador,0,13,0.2,21.72,8.21,,,100.0,,,,,,,0,0
+886741218bfffff,Vuelta del Diablo,Sucre,Libertador,1,4560,71.68,21.72,8.21,0.0,8827.28,28.57,62.4,158,129,224,51,74,0,0
+886741218dfffff,Las Brujas,Sucre,Libertador,1,100,1.57,21.72,8.21,,,100.0,,,,,,,0,0
+8867412191fffff,Barrio 19 de Abril (1),Sucre,Libertador,1,6181,97.15,21.72,8.21,1.62,23720.39,0.0,52.0,185,122,211,76,28,0,1
+8867412193fffff,Barrio El Placer,Sucre,Libertador,1,18747,294.65,21.72,8.21,0.53,6116.94,0.0,32.5,314,297,317,37,28,0,1
+8867412195fffff,Barrio El Renacer,Sucre,Libertador,1,3084,48.47,21.72,8.21,0.0,100435.5,71.43,86.1,54,53,69,85,87,1,0
+8867412197fffff,Barrio Las Tunitas,Sucre,Libertador,1,19039,299.2,21.72,8.21,0.0,16104.23,0.0,48.3,205,152,223,68,28,0,0
+8867412199fffff,Barrio La Shell,Sucre,Libertador,1,1450,22.79,21.72,8.21,0.0,25086.95,71.43,72.9,127,108,140,77,69,0,0
+886741219bfffff,Barrio El Hueco,Sucre,Libertador,1,14043,220.75,21.72,8.21,0.71,9545.17,0.0,40.8,248,225,259,53,28,0,1
+886741219dfffff,Barrio 19 de Abril (2),Sucre,Libertador,1,5304,83.37,21.72,8.21,3.77,5356.41,0.0,29.4,340,325,340,31,28,0,2
+88674121a1fffff-0107,El Araguaney (2),El Junquito,Libertador,0,6,0.11,21.72,8.21,,,100.0,,,,,,,0,0
+88674121a1fffff-0121,El Araguaney (4),Sucre,Libertador,0,1,0.11,21.72,8.21,,,100.0,,,,,,,0,0
+88674121a3fffff-0107,Tacagua Vieja,El Junquito,Libertador,0,1,0.15,21.72,8.21,,,100.0,,,,,,,0,0
+88674121a3fffff-0121,Sector Gual y España (2),Sucre,Libertador,0,11,0.19,21.72,8.21,,,100.0,,,,,,,0,0
+88674121a5fffff,El Topo (3),El Junquito,Libertador,0,3,0.05,21.72,8.21,,,100.0,,,,,,,0,0
+88674121a7fffff,"El Junquito, outer area (26)",El Junquito,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+88674121a9fffff,El Araguaney (3),Sucre,Libertador,0,26,0.41,21.72,8.21,,,100.0,,,,,,,0,0
+88674121abfffff,Tacagua Vieja,Sucre,Libertador,1,1511,23.75,21.72,8.21,0.0,35588.0,57.14,73.5,122,91,154,81,66,0,0
+88674121adfffff-0107,El Topo (2),El Junquito,Libertador,0,6,0.2,21.72,8.21,,,100.0,,,,,,,0,0
+88674121adfffff-0121,El Topo (3),Sucre,Libertador,0,13,0.39,21.72,8.21,,,100.0,,,,,,,0,0
+88674121b1fffff,Barrio El Cardón (1),Sucre,Libertador,1,2448,38.46,21.72,8.21,0.0,,100.0,91.5,32,32,46,93,90,1,0
+88674121b3fffff,Barrio Los Ilustres,Sucre,Libertador,1,5974,93.85,21.72,8.21,0.0,50753.5,42.86,86.7,53,47,78,83,90,1,0
+88674121b5fffff,Barrio El Cardón (2),Sucre,Libertador,0,3,0.05,21.72,8.21,,,100.0,,,,,,,0,0
+88674121b7fffff,Nueva Tacagua,Sucre,Libertador,0,71,1.12,21.72,8.21,,,100.0,,,,,,,0,0
+88674121b9fffff,Barrio Alí Primera,Sucre,Libertador,1,5104,80.2,21.72,8.21,0.0,44297.97,71.43,89.5,41,19,80,83,96,1,0
+88674121bbfffff,Barrio Mulatal,Sucre,Libertador,1,5885,92.47,21.72,8.21,0.0,84017.33,57.14,90.0,36,23,68,85,95,1,0
+88674121bdfffff,Sector Gual y España (1),Sucre,Libertador,1,810,12.73,21.72,8.21,0.0,26691.0,42.86,,,,,,,0,0
+88674121c1fffff-0121,"Sucre, outer area (7)",Sucre,Libertador,0,4,0.08,21.72,8.21,,,100.0,,,,,,,0,0
+88674121c5fffff,"Sucre, outer area (5)",Sucre,Libertador,0,6,0.09,21.72,8.21,,,100.0,,,,,,,0,0
+88674121cbfffff-0121,"Sucre, outer area (9)",Sucre,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674121cdfffff-0121,"Sucre, outer area (10)",Sucre,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674121d1fffff,Vuelta del Cedro (2),Sucre,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+88674121d3fffff,Barrio La Chapa,Sucre,Libertador,0,4,0.06,21.72,8.21,,,100.0,,,,,,,0,0
+88674121d7fffff,Vuelta del Cedro (1),Sucre,Libertador,1,171,2.69,21.72,8.21,,8342.21,28.57,,,,,,,0,0
+88674121d9fffff-0121,"Sucre, outer area (11)",Sucre,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674121dbfffff-0121,Antiguo Barrio Marigüitar (3),Sucre,Libertador,0,6,0.11,21.72,8.21,,,100.0,,,,,,,0,0
+88674121e1fffff,Cerro Negro (3),Sucre,Libertador,0,58,0.91,21.72,8.21,,,100.0,,,,,,,0,0
+88674121e3fffff,El Araguaney (2),Sucre,Libertador,0,77,1.21,21.72,8.21,,,100.0,,,,,,,0,0
+88674121e5fffff,Cerro Negro (1),Sucre,Libertador,0,94,1.48,21.72,8.21,,,100.0,,,,,,,0,0
+88674121e7fffff,Cerro Negro (2),Sucre,Libertador,0,60,0.94,21.72,8.21,,,100.0,,,,,,,0,0
+8867412401fffff,Campo Claro,Leoncio Martínez,Sucre,1,2480,39.04,23.16,7.36,12.1,1647.9,0.0,14.7,460,460,460,1,28,0,3
+8867412403fffff,Los Ruices,Leoncio Martínez,Sucre,1,1511,23.79,23.16,7.36,0.0,4063.73,28.57,39.4,257,192,371,19,60,0,0
+8867412405fffff-1905,La Floresta (1),Leoncio Martínez,Sucre,1,849,19.37,23.16,7.36,0.0,2205.36,0.0,,,,,,,0,0
+8867412405fffff-0701,La Floresta,Chacao,Chacao,1,261,13.25,11.96,15.67,,6162.45,0.0,,,,,,,0,0
+8867412407fffff-0302,Caurimare (4),El Cafetal,Baruta,1,372,26.31,16.77,12.13,,15130.86,50.0,,,,,,,0,0
+8867412407fffff-1905,Santa Cecilia,Leoncio Martínez,Sucre,1,1208,24.46,23.16,7.36,0.0,2845.58,20.0,32.3,316,201,425,7,57,0,0
+8867412409fffff,Montecristo,Leoncio Martínez,Sucre,1,4263,67.12,23.16,7.36,7.04,2890.14,0.0,17.8,435,433,435,8,28,0,3
+886741240bfffff-1901,Los Cortijos,Petare,Sucre,1,132,66.68,23.16,7.36,,3238.31,0.0,,,,,,,0,1
+886741240bfffff-1905,Parcelamiento Don Bosco,Leoncio Martínez,Sucre,1,3866,62.83,23.16,7.36,0.0,3585.56,0.0,21.0,409,404,409,14,28,0,0
+886741240dfffff-1905,Santa Eduvigis (1),Leoncio Martínez,Sucre,1,3248,52.24,23.16,7.36,0.0,3220.25,0.0,19.5,420,416,420,11,28,0,0
+886741240dfffff-0701,Santa Eduvigis,Chacao,Chacao,0,48,35.78,11.96,15.67,,5489.57,0.0,,,,,,,0,0
+8867412411fffff,Buena Vista,Petare,Sucre,1,3150,49.59,23.16,7.36,6.35,3186.53,0.0,18.9,425,421,425,10,28,0,2
+8867412413fffff,Barrio Las Brisas,Petare,Sucre,1,4113,64.75,23.16,7.36,2.43,6096.9,0.0,32.4,315,298,318,37,28,0,1
+8867412415fffff-1901,La California Sur,Petare,Sucre,1,1464,28.85,23.16,7.36,0.0,4327.36,16.67,39.6,254,196,358,22,57,0,0
+8867412415fffff-1905,Los Ruices Sur (2),Leoncio Martínez,Sucre,1,348,27.21,23.16,7.36,,8859.29,0.0,,,,,,,0,0
+8867412417fffff,Urbanización Buena Vista,Petare,Sucre,1,4264,67.12,23.16,7.36,2.35,5150.47,0.0,28.7,346,333,346,29,28,0,1
+8867412419fffff,Campo Rico,Petare,Sucre,1,4722,74.35,23.16,7.36,2.12,4227.41,0.0,24.5,379,369,379,21,28,0,1
+886741241bfffff,Casco de Petare,Petare,Sucre,1,3178,50.04,23.16,7.36,6.29,5706.22,0.0,31.1,326,310,327,34,28,0,2
+886741241dfffff-1901,La California Norte,Petare,Sucre,1,3786,73.68,23.16,7.36,7.92,2201.32,0.0,15.8,451,451,451,3,28,0,3
+886741241dfffff-1905,Boleíta Sur (2),Leoncio Martínez,Sucre,1,843,69.47,23.16,7.36,11.86,2558.43,0.0,,,,,,,0,1
+8867412421fffff-0301,Las Mercedes (4),Baruta,Baruta,1,303,39.65,16.77,12.13,,,100.0,,,,,,,0,0
+8867412421fffff-0302,Lomas de Chuao,El Cafetal,Baruta,1,1644,67.85,16.77,12.13,0.0,5462.93,33.33,46.7,216,183,313,32,62,0,0
+8867412421fffff-0701,Estado Leal (2),Chacao,Chacao,1,1368,43.18,11.96,15.67,0.0,10533.88,33.33,58.7,170,170,199,57,60,0,0
+8867412423fffff,Santa Marta (1),El Cafetal,Baruta,1,3165,49.8,16.77,12.13,0.0,4184.99,0.0,24.3,381,372,381,20,28,0,0
+8867412425fffff-0301,Las Mercedes (1),Baruta,Baruta,1,2507,48.45,16.77,12.13,3.99,5060.88,0.0,28.3,349,336,349,28,28,0,1
+8867412425fffff-0701,El Retiro,Chacao,Chacao,1,624,52.79,11.96,15.67,0.0,4459.87,0.0,,,,,,,0,0
+8867412427fffff-0301,Las Mercedes (3),Baruta,Baruta,1,620,43.38,16.77,12.13,0.0,27753.43,50.0,,,,,,,0,0
+8867412427fffff-0303,San Román (1),Las Minas de Baruta,Baruta,1,3447,96.38,16.77,12.13,2.9,13876.71,0.0,47.3,211,164,229,66,28,0,1
+8867412427fffff-0302,Santa Marta (2),El Cafetal,Baruta,1,1003,74.27,16.77,12.13,0.0,13876.71,0.0,47.4,210,162,228,67,28,0,0
+8867412429fffff,Barrio La Cruz,Chacao,Chacao,1,2497,39.3,11.96,15.67,4.0,3155.18,0.0,18.6,428,424,428,9,28,0,1
+886741242bfffff-0302,Chuao,El Cafetal,Baruta,1,1525,38.04,16.77,12.13,13.11,3641.95,0.0,21.6,403,396,403,15,28,0,2
+886741242bfffff-1905,Chuao,Leoncio Martínez,Sucre,1,295,35.24,23.16,7.36,,3641.95,0.0,,,,,,,0,0
+886741242bfffff-0701,Chuao,Chacao,Chacao,1,365,24.21,11.96,15.67,,3641.95,0.0,,,,,,,0,0
+886741242dfffff,Estado Leal (1),Chacao,Chacao,1,4585,72.15,11.96,15.67,4.36,2333.67,0.0,16.2,448,448,448,4,28,0,2
+8867412431fffff,Caurimare (2),El Cafetal,Baruta,1,2951,46.44,16.77,12.13,0.0,7988.71,14.29,53.4,182,177,241,48,59,0,0
+8867412433fffff,El Cafetal (1),El Cafetal,Baruta,1,3735,58.77,16.77,12.13,5.35,3479.91,0.0,20.5,413,409,413,13,28,0,2
+8867412435fffff,San Luis,El Cafetal,Baruta,1,1709,26.89,16.77,12.13,5.85,5829.08,0.0,31.6,321,305,323,35,28,0,1
+8867412437fffff,Santa Paula,El Cafetal,Baruta,1,2708,42.61,16.77,12.13,3.69,5392.65,0.0,29.6,338,322,338,31,28,0,1
+8867412439fffff-0302,Caurimare (3),El Cafetal,Baruta,1,2818,53.36,16.77,12.13,0.0,,100.0,93.5,24,24,37,95,92,1,0
+8867412439fffff-1905,Los Ruices Sur (1),Leoncio Martínez,Sucre,1,472,49.54,23.16,7.36,,,100.0,,,,,,,0,0
+886741243bfffff-0302,El Cafetal (2),El Cafetal,Baruta,1,1512,41.4,16.77,12.13,0.0,8311.91,33.33,54.8,174,174,236,48,61,0,0
+886741243bfffff-1901,Colinas de Los Ruices,Petare,Sucre,1,1102,40.78,23.16,7.36,0.0,17300.44,50.0,65.8,148,136,175,70,62,0,0
+886741243dfffff,Caurimare (1),El Cafetal,Baruta,1,3216,50.61,16.77,12.13,0.0,4464.36,0.0,25.5,371,361,371,23,28,0,0
+8867412441fffff,Colinas de Los Chorros (1),Leoncio Martínez,Sucre,1,1389,21.87,23.16,7.36,0.0,,100.0,82.8,71,53,106,89,77,0,0
+8867412443fffff,Los Chorros,Leoncio Martínez,Sucre,1,2521,39.7,23.16,7.36,3.97,5387.62,0.0,29.5,339,324,339,31,28,0,1
+8867412445fffff-1905,Santa María,Leoncio Martínez,Sucre,1,717,49.11,23.16,7.36,0.0,,100.0,,,,,,,0,0
+8867412445fffff-0701,Santa María,Chacao,Chacao,1,1645,33.63,11.96,15.67,0.0,11709.35,40.0,62.4,159,158,179,61,64,0,0
+8867412447fffff,Barrio Agua de Maíz,Leoncio Martínez,Sucre,1,4770,75.25,23.16,7.36,0.0,5663.0,14.29,48.7,202,172,304,33,64,0,0
+886741244bfffff,Colinas de Los Chorros (2),Leoncio Martínez,Sucre,1,561,8.84,23.16,7.36,0.0,24341.76,57.14,,,,,,,0,0
+8867412451fffff-1901,Horizonte,Petare,Sucre,1,15148,278.73,23.16,7.36,0.66,10961.46,0.0,43.1,234,200,245,58,28,0,1
+8867412451fffff-1905,Horizonte,Leoncio Martínez,Sucre,1,2405,262.84,23.16,7.36,0.0,7832.51,0.0,37.6,270,248,277,47,28,0,0
+8867412453fffff,La Urbina,Petare,Sucre,1,14050,221.27,23.16,7.36,1.42,6279.47,0.0,33.3,307,289,311,38,28,0,2
+8867412455fffff,Boleíta Norte,Leoncio Martínez,Sucre,1,8690,136.98,23.16,7.36,1.15,5109.96,0.0,28.6,347,334,347,29,28,0,1
+8867412457fffff-1901,El Marqués Sur,Petare,Sucre,1,11115,261.0,23.16,7.36,0.9,4361.45,0.0,25.1,375,365,375,22,28,0,1
+8867412457fffff-1905,Boleíta Sur (1),Leoncio Martínez,Sucre,1,5152,246.26,23.16,7.36,1.94,3467.2,0.0,20.4,414,410,414,13,28,0,1
+8867412459fffff,El Marqués Norte (2),Petare,Sucre,1,537,8.53,23.16,7.36,0.0,15230.33,28.57,,,,,,,0,0
+886741245bfffff,El Marqués Norte (1),Petare,Sucre,1,13214,208.13,23.16,7.36,1.51,10253.46,0.0,41.9,241,212,252,56,28,0,2
+886741245dfffff,El Rosario (1),Leoncio Martínez,Sucre,1,7947,126.23,23.16,7.36,1.26,7624.85,0.0,37.0,275,253,282,46,28,0,1
+8867412461fffff,Altamira (1),Chacao,Chacao,1,3787,59.61,11.96,15.67,5.28,1696.85,0.0,14.9,458,458,458,2,28,0,2
+8867412463fffff-1905,La Floresta (2),Leoncio Martínez,Sucre,1,216,98.31,23.16,7.36,,5935.54,0.0,,,,,,,0,0
+8867412463fffff-0701,Barrio Bello Campo,Chacao,Chacao,1,4130,67.34,11.96,15.67,4.84,2121.95,0.0,15.6,452,452,452,3,28,0,2
+8867412465fffff,El Pedregal (2),Chacao,Chacao,1,3700,58.23,11.96,15.67,2.7,2702.32,0.0,17.1,440,438,440,6,28,0,1
+8867412467fffff,Chacao,Chacao,Chacao,1,6906,108.69,11.96,15.67,8.69,1203.75,0.0,14.5,462,462,462,1,28,0,6
+8867412469fffff,Altamira (2),Chacao,Chacao,1,2522,39.71,11.96,15.67,3.97,3985.74,0.0,23.0,392,383,392,18,28,0,1
+886741246bfffff-1905,Santa Eduvigis (2),Leoncio Martínez,Sucre,1,754,78.33,23.16,7.36,13.26,4821.65,0.0,,,,,,,0,1
+886741246bfffff-0701,Los Palos Grandes,Chacao,Chacao,1,2890,53.62,11.96,15.67,3.46,3268.49,0.0,19.6,419,415,419,11,28,0,1
+886741246dfffff,El Pedregal (1),Chacao,Chacao,1,4317,67.96,11.96,15.67,0.0,9107.58,42.86,67.4,144,84,216,52,83,0,0
+8867412481fffff,Las Canteras (1),El Hatillo,El Hatillo,1,1340,21.09,17.47,11.11,0.0,,100.0,81.8,76,55,112,88,75,0,0
+8867412483fffff,Caserío Los Naranjos (3),El Hatillo,El Hatillo,1,192,3.02,17.47,11.11,,,100.0,,,,,,,0,0
+8867412485fffff,Las Canteras (6),El Hatillo,El Hatillo,0,29,0.46,17.47,11.11,,,100.0,,,,,,,0,0
+8867412487fffff,Urbanización El Parque (3),El Hatillo,El Hatillo,1,130,2.05,17.47,11.11,,,100.0,,,,,,,0,0
+8867412489fffff-0901,Las Canteras (3),El Hatillo,El Hatillo,1,368,11.53,17.47,11.11,,,100.0,,,,,,,0,0
+8867412489fffff-1901,Las Canteras (2),Petare,Sucre,1,496,15.69,23.16,7.36,,,100.0,,,,,,,0,0
+886741248bfffff,Caserío Los Naranjos (1),El Hatillo,El Hatillo,1,555,8.74,17.47,11.11,0.0,,100.0,,,,,,,0,0
+886741248dfffff-0901,Las Canteras (2),El Hatillo,El Hatillo,1,438,7.23,17.47,11.11,,,100.0,,,,,,,0,0
+886741248dfffff-1901,Las Canteras (3),Petare,Sucre,0,29,9.69,23.16,7.36,,,100.0,,,,,,,0,0
+8867412491fffff,Caserío Los Naranjos (5),El Hatillo,El Hatillo,0,13,0.2,17.47,11.11,,,100.0,,,,,,,0,0
+8867412493fffff,Caicaguana (3),El Hatillo,El Hatillo,0,84,1.32,17.47,11.11,,,100.0,,,,,,,0,0
+8867412495fffff,Loma Linda (4),El Hatillo,El Hatillo,0,14,0.22,17.47,11.11,,,100.0,,,,,,,0,0
+8867412497fffff,Loma Linda (3),El Hatillo,El Hatillo,1,133,2.09,17.47,11.11,,,100.0,,,,,,,0,0
+8867412499fffff-0901,Caserío Los Naranjos (6),El Hatillo,El Hatillo,0,7,0.3,17.47,11.11,,,100.0,,,,,,,0,0
+8867412499fffff-1904,Caserío Los Naranjos (1),La Dolorita,Sucre,0,7,0.18,23.16,7.36,,,100.0,,,,,,,0,0
+886741249bfffff-0901,"El Hatillo, outer area (4)",El Hatillo,El Hatillo,0,26,0.51,17.47,11.11,,,100.0,,,,,,,0,0
+886741249bfffff-1904,"La Dolorita, outer area (4)",La Dolorita,Sucre,0,4,0.32,23.16,7.36,,,100.0,,,,,,,0,0
+886741249dfffff,Caserío Los Naranjos (4),El Hatillo,El Hatillo,0,47,0.74,17.47,11.11,,,100.0,,,,,,,0,0
+88674124a1fffff,Alto Hatillo (2),El Hatillo,El Hatillo,1,528,8.31,17.47,11.11,0.0,,100.0,,,,,,,0,0
+88674124a3fffff,La Lagunita (1),El Hatillo,El Hatillo,1,1388,21.84,17.47,11.11,0.0,4759.0,42.86,43.9,230,179,342,25,63,0,0
+88674124a5fffff,Alto Hatillo (1),El Hatillo,El Hatillo,1,1262,19.85,17.47,11.11,0.0,,100.0,79.7,88,62,127,87,72,0,0
+88674124a7fffff,El Arroyo (1),El Hatillo,El Hatillo,1,1626,25.58,17.47,11.11,0.0,4942.94,28.57,44.2,227,188,331,28,61,0,0
+88674124a9fffff,El Solar de El Hatillo (2),El Hatillo,El Hatillo,1,141,2.22,17.47,11.11,,,100.0,,,,,,,0,0
+88674124abfffff,El Solar de El Hatillo (1),El Hatillo,El Hatillo,1,405,6.37,17.47,11.11,,,100.0,,,,,,,0,0
+88674124adfffff,El Solar de El Hatillo (3),El Hatillo,El Hatillo,0,42,0.66,17.47,11.11,,,100.0,,,,,,,0,0
+88674124b1fffff,Lomas de La Lagunita (1),El Hatillo,El Hatillo,1,1134,17.84,17.47,11.11,0.0,3342.56,28.57,35.2,292,196,407,12,59,0,0
+88674124b3fffff,Lomas de La Lagunita (2),El Hatillo,El Hatillo,1,952,14.98,17.47,11.11,0.0,2703.0,14.29,,,,,,,0,0
+88674124b5fffff,La Lagunita (2),El Hatillo,El Hatillo,1,916,14.41,17.47,11.11,0.0,3807.2,28.57,,,,,,,0,0
+88674124b7fffff,Lomas de La Lagunita (3),El Hatillo,El Hatillo,1,160,2.52,17.47,11.11,,16218.0,85.71,,,,,,,0,0
+88674124b9fffff,Urbanización El Parque (2),El Hatillo,El Hatillo,1,721,11.35,17.47,11.11,0.0,,100.0,,,,,,,0,0
+88674124bbfffff,Loma Linda (2),El Hatillo,El Hatillo,1,612,9.63,17.47,11.11,16.34,2316.86,0.0,,,,,,,0,1
+88674124bdfffff,Urbanización El Parque (1),El Hatillo,El Hatillo,1,1110,17.46,17.47,11.11,9.01,2719.43,0.0,17.2,439,437,439,6,28,0,1
+88674124c1fffff,El Tanque (1),Petare,Sucre,1,8560,134.77,23.16,7.36,0.0,17520.76,0.0,49.2,200,146,219,70,28,0,0
+88674124c3fffff,Carpintero (2),Petare,Sucre,1,4954,78.03,23.16,7.36,0.0,55898.0,42.86,85.1,61,60,75,84,86,1,0
+88674124c5fffff,El Llanito (2),Petare,Sucre,1,4212,66.31,23.16,7.36,2.37,6817.03,0.0,34.8,296,273,300,42,28,0,1
+88674124c7fffff,Las Canteras (1),Petare,Sucre,1,5497,87.0,23.16,7.36,0.0,21605.75,42.86,81.5,79,54,114,74,89,0,0
+88674124c9fffff-1904,Valle Alto (2),La Dolorita,Sucre,1,350,46.65,23.16,7.36,,23038.86,0.0,,,,,,,0,0
+88674124c9fffff-1901,El Tanque (2),Petare,Sucre,1,5553,99.16,23.16,7.36,0.0,18760.38,14.29,68.3,141,130,156,71,66,0,0
+88674124cbfffff-1904,El Puente,La Dolorita,Sucre,1,1320,169.34,23.16,7.36,0.0,31941.71,0.0,53.9,179,106,207,80,28,0,0
+88674124cbfffff-1901,Carpintero (1),Petare,Sucre,1,20090,360.61,23.16,7.36,0.5,31941.71,0.0,53.8,180,107,208,79,28,0,1
+88674124cdfffff,El Llanito (1),Petare,Sucre,1,6007,94.58,23.16,7.36,0.0,7142.39,14.29,54.8,175,160,255,43,66,0,0
+88674124d1fffff-0901,San Blas (2),El Hatillo,El Hatillo,0,5,0.11,17.47,11.11,,,100.0,,,,,,,0,0
+88674124d1fffff-1904,San Blas (4),La Dolorita,Sucre,0,1,0.06,23.16,7.36,,,100.0,,,,,,,0,0
+88674124d1fffff-1901,San Blas (3),Petare,Sucre,0,0,0.0,23.16,7.36,,,,,,,,,,0,0
+88674124d3fffff,"La Dolorita, outer area (2)",La Dolorita,Sucre,0,57,0.9,23.16,7.36,,,100.0,,,,,,,0,0
+88674124d5fffff-0901,Caserío Los Naranjos (2),El Hatillo,El Hatillo,1,322,5.67,17.47,11.11,,,100.0,,,,,,,0,0
+88674124d5fffff-1901,"Petare, outer area (1)",Petare,Sucre,0,52,7.68,23.16,7.36,,,100.0,,,,,,,0,0
+88674124d7fffff-0901,Caserío Los Naranjos (7),El Hatillo,El Hatillo,0,7,0.12,17.47,11.11,,,100.0,,,,,,,0,0
+88674124d7fffff-1904,Caserío Los Naranjos (2),La Dolorita,Sucre,0,1,0.16,23.16,7.36,,,100.0,,,,,,,0,0
+88674124d9fffff-1904,San Blas (3),La Dolorita,Sucre,1,803,23.53,23.16,7.36,0.0,18501.1,50.0,,,,,,,0,0
+88674124d9fffff-1901,San Blas (2),Petare,Sucre,1,1474,50.18,23.16,7.36,0.0,27751.64,66.67,72.7,129,104,147,78,68,0,0
+88674124dbfffff,"La Dolorita, outer area (3)",La Dolorita,Sucre,0,22,0.35,23.16,7.36,,,100.0,,,,,,,0,0
+88674124ddfffff-0901,San Blas (1),El Hatillo,El Hatillo,1,625,49.95,17.47,11.11,0.0,,100.0,,,,,,,0,0
+88674124ddfffff-1901,San Blas (1),Petare,Sucre,1,3462,67.89,23.16,7.36,0.0,,100.0,96.3,15,15,18,97,96,1,0
+88674124e1fffff-0901,Santa Clara,El Hatillo,El Hatillo,1,185,22.27,17.47,11.11,,,100.0,,,,,,,0,0
+88674124e1fffff-0302,Santa Clara (2),El Cafetal,Baruta,1,342,30.75,16.77,12.13,,,100.0,,,,,,,0,0
+88674124e1fffff-1901,Urbanización Terepaima (2),Petare,Sucre,1,1337,30.31,23.16,7.36,0.0,,100.0,81.4,80,57,116,88,75,0,0
+88674124e3fffff,Las Canteras (4),El Hatillo,El Hatillo,1,112,1.77,17.47,11.11,,,100.0,,,,,,,0,0
+88674124e5fffff-0901,Los Pomelos,El Hatillo,El Hatillo,1,609,24.08,17.47,11.11,0.0,15755.9,50.0,,,,,,,0,0
+88674124e5fffff-0302,Santa Clara (1),El Cafetal,Baruta,1,1239,33.25,16.77,12.13,0.0,9847.44,20.0,55.9,172,172,211,54,58,0,0
+88674124e7fffff-0901,Lomas del Sol (3),El Hatillo,El Hatillo,1,864,16.78,17.47,11.11,0.0,,100.0,,,,,,,0,0
+88674124e7fffff-0302,Los Pomelos (2),El Cafetal,Baruta,0,41,23.35,16.77,12.13,,,100.0,,,,,,,0,0
+88674124e7fffff-1901,Los Pomelos,Petare,Sucre,1,235,22.79,23.16,7.36,,,100.0,,,,,,,0,0
+88674124e9fffff,Urbanización Terepaima (1),Petare,Sucre,1,3166,49.83,23.16,7.36,0.0,11998.41,28.57,64.8,153,149,174,63,67,0,0
+88674124ebfffff-0901,Las Canteras (5),El Hatillo,El Hatillo,0,93,14.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674124ebfffff-1901,Urbanización Terepaima (3),Petare,Sucre,1,1088,19.12,23.16,7.36,0.0,28807.67,57.14,70.6,134,103,163,78,63,0,0
+88674124edfffff-0302,Santa Ana,El Cafetal,Baruta,1,1253,46.86,16.77,12.13,0.0,4879.63,0.0,27.6,353,340,353,27,28,0,0
+88674124edfffff-1901,Santa Ana,Petare,Sucre,1,1697,46.12,23.16,7.36,0.0,12364.3,25.0,61.6,162,158,187,64,60,0,0
+8867412501fffff,Ciudad Universitaria (1),San Pedro,Libertador,1,906,14.25,21.72,8.21,22.08,954.98,0.0,,,,,,,0,2
+8867412503fffff-0301,Los Chaguaramos,Baruta,Baruta,1,1760,104.02,16.77,12.13,5.68,1683.64,0.0,14.8,459,459,459,2,28,0,1
+8867412503fffff-0118,Los Chaguaramos (1),San Pedro,Libertador,1,1108,23.74,21.72,8.21,27.08,859.09,0.0,14.2,465,465,465,0,28,0,3
+8867412505fffff,Colinas de Las Acacias (2),San Pedro,Libertador,1,892,14.03,21.72,8.21,0.0,1725.82,0.0,,,,,,,0,0
+8867412507fffff,Valle Abajo,San Pedro,Libertador,1,1312,20.63,21.72,8.21,15.24,768.87,0.0,14.1,466,466,466,0,28,0,2
+8867412509fffff-0118,Ciudad Universitaria (2),San Pedro,Libertador,1,231,8.53,21.72,8.21,,4373.52,0.0,,,,,,,0,0
+8867412509fffff-0109,Los Caobos (2),El Recreo,Libertador,1,2242,61.45,21.72,8.21,4.46,6253.61,0.0,33.2,308,290,312,38,28,0,1
+886741250bfffff-0301,Bello Monte (1),Baruta,Baruta,1,2045,84.04,16.77,12.13,0.0,2065.6,0.0,15.4,454,454,454,3,28,0,0
+886741250bfffff-0118,Los Chaguaramos (2),San Pedro,Libertador,1,447,19.19,21.72,8.21,,1517.69,0.0,,,,,,,0,0
+886741250bfffff-0109,Sabana Grande (2),El Recreo,Libertador,1,2205,138.31,21.72,8.21,4.54,2460.92,0.0,16.6,445,444,445,5,28,0,1
+886741250dfffff-0118,Ciudad Universitaria (3),San Pedro,Libertador,0,28,0.56,21.72,8.21,,9366.53,20.0,,,,,,,0,0
+886741250dfffff-0114,Guaicaipuro Sur,San Agustín,Libertador,0,28,5.17,21.72,8.21,,8662.2,0.0,,,,,,,0,0
+886741250dfffff-0109,Quebrada Honda,El Recreo,Libertador,0,31,4.01,21.72,8.21,,10666.66,0.0,,,,,,,0,0
+8867412511fffff,Valle Arriba (3),Baruta,Baruta,1,3573,56.2,16.77,12.13,0.0,51139.28,85.71,88.7,43,30,76,83,94,1,0
+8867412513fffff,Colinas de Valle Arriba,Baruta,Baruta,1,3325,52.3,16.77,12.13,0.0,12127.95,28.57,65.4,150,148,169,63,68,0,0
+8867412515fffff-0301,Valle Arriba (2),Baruta,Baruta,1,5469,93.38,16.77,12.13,0.0,9697.34,66.67,75.2,112,25,204,54,97,0,0
+8867412515fffff-0118,Lomas de Los Campitos (3),San Pedro,Libertador,1,107,21.31,21.72,8.21,,,100.0,,,,,,,0,0
+8867412517fffff,La Alameda,Baruta,Baruta,1,4680,73.6,16.77,12.13,0.0,86484.33,85.71,91.2,33,14,65,85,97,1,0
+8867412519fffff,Valle Arriba (1),Baruta,Baruta,1,6016,94.64,16.77,12.13,3.32,4472.69,0.0,25.7,369,359,369,23,28,0,2
+886741251bfffff,Las Mercedes (2),Baruta,Baruta,1,2349,37.2,16.77,12.13,0.0,22131.39,57.14,75.1,115,113,120,75,75,0,0
+886741251dfffff,Colinas de Bello Monte,Baruta,Baruta,1,7336,115.39,16.77,12.13,1.36,3970.65,0.0,22.7,395,388,395,17,28,0,1
+8867412521fffff-0118,Prado de María,San Pedro,Libertador,1,162,14.1,21.72,8.21,,1787.09,0.0,,,,,,,0,0
+8867412521fffff-0119,Prado de María,Santa Rosalía,Libertador,1,6983,133.97,21.72,8.21,7.16,2642.34,0.0,16.9,442,440,442,6,28,0,5
+8867412523fffff-0110,Barrio Las Casitas,El Valle,Libertador,1,6985,198.14,21.72,8.21,0.0,4805.52,0.0,27.2,357,346,357,26,28,0,0
+8867412523fffff-0119,Barrio Los Postes,Santa Rosalía,Libertador,1,8216,293.06,21.72,8.21,1.22,3021.34,0.0,18.1,433,431,433,8,28,0,1
+8867412525fffff,Barrio Los Alpes,Santa Rosalía,Libertador,1,11519,181.06,21.72,8.21,4.34,3194.73,0.0,19.1,423,419,423,10,28,0,5
+8867412527fffff-0110,Barrio Cañicito,El Valle,Libertador,1,1469,161.05,21.72,8.21,0.0,7008.02,0.0,35.4,290,268,295,43,28,0,0
+8867412527fffff-0119,Santa Rosalía,Santa Rosalía,Libertador,1,12982,238.21,21.72,8.21,2.31,3611.8,0.0,21.3,406,400,406,14,28,0,3
+8867412529fffff-0118,Colinas de Las Acacias (1),San Pedro,Libertador,1,1302,23.9,21.72,8.21,15.36,3523.31,0.0,20.6,412,408,412,13,28,0,2
+8867412529fffff-0114,San Agustín Sur,San Agustín,Libertador,1,2008,220.25,21.72,8.21,0.0,3203.55,0.0,19.4,421,417,421,11,28,0,0
+886741252bfffff-0118,Las Acacias,San Pedro,Libertador,1,1171,19.08,21.72,8.21,17.08,1912.61,0.0,15.3,455,455,455,2,28,0,2
+886741252bfffff-0119,Los Rosales,Santa Rosalía,Libertador,1,404,181.1,21.72,8.21,,1654.5,0.0,,,,,,,0,1
+886741252dfffff-0118,Barrio Buenos Aires,San Pedro,Libertador,1,373,28.84,21.72,8.21,,7735.45,0.0,,,,,,,0,0
+886741252dfffff-0119,Barrio San Miguel,Santa Rosalía,Libertador,1,11860,273.87,21.72,8.21,0.84,4605.33,0.0,26.2,365,354,365,24,28,0,1
+886741252dfffff-0108,Barrio Turiamo,El Paraíso,Libertador,1,921,150.39,21.72,8.21,0.0,5495.81,0.0,,,,,,,0,0
+8867412531fffff-0301,Lomas de Los Campitos (2),Baruta,Baruta,1,189,46.66,16.77,12.13,,7750.43,0.0,,,,,,,0,0
+8867412531fffff-0118,Lomas de Los Campitos (1),San Pedro,Libertador,1,412,10.67,21.72,8.21,,5571.7,0.0,,,,,,,0,0
+8867412531fffff-0110,Santa Mónica,El Valle,Libertador,1,1433,68.44,21.72,8.21,0.0,11757.4,50.0,63.0,157,155,177,61,65,0,0
+8867412533fffff,Cumbres de Curumo (1),Baruta,Baruta,1,4804,75.53,16.77,12.13,2.08,7750.43,0.0,37.3,272,250,279,46,28,0,1
+8867412535fffff,San Antonio (1),El Valle,Libertador,1,6951,109.27,21.72,8.21,0.0,13357.75,14.29,66.8,147,144,156,66,68,0,0
+8867412537fffff-0301,Cumbres de Curumo (3),Baruta,Baruta,1,196,11.16,16.77,12.13,,7750.43,0.0,,,,,,,0,0
+8867412537fffff-0110,Cumbres de Curumo,El Valle,Libertador,1,756,16.43,21.72,8.21,0.0,19376.07,60.0,,,,,,,0,0
+8867412539fffff,Santa Mónica (1),San Pedro,Libertador,1,1599,25.23,21.72,8.21,0.0,2184.08,14.29,30.1,333,203,445,3,57,0,0
+886741253bfffff-0301,Lomas de Los Campitos (1),Baruta,Baruta,1,2831,58.15,16.77,12.13,0.0,19376.07,60.0,76.1,109,90,129,71,81,0,0
+886741253bfffff-0118,Lomas de Los Campitos (2),San Pedro,Libertador,1,198,13.28,21.72,8.21,,,100.0,,,,,,,0,0
+886741253dfffff-0118,Santa Mónica (2),San Pedro,Libertador,1,671,14.79,21.72,8.21,14.9,2399.67,0.0,,,,,,,0,1
+886741253dfffff-0110,San Antonio (2),El Valle,Libertador,1,1734,95.07,21.72,8.21,0.0,4644.01,0.0,26.5,363,352,363,25,28,0,0
+8867412541fffff,Pinto Salinas,El Recreo,Libertador,1,9506,149.56,21.72,8.21,0.0,12791.59,14.29,70.0,136,118,163,64,76,0,0
+8867412543fffff,Los Caobos (1),El Recreo,Libertador,1,9875,155.36,21.72,8.21,0.0,5203.64,0.0,28.9,344,330,344,30,28,0,0
+8867412545fffff-0103,Sarría,Candelaria,Libertador,1,8374,389.97,21.72,8.21,2.39,5550.08,0.0,30.2,332,317,333,32,28,0,2
+8867412545fffff-0109,Guaicaipuro,El Recreo,Libertador,1,4108,160.36,21.72,8.21,0.0,4849.74,0.0,27.3,356,344,356,26,28,0,0
+8867412545fffff-0115,Sarría,San Bernardino,Libertador,1,2071,125.68,21.72,8.21,4.83,4789.2,0.0,26.8,361,350,361,25,28,0,1
+8867412547fffff,Santa Rosa,El Recreo,Libertador,1,8011,126.02,21.72,8.21,1.25,9600.53,0.0,40.9,247,223,258,54,28,0,1
+8867412549fffff,Simón Rodríguez (2),El Recreo,Libertador,1,439,6.91,21.72,8.21,,24368.56,42.86,,,,,,,0,0
+886741254bfffff,Alta Florida (1),El Recreo,Libertador,1,8778,138.12,21.72,8.21,1.14,5097.14,14.29,50.3,192,139,323,29,72,0,1
+886741254dfffff-0103,Simón Rodríguez,Candelaria,Libertador,1,1300,162.81,21.72,8.21,0.0,6781.47,0.0,34.7,297,275,301,41,28,0,0
+886741254dfffff-0109,Simón Rodríguez (1),El Recreo,Libertador,1,1198,67.02,21.72,8.21,8.35,7785.79,0.0,37.5,271,249,278,47,28,0,1
+886741254dfffff-0115,Simón Rodríguez,San Bernardino,Libertador,1,1981,52.55,21.72,8.21,0.0,7342.77,0.0,36.3,283,261,288,45,28,0,0
+8867412551fffff-0701,El Bosque,Chacao,Chacao,1,3706,134.7,11.96,15.67,2.7,7386.94,0.0,36.6,279,259,286,45,28,0,1
+8867412551fffff-0109,Las Delicias,El Recreo,Libertador,1,7346,203.82,21.72,8.21,0.0,3944.37,0.0,22.5,397,390,397,17,28,0,0
+8867412553fffff-0301,El Rosal,Baruta,Baruta,1,499,63.97,16.77,12.13,,2370.98,0.0,,,,,,,0,0
+8867412553fffff-0701,El Rosal,Chacao,Chacao,1,3880,69.59,11.96,15.67,2.58,2696.47,0.0,17.0,441,439,441,6,28,0,1
+8867412555fffff,Sabana Grande (1),El Recreo,Libertador,1,11444,180.04,21.72,8.21,4.37,3039.71,0.0,18.3,431,429,431,8,28,0,5
+8867412557fffff-0301,Bello Monte (2),Baruta,Baruta,1,1961,100.43,16.77,12.13,5.1,3396.33,0.0,20.1,415,411,415,12,28,0,1
+8867412557fffff-0109,Bello Monte,El Recreo,Libertador,1,7147,165.36,21.72,8.21,2.8,3109.11,0.0,18.5,429,426,429,9,28,0,2
+8867412559fffff-0701,Country Club,Chacao,Chacao,1,1189,43.08,11.96,15.67,8.41,4375.01,0.0,25.3,373,363,373,22,28,0,1
+8867412559fffff-0109,Chapellín,El Recreo,Libertador,1,2343,65.18,21.72,8.21,0.0,3549.07,0.0,20.8,411,406,411,13,28,0,0
+886741255bfffff,Campo Alegre,Chacao,Chacao,1,3567,56.13,11.96,15.67,5.61,2339.42,0.0,16.3,447,447,447,5,28,0,2
+886741255dfffff,La Florida,El Recreo,Libertador,1,10969,172.59,21.72,8.21,5.47,2530.83,0.0,16.8,443,442,443,5,28,0,6
+8867412561fffff-0114,San Agustín Norte (2),San Agustín,Libertador,1,5325,237.2,21.72,8.21,3.76,4373.21,0.0,25.2,374,364,374,22,28,0,2
+8867412561fffff-0103,La Candelaria (1),Candelaria,Libertador,1,17008,450.82,21.72,8.21,1.18,4179.05,0.0,24.2,382,373,382,20,28,0,2
+8867412561fffff-0105,San Agustín Norte,Catedral,Libertador,1,444,145.48,21.72,8.21,,2658.99,0.0,,,,,,,0,1
+8867412563fffff-0118,Hornos de Cal,San Pedro,Libertador,1,222,23.87,21.72,8.21,,7724.06,0.0,,,,,,,0,0
+8867412563fffff-0114,Hornos de Cal,San Agustín,Libertador,1,11929,219.73,21.72,8.21,1.68,5603.88,0.0,30.5,330,315,331,33,28,0,2
+8867412565fffff-0119,Quinta Crespo,Santa Rosalía,Libertador,1,3253,229.1,21.72,8.21,6.15,2738.55,0.0,17.4,437,435,437,7,28,0,2
+8867412565fffff-0120,El Silencio (1),Santa Teresa,Libertador,1,7654,330.71,21.72,8.21,7.84,3100.12,0.0,18.4,430,427,430,9,28,0,6
+8867412565fffff-0105,El Silencio (1),Catedral,Libertador,1,3479,136.54,21.72,8.21,5.75,2483.02,0.0,16.7,444,443,444,5,28,0,2
+8867412567fffff-0114,San Agustín Norte (1),San Agustín,Libertador,1,8919,219.22,21.72,8.21,2.24,4875.08,0.0,27.5,354,341,354,27,28,0,2
+8867412567fffff-0119,Puente Hierro,Santa Rosalía,Libertador,1,5126,225.75,21.72,8.21,1.95,3617.03,0.0,21.5,404,397,404,15,28,0,1
+8867412569fffff-0103,La Candelaria (2),Candelaria,Libertador,1,13825,542.83,21.72,8.21,1.45,5494.99,0.0,30.0,335,319,335,32,28,0,2
+8867412569fffff-0115,San Bernardino (2),San Bernardino,Libertador,1,5042,174.99,21.72,8.21,3.97,6465.01,0.0,33.7,306,287,310,39,28,0,2
+8867412569fffff-0116,San José (2),San José,Libertador,1,4139,445.25,21.72,8.21,0.0,6659.18,0.0,34.3,301,281,305,40,28,0,0
+886741256bfffff-0114,El Conde,San Agustín,Libertador,1,4978,224.3,21.72,8.21,0.0,5542.59,0.0,30.1,334,318,334,32,28,0,0
+886741256bfffff-0103,La Candelaria (3),Candelaria,Libertador,1,13356,426.37,21.72,8.21,2.25,4381.69,0.0,25.4,372,362,372,23,28,0,3
+886741256bfffff-0109,Guaicaipuro Sur,El Recreo,Libertador,1,1665,175.43,21.72,8.21,6.01,4794.7,0.0,27.0,359,348,359,26,28,0,1
+886741256dfffff-0103,La Candelaria (4),Candelaria,Libertador,1,3484,445.85,21.72,8.21,0.0,3600.54,0.0,21.2,407,401,407,14,28,0,0
+886741256dfffff-0116,San José (3),San José,Libertador,1,2291,365.73,21.72,8.21,4.36,4794.77,0.0,27.1,358,347,358,26,28,0,1
+886741256dfffff-0105,El Silencio (2),Catedral,Libertador,1,2401,143.92,21.72,8.21,8.33,2831.43,0.0,17.6,436,434,436,7,28,0,2
+886741256dfffff-0101,Altagracia (2),Altagracia,Libertador,1,12187,371.28,21.72,8.21,4.1,3806.98,0.0,21.9,401,394,401,16,28,0,5
+8867412581fffff-0301,La Tahona (2),Baruta,Baruta,1,1259,24.14,16.77,12.13,0.0,3167.24,0.0,18.7,427,423,427,9,28,0,0
+8867412581fffff-0303,La Tahona,Las Minas de Baruta,Baruta,1,614,53.65,16.77,12.13,0.0,,100.0,,,,,,,0,0
+8867412583fffff,La Tahona (1),Baruta,Baruta,1,1420,22.33,16.77,12.13,7.04,2259.44,0.0,15.9,450,450,450,4,28,0,1
+8867412585fffff,Zona Industrial La Trinidad (1),Baruta,Baruta,1,2214,34.81,16.77,12.13,13.55,2078.04,0.0,15.5,453,453,453,3,28,0,3
+8867412587fffff,La Trinidad (1),Baruta,Baruta,1,2269,35.67,16.77,12.13,8.81,1263.76,0.0,14.6,461,461,461,1,28,0,2
+8867412589fffff-0301,Vizcaya,Baruta,Baruta,1,310,14.89,16.77,12.13,,6347.01,0.0,,,,,,,0,0
+8867412589fffff-0303,Los Samanes (2),Las Minas de Baruta,Baruta,1,1408,33.13,16.77,12.13,7.1,5426.09,0.0,29.7,337,321,337,31,28,0,1
+886741258bfffff-0901,Los Naranjos (4),El Hatillo,El Hatillo,0,97,19.59,17.47,11.11,,2034.91,0.0,,,,,,,0,0
+886741258bfffff-0301,La Tahona (3),Baruta,Baruta,1,925,15.78,16.77,12.13,0.0,5736.96,57.14,,,,,,,0,0
+886741258dfffff-0301,Las Minas de Baruta (2),Baruta,Baruta,1,781,46.86,16.77,12.13,0.0,2416.48,0.0,,,,,,,0,0
+886741258dfffff-0303,Las Minas de Baruta (1),Las Minas de Baruta,Baruta,1,4887,104.14,16.77,12.13,2.05,3189.48,0.0,19.0,424,420,424,10,28,0,1
+8867412591fffff,El Cigarral (1),El Hatillo,El Hatillo,1,2028,31.89,17.47,11.11,0.0,2261.19,14.29,31.2,325,198,441,4,58,0,0
+8867412593fffff,Barrio El Manantial,El Hatillo,El Hatillo,1,1969,30.96,17.47,11.11,0.0,11498.84,71.43,68.7,139,110,180,60,77,0,0
+8867412595fffff-0901,El Cigarral (2),El Hatillo,El Hatillo,1,410,10.1,17.47,11.11,,1445.39,0.0,,,,,,,0,2
+8867412595fffff-0301,La Tahona (6),Baruta,Baruta,1,187,8.13,16.77,12.13,,1660.2,0.0,,,,,,,0,0
+8867412597fffff,Los Pinos (1),El Hatillo,El Hatillo,1,1257,19.76,17.47,11.11,0.0,2755.03,28.57,32.9,311,197,428,7,59,0,0
+8867412599fffff,Los Naranjos (3),El Hatillo,El Hatillo,1,827,13.01,17.47,11.11,0.0,2216.8,28.57,,,,,,,0,0
+886741259bfffff,El Hatillo (2),El Hatillo,El Hatillo,1,603,9.48,17.47,11.11,0.0,5764.59,42.86,,,,,,,0,0
+886741259dfffff-0901,Los Naranjos (1),El Hatillo,El Hatillo,1,2251,39.08,17.47,11.11,4.44,1160.62,0.0,14.4,463,463,463,1,28,0,1
+886741259dfffff-0301,La Tahona (5),Baruta,Baruta,1,189,31.52,16.77,12.13,,1231.62,0.0,,,,,,,0,0
+88674125a1fffff,Baruta,Baruta,Baruta,1,3065,48.17,16.77,12.13,3.26,5907.14,0.0,31.9,319,302,321,36,28,0,1
+88674125a3fffff,Urbanización Piedra Azul (2),Baruta,Baruta,1,937,14.73,16.77,12.13,0.0,8373.94,42.86,,,,,,,0,0
+88674125a5fffff,Barrio El Placer de María,Baruta,Baruta,1,1033,16.23,16.77,12.13,9.68,2721.18,0.0,17.3,438,436,438,6,28,0,1
+88674125a7fffff,Urbanización Piedra Azul (1),Baruta,Baruta,1,1627,25.57,16.77,12.13,0.0,6458.43,42.86,51.6,189,168,279,39,64,0,0
+88674125a9fffff,El Peñón (3),Baruta,Baruta,1,1736,27.29,16.77,12.13,0.0,6684.58,0.0,34.4,300,280,304,41,28,0,0
+88674125abfffff,Zona Industrial La Trinidad (2),Baruta,Baruta,1,1475,23.19,16.77,12.13,0.0,3880.96,14.29,36.5,281,199,384,16,57,0,0
+88674125adfffff,El Peñón (2),Baruta,Baruta,1,3118,49.01,16.77,12.13,0.0,20675.0,71.43,80.0,86,62,125,72,88,0,0
+88674125b1fffff,Monterrey (3),Baruta,Baruta,0,13,0.2,16.77,12.13,,,100.0,,,,,,,0,0
+88674125b3fffff-0901,Colinas de Caricar (3),El Hatillo,El Hatillo,0,3,0.23,17.47,11.11,,,100.0,,,,,,,0,0
+88674125b3fffff-0301,Colinas de Caricar (4),Baruta,Baruta,0,11,0.22,16.77,12.13,,,100.0,,,,,,,0,0
+88674125b5fffff,Monterrey (2),Baruta,Baruta,1,390,6.13,16.77,12.13,,28149.0,85.71,,,,,,,0,0
+88674125b7fffff,Monterrey (4),Baruta,Baruta,0,11,0.17,16.77,12.13,,,100.0,,,,,,,0,0
+88674125b9fffff,La Tahona (4),Baruta,Baruta,1,393,6.18,16.77,12.13,,1658.18,0.0,,,,,,,0,0
+88674125bbfffff-0901,Los Pinos (2),El Hatillo,El Hatillo,0,2,0.08,17.47,11.11,,3548.29,50.0,,,,,,,0,0
+88674125bbfffff-0301,"Baruta, outer area (29)",Baruta,Baruta,0,2,0.05,16.77,12.13,,,100.0,,,,,,,0,0
+88674125bdfffff,La Trinidad (2),Baruta,Baruta,1,1122,17.64,16.77,12.13,8.91,2320.59,0.0,16.1,449,449,449,4,28,0,1
+88674125c1fffff-0303,Colinas de Tamanaco,Las Minas de Baruta,Baruta,1,2255,53.39,16.77,12.13,0.0,9319.27,0.0,40.4,250,227,261,53,28,0,0
+88674125c1fffff-0302,Colinas de Tamanaco (2),El Cafetal,Baruta,1,877,41.1,16.77,12.13,0.0,14958.7,50.0,,,,,,,0,0
+88674125c3fffff-0901,Vizcaya,El Hatillo,El Hatillo,1,208,21.92,17.47,11.11,,6347.01,0.0,,,,,,,0,0
+88674125c3fffff-0303,Vizcaya,Las Minas de Baruta,Baruta,1,792,39.27,16.77,12.13,0.0,4456.22,0.0,,,,,,,0,0
+88674125c3fffff-0302,Vizcaya (2),El Cafetal,Baruta,1,1027,30.28,16.77,12.13,0.0,5584.93,25.0,45.5,221,191,308,33,58,0,0
+88674125c5fffff-0301,El Güire,Baruta,Baruta,1,915,60.45,16.77,12.13,0.0,6930.26,0.0,,,,,,,0,0
+88674125c5fffff-0303,Santa Inés,Las Minas de Baruta,Baruta,1,6510,134.38,16.77,12.13,0.0,8654.31,16.67,59.7,168,143,230,49,70,0,0
+88674125c7fffff,Los Samanes (1),Las Minas de Baruta,Baruta,1,3155,49.64,16.77,12.13,3.17,4469.62,0.0,25.6,370,360,370,23,28,0,1
+88674125c9fffff-0303,San Román (2),Las Minas de Baruta,Baruta,1,373,33.95,16.77,12.13,,13876.71,0.0,,,,,,,0,0
+88674125c9fffff-0302,Colinas de Tamanaco (1),El Cafetal,Baruta,1,1370,26.06,16.77,12.13,0.0,17426.07,33.33,65.3,151,137,180,70,60,0,0
+88674125cbfffff,Vizcaya (1),El Cafetal,Baruta,1,2359,37.11,16.77,12.13,0.0,23024.75,71.43,78.1,100,90,111,76,80,0,0
+88674125cdfffff-0301,Santa Rosa de Lima,Baruta,Baruta,1,546,54.98,16.77,12.13,0.0,10061.69,0.0,,,,,,,0,0
+88674125cdfffff-0303,Santa Rosa de Lima,Las Minas de Baruta,Baruta,1,6547,122.05,16.77,12.13,1.53,7384.52,0.0,36.5,282,260,287,45,28,0,1
+88674125d1fffff,Cerro Verde (2),El Hatillo,El Hatillo,1,877,13.8,17.47,11.11,0.0,,100.0,,,,,,,0,0
+88674125d3fffff,Lomas del Sol (1),El Hatillo,El Hatillo,1,1448,22.78,17.47,11.11,0.0,6121.75,42.86,50.0,195,178,288,37,63,0,0
+88674125d5fffff-0901,Cerro Verde (4),El Hatillo,El Hatillo,1,212,5.22,17.47,11.11,,31735.04,80.0,,,,,,,0,0
+88674125d5fffff-0301,Cerro Verde,Baruta,Baruta,0,97,4.22,16.77,12.13,,12694.01,50.0,,,,,,,0,0
+88674125d7fffff,Los Naranjos (2),El Hatillo,El Hatillo,1,926,14.84,17.47,11.11,21.6,1506.37,0.0,,,,,,,0,2
+88674125d9fffff-0901,Cerro Verde (1),El Hatillo,El Hatillo,1,995,20.97,17.47,11.11,0.0,17924.56,60.0,,,,,,,0,0
+88674125d9fffff-0302,Los Pomelos (1),El Cafetal,Baruta,1,467,28.98,16.77,12.13,,3824.98,0.0,,,,,,,0,0
+88674125dbfffff,Lomas del Sol (2),El Hatillo,El Hatillo,1,1276,20.08,17.47,11.11,0.0,,100.0,80.2,85,60,124,87,73,0,0
+88674125ddfffff-0901,Cerro Verde (3),El Hatillo,El Hatillo,1,720,17.01,17.47,11.11,0.0,16446.25,60.0,,,,,,,0,0
+88674125ddfffff-0302,Cerro Verde,El Cafetal,Baruta,1,499,23.49,16.77,12.13,,6578.5,0.0,,,,,,,0,0
+88674125e1fffff-0301,Los Campitos (2),Baruta,Baruta,1,2459,42.89,16.77,12.13,0.0,,100.0,91.7,31,31,45,94,90,1,0
+88674125e1fffff-0303,Las Minas de Baruta (2),Las Minas de Baruta,Baruta,1,598,95.45,16.77,12.13,0.0,,100.0,,,,,,,0,0
+88674125e3fffff-0301,Las Minas de Baruta (1),Baruta,Baruta,1,4497,72.58,16.77,12.13,2.22,3198.89,0.0,19.2,422,418,422,10,28,0,1
+88674125e3fffff-0303,Las Minas de Baruta (3),Las Minas de Baruta,Baruta,1,266,161.89,16.77,12.13,,,100.0,,,,,,,0,0
+88674125e5fffff,Los Campitos (1),Baruta,Baruta,1,4448,69.93,16.77,12.13,0.0,,100.0,98.3,8,8,8,98,98,1,0
+88674125e7fffff,El Peñón (1),Baruta,Baruta,1,4783,75.19,16.77,12.13,0.0,16363.75,42.86,77.0,106,73,141,69,85,0,0
+88674125e9fffff,Urbanización Santa Fe Sur (1),Baruta,Baruta,1,4641,72.98,16.77,12.13,2.15,12354.9,0.0,45.8,220,176,234,63,28,0,1
+88674125ebfffff-0301,Urbanización Santa Fe Sur (2),Baruta,Baruta,1,357,31.84,16.77,12.13,,12354.9,0.0,,,,,,,0,0
+88674125ebfffff-0303,Las Minitas,Las Minas de Baruta,Baruta,1,3710,70.83,16.77,12.13,0.0,22761.88,50.0,79.1,92,79,112,75,83,0,0
+88674125edfffff,Los Campitos (3),Baruta,Baruta,1,1515,23.82,16.77,12.13,0.0,,100.0,83.9,67,50,100,89,78,0,0
+8867412637fffff-1901,El Rosario,Petare,Sucre,0,26,1.36,23.16,7.36,,31566.25,50.0,,,,,,,0,0
+8867412637fffff-1905,El Rosario (2),Leoncio Martínez,Sucre,0,59,1.33,23.16,7.36,,39457.81,60.0,,,,,,,0,0
+8867412681fffff,Urbanización Miranda (2),Petare,Sucre,1,7204,113.51,23.16,7.36,0.0,,100.0,99.5,3,3,3,100,99,1,0
+8867412683fffff-1904,Urbanización Miranda,La Dolorita,Sucre,1,526,20.15,23.16,7.36,0.0,,100.0,,,,,,,0,0
+8867412683fffff-1901,Urbanización Miranda (4),Petare,Sucre,1,1603,42.91,23.16,7.36,0.0,,100.0,84.7,63,47,94,90,79,0,0
+8867412685fffff-1904,Lomas del Ávila (1),La Dolorita,Sucre,1,3329,119.56,23.16,7.36,0.0,37910.33,0.0,54.9,173,97,204,82,28,0,0
+8867412685fffff-1901,Lomas del Ávila (2),Petare,Sucre,1,9075,254.7,23.16,7.36,0.0,25507.91,33.33,85.2,60,33,100,77,94,0,0
+8867412687fffff-1904,Urbanización Hacienda Las Marías (2),La Dolorita,Sucre,1,1822,31.68,23.16,7.36,0.0,48693.81,50.0,75.2,113,83,149,83,67,0,0
+8867412687fffff-1901,Urbanización Miranda (7),Petare,Sucre,1,403,67.51,23.16,7.36,,,100.0,,,,,,,0,0
+8867412689fffff,Urbanización Miranda (5),Petare,Sucre,1,1564,24.65,23.16,7.36,0.0,38363.5,71.43,76.5,108,86,134,82,71,0,0
+886741268bfffff,Urbanización Miranda (1),Petare,Sucre,1,7455,117.48,23.16,7.36,0.0,,100.0,99.7,2,2,2,100,100,1,0
+886741268dfffff,Terrazas del Ávila (2),Petare,Sucre,1,2412,38.01,23.16,7.36,4.15,9918.17,0.0,41.5,244,217,255,55,28,0,1
+8867412691fffff,Turumo (1),Caucagüita,Sucre,1,7080,111.57,23.16,7.36,0.0,,100.0,99.2,4,4,4,99,99,1,0
+8867412693fffff,Los Hormigueros (1),Caucagüita,Sucre,1,1310,20.64,23.16,7.36,0.0,,100.0,80.9,83,58,119,88,74,0,0
+8867412695fffff-1904,La Estancia (2),La Dolorita,Sucre,1,2969,52.52,23.16,7.36,0.0,,100.0,94.6,20,20,31,96,93,1,0
+8867412695fffff-1902,Turumo (4),Caucagüita,Sucre,1,486,70.07,23.16,7.36,,,100.0,,,,,,,0,0
+8867412697fffff-1904,La Dolorita (5),La Dolorita,Sucre,0,69,39.53,23.16,7.36,,14300.11,0.0,,,,,,,0,0
+8867412697fffff-1902,La Dolorita (2),Caucagüita,Sucre,1,3264,52.88,23.16,7.36,0.0,25025.2,42.86,76.7,107,102,109,76,77,0,0
+8867412699fffff,Turumo (2),Caucagüita,Sucre,1,4482,70.64,23.16,7.36,0.0,,100.0,98.5,7,7,7,99,98,1,0
+886741269bfffff,Los Hormigueros (2),Caucagüita,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+886741269dfffff-1904,Turumo,La Dolorita,Sucre,1,202,24.11,23.16,7.36,,,100.0,,,,,,,0,0
+886741269dfffff-1902,Turumo (3),Caucagüita,Sucre,1,932,32.13,23.16,7.36,0.0,,100.0,,,,,,,0,0
+886741269dfffff-1901,Urbanización Miranda (6),Petare,Sucre,1,1339,51.35,23.16,7.36,0.0,,100.0,81.6,78,56,113,88,75,0,0
+88674126a1fffff,Petare (2),Petare,Sucre,1,15384,242.3,23.16,7.36,0.65,10496.93,0.0,42.6,237,206,248,57,28,0,1
+88674126a3fffff-1904,La Industria,La Dolorita,Sucre,1,1048,91.96,23.16,7.36,9.54,10946.32,0.0,43.0,235,201,246,58,28,0,1
+88674126a3fffff-1901,La Industria,Petare,Sucre,1,10206,195.9,23.16,7.36,0.98,8235.58,0.0,38.1,267,245,274,48,28,0,1
+88674126a5fffff,Barrio 19 de Abril,Petare,Sucre,1,6296,99.15,23.16,7.36,4.76,5225.75,0.0,29.1,342,328,342,30,28,0,3
+88674126a7fffff,Urbanización Leoncio Martínez,Petare,Sucre,1,11422,179.87,23.16,7.36,1.75,5796.81,0.0,31.5,322,306,324,35,28,0,2
+88674126a9fffff,Petare (1),Petare,Sucre,1,29939,471.62,23.16,7.36,0.0,19719.6,0.0,50.0,196,140,217,72,28,0,0
+88674126abfffff-1904,Lomas del Ávila (2),La Dolorita,Sucre,1,1441,146.04,23.16,7.36,0.0,37910.33,0.0,54.8,176,98,205,82,28,0,0
+88674126abfffff-1901,Lomas del Ávila (1),Petare,Sucre,1,16677,311.05,23.16,7.36,0.6,16840.85,0.0,48.6,203,149,221,69,28,0,1
+88674126adfffff,Barrio 24 de Julio,Petare,Sucre,1,18985,299.02,23.16,7.36,0.0,8923.18,0.0,39.8,253,231,263,51,28,0,0
+88674126b1fffff,Urbanización Terrazas de Guaicoco,La Dolorita,Sucre,1,4051,63.81,23.16,7.36,4.94,4177.69,0.0,24.1,383,374,383,20,28,0,2
+88674126b3fffff,San Blas (2),La Dolorita,Sucre,1,3161,49.79,23.16,7.36,3.16,5561.22,0.0,30.3,331,316,332,32,28,0,1
+88674126b5fffff,Valle Alto (1),La Dolorita,Sucre,1,4763,75.01,23.16,7.36,0.0,7088.42,14.29,53.5,181,171,258,43,64,0,0
+88674126b7fffff-1904,San Blas (1),La Dolorita,Sucre,1,3853,67.2,23.16,7.36,0.0,8841.04,42.86,65.7,149,99,221,51,80,0,0
+88674126b7fffff-1901,Carpintero (3),Petare,Sucre,1,881,143.08,23.16,7.36,0.0,,100.0,,,,,,,0,0
+88674126b9fffff,La Estancia (3),La Dolorita,Sucre,1,2549,40.16,23.16,7.36,0.0,20802.96,71.43,77.4,103,83,124,73,82,0,0
+88674126bbfffff-1904,La Estancia (1),La Dolorita,Sucre,1,6341,103.48,23.16,7.36,0.0,11530.9,28.57,71.2,132,88,177,60,82,0,0
+88674126bbfffff-1902,La Estancia,Caucagüita,Sucre,1,303,137.58,23.16,7.36,,14300.11,0.0,,,,,,,0,0
+88674126bdfffff-1904,Urbanización Hacienda Las Marías (1),La Dolorita,Sucre,1,5854,97.0,23.16,7.36,1.71,7666.49,0.0,37.2,273,251,280,46,28,0,1
+88674126bdfffff-1901,Urbanización Hacienda Las Marías,Petare,Sucre,1,647,206.32,23.16,7.36,0.0,7178.5,0.0,,,,,,,0,0
+88674126c1fffff,"Petare, outer area (4)",Petare,Sucre,0,5,0.08,23.16,7.36,,,100.0,,,,,,,0,0
+88674126c5fffff,"Petare, outer area (2)",Petare,Sucre,0,16,0.25,23.16,7.36,,,100.0,,,,,,,0,0
+88674126c7fffff,"Petare, outer area (3)",Petare,Sucre,0,12,0.19,23.16,7.36,,15345.4,28.57,,,,,,,0,0
+88674126d1fffff-1902,Barrio La Contraloría (3),Caucagüita,Sucre,0,20,0.34,23.16,7.36,,,100.0,,,,,,,0,0
+88674126d1fffff-1901,Barrio La Contraloría,Petare,Sucre,0,2,0.45,23.16,7.36,,,100.0,,,,,,,0,0
+88674126d3fffff,Barrio La Contraloría (1),Caucagüita,Sucre,1,947,15.22,23.16,7.36,0.0,46164.0,85.71,,,,,,,0,0
+88674126d5fffff-1902,Urbanización Miranda,Caucagüita,Sucre,0,37,21.95,23.16,7.36,,,100.0,,,,,,,0,0
+88674126d5fffff-1901,Urbanización Miranda (3),Petare,Sucre,1,2165,35.06,23.16,7.36,0.0,,100.0,89.6,39,36,60,92,87,1,0
+88674126d7fffff-1902,Turumo (5),Caucagüita,Sucre,1,398,25.79,23.16,7.36,,,100.0,,,,,,,0,0
+88674126d7fffff-1901,Turumo,Petare,Sucre,1,1983,41.3,23.16,7.36,0.0,,100.0,87.6,48,41,74,91,84,1,0
+88674126dbfffff,Barrio La Contraloría (2),Caucagüita,Sucre,0,54,0.85,23.16,7.36,,,100.0,,,,,,,0,0
+88674126e1fffff,Terrazas del Ávila (3),Petare,Sucre,1,1784,28.11,23.16,7.36,0.0,11172.65,14.29,58.5,171,171,192,59,58,0,0
+88674126e3fffff,Terrazas del Ávila (1),Petare,Sucre,1,15072,237.46,23.16,7.36,0.66,7926.93,0.0,37.7,269,247,276,47,28,0,1
+88674126e5fffff,El Marqués Norte (3),Petare,Sucre,0,67,1.06,23.16,7.36,,52338.13,57.14,,,,,,,0,0
+88674126e7fffff,Barrio San José,Petare,Sucre,1,9552,150.47,23.16,7.36,2.09,8804.29,0.0,39.4,256,233,265,51,28,0,2
+88674126ebfffff,Terrazas del Ávila (4),Petare,Sucre,1,1334,21.02,23.16,7.36,7.5,8734.53,0.0,39.0,260,238,268,50,28,0,1
+886741270dfffff-0701,"Chacao, outer area (3)",Chacao,Chacao,0,1,0.04,11.96,15.67,,,100.0,,,,,,,0,0
+886741270dfffff-0109,"El Recreo, outer area (3)",El Recreo,Libertador,0,2,0.07,21.72,8.21,,,100.0,,,,,,,0,0
+8867412713fffff,"Chacao, outer area (2)",Chacao,Chacao,0,8,0.13,11.96,15.67,,,100.0,,,,,,,0,0
+8867412717fffff,"Chacao, outer area (1)",Chacao,Chacao,1,108,1.7,11.96,15.67,,,100.0,,,,,,,0,0
+8867412721fffff,"El Recreo, outer area (4)",El Recreo,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412723fffff,"El Recreo, outer area (5)",El Recreo,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412725fffff-0109,Los Venados,El Recreo,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+8867412725fffff-0115,Los Venados (4),San Bernardino,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412727fffff-0109,"El Recreo, outer area (6)",El Recreo,Libertador,0,1,0.02,21.72,8.21,,69624.45,80.0,,,,,,,0,0
+8867412727fffff-0115,"San Bernardino, outer area (3)",San Bernardino,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+8867412729fffff,"El Recreo, outer area (7)",El Recreo,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412731fffff,El Casquillo (2),El Recreo,Libertador,1,165,2.6,21.72,8.21,,18129.48,42.86,,,,,,,0,0
+8867412733fffff-0701,El Pedregal (3),Chacao,Chacao,1,676,32.44,11.96,15.67,0.0,8978.46,0.0,,,,,,,0,0
+8867412733fffff-0109,El Casquillo (1),El Recreo,Libertador,1,2097,49.11,21.72,8.21,0.0,6223.09,25.0,49.7,198,182,285,38,62,0,0
+8867412735fffff,Alta Florida (2),El Recreo,Libertador,0,48,0.76,21.72,8.21,,30372.14,71.43,,,,,,,0,0
+8867412737fffff,Urbanización Ávila,El Recreo,Libertador,1,7584,119.35,21.72,8.21,3.96,3175.91,0.0,18.8,426,422,426,9,28,0,3
+886741273bfffff-0701,El Casquillo,Chacao,Chacao,0,18,0.34,11.96,15.67,,,100.0,,,,,,,0,0
+886741273bfffff-0109,El Casquillo (3),El Recreo,Libertador,0,5,0.51,21.72,8.21,,,100.0,,,,,,,0,0
+8867412763fffff-0109,"El Recreo, outer area (1)",El Recreo,Libertador,0,58,2.09,21.72,8.21,,,100.0,,,,,,,0,0
+8867412765fffff-0115,"San Bernardino, outer area (1)",San Bernardino,Libertador,0,27,1.36,21.72,8.21,,,100.0,,,,,,,0,0
+8867412767fffff-0109,"El Recreo, outer area (2)",El Recreo,Libertador,0,32,0.79,21.72,8.21,,,100.0,,,,,,,0,0
+8867412767fffff-0115,Los Venados (2),San Bernardino,Libertador,0,6,0.62,21.72,8.21,,,100.0,,,,,,,0,0
+8867412813fffff-0107,"El Junquito, outer area (27)",El Junquito,Libertador,0,1,0.04,21.72,8.21,,,100.0,,,,,,,0,0
+8867412881fffff,Sabaneta (1),El Junquito,Libertador,1,194,3.04,21.72,8.21,,,100.0,,,,,,,0,0
+8867412883fffff,Sabaneta (2),El Junquito,Libertador,1,151,2.37,21.72,8.21,,,100.0,,,,,,,0,0
+8867412885fffff-0107,Sabaneta (7),El Junquito,Libertador,0,13,2.27,21.72,8.21,,,100.0,,,,,,,0,0
+8867412887fffff-0107,Sabaneta (3),El Junquito,Libertador,0,59,3.29,21.72,8.21,,,100.0,,,,,,,0,0
+8867412889fffff,Sabaneta (4),El Junquito,Libertador,0,30,0.47,21.72,8.21,,,100.0,,,,,,,0,0
+886741288bfffff,Sabaneta (6),El Junquito,Libertador,0,22,0.35,21.72,8.21,,,100.0,,,,,,,0,0
+886741288dfffff-0107,Sabaneta (5),El Junquito,Libertador,0,23,1.1,21.72,8.21,,,100.0,,,,,,,0,0
+8867412891fffff,"El Junquito, outer area (1)",El Junquito,Libertador,1,420,6.59,21.72,8.21,,357.51,0.0,,,,,,,0,2
+8867412893fffff,"El Junquito, outer area (8)",El Junquito,Libertador,0,56,0.88,21.72,8.21,,2459.5,71.43,,,,,,,0,0
+8867412895fffff,Alto de Irapa (1),El Junquito,Libertador,1,1141,17.89,21.72,8.21,8.76,1054.8,0.0,14.3,464,464,464,0,28,0,1
+8867412897fffff,Alto de Irapa (2),El Junquito,Libertador,1,560,8.78,21.72,8.21,0.0,3096.5,42.86,,,,,,,0,0
+8867412899fffff,Monte Alto (4),El Junquito,Libertador,1,353,5.54,21.72,8.21,,512.03,0.0,,,,,,,0,1
+886741289bfffff,Monte Alto (5),El Junquito,Libertador,1,110,1.73,21.72,8.21,,779.49,28.57,,,,,,,0,0
+886741289dfffff,"El Junquito, outer area (17)",El Junquito,Libertador,0,15,0.24,21.72,8.21,,1400.91,42.86,,,,,,,0,0
+88674128b1fffff-0107,"El Junquito, outer area (15)",El Junquito,Libertador,0,18,0.3,21.72,8.21,,,100.0,,,,,,,0,0
+88674128b3fffff-0113,Alto de Irapa,Macarao,Libertador,0,75,1.79,21.72,8.21,,,100.0,,,,,,,0,0
+88674128b3fffff-0107,Alto de Irapa (6),El Junquito,Libertador,0,31,1.41,21.72,8.21,,,100.0,,,,,,,0,0
+88674128b5fffff-0107,"El Junquito, outer area (10)",El Junquito,Libertador,0,37,1.84,21.72,8.21,,,100.0,,,,,,,0,0
+88674128b9fffff-0107,"El Junquito, outer area (5)",El Junquito,Libertador,1,149,2.4,21.72,8.21,,12386.0,85.71,,,,,,,0,0
+88674128bbfffff,Alto de Irapa (5),El Junquito,Libertador,1,234,3.67,21.72,8.21,,2477.2,28.57,,,,,,,0,0
+88674128bdfffff-0107,"El Junquito, outer area (21)",El Junquito,Libertador,0,8,2.05,21.72,8.21,,,100.0,,,,,,,0,0
+88674128c7fffff-0107,"El Junquito, outer area (24)",El Junquito,Libertador,0,4,0.11,21.72,8.21,,,100.0,,,,,,,0,0
+88674128d1fffff,"El Junquito, outer area (28)",El Junquito,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+88674128d3fffff,Monte Alto (2),El Junquito,Libertador,1,770,12.08,21.72,8.21,0.0,8682.53,71.43,,,,,,,0,0
+88674128d5fffff,Sabaneta (8),El Junquito,Libertador,0,2,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+88674128d7fffff,"El Junquito, outer area (13)",El Junquito,Libertador,0,23,0.36,21.72,8.21,,,100.0,,,,,,,0,0
+88674128dbfffff,"El Junquito, outer area (6)",El Junquito,Libertador,0,96,1.51,21.72,8.21,,,100.0,,,,,,,0,0
+88674129b3fffff-0113,"Macarao, outer area (7)",Macarao,Libertador,0,27,1.59,21.72,8.21,,,100.0,,,,,,,0,0
+88674129b3fffff-0107,"El Junquito, outer area (16)",El Junquito,Libertador,0,16,1.27,21.72,8.21,,,100.0,,,,,,,0,0
+88674129b7fffff-0113,"Macarao, outer area (2)",Macarao,Libertador,0,77,1.98,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a81fffff-0107,Ciudad Caribia (2),El Junquito,Libertador,1,119,3.78,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a83fffff,Ciudad Caribia (3),El Junquito,Libertador,0,2,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a85fffff-0107,La Montaña,El Junquito,Libertador,0,23,1.79,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a89fffff-0121,Ciudad Caribia,Sucre,Libertador,0,6,0.29,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a8bfffff-0107,Ciudad Caribia (1),El Junquito,Libertador,1,137,3.52,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a8bfffff-0121,Zona Industrial Dos Caminos (3),Sucre,Libertador,1,137,6.85,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a95fffff,"El Junquito, outer area (25)",El Junquito,Libertador,0,2,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+8867412a9dfffff,"El Junquito, outer area (22)",El Junquito,Libertador,0,7,0.11,21.72,8.21,,,100.0,,,,,,,0,0
+8867412aa1fffff-0107,El Banqueo (2),El Junquito,Libertador,0,1,0.07,21.72,8.21,,,100.0,,,,,,,0,0
+8867412aabfffff-0107,El Banqueo (1),El Junquito,Libertador,0,18,0.34,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ab9fffff,"El Junquito, outer area (23)",El Junquito,Libertador,0,5,0.08,21.72,8.21,,,100.0,,,,,,,0,0
+8867412abbfffff,"El Junquito, outer area (29)",El Junquito,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412abdfffff,"El Junquito, outer area (30)",El Junquito,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ad1fffff,Zona Industrial Dos Caminos (1),Sucre,Libertador,1,271,4.26,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ad3fffff-0107,El Topo (1),El Junquito,Libertador,0,12,0.37,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ad3fffff-0121,El Topo (2),Sucre,Libertador,0,24,0.78,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ad5fffff,Zona Industrial Dos Caminos (2),Sucre,Libertador,1,222,3.49,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ad7fffff-0107,Zona Industrial Dos Caminos,El Junquito,Libertador,0,7,0.3,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ad7fffff-0121,Zona Industrial Dos Caminos (4),Sucre,Libertador,0,21,0.52,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ad9fffff,Cerro Negro (4),Sucre,Libertador,0,11,0.17,21.72,8.21,,,100.0,,,,,,,0,0
+8867412adbfffff,El Topo (1),Sucre,Libertador,0,34,0.53,21.72,8.21,,,100.0,,,,,,,0,0
+8867412addfffff,Zona Industrial Dos Caminos (5),Sucre,Libertador,0,16,0.25,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c03fffff,Urbanización UD-5 (1),Caricuao,Libertador,1,4215,66.15,21.72,8.21,2.37,3988.77,0.0,23.1,391,382,391,18,28,0,1
+8867412c05fffff,Urbanización UD-3 (2),Caricuao,Libertador,1,660,10.36,21.72,8.21,0.0,22236.36,42.86,,,,,,,0,0
+8867412c07fffff,Ciudad Caricuao II,Caricuao,Libertador,1,6229,97.75,21.72,8.21,3.21,4874.49,0.0,27.4,355,343,355,27,28,0,2
+8867412c09fffff-0104,"Caricuao, outer area (4)",Caricuao,Libertador,0,23,1.38,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c09fffff-0112,"La Vega, outer area (5)",La Vega,Libertador,0,77,1.64,21.72,8.21,,48969.08,60.0,,,,,,,0,0
+8867412c0bfffff-0104,Urbanización UD-5 (2),Caricuao,Libertador,1,1408,23.54,21.72,8.21,7.1,6524.29,0.0,33.9,305,286,309,40,28,0,1
+8867412c0bfffff-0112,"La Vega, outer area (4)",La Vega,Libertador,1,111,28.58,21.72,8.21,,19587.63,0.0,,,,,,,0,0
+8867412c11fffff-0104,GMVV Felipe Acosta Carlez (2),Caricuao,Libertador,0,1,0.66,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c11fffff-0106,Urbanización Cacique Tiuna (2),Coche,Libertador,0,32,0.54,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c13fffff-0106,GMVV Felipe Acosta Carlez,Coche,Libertador,0,58,3.66,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c15fffff-0104,Urbanización UD-5 (3),Caricuao,Libertador,1,555,8.96,21.72,8.21,0.0,19565.5,71.43,,,,,,,0,0
+8867412c15fffff-0106,Urbanización UD-5,Coche,Libertador,0,11,6.3,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c17fffff-0104,GMVV Felipe Acosta Carlez (1),Caricuao,Libertador,1,190,16.23,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c19fffff,Urbanización Tobías Lasser (2),Coche,Libertador,1,518,8.13,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412c1bfffff,Urbanización Cacique Tiuna (1),Coche,Libertador,1,753,11.82,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412c1dfffff-0104,Urbanización UD-5 (4),Caricuao,Libertador,1,412,8.27,21.72,8.21,,5590.14,0.0,,,,,,,0,0
+8867412c1dfffff-0106,Urbanización Tobías Lasser (3),Coche,Libertador,0,77,5.55,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c21fffff,Barrio El Onoto (1),Caricuao,Libertador,1,12369,194.05,21.72,8.21,2.43,7593.51,0.0,36.9,276,254,283,46,28,0,3
+8867412c23fffff,Urbanización UD-4 (1),Caricuao,Libertador,1,9240,144.96,21.72,8.21,0.0,9888.65,14.29,64.5,154,126,205,55,74,0,0
+8867412c25fffff,Urbanización UD-1,Caricuao,Libertador,1,7902,123.95,21.72,8.21,2.53,5980.12,0.0,32.0,318,301,320,36,28,0,2
+8867412c27fffff,Barrio El Onoto (2),Caricuao,Libertador,1,5344,83.83,21.72,8.21,0.0,18849.23,42.86,79.5,90,59,130,71,88,0,0
+8867412c29fffff-0104,Barrio Terrazas de Caricuao (1),Caricuao,Libertador,1,1815,29.35,21.72,8.21,0.0,59699.07,71.43,78.8,96,79,122,84,74,0,0
+8867412c29fffff-0102,Barrio Terrazas de Caricuao,Antímano,Libertador,0,45,23.83,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c2bfffff,Urbanización UD-3 (1),Caricuao,Libertador,1,13857,217.42,21.72,8.21,2.16,5031.49,0.0,28.2,350,337,350,28,28,0,3
+8867412c2dfffff-0104,Barrio San Pablito (1),Caricuao,Libertador,1,3020,72.58,21.72,8.21,0.0,21547.49,50.0,76.0,110,104,120,74,78,0,0
+8867412c2dfffff-0102,Barrio San Pablito,Antímano,Libertador,1,1327,59.96,21.72,8.21,0.0,4486.57,0.0,25.8,368,357,368,23,28,0,0
+8867412c33fffff-0104,Figueroa (1),Caricuao,Libertador,1,270,5.54,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c37fffff,"Caricuao, outer area (8)",Caricuao,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c39fffff,La Hacienda,Caricuao,Libertador,1,605,9.49,21.72,8.21,0.0,23207.0,57.14,,,,,,,0,0
+8867412c3bfffff-0104,"Caricuao, outer area (2)",Caricuao,Libertador,1,124,1.99,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c3dfffff,Urbanización UD-4 (2),Caricuao,Libertador,1,3128,49.08,21.72,8.21,0.0,8925.24,28.57,59.2,169,158,222,52,67,0,0
+8867412c43fffff,"La Vega, outer area (3)",La Vega,Libertador,1,369,5.79,21.72,8.21,,1111.57,0.0,,,,,,,0,2
+8867412c45fffff,Urbanización Juan Pablo II (2),Antímano,Libertador,1,177,2.79,21.72,8.21,,18640.24,42.86,,,,,,,0,0
+8867412c49fffff-0112,Urbanización Montalbán III (1),La Vega,Libertador,1,1815,44.76,21.72,8.21,0.0,11246.53,0.0,44.0,229,194,241,60,28,0,0
+8867412c49fffff-0102,Urbanización Montalbán III,Antímano,Libertador,1,710,30.7,21.72,8.21,0.0,7032.18,33.33,,,,,,,0,0
+8867412c4dfffff-0112,Urbanización Juan Pablo II,La Vega,Libertador,1,2192,85.78,21.72,8.21,13.69,3023.3,0.0,18.2,432,430,432,8,28,0,3
+8867412c4dfffff-0102,Urbanización Juan Pablo II (1),Antímano,Libertador,1,2243,58.82,21.72,8.21,0.0,3978.63,0.0,22.9,393,385,393,18,28,0,0
+8867412c51fffff-0106,"Coche, outer area (1)",Coche,Libertador,1,2013,121.09,21.72,8.21,0.0,,100.0,88.0,46,40,72,92,84,1,0
+8867412c51fffff-0112,La Culebrilla (2),La Vega,Libertador,1,10275,218.32,21.72,8.21,0.0,29903.6,60.0,88.7,44,9,93,78,99,1,0
+8867412c53fffff,La Rinconada (2),Coche,Libertador,1,701,11.01,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412c55fffff,"La Vega, outer area (1)",La Vega,Libertador,1,13625,217.68,21.72,8.21,0.0,19587.63,0.0,49.9,197,143,218,72,28,0,0
+8867412c57fffff-0104,Urbanización Tobías Lasser,Caricuao,Libertador,1,1478,74.85,21.72,8.21,0.0,29381.45,33.33,69.7,138,102,177,78,61,0,0
+8867412c57fffff-0106,Urbanización Tobías Lasser (1),Coche,Libertador,1,1989,50.03,21.72,8.21,0.0,39175.27,50.0,75.2,114,86,144,82,68,0,0
+8867412c57fffff-0112,"La Vega, outer area (2)",La Vega,Libertador,1,378,90.04,21.72,8.21,,19587.63,0.0,,,,,,,0,0
+8867412c59fffff,La Culebrilla (3),La Vega,Libertador,1,4638,72.84,21.72,8.21,2.16,12053.24,28.57,68.7,140,121,170,63,75,0,1
+8867412c5bfffff-0106,Barrio Hueco Loco (1),Coche,Libertador,1,1737,30.48,21.72,8.21,0.0,12914.19,33.33,63.3,156,153,173,64,62,0,0
+8867412c5bfffff-0112,Barrio Hueco Loco,La Vega,Libertador,1,369,55.09,21.72,8.21,,8609.46,0.0,,,,,,,0,0
+8867412c5dfffff,La Culebrilla (1),La Vega,Libertador,1,12979,203.8,21.72,8.21,0.0,7781.0,85.71,73.3,124,12,234,47,100,0,0
+8867412c61fffff,Mamera III (5),Antímano,Libertador,0,15,0.24,21.72,8.21,,11563.98,42.86,,,,,,,0,0
+8867412c63fffff-0104,Barrio Terrazas de Caricuao (2),Caricuao,Libertador,0,1,0.04,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c63fffff-0102,"Antímano, outer area (8)",Antímano,Libertador,0,1,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+8867412c65fffff,Mamera III (1),Antímano,Libertador,1,3696,58.0,21.72,8.21,0.0,6281.2,28.57,54.2,178,147,277,39,70,0,0
+8867412c67fffff,Mamera III (3),Antímano,Libertador,1,501,7.86,21.72,8.21,19.96,4486.57,0.0,,,,,,,0,1
+8867412c69fffff,Antímano (2),Antímano,Libertador,1,1927,30.25,21.72,8.21,10.38,5447.31,0.0,29.8,336,320,336,31,28,0,2
+8867412c6dfffff,Barrio La Cumbre (1),Antímano,Libertador,1,10240,160.71,21.72,8.21,0.0,10396.18,28.57,74.7,118,40,193,56,93,0,0
+8867412cc1fffff-0106,La Mariposa (2),Coche,Libertador,1,242,6.71,21.72,8.21,,,100.0,,,,,,,0,0
+8867412cc9fffff-0106,Turmerito (2),Coche,Libertador,1,2602,53.63,21.72,8.21,0.0,,100.0,92.4,29,29,43,94,91,1,0
+8867412cc9fffff-0110,GMVV Santa Edivígis,El Valle,Libertador,1,974,64.19,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412ccbfffff-0106,La Mariposa (1),Coche,Libertador,1,377,10.21,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ccdfffff-0106,Turmerito (1),Coche,Libertador,1,2606,43.41,21.72,8.21,0.0,,100.0,92.6,28,28,42,94,91,1,0
+8867412cd9fffff-0106,"Coche, outer area (3)",Coche,Libertador,0,1,0.06,21.72,8.21,,,100.0,,,,,,,0,0
+8867412cd9fffff-0110,"El Valle, outer area (10)",El Valle,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+8867412cedfffff-0104,Figueroa (2),Caricuao,Libertador,0,10,1.56,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d03fffff-0113,Barrio Macarao (3),Macarao,Libertador,1,109,10.39,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d03fffff-0104,Las Adjuntas (2),Caricuao,Libertador,1,687,12.89,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412d07fffff,Barrio Macarao (4),Macarao,Libertador,0,35,0.55,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d0dfffff-0113,"Macarao, outer area (9)",Macarao,Libertador,0,16,1.27,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d0dfffff-0104,"Caricuao, outer area (6)",Caricuao,Libertador,0,2,1.15,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d0dfffff-0102,"Antímano, outer area (4)",Antímano,Libertador,0,63,1.27,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d11fffff,Barrio La Libertad,Caricuao,Libertador,1,12115,193.01,21.72,8.21,0.83,11989.68,0.0,45.3,222,181,235,62,28,0,1
+8867412d13fffff-0113,Los Telares,Macarao,Libertador,1,437,16.13,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d13fffff-0104,Los Telares (2),Caricuao,Libertador,1,732,19.96,21.72,8.21,0.0,115410.29,80.0,,,,,,,0,0
+8867412d15fffff-0113,Barrio La Sosa (3),Macarao,Libertador,1,2491,128.62,21.72,8.21,0.0,22820.67,0.0,51.8,187,126,212,75,28,0,0
+8867412d15fffff-0104,Barrio La Gran Parada (1),Caricuao,Libertador,1,7061,159.0,21.72,8.21,0.0,16406.65,0.0,48.5,204,151,222,69,28,0,0
+8867412d17fffff,Barrio La Sosa (2),Macarao,Libertador,1,3741,58.93,21.72,8.21,0.0,32167.5,42.86,79.7,89,88,96,80,80,0,0
+8867412d19fffff,Ruiz Pineda,Caricuao,Libertador,1,8913,139.79,21.72,8.21,2.24,5637.55,0.0,30.6,329,314,330,33,28,0,2
+8867412d1bfffff,Los Telares (1),Caricuao,Libertador,1,5998,94.07,21.72,8.21,0.0,12989.6,28.57,72.8,128,90,159,65,81,0,0
+8867412d1dfffff,Barrio La Gran Parada (2),Caricuao,Libertador,1,3577,56.1,21.72,8.21,0.0,30428.27,57.14,81.9,74,71,94,79,85,0,0
+8867412d21fffff,Macarao (2),Macarao,Libertador,1,129,2.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d23fffff,Macarao (1),Macarao,Libertador,1,2208,34.61,21.72,8.21,0.0,,100.0,90.0,37,35,56,93,87,1,0
+8867412d27fffff,Macarao (4),Macarao,Libertador,0,53,0.83,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d31fffff,Urbanización Kennedy,Macarao,Libertador,1,5129,80.4,21.72,8.21,3.9,6205.04,0.0,32.7,313,296,316,37,28,0,2
+8867412d33fffff,El Carmen (2),Macarao,Libertador,1,1883,29.52,21.72,8.21,0.0,22595.32,71.43,75.3,111,111,118,75,76,0,0
+8867412d35fffff,Macarao (5),Macarao,Libertador,0,5,0.08,21.72,8.21,,38000.0,71.43,,,,,,,0,0
+8867412d37fffff,Barrio Kennedy,Macarao,Libertador,1,120,1.88,21.72,8.21,,38000.0,71.43,,,,,,,0,0
+8867412d39fffff-0113,Barrio Macarao (1),Macarao,Libertador,1,5979,108.01,21.72,8.21,0.0,11903.52,33.33,73.0,126,78,173,62,84,0,0
+8867412d39fffff-0104,Las Adjuntas (1),Caricuao,Libertador,1,1126,133.55,21.72,8.21,0.0,22820.67,0.0,51.8,188,127,213,75,28,0,0
+8867412d3bfffff,Barrio La Sosa (1),Macarao,Libertador,1,10176,159.53,21.72,8.21,0.98,8696.51,0.0,38.9,261,239,269,50,28,0,1
+8867412d3dfffff,Barrio Macarao (2),Macarao,Libertador,1,1778,27.87,21.72,8.21,0.0,76000.0,85.71,81.4,81,74,101,84,78,0,0
+8867412d41fffff-0102,"Antímano, outer area (2)",Antímano,Libertador,0,74,1.73,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d41fffff-0107,"El Junquito, outer area (12)",El Junquito,Libertador,0,28,1.34,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d43fffff-0102,"Antímano, outer area (3)",Antímano,Libertador,0,73,1.17,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d43fffff-0107,"El Junquito, outer area (31)",El Junquito,Libertador,0,1,0.76,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d45fffff-0102,"Antímano, outer area (6)",Antímano,Libertador,0,15,0.43,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d45fffff-0107,"El Junquito, outer area (20)",El Junquito,Libertador,0,9,0.31,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d47fffff,"Antímano, outer area (5)",Antímano,Libertador,0,22,0.35,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d49fffff,El Bosque (5),El Junquito,Libertador,0,9,0.14,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d4bfffff-0102,"Antímano, outer area (9)",Antímano,Libertador,0,1,0.23,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d4bfffff-0107,"El Junquito, outer area (19)",El Junquito,Libertador,0,14,0.24,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d4dfffff,El Bosque (4),El Junquito,Libertador,0,60,0.94,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d53fffff,Barrio La Cidra,Caricuao,Libertador,1,5648,88.6,21.72,8.21,0.0,13162.47,28.57,72.5,130,98,157,65,80,0,0
+8867412d59fffff,Mamera III (2),Antímano,Libertador,1,1090,17.1,21.72,8.21,0.0,,100.0,78.2,99,70,136,86,70,0,0
+8867412d5bfffff-0104,Barrio San Pablito (2),Caricuao,Libertador,0,2,0.45,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d5bfffff-0102,Mamera III (4),Antímano,Libertador,0,25,0.42,21.72,8.21,,7851.5,42.86,,,,,,,0,0
+8867412d5dfffff-0102,"Antímano, outer area (1)",Antímano,Libertador,1,232,3.94,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d5dfffff-0107,"El Junquito, outer area (18)",El Junquito,Libertador,0,15,3.09,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d61fffff-0102,El Araguaney (2),Antímano,Libertador,0,51,0.93,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d61fffff-0107,El Araguaney (1),El Junquito,Libertador,0,7,0.79,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d63fffff-0113,El Araguaney (2),Macarao,Libertador,0,33,0.82,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d63fffff-0102,El Araguaney (4),Antímano,Libertador,0,20,0.85,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d65fffff-0113,El Araguaney (1),Macarao,Libertador,0,63,1.77,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d65fffff-0102,El Araguaney (3),Antímano,Libertador,0,45,1.81,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d65fffff-0107,Alto de Irapa (7),El Junquito,Libertador,0,4,1.26,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d67fffff-0113,El Araguaney (3),Macarao,Libertador,0,19,0.33,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d67fffff-0102,El Araguaney (6),Antímano,Libertador,0,3,0.44,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d69fffff-0102,El Araguaney (5),Antímano,Libertador,0,9,5.23,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d69fffff-0107,Alto de Irapa (4),El Junquito,Libertador,1,263,4.24,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d6bfffff,El Araguaney (1),Antímano,Libertador,0,72,1.13,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d6dfffff-0102,Alto de Irapa,Antímano,Libertador,0,15,6.76,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d6dfffff-0107,Alto de Irapa (3),El Junquito,Libertador,1,334,5.43,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d81fffff-0113,"Macarao, outer area (12)",Macarao,Libertador,0,11,0.96,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d85fffff-0113,"Macarao, outer area (11)",Macarao,Libertador,0,14,0.34,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d89fffff-0113,"Macarao, outer area (13)",Macarao,Libertador,0,10,0.22,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d89fffff-0104,"Caricuao, outer area (9)",Caricuao,Libertador,0,1,0.29,21.72,8.21,,,100.0,,,,,,,0,0
+8867412d8dfffff,"Macarao, outer area (15)",Macarao,Libertador,0,9,0.14,21.72,8.21,,,100.0,,,,,,,0,0
+8867412da1fffff-0113,"Macarao, outer area (4)",Macarao,Libertador,0,41,1.05,21.72,8.21,,,100.0,,,,,,,0,0
+8867412da5fffff-0113,"Macarao, outer area (23)",Macarao,Libertador,0,3,0.05,21.72,8.21,,,100.0,,,,,,,0,0
+8867412da9fffff,"Macarao, outer area (24)",Macarao,Libertador,0,3,0.05,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dabfffff-0113,Club de Campo,Macarao,Libertador,1,102,5.46,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dc1fffff-0113,"Macarao, outer area (20)",Macarao,Libertador,0,5,0.1,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dc1fffff-0104,"Caricuao, outer area (10)",Caricuao,Libertador,0,1,0.07,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dc5fffff,"Macarao, outer area (1)",Macarao,Libertador,0,82,1.29,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dc7fffff,"Macarao, outer area (3)",Macarao,Libertador,0,42,0.66,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dc9fffff,"Caricuao, outer area (1)",Caricuao,Libertador,1,776,12.17,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412dcdfffff-0113,"Macarao, outer area (32)",Macarao,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+8867412dcdfffff-0104,"Caricuao, outer area (7)",Caricuao,Libertador,0,2,0.04,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dd5fffff-0104,"Caricuao, outer area (5)",Caricuao,Libertador,0,7,0.39,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dd9fffff-0104,"Caricuao, outer area (3)",Caricuao,Libertador,0,92,9.09,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dddfffff-0104,"Caricuao, outer area (11)",Caricuao,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412de5fffff,El Carmen (3),Macarao,Libertador,1,1723,27.01,21.72,8.21,0.0,,100.0,86.0,55,44,82,91,81,1,0
+8867412debfffff,"Macarao, outer area (14)",Macarao,Libertador,0,10,0.16,21.72,8.21,,,100.0,,,,,,,0,0
+8867412dedfffff,El Carmen (1),Macarao,Libertador,1,2355,36.92,21.72,8.21,0.0,,100.0,90.8,35,34,51,93,89,1,0
+8867412e01fffff,Urbanización Las Fuentes,El Paraíso,Libertador,1,7457,119.35,21.72,8.21,1.34,4022.24,0.0,23.3,389,380,389,18,28,0,1
+8867412e03fffff,Urbanización Washington,El Paraíso,Libertador,1,6415,100.8,21.72,8.21,1.56,6633.2,0.0,34.2,302,282,306,40,28,0,1
+8867412e05fffff,Vista Alegre,El Paraíso,Libertador,1,5817,91.39,21.72,8.21,1.72,8810.99,0.0,39.5,255,232,264,51,28,0,1
+8867412e07fffff-0112,Urbanización Montalbán I (2),La Vega,Libertador,1,2033,158.18,21.72,8.21,0.0,7172.43,0.0,35.9,287,265,292,44,28,0,0
+8867412e07fffff-0108,Urbanización La Paz,El Paraíso,Libertador,1,4337,85.37,21.72,8.21,2.31,8768.76,0.0,39.2,258,235,266,50,28,0,1
+8867412e09fffff-0108,Artigas,El Paraíso,Libertador,1,1614,112.38,21.72,8.21,6.2,3561.55,0.0,20.9,410,405,410,14,28,0,1
+8867412e09fffff-0117,Urbanización Industrial San Martín,San Juan,Libertador,1,13131,266.51,21.72,8.21,4.57,3614.2,0.0,21.4,405,398,405,15,28,0,6
+8867412e0bfffff-0108,El Pinar,El Paraíso,Libertador,1,6707,127.17,21.72,8.21,5.96,3005.25,0.0,18.0,434,432,434,8,28,0,4
+8867412e0bfffff-0117,Urbanización Los Molinos,San Juan,Libertador,1,3284,301.52,21.72,8.21,0.0,2401.18,0.0,16.5,446,446,446,5,28,0,0
+8867412e0dfffff-0108,Urbanización La Quebradita II,El Paraíso,Libertador,1,4989,86.3,21.72,8.21,2.0,5102.27,0.0,28.5,348,335,348,29,28,0,1
+8867412e0dfffff-0121,Casalta III,Sucre,Libertador,1,963,165.15,21.72,8.21,20.77,5389.17,0.0,,,,,,,0,2
+8867412e11fffff,Barrio La Gallera (2),Santa Rosalía,Libertador,0,60,0.94,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e13fffff-0110,Barrio El Aguacate (2),El Valle,Libertador,1,684,32.26,21.72,8.21,0.0,27235.57,0.0,,,,,,,0,0
+8867412e13fffff-0119,Barrio El 70 (3),Santa Rosalía,Libertador,1,2026,47.74,21.72,8.21,0.0,,100.0,88.3,45,39,69,92,85,1,0
+8867412e15fffff-0112,Valle Alegre (3),La Vega,Libertador,0,4,0.76,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e15fffff-0119,Barrio La Gallera (3),Santa Rosalía,Libertador,0,15,0.87,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e15fffff-0108,Urbanización Loira,El Paraíso,Libertador,0,19,0.46,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e17fffff-0110,Barrio Negro Primero (2),El Valle,Libertador,0,27,4.76,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e17fffff-0112,Barrio Negro Primero,La Vega,Libertador,1,171,7.14,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e17fffff-0119,Barrio Negro Primero,Santa Rosalía,Libertador,1,239,7.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e19fffff-0119,Barrio Ajuro,Santa Rosalía,Libertador,1,6995,119.4,21.72,8.21,0.0,10236.35,14.29,61.9,161,150,203,55,68,0,0
+8867412e19fffff-0108,Barrio Naranjal,El Paraíso,Libertador,1,331,65.62,21.72,8.21,,7791.81,0.0,,,,,,,0,0
+8867412e1bfffff,Barrio El 70 (2),Santa Rosalía,Libertador,1,4388,68.96,21.72,8.21,0.0,11053.68,14.29,60.9,164,163,192,58,63,0,0
+8867412e1dfffff-0119,Barrio La Gallera (1),Santa Rosalía,Libertador,1,3068,129.3,21.72,8.21,0.0,30248.86,66.67,81.9,75,69,96,79,85,0,0
+8867412e1dfffff-0108,Barrio Sinaí,El Paraíso,Libertador,1,2833,70.99,21.72,8.21,0.0,6478.39,25.0,51.9,186,166,274,39,65,0,0
+8867412e21fffff,La Yaguara (1),El Paraíso,Libertador,1,4665,73.27,21.72,8.21,0.0,78907.5,71.43,89.8,38,25,71,85,95,1,0
+8867412e23fffff-0112,Montalbán,La Vega,Libertador,1,7852,175.65,21.72,8.21,1.27,8254.27,0.0,38.2,266,244,273,48,28,0,1
+8867412e23fffff-0108,Urbanización Montalbán III,El Paraíso,Libertador,1,1798,94.79,21.72,8.21,0.0,15730.76,0.0,48.1,206,154,224,68,28,0,0
+8867412e25fffff-0102,Urbanización El Algodonal (2),Antímano,Libertador,1,1804,29.23,21.72,8.21,0.0,18773.97,42.86,68.3,142,129,159,71,66,0,0
+8867412e25fffff-0108,Urbanización El Algodonal,El Paraíso,Libertador,0,45,22.85,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e27fffff-0112,Urbanización Montalbán III (2),La Vega,Libertador,1,1655,115.51,21.72,8.21,0.0,3912.7,0.0,22.4,398,391,398,17,28,0,0
+8867412e27fffff-0102,Urbanización El Algodonal (1),Antímano,Libertador,1,2939,79.19,21.72,8.21,0.0,5875.72,25.0,50.2,194,165,294,35,65,0,0
+8867412e27fffff-0108,La Yaguara (2),El Paraíso,Libertador,1,763,62.35,21.72,8.21,0.0,5623.48,0.0,,,,,,,0,0
+8867412e29fffff,Urbanización Terrazas de Bella Vista (1),El Paraíso,Libertador,1,5512,86.59,21.72,8.21,0.0,35706.77,57.14,87.7,47,27,85,81,95,1,0
+8867412e2bfffff-0112,Urbanización Montalbán I (3),La Vega,Libertador,1,1167,182.1,21.72,8.21,0.0,4500.32,0.0,25.9,367,356,367,24,28,0,0
+8867412e2bfffff-0108,Urbanización Colinas de Vista Alegre,El Paraíso,Libertador,1,5620,98.16,21.72,8.21,0.0,10936.3,0.0,42.9,236,202,247,58,28,0,0
+8867412e2dfffff-0102,Barrio El Paraíso (2),Antímano,Libertador,1,997,28.22,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412e2dfffff-0108,Urbanización Terrazas de Bella Vista (2),El Paraíso,Libertador,1,629,22.2,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412e31fffff,La Vega,La Vega,Libertador,1,12205,191.71,21.72,8.21,1.64,4117.4,0.0,23.8,386,377,386,19,28,0,2
+8867412e33fffff,C.C. Urbakasitk 22 (1),La Vega,Libertador,1,6405,100.6,21.72,8.21,0.0,22047.12,28.57,78.4,97,81,116,74,82,0,0
+8867412e35fffff,San Miguel,La Vega,Libertador,1,6557,102.98,21.72,8.21,4.58,4020.09,0.0,23.2,390,381,390,18,28,0,3
+8867412e37fffff,Urbanización Terrazas de La Vega,La Vega,Libertador,1,3881,60.95,21.72,8.21,0.0,11067.91,14.29,60.4,166,166,188,59,62,0,0
+8867412e39fffff-0112,Deyber,La Vega,Libertador,1,2497,147.34,21.72,8.21,0.0,5677.36,0.0,30.9,328,312,329,34,28,0,0
+8867412e39fffff-0108,Deyber,El Paraíso,Libertador,1,3713,79.5,21.72,8.21,0.0,12071.12,20.0,64.1,155,151,172,63,65,0,0
+8867412e3bfffff-0112,Valle Alegre (1),La Vega,Libertador,1,1752,29.92,21.72,8.21,0.0,45896.08,66.67,77.2,104,82,131,83,72,0,0
+8867412e3bfffff-0108,La Veguita,El Paraíso,Libertador,0,83,16.28,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e3dfffff,Urbanización Montalbán I (1),La Vega,Libertador,1,11248,176.71,21.72,8.21,4.45,3385.17,0.0,20.0,416,412,416,12,28,0,5
+8867412e41fffff-0122,Zona F,23 de Enero,Libertador,1,11641,272.4,21.72,8.21,0.86,6720.69,0.0,34.6,298,276,302,41,28,0,1
+8867412e41fffff-0121,Barrio Buena Vista,Sucre,Libertador,1,4609,220.7,21.72,8.21,4.34,5789.99,0.0,31.4,323,307,325,35,28,0,2
+8867412e43fffff-0117,Barrio La Planicie,San Juan,Libertador,1,15251,302.43,21.72,8.21,0.0,8567.02,0.0,38.7,263,240,270,49,28,0,0
+8867412e43fffff-0122,Barrio La Redoma,23 de Enero,Libertador,1,3934,300.88,21.72,8.21,0.0,20964.01,0.0,50.6,190,132,214,73,28,0,0
+8867412e45fffff,Urbanización Simón Bolívar,Sucre,Libertador,1,12463,195.91,21.72,8.21,2.41,3596.87,0.0,21.1,408,403,408,14,28,0,3
+8867412e47fffff-0108,Barrio La Morán,El Paraíso,Libertador,1,1144,149.88,21.72,8.21,0.0,4160.51,0.0,23.9,385,376,385,20,28,0,0
+8867412e47fffff-0117,Barrio Las Piñas,San Juan,Libertador,1,6097,355.34,21.72,8.21,0.0,7333.26,0.0,36.2,284,262,289,44,28,0,0
+8867412e47fffff-0122,Urbanización El Atlántico,23 de Enero,Libertador,1,6535,353.53,21.72,8.21,0.0,7545.82,0.0,36.8,277,256,284,45,28,0,0
+8867412e47fffff-0121,Barrio La Silsa,Sucre,Libertador,1,5830,286.44,21.72,8.21,1.72,4790.3,0.0,26.9,360,349,360,26,28,0,1
+8867412e49fffff,El Caribe,Sucre,Libertador,1,7117,111.89,21.72,8.21,1.41,7242.7,0.0,36.0,286,264,291,44,28,0,1
+8867412e4bfffff-0122,Urbanización Cristo Rey,23 de Enero,Libertador,1,11175,246.9,21.72,8.21,0.89,11191.41,0.0,43.8,232,197,243,59,28,0,1
+8867412e4bfffff-0121,Urbanización Cristo Rey,Sucre,Libertador,1,3671,200.05,21.72,8.21,2.72,8528.95,0.0,38.6,264,242,271,49,28,0,1
+8867412e4dfffff,Nueva Caracas,Sucre,Libertador,1,14214,223.43,21.72,8.21,3.52,3909.03,0.0,22.3,399,392,399,16,28,0,5
+8867412e51fffff-0108,El Paraíso (1),El Paraíso,Libertador,1,4694,134.61,21.72,8.21,2.13,4610.73,0.0,26.3,364,353,364,25,28,0,1
+8867412e51fffff-0117,San Martín,San Juan,Libertador,1,9174,319.17,21.72,8.21,0.0,5863.13,0.0,31.7,320,303,322,35,28,0,0
+8867412e53fffff-0119,Barrio Santa Eduvigis,Santa Rosalía,Libertador,1,3225,275.54,21.72,8.21,3.1,3316.29,0.0,19.8,417,413,417,11,28,0,1
+8867412e53fffff-0108,La Cancha,El Paraíso,Libertador,1,7633,151.31,21.72,8.21,3.93,4549.55,0.0,26.0,366,355,366,24,28,0,3
+8867412e55fffff-0108,El Paraíso (2),El Paraíso,Libertador,1,1261,78.42,21.72,8.21,0.0,3308.38,0.0,19.7,418,414,418,11,28,0,0
+8867412e55fffff-0117,Barrio Los Eucaliptos,San Juan,Libertador,1,8846,186.06,21.72,8.21,1.13,6694.09,0.0,34.5,299,278,303,41,28,0,1
+8867412e57fffff,Las Quintas,El Paraíso,Libertador,1,8276,130.07,21.72,8.21,3.62,3756.54,0.0,21.8,402,395,402,15,28,0,3
+8867412e59fffff-0117,Barrio Potrerito,San Juan,Libertador,1,16680,288.38,21.72,8.21,1.8,5179.8,0.0,28.8,345,332,345,29,28,0,3
+8867412e59fffff-0120,El Silencio (2),Santa Teresa,Libertador,1,549,319.74,21.72,8.21,0.0,2859.9,0.0,,,,,,,0,0
+8867412e59fffff-0122,Barrio El Descanso,23 de Enero,Libertador,1,828,286.99,21.72,8.21,0.0,9301.1,0.0,,,,,,,0,0
+8867412e5bfffff-0119,Las Flores,Santa Rosalía,Libertador,1,1835,210.69,21.72,8.21,0.0,4916.62,0.0,27.7,352,339,352,27,28,0,0
+8867412e5bfffff-0108,Las Flores,El Paraíso,Libertador,1,470,115.68,21.72,8.21,,5856.86,0.0,,,,,,,0,0
+8867412e5bfffff-0117,Quinta Crespo,San Juan,Libertador,1,2894,274.2,21.72,8.21,0.0,3876.67,0.0,22.0,400,393,400,16,28,0,0
+8867412e5bfffff-0120,Quinta Crespo,Santa Teresa,Libertador,1,12252,304.18,21.72,8.21,0.82,4177.36,0.0,24.0,384,375,384,20,28,0,1
+8867412e5dfffff-0117,Barrio El Guarataro,San Juan,Libertador,1,16509,361.41,21.72,8.21,0.61,15729.01,0.0,48.0,207,155,225,68,28,0,1
+8867412e5dfffff-0122,Urbanización La Libertad,23 de Enero,Libertador,1,6449,359.62,21.72,8.21,0.0,24525.29,0.0,52.2,184,121,210,76,28,0,0
+8867412e61fffff,Barrio La Capilla,Sucre,Libertador,1,21724,341.32,21.72,8.21,0.0,13851.77,0.0,47.2,212,165,230,66,28,0,0
+8867412e63fffff-0108,Barrio Casalta IV,El Paraíso,Libertador,1,1911,54.88,21.72,8.21,0.0,9430.99,0.0,40.6,249,226,260,53,28,0,0
+8867412e63fffff-0121,Barrio La Esperanza,Sucre,Libertador,1,3024,104.91,21.72,8.21,0.0,21240.09,66.67,79.0,93,76,120,74,85,0,0
+8867412e65fffff-0108,Barrio Loma Andina (2),El Paraíso,Libertador,1,577,131.43,21.72,8.21,0.0,36314.29,0.0,,,,,,,0,0
+8867412e65fffff-0121,Olivetti,Sucre,Libertador,1,14888,251.21,21.72,8.21,0.67,36314.29,0.0,54.6,177,99,206,81,28,0,1
+8867412e67fffff-0108,Barrio Loma Andina (1),El Paraíso,Libertador,1,3570,69.32,21.72,8.21,0.0,,100.0,96.8,13,13,16,97,96,1,0
+8867412e67fffff-0121,Barrio Piso Cien,Sucre,Libertador,1,1610,132.47,21.72,8.21,0.0,,100.0,85.1,62,46,90,90,80,1,0
+8867412e69fffff,Parcelamiento Urdaneta,Sucre,Libertador,1,13337,209.58,21.72,8.21,2.25,5767.84,0.0,31.2,324,309,326,34,28,0,3
+8867412e6bfffff,Urbanización Francisco de Miranda,Sucre,Libertador,1,14727,231.42,21.72,8.21,3.4,4213.53,0.0,24.4,380,370,380,21,28,0,5
+8867412e6dfffff,Barrio El Milagro,Sucre,Libertador,1,15222,239.17,21.72,8.21,0.66,15663.89,0.0,47.8,208,158,226,68,28,0,1
+8867412e81fffff,Fuerte Tiuna (5),El Valle,Libertador,1,1013,15.91,21.72,8.21,0.0,,100.0,77.2,105,73,140,86,69,0,0
+8867412e83fffff,"El Valle, outer area (6)",El Valle,Libertador,0,34,0.53,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e85fffff,"El Valle, outer area (1)",El Valle,Libertador,1,2880,45.24,21.72,8.21,0.0,25524.13,71.43,81.3,82,68,101,77,86,0,0
+8867412e87fffff,Ciudad Tiuna (4),El Valle,Libertador,0,32,0.5,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e89fffff,Fuerte Tiuna (3),El Valle,Libertador,1,3704,58.2,21.72,8.21,0.0,,100.0,97.2,12,12,15,98,97,1,0
+8867412e8bfffff,Alto Prado (1),El Valle,Libertador,1,1100,17.28,21.72,8.21,0.0,,100.0,78.4,98,66,135,86,71,0,0
+8867412e8dfffff,Fuerte Tiuna (2),El Valle,Libertador,1,4348,68.31,21.72,8.21,0.0,32435.55,71.43,87.1,52,29,88,80,94,1,0
+8867412e91fffff,Urbanización Manzanares (2),Baruta,Baruta,1,1484,23.31,16.77,12.13,0.0,17211.38,85.71,71.0,133,127,142,69,73,0,0
+8867412e93fffff,La Limonera (1),Baruta,Baruta,1,1286,20.2,16.77,12.13,0.0,,100.0,80.4,84,59,123,88,73,0,0
+8867412e95fffff-0301,"Baruta, outer area (21)",Baruta,Baruta,0,14,0.71,16.77,12.13,,,100.0,,,,,,,0,0
+8867412e95fffff-0110,"El Valle, outer area (5)",El Valle,Libertador,0,46,1.05,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e97fffff-0301,"Baruta, outer area (19)",Baruta,Baruta,0,19,0.39,16.77,12.13,,,100.0,,,,,,,0,0
+8867412e97fffff-0110,"El Valle, outer area (7)",El Valle,Libertador,0,8,0.55,21.72,8.21,,,100.0,,,,,,,0,0
+8867412e99fffff,Lomas de Alto Prado,Baruta,Baruta,1,2661,41.81,16.77,12.13,0.0,3442.28,28.57,38.9,262,171,399,12,65,0,0
+8867412e9bfffff,Urbanización Manzanares (1),Baruta,Baruta,1,1686,26.49,16.77,12.13,5.93,3442.28,28.57,36.6,280,190,402,12,61,0,1
+8867412e9dfffff-0301,Alto Prado (3),Baruta,Baruta,1,143,5.4,16.77,12.13,,,100.0,,,,,,,0,0
+8867412e9dfffff-0110,Alto Prado (3),El Valle,Libertador,1,293,7.88,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ea1fffff,Barrio Las Mayas (1),Coche,Libertador,1,3315,52.06,21.72,8.21,3.02,6844.17,0.0,34.9,295,272,299,42,28,0,1
+8867412ea3fffff-0106,Barrio Las Mayas (2),Coche,Libertador,1,1737,77.21,21.72,8.21,0.0,9850.93,0.0,41.3,245,218,256,54,28,0,0
+8867412ea3fffff-0110,Ciudad Tiuna (1),El Valle,Libertador,1,3810,92.5,21.72,8.21,0.0,39403.71,75.0,87.5,49,36,81,82,93,1,0
+8867412ea5fffff,La Rinconada (1),Coche,Libertador,1,2942,46.19,21.72,8.21,0.0,34478.25,71.43,83.2,69,64,89,80,86,1,0
+8867412ea7fffff,Las Mayas,Coche,Libertador,1,3617,57.02,21.72,8.21,0.0,13791.3,28.57,67.4,145,141,153,66,69,0,0
+8867412ea9fffff-0106,Barrio Cochecito,Coche,Libertador,1,4455,93.99,21.72,8.21,2.24,6227.27,0.0,33.1,309,291,313,38,28,0,1
+8867412ea9fffff-0110,Urbanización Cochecito,El Valle,Libertador,1,1833,112.63,21.72,8.21,0.0,7292.61,0.0,36.1,285,263,290,44,28,0,0
+8867412eabfffff-0106,Barrio Las Mayas (3),Coche,Libertador,1,124,29.26,21.72,8.21,,5569.25,0.0,,,,,,,0,0
+8867412eabfffff-0110,Barrio Las Mayas,El Valle,Libertador,1,2088,35.13,21.72,8.21,0.0,27173.78,57.14,74.6,119,99,132,77,72,0,0
+8867412eadfffff,Barrio Brisas de La Rinconada,Coche,Libertador,1,3291,51.68,21.72,8.21,0.0,32664.24,71.43,84.3,65,54,90,80,88,1,0
+8867412eb1fffff-0106,Urbanización Bosque Valle (3),Coche,Libertador,0,3,0.97,21.72,8.21,,,100.0,,,,,,,0,0
+8867412eb1fffff-0110,Urbanización Bosque Valle (1),El Valle,Libertador,0,75,1.24,21.72,8.21,,,100.0,,,,,,,0,0
+8867412eb3fffff-0106,"Coche, outer area (2)",Coche,Libertador,0,20,5.29,21.72,8.21,,,100.0,,,,,,,0,0
+8867412eb3fffff-0110,"El Valle, outer area (2)",El Valle,Libertador,1,382,6.38,21.72,8.21,,,100.0,,,,,,,0,0
+8867412eb5fffff-0106,Urbanización Bosque Valle (1),Coche,Libertador,1,2576,52.03,21.72,8.21,0.0,,100.0,92.2,30,30,44,94,91,1,0
+8867412eb5fffff-0110,Ciudad Tiuna (3),El Valle,Libertador,1,883,62.29,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412eb7fffff-0106,Urbanización Bosque Valle (2),Coche,Libertador,1,438,8.07,21.72,8.21,,,100.0,,,,,,,0,0
+8867412eb7fffff-0110,Urbanización Bosque Valle (2),El Valle,Libertador,0,60,9.7,21.72,8.21,,,100.0,,,,,,,0,0
+8867412eb9fffff,"El Valle, outer area (8)",El Valle,Libertador,0,6,0.09,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ebdfffff,Ciudad Tiuna (2),El Valle,Libertador,1,3140,49.31,21.72,8.21,0.0,,100.0,95.4,18,18,26,96,94,1,0
+8867412ec1fffff,Urbanización Longaray,El Valle,Libertador,1,9139,143.62,21.72,8.21,1.09,11339.26,0.0,44.1,228,191,240,60,28,0,1
+8867412ec3fffff,Fuerte Tiuna (4),El Valle,Libertador,1,2877,45.21,21.72,8.21,0.0,,100.0,94.3,21,21,32,96,93,1,0
+8867412ec5fffff,Barrio El Aguacate (1),El Valle,Libertador,1,12650,198.77,21.72,8.21,1.58,8020.22,0.0,38.0,268,246,275,48,28,0,2
+8867412ec7fffff,Fuerte Tiuna (1),El Valle,Libertador,1,5466,85.89,21.72,8.21,0.0,14767.85,42.86,77.7,101,58,145,67,88,0,0
+8867412ec9fffff,El Valle,El Valle,Libertador,1,16606,261.01,21.72,8.21,1.81,8442.66,0.0,38.4,265,243,272,49,28,0,3
+8867412ecbfffff,Urbanización Alberto Ravell,El Valle,Libertador,1,3328,52.31,21.72,8.21,0.0,36376.41,71.43,85.3,59,50,84,81,89,1,0
+8867412ecdfffff-0110,Barrio Zamora,El Valle,Libertador,1,9331,199.9,21.72,8.21,0.0,13355.67,0.0,46.8,214,167,231,65,28,0,0
+8867412ecdfffff-0119,Barrio El 70 (1),Santa Rosalía,Libertador,1,5011,295.61,21.72,8.21,0.0,20772.13,0.0,50.3,193,137,216,72,28,0,0
+8867412ed1fffff-0301,Prados del Este (2),Baruta,Baruta,1,2393,38.85,16.77,12.13,8.36,4034.89,0.0,23.4,388,379,388,19,28,0,2
+8867412ed1fffff-0110,Alto Prado (4),El Valle,Libertador,1,116,57.12,21.72,8.21,,4034.89,0.0,,,,,,,0,0
+8867412ed3fffff,Alto Prado (1),Baruta,Baruta,1,3903,61.34,16.77,12.13,0.0,5006.94,28.57,49.4,199,145,327,28,71,0,0
+8867412ed5fffff-0301,Alto Prado (4),Baruta,Baruta,0,5,2.26,16.77,12.13,,4034.89,0.0,,,,,,,0,0
+8867412ed5fffff-0110,"El Valle, outer area (4)",El Valle,Libertador,1,208,3.39,21.72,8.21,,28244.22,85.71,,,,,,,0,0
+8867412ed7fffff-0301,Alto Prado (2),Baruta,Baruta,1,1250,28.13,16.77,12.13,0.0,5776.91,20.0,46.1,218,189,300,34,58,0,0
+8867412ed7fffff-0110,Alto Prado (2),El Valle,Libertador,1,793,41.28,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412ed9fffff,Cumbres de Curumo (2),Baruta,Baruta,1,3078,48.92,16.77,12.13,0.0,13837.04,57.14,73.9,120,87,150,66,82,0,0
+8867412edbfffff,Prados del Este (1),Baruta,Baruta,1,4627,72.73,16.77,12.13,0.0,9414.74,57.14,72.2,131,48,208,53,91,0,0
+8867412eddfffff-0301,Prados del Este (3),Baruta,Baruta,0,31,4.08,16.77,12.13,,,100.0,,,,,,,0,0
+8867412eddfffff-0110,"El Valle, outer area (3)",El Valle,Libertador,1,328,5.85,21.72,8.21,,,100.0,,,,,,,0,0
+8867412ee1fffff-0106,Urbanización La Floresta de Coche (2),Coche,Libertador,1,1479,37.98,21.72,8.21,0.0,11058.59,40.0,60.5,165,165,190,58,63,0,0
+8867412ee1fffff-0110,Barrio Los Robles,El Valle,Libertador,1,1125,45.51,21.72,8.21,0.0,,100.0,78.9,94,64,132,86,71,0,0
+8867412ee3fffff-0106,Urbanización La Floresta de Coche (1),Coche,Libertador,1,3080,82.37,21.72,8.21,6.49,6889.96,0.0,35.2,293,270,297,42,28,0,2
+8867412ee3fffff-0110,Urbanización Carlos Delgado Chalbaud,El Valle,Libertador,1,2592,98.67,21.72,8.21,0.0,6221.18,0.0,32.9,310,293,314,38,28,0,0
+8867412ee5fffff-0106,Barrio Hueco Loco (2),Coche,Libertador,1,502,11.44,21.72,8.21,0.0,10761.82,20.0,,,,,,,0,0
+8867412ee5fffff-0112,C.C. Urbakasitk 22 (2),La Vega,Libertador,1,398,20.69,21.72,8.21,,8609.46,0.0,,,,,,,0,0
+8867412ee7fffff,Coche,Coche,Libertador,1,8983,141.09,21.72,8.21,0.0,10465.64,28.57,73.4,123,52,192,57,90,0,0
+8867412ee9fffff,Barrio Negro Primero (1),El Valle,Libertador,1,4227,66.41,21.72,8.21,0.0,21412.0,57.14,81.6,77,52,118,74,89,0,0
+8867412eebfffff-0106,Urbanización Carlos Delgado Chalbaud,Coche,Libertador,1,1377,117.38,21.72,8.21,0.0,9267.3,0.0,40.3,252,228,262,52,28,0,0
+8867412eebfffff-0110,Urbanización Residencias Guardia Nacional,El Valle,Libertador,1,7306,140.72,21.72,8.21,2.74,6887.19,0.0,35.1,294,271,298,42,28,0,2
+8867412eedfffff-0110,Barrio Sorocaima,El Valle,Libertador,1,405,14.17,21.72,8.21,,,100.0,,,,,,,0,0
+8867412eedfffff-0112,Valle Alegre (2),La Vega,Libertador,1,746,21.34,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412f01fffff,Lomas de Paya (1),El Junquito,Libertador,1,3190,50.08,21.72,8.21,0.0,13043.25,42.86,70.4,135,115,160,65,76,0,0
+8867412f03fffff-0102,Colinas del Rey (1),Antímano,Libertador,1,1273,74.38,21.72,8.21,0.0,,100.0,80.0,87,61,125,87,73,0,0
+8867412f03fffff-0107,Colinas del Rey (2),El Junquito,Libertador,1,2673,57.37,21.72,8.21,0.0,,100.0,93.3,25,25,38,95,92,1,0
+8867412f05fffff,El Guamal (2),El Junquito,Libertador,1,2034,31.93,21.72,8.21,4.92,7453.29,0.0,36.7,278,257,285,45,28,0,1
+8867412f07fffff,Colinas del Rey (1),El Junquito,Libertador,1,3928,61.65,21.72,8.21,0.0,9036.42,28.57,61.5,163,138,219,52,71,0,0
+8867412f09fffff,Lomas de Paya (4),El Junquito,Libertador,1,775,12.17,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412f0bfffff,Lomas de Paya (2),El Junquito,Libertador,1,2619,41.12,21.72,8.21,0.0,,100.0,92.8,27,27,41,94,91,1,0
+8867412f0dfffff,El Guamal (1),El Junquito,Libertador,1,2591,40.68,21.72,8.21,0.0,17391.0,57.14,73.8,121,107,136,70,78,0,0
+8867412f11fffff,Barrio Las Clavelinas IV (2),Antímano,Libertador,1,8647,135.75,21.72,8.21,0.0,15732.03,42.86,82.6,73,20,138,68,97,0,0
+8867412f13fffff-0112,Barrio Juana La Avanzadora,La Vega,Libertador,1,1437,183.25,21.72,8.21,0.0,4268.83,0.0,24.6,378,368,378,21,28,0,0
+8867412f13fffff-0102,Barrio Juana La Avanzadora,Antímano,Libertador,1,7016,125.61,21.72,8.21,1.43,5211.11,0.0,29.0,343,329,343,30,28,0,1
+8867412f15fffff,Barrio La Pedrera,Antímano,Libertador,1,1894,30.3,21.72,8.21,0.0,,100.0,87.2,51,43,77,91,83,1,0
+8867412f17fffff,Antímano (1),Antímano,Libertador,1,12196,191.44,21.72,8.21,0.82,8494.52,14.29,65.2,152,93,230,49,82,0,1
+8867412f19fffff,Barrio Las Clavelinas III,Antímano,Libertador,1,9440,148.23,21.72,8.21,1.06,11237.81,0.0,43.9,231,195,242,60,28,0,1
+8867412f1bfffff,Carapita,Antímano,Libertador,1,14199,222.95,21.72,8.21,2.82,4099.18,0.0,23.7,387,378,387,19,28,0,4
+8867412f1dfffff-0102,Barrio Las Clavelinas IV (1),Antímano,Libertador,1,9883,161.25,21.72,8.21,0.0,,100.0,99.9,1,1,1,100,100,1,0
+8867412f1dfffff-0107,Lomas de Paya (6),El Junquito,Libertador,1,299,124.31,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f21fffff,El Bosque (1),El Junquito,Libertador,1,3416,53.6,21.72,8.21,2.93,3971.7,0.0,22.8,394,386,394,17,28,0,1
+8867412f23fffff,El Bosque (2),El Junquito,Libertador,1,1069,16.77,21.72,8.21,0.0,6090.4,14.29,46.5,217,190,292,36,57,0,0
+8867412f25fffff,Monte Alto (1),El Junquito,Libertador,1,2354,36.93,21.72,8.21,4.25,1873.66,0.0,15.1,457,457,457,2,28,0,1
+8867412f27fffff,El Bosque (3),El Junquito,Libertador,1,830,13.02,21.72,8.21,0.0,4488.52,14.29,,,,,,,0,0
+8867412f29fffff,El Guamal (3),El Junquito,Libertador,1,204,3.2,21.72,8.21,,42868.0,85.71,,,,,,,0,0
+8867412f2bfffff,Barrio El Cafetal (1),El Junquito,Libertador,1,2809,44.08,21.72,8.21,3.56,4783.91,0.0,26.7,362,351,362,25,28,0,1
+8867412f2dfffff,Monte Alto (3),El Junquito,Libertador,1,765,12.0,21.72,8.21,0.0,28261.0,85.71,,,,,,,0,0
+8867412f31fffff,Barrio 5 de Julio (1),Antímano,Libertador,1,3408,53.93,21.72,8.21,0.0,,100.0,96.1,16,16,21,97,95,1,0
+8867412f33fffff,Mamera,Antímano,Libertador,1,3043,47.75,21.72,8.21,0.0,,100.0,94.9,19,19,28,96,94,1,0
+8867412f35fffff-0102,Barrio 5 de Julio (3),Antímano,Libertador,0,18,0.73,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f35fffff-0107,Barrio El Cafetal (2),El Junquito,Libertador,0,23,0.59,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f37fffff,"Antímano, outer area (7)",Antímano,Libertador,0,8,0.13,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f39fffff-0102,Colinas del Rey (2),Antímano,Libertador,1,106,2.33,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f39fffff-0107,Colinas del Rey (3),El Junquito,Libertador,0,33,1.82,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f3bfffff,Barrio La Cumbre (2),Antímano,Libertador,1,3822,59.99,21.72,8.21,0.0,,100.0,97.5,11,11,13,98,97,1,0
+8867412f3dfffff-0102,Barrio 5 de Julio (2),Antímano,Libertador,1,338,93.28,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f3dfffff-0107,Barrio 5 de Julio,El Junquito,Libertador,1,4323,71.93,21.72,8.21,0.0,14107.75,42.86,75.1,116,80,147,67,83,0,0
+8867412f41fffff-0107,"El Junquito, outer area (32)",El Junquito,Libertador,0,1,0.05,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f41fffff-0121,"Sucre, outer area (8)",Sucre,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f43fffff-0107,Barrio Terraza C-C,El Junquito,Libertador,1,192,4.44,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f43fffff-0121,Barrio Terraza C-C (1),Sucre,Libertador,1,178,8.7,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f47fffff,"El Junquito, outer area (4)",El Junquito,Libertador,1,196,3.1,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f4bfffff,Barrio Terraza C-C (2),Sucre,Libertador,0,58,0.91,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f51fffff-0102,Kilómetro 4 (2),Antímano,Libertador,1,2362,69.38,21.72,8.21,0.0,,100.0,91.1,34,33,49,93,89,1,0
+8867412f51fffff-0107,Kilómetro 4 (1),El Junquito,Libertador,1,1445,53.5,21.72,8.21,0.0,,100.0,83.2,70,52,104,89,77,0,0
+8867412f51fffff-0121,Kilómetro 4 (1),Sucre,Libertador,1,273,104.16,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f53fffff,Kilómetro 4 (3),Antímano,Libertador,0,41,0.64,21.72,8.21,,161626.0,85.71,,,,,,,0,0
+8867412f55fffff-0107,Lomas de Paya (5),El Junquito,Libertador,1,381,7.86,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f55fffff-0121,Kilómetro 4 (2),Sucre,Libertador,1,234,15.41,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f57fffff-0102,Kilómetro 4 (1),Antímano,Libertador,1,4188,82.54,21.72,8.21,0.0,,100.0,97.8,10,10,11,98,98,1,0
+8867412f57fffff-0107,Lomas de Paya (3),El Junquito,Libertador,1,824,63.67,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412f59fffff,Coco Frío,Sucre,Libertador,1,2491,39.2,21.72,8.21,0.0,254200.0,85.71,85.9,56,56,67,85,86,1,0
+8867412f5bfffff-0102,Barrio El Paraíso (1),Antímano,Libertador,1,3509,83.5,21.72,8.21,0.0,,100.0,96.6,14,14,17,97,96,1,0
+8867412f5bfffff-0108,Barrio El Paraíso,El Paraíso,Libertador,1,749,65.73,21.72,8.21,0.0,,100.0,,,,,,,0,0
+8867412f5bfffff-0121,Barrio Loma Grande,Sucre,Libertador,1,1260,125.64,21.72,8.21,0.0,,100.0,79.5,91,63,128,87,72,0,0
+8867412f5dfffff-0107,Kilómetro 4 (2),El Junquito,Libertador,0,5,2.07,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f5dfffff-0121,Barrio Terraza C-A,Sucre,Libertador,1,262,4.28,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f63fffff,El Guamal (4),El Junquito,Libertador,0,11,0.17,21.72,8.21,,,100.0,,,,,,,0,0
+8867412f67fffff,"El Junquito, outer area (11)",El Junquito,Libertador,0,30,0.47,21.72,8.21,,,100.0,,,,,,,0,0
+88674164d3fffff-0113,"Macarao, outer area (33)",Macarao,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674c5001fffff,"Filas de Mariche, outer area (15)",Filas de Mariche,Sucre,0,3,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5009fffff,Loma Larga (7),Filas de Mariche,Sucre,0,8,0.13,23.16,7.36,,,100.0,,,,,,,0,0
+88674c500dfffff,"Filas de Mariche, outer area (8)",Filas de Mariche,Sucre,0,23,0.36,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5015fffff-0901,"El Hatillo, outer area (13)",El Hatillo,El Hatillo,0,3,0.06,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5041fffff,Loma Larga (1),Filas de Mariche,Sucre,1,4588,72.29,23.16,7.36,0.0,,100.0,98.7,6,6,6,99,98,1,0
+88674c5043fffff,Loma Larga (2),Filas de Mariche,Sucre,1,4242,66.83,23.16,7.36,0.0,,100.0,98.1,9,9,10,98,98,1,0
+88674c5045fffff,Loma Larga (6),Filas de Mariche,Sucre,0,50,0.79,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5047fffff,Loma Larga (5),Filas de Mariche,Sucre,1,176,2.77,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5049fffff,"Filas de Mariche, outer area (5)",Filas de Mariche,Sucre,1,349,5.5,23.16,7.36,,,100.0,,,,,,,0,0
+88674c504bfffff,Loma Larga (4),Filas de Mariche,Sucre,1,481,7.58,23.16,7.36,,,100.0,,,,,,,0,0
+88674c504dfffff,"Filas de Mariche, outer area (2)",Filas de Mariche,Sucre,1,2165,34.11,23.16,7.36,0.0,,100.0,89.6,40,37,61,92,87,1,0
+88674c5051fffff-1903,"Filas de Mariche, outer area (20)",Filas de Mariche,Sucre,0,1,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5055fffff-1903,"Filas de Mariche, outer area (7)",Filas de Mariche,Sucre,0,43,0.7,23.16,7.36,,,100.0,,,,,,,0,0
+88674c505dfffff-1903,Loma Larga (3),Filas de Mariche,Sucre,1,1599,29.61,23.16,7.36,0.0,,100.0,84.5,64,48,95,90,79,0,0
+88674c5061fffff,"Filas de Mariche, outer area (16)",Filas de Mariche,Sucre,0,3,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5063fffff,"Filas de Mariche, outer area (11)",Filas de Mariche,Sucre,0,13,0.2,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5065fffff,"Filas de Mariche, outer area (17)",Filas de Mariche,Sucre,0,3,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5069fffff,"Filas de Mariche, outer area (21)",Filas de Mariche,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674c506bfffff,"Filas de Mariche, outer area (22)",Filas de Mariche,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674c506dfffff,"Filas de Mariche, outer area (9)",Filas de Mariche,Sucre,0,23,0.36,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5109fffff,Catacaguana (3),El Hatillo,El Hatillo,0,13,0.2,17.47,11.11,,,100.0,,,,,,,0,0
+88674c510bfffff,La Montaña (4),El Hatillo,El Hatillo,0,1,0.02,17.47,11.11,,,100.0,,,,,,,0,0
+88674c510dfffff,Catacaguana (4),El Hatillo,El Hatillo,0,9,0.14,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5113fffff,"El Hatillo, outer area (8)",El Hatillo,El Hatillo,0,10,0.16,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5117fffff,Turgua (4),El Hatillo,El Hatillo,0,2,0.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5119fffff,"El Hatillo, outer area (17)",El Hatillo,El Hatillo,0,2,0.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5121fffff,"El Hatillo, outer area (3)",El Hatillo,El Hatillo,0,29,0.46,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5123fffff,"El Hatillo, outer area (6)",El Hatillo,El Hatillo,0,22,0.35,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5125fffff,Sabaneta de Jacobo (3),El Hatillo,El Hatillo,0,38,0.6,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5127fffff,Sabaneta de Jacobo (5),El Hatillo,El Hatillo,0,36,0.57,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5129fffff,"El Hatillo, outer area (18)",El Hatillo,El Hatillo,0,2,0.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674c512bfffff,"El Hatillo, outer area (7)",El Hatillo,El Hatillo,0,12,0.19,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5133fffff-0901,El Aguacate (1),El Hatillo,El Hatillo,0,11,0.2,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5135fffff,"El Hatillo, outer area (22)",El Hatillo,El Hatillo,0,1,0.02,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5137fffff,El Aguacate (2),El Hatillo,El Hatillo,0,3,0.05,17.47,11.11,,,100.0,,,,,,,0,0
+88674c513bfffff,Turgua (3),El Hatillo,El Hatillo,0,3,0.05,17.47,11.11,,,100.0,,,,,,,0,0
+88674c513dfffff,"El Hatillo, outer area (10)",El Hatillo,El Hatillo,0,8,0.13,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5143fffff,Catacaguana (1),El Hatillo,El Hatillo,0,46,0.72,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5145fffff,Caicaguana (2),El Hatillo,El Hatillo,0,91,1.43,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5147fffff,Catacaguana (2),El Hatillo,El Hatillo,0,27,0.42,17.47,11.11,,,100.0,,,,,,,0,0
+88674c514dfffff,Caicaguana (5),El Hatillo,El Hatillo,0,64,1.01,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5151fffff-0901,La Montaña (3),El Hatillo,El Hatillo,0,2,0.04,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5151fffff-1903,La Montaña,Filas de Mariche,Sucre,0,0,0.0,23.16,7.36,,,,,,,,,,0,0
+88674c5153fffff,"El Hatillo, outer area (14)",El Hatillo,El Hatillo,0,3,0.05,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5155fffff,La Montaña (1),El Hatillo,El Hatillo,0,21,0.33,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5157fffff,La Montaña (2),El Hatillo,El Hatillo,0,3,0.05,17.47,11.11,,,100.0,,,,,,,0,0
+88674c515dfffff,La Montaña (5),El Hatillo,El Hatillo,0,1,0.02,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5161fffff,Caicaguana (6),El Hatillo,El Hatillo,0,18,0.28,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5163fffff,"El Hatillo, outer area (9)",El Hatillo,El Hatillo,0,9,0.14,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5165fffff,Margarita (3),El Hatillo,El Hatillo,0,79,1.24,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5169fffff,Caicaguana (4),El Hatillo,El Hatillo,0,81,1.27,17.47,11.11,,,100.0,,,,,,,0,0
+88674c516bfffff,Caicaguana (1),El Hatillo,El Hatillo,1,141,2.22,17.47,11.11,,,100.0,,,,,,,0,0
+88674c516dfffff,Loma Linda (1),El Hatillo,El Hatillo,1,763,12.01,17.47,11.11,0.0,8109.0,71.43,,,,,,,0,0
+88674c51c5fffff,"El Hatillo, outer area (19)",El Hatillo,El Hatillo,0,2,0.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674c51e9fffff-0901,Turgua (2),El Hatillo,El Hatillo,0,26,0.47,17.47,11.11,,,100.0,,,,,,,0,0
+88674c51edfffff-0901,Turgua (1),El Hatillo,El Hatillo,0,64,1.22,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5221fffff-1903,"Filas de Mariche, outer area (23)",Filas de Mariche,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5223fffff-1903,"Filas de Mariche, outer area (12)",Filas de Mariche,Sucre,0,12,0.23,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5225fffff,El Castaño (2),Filas de Mariche,Sucre,0,9,0.14,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5227fffff,"Filas de Mariche, outer area (10)",Filas de Mariche,Sucre,0,14,0.22,23.16,7.36,,,100.0,,,,,,,0,0
+88674c522dfffff-1903,El Castaño (3),Filas de Mariche,Sucre,0,8,0.15,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5231fffff-1903,"Filas de Mariche, outer area (24)",Filas de Mariche,Sucre,0,1,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5235fffff,"Filas de Mariche, outer area (25)",Filas de Mariche,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5237fffff-1903,"Filas de Mariche, outer area (6)",Filas de Mariche,Sucre,1,344,8.58,23.16,7.36,,,100.0,,,,,,,0,0
+88674c523dfffff-1903,"Filas de Mariche, outer area (18)",Filas de Mariche,Sucre,0,2,0.26,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5265fffff-1902,"Caucagüita, outer area (11)",Caucagüita,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5267fffff-1902,El Castaño (4),Caucagüita,Sucre,0,3,0.45,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5301fffff-1903,Filas de Mariche (1),Filas de Mariche,Sucre,1,2841,55.84,23.16,7.36,0.0,,100.0,93.8,23,23,35,95,92,1,0
+88674c5301fffff-1902,Urbanización La Hacienda (1),Caucagüita,Sucre,1,655,51.97,23.16,7.36,0.0,,100.0,,,,,,,0,0
+88674c5303fffff,Los Jabillos (2),Filas de Mariche,Sucre,1,1036,16.32,23.16,7.36,0.0,,100.0,77.6,102,72,138,86,69,0,0
+88674c5305fffff-1903,Urbanización La Hacienda (1),Filas de Mariche,Sucre,1,449,8.19,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5305fffff-1902,Urbanización La Hacienda (2),Caucagüita,Sucre,0,66,7.64,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5307fffff,Estación 24 (1),Filas de Mariche,Sucre,1,1587,25.0,23.16,7.36,0.0,,100.0,84.3,66,49,97,90,79,0,0
+88674c5309fffff-1903,Urbanización La Hacienda (2),Filas de Mariche,Sucre,0,1,0.76,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5309fffff-1902,Urbanización La Hacienda (3),Caucagüita,Sucre,0,34,0.55,23.16,7.36,,,100.0,,,,,,,0,0
+88674c530bfffff-1903,Filas de Mariche (2),Filas de Mariche,Sucre,1,141,5.83,23.16,7.36,,,100.0,,,,,,,0,0
+88674c530bfffff-1902,El Latón (2),Caucagüita,Sucre,1,212,5.4,23.16,7.36,,,100.0,,,,,,,0,0
+88674c530dfffff,Guanasmita (2),Caucagüita,Sucre,0,88,1.39,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5311fffff,"Filas de Mariche, outer area (4)",Filas de Mariche,Sucre,1,576,9.07,23.16,7.36,17.36,2614.14,0.0,,,,,,,0,1
+88674c5313fffff,"Filas de Mariche, outer area (3)",Filas de Mariche,Sucre,1,776,12.23,23.16,7.36,0.0,4574.75,42.86,,,,,,,0,0
+88674c5315fffff,Los Jabillos (3),Filas de Mariche,Sucre,1,987,15.55,23.16,7.36,0.0,18299.0,85.71,,,,,,,0,0
+88674c5317fffff,"Filas de Mariche, outer area (1)",Filas de Mariche,Sucre,1,2539,39.99,23.16,7.36,0.0,4574.75,42.86,47.1,213,150,345,24,70,0,0
+88674c5319fffff,El Latón (3),Filas de Mariche,Sucre,0,31,0.49,23.16,7.36,,,100.0,,,,,,,0,0
+88674c531bfffff,"Filas de Mariche, outer area (13)",Filas de Mariche,Sucre,0,10,0.16,23.16,7.36,,9149.5,71.43,,,,,,,0,0
+88674c531dfffff,El Latón (1),Filas de Mariche,Sucre,1,142,2.24,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5321fffff-1903,Guayabito (4),Filas de Mariche,Sucre,0,21,0.38,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5321fffff-1904,Guayabito (2),La Dolorita,Sucre,0,3,0.34,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5327fffff-0901,"El Hatillo, outer area (11)",El Hatillo,El Hatillo,0,7,0.26,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5327fffff-1903,"Filas de Mariche, outer area (14)",Filas de Mariche,Sucre,0,6,0.27,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5327fffff-1904,"La Dolorita, outer area (5)",La Dolorita,Sucre,0,3,0.21,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5329fffff,Guayabito (3),Filas de Mariche,Sucre,0,36,0.57,23.16,7.36,,,100.0,,,,,,,0,0
+88674c532bfffff,Guayabito (1),Filas de Mariche,Sucre,0,64,1.01,23.16,7.36,,,100.0,,,,,,,0,0
+88674c532dfffff-1903,Guayabito (5),Filas de Mariche,Sucre,0,9,1.24,23.16,7.36,,,100.0,,,,,,,0,0
+88674c532dfffff-1904,Guayabito (1),La Dolorita,Sucre,0,48,0.85,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5331fffff,San Rafael (2),Filas de Mariche,Sucre,0,43,0.68,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5335fffff-0901,"El Hatillo, outer area (23)",El Hatillo,El Hatillo,0,0,0.0,17.47,11.11,,,,,,,,,,0,0
+88674c5335fffff-1903,San Rafael (3),Filas de Mariche,Sucre,0,3,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5337fffff,"Filas de Mariche, outer area (19)",Filas de Mariche,Sucre,0,2,0.03,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5339fffff,Los Jabillos (1),Filas de Mariche,Sucre,1,1483,23.36,23.16,7.36,0.0,,100.0,83.5,68,51,103,89,78,0,0
+88674c533bfffff,San Rafael (1),Filas de Mariche,Sucre,1,194,3.06,23.16,7.36,,,100.0,,,,,,,0,0
+88674c533dfffff,Estación 24 (2),Filas de Mariche,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5341fffff,Urbanización Mirávila (4),Caucagüita,Sucre,1,320,5.04,23.16,7.36,,1085.8,28.57,,,,,,,0,0
+88674c5343fffff,Urbanización Mirávila (5),Caucagüita,Sucre,0,53,0.84,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5345fffff,Urbanización Mirávila (3),Caucagüita,Sucre,1,711,11.2,23.16,7.36,0.0,5429.0,85.71,,,,,,,0,0
+88674c5347fffff,Urbanización Mirávila (2),Caucagüita,Sucre,1,3231,50.91,23.16,7.36,0.0,,100.0,95.7,17,17,22,97,95,1,0
+88674c5349fffff,Parque Caiza (2),Caucagüita,Sucre,1,175,2.76,23.16,7.36,,904.83,14.29,,,,,,,0,0
+88674c534bfffff,Carimao (3),Caucagüita,Sucre,0,63,0.99,23.16,7.36,,,100.0,,,,,,,0,0
+88674c534dfffff,Parque Caiza (1),Caucagüita,Sucre,1,319,5.03,23.16,7.36,,904.83,14.29,,,,,,,0,1
+88674c5351fffff,El Castaño (1),Caucagüita,Sucre,0,23,0.36,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5353fffff-1903,El Castaño (1),Filas de Mariche,Sucre,0,31,0.74,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5353fffff-1902,El Castaño (2),Caucagüita,Sucre,0,14,0.65,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5355fffff,El Latón (3),Caucagüita,Sucre,0,88,1.39,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5357fffff-1903,El Latón (2),Filas de Mariche,Sucre,1,101,5.39,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5357fffff-1902,El Latón (1),Caucagüita,Sucre,1,226,5.06,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5359fffff,Carimao (6),Caucagüita,Sucre,0,14,0.22,23.16,7.36,,,100.0,,,,,,,0,0
+88674c535bfffff-1903,El Castaño (4),Filas de Mariche,Sucre,0,1,0.48,23.16,7.36,,,100.0,,,,,,,0,0
+88674c535bfffff-1902,El Castaño (3),Caucagüita,Sucre,0,13,0.21,23.16,7.36,,,100.0,,,,,,,0,0
+88674c535dfffff,Carimao (1),Caucagüita,Sucre,1,207,3.26,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5361fffff-1904,La Dolorita (2),La Dolorita,Sucre,1,4382,100.6,23.16,7.36,0.0,11782.8,0.0,44.8,225,185,238,62,28,0,0
+88674c5361fffff-1902,La Dolorita (3),Caucagüita,Sucre,1,2672,134.1,23.16,7.36,3.74,14107.64,0.0,47.5,209,161,227,67,28,0,1
+88674c5363fffff-1903,Guanasmita,Filas de Mariche,Sucre,1,549,24.17,23.16,7.36,0.0,,100.0,,,,,,,0,0
+88674c5363fffff-1904,Guanasmita,La Dolorita,Sucre,0,91,16.82,23.16,7.36,,14107.64,0.0,,,,,,,0,0
+88674c5363fffff-1902,Guanasmita (1),Caucagüita,Sucre,1,794,22.45,23.16,7.36,0.0,56430.57,75.0,,,,,,,0,0
+88674c5365fffff,La Dolorita (4),La Dolorita,Sucre,1,181,2.85,23.16,7.36,,39318.95,71.43,,,,,,,0,0
+88674c5367fffff-1903,Guayabito (2),Filas de Mariche,Sucre,0,39,2.94,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5367fffff-1904,"La Dolorita, outer area (1)",La Dolorita,Sucre,1,103,2.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674c5369fffff-1904,La Dolorita (3),La Dolorita,Sucre,1,494,56.85,23.16,7.36,,7101.61,0.0,,,,,,,0,0
+88674c5369fffff-1902,La Dolorita (1),Caucagüita,Sucre,1,4152,75.79,23.16,7.36,0.0,21232.91,33.33,74.8,117,111,123,73,76,0,0
+88674c536bfffff,Urbanización Mirávila (1),Caucagüita,Sucre,1,4601,72.49,23.16,7.36,0.0,19750.7,28.57,73.1,125,121,128,72,74,0,0
+88674c536dfffff,La Dolorita (1),La Dolorita,Sucre,1,6354,100.29,23.16,7.36,1.57,12491.3,0.0,46.0,219,175,233,64,28,0,1
+88674c580dfffff-0301,"Baruta, outer area (33)",Baruta,Baruta,0,1,0.03,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5841fffff-0901,"El Hatillo, outer area (15)",El Hatillo,El Hatillo,0,3,0.21,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5841fffff-0301,"Baruta, outer area (24)",Baruta,Baruta,0,8,0.16,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5843fffff-0901,La Hoyadita (3),El Hatillo,El Hatillo,0,9,0.51,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5843fffff-0301,"Baruta, outer area (20)",Baruta,Baruta,0,17,0.37,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5845fffff,"Baruta, outer area (34)",Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5847fffff,"Baruta, outer area (35)",Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5849fffff-0901,"El Hatillo, outer area (20)",El Hatillo,El Hatillo,0,2,0.11,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5849fffff-0301,Las Matas (2),Baruta,Baruta,0,5,0.11,16.77,12.13,,,100.0,,,,,,,0,0
+88674c584bfffff,"El Hatillo, outer area (21)",El Hatillo,El Hatillo,0,2,0.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674c584dfffff,"Baruta, outer area (36)",Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5851fffff-0901,Las Cocuizas (2),El Hatillo,El Hatillo,0,13,0.58,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5851fffff-0301,La Hoyadita (2),Baruta,Baruta,0,20,0.48,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5853fffff,Las Cocuizas (2),Baruta,Baruta,0,18,0.28,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5855fffff,La Hoyadita (1),Baruta,Baruta,0,23,0.36,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5857fffff,Las Cocuizas (3),Baruta,Baruta,0,4,0.06,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5859fffff,La Hoyadita (1),El Hatillo,El Hatillo,0,22,0.35,17.47,11.11,,,100.0,,,,,,,0,0
+88674c585bfffff-0901,Las Cocuizas (1),El Hatillo,El Hatillo,0,26,0.97,17.47,11.11,,,100.0,,,,,,,0,0
+88674c585bfffff-0301,Las Cocuizas (1),Baruta,Baruta,0,28,0.76,16.77,12.13,,,100.0,,,,,,,0,0
+88674c585dfffff-0901,La Hoyadita (2),El Hatillo,El Hatillo,0,20,0.41,17.47,11.11,,,100.0,,,,,,,0,0
+88674c585dfffff-0301,La Hoyadita (3),Baruta,Baruta,0,5,0.34,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5861fffff,"Baruta, outer area (13)",Baruta,Baruta,0,91,1.43,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5863fffff-0301,Caipauro (1),Baruta,Baruta,0,1,0.04,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5865fffff,"Baruta, outer area (17)",Baruta,Baruta,0,31,0.49,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5867fffff-0301,Caipauro (2),Baruta,Baruta,0,0,0.0,16.77,12.13,,,,,,,,,,0,0
+88674c5869fffff,"Baruta, outer area (27)",Baruta,Baruta,0,4,0.06,16.77,12.13,,,100.0,,,,,,,0,0
+88674c586bfffff,"Baruta, outer area (16)",Baruta,Baruta,0,57,0.9,16.77,12.13,,,100.0,,,,,,,0,0
+88674c586dfffff,"Baruta, outer area (15)",Baruta,Baruta,0,63,0.99,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5949fffff-0301,"Baruta, outer area (12)",Baruta,Baruta,0,94,2.07,16.77,12.13,,,100.0,,,,,,,0,0
+88674c594bfffff-0301,"Baruta, outer area (14)",Baruta,Baruta,0,84,2.19,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5959fffff-0301,"Baruta, outer area (30)",Baruta,Baruta,0,2,0.04,16.77,12.13,,,100.0,,,,,,,0,0
+88674c595bfffff-0301,"Baruta, outer area (40)",Baruta,Baruta,0,0,0.0,16.77,12.13,,,,,,,,,,0,0
+88674c595dfffff-0301,"Baruta, outer area (31)",Baruta,Baruta,0,2,0.14,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5a01fffff,Los Robles (4),El Hatillo,El Hatillo,0,27,0.42,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a03fffff,Las Lomas (6),El Hatillo,El Hatillo,0,15,0.24,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a05fffff,Los Robles (5),El Hatillo,El Hatillo,0,12,0.19,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a07fffff,Las Matas (6),El Hatillo,El Hatillo,0,9,0.14,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a09fffff,Los Robles (2),El Hatillo,El Hatillo,1,270,4.25,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a0bfffff,"El Hatillo, outer area (16)",El Hatillo,El Hatillo,0,3,0.05,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a0dfffff,Los Robles (3),El Hatillo,El Hatillo,1,196,3.08,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a11fffff,Sabaneta de Jacobo (2),El Hatillo,El Hatillo,0,39,0.61,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a13fffff,Sabaneta de Jacobo (6),El Hatillo,El Hatillo,0,15,0.24,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a15fffff,Las Lomas (1),El Hatillo,El Hatillo,0,59,0.93,17.47,11.11,,171.4,28.57,,,,,,,0,0
+88674c5a17fffff,Las Lomas (5),El Hatillo,El Hatillo,0,21,0.33,17.47,11.11,,428.5,71.43,,,,,,,0,0
+88674c5a19fffff,Sabaneta de Jacobo (1),El Hatillo,El Hatillo,0,43,0.68,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a1bfffff,Sabaneta de Jacobo (4),El Hatillo,El Hatillo,0,37,0.58,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a1dfffff,"El Hatillo, outer area (5)",El Hatillo,El Hatillo,0,25,0.39,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a21fffff,Las Matas (1),El Hatillo,El Hatillo,0,75,1.18,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a23fffff-0901,Las Matas (4),El Hatillo,El Hatillo,0,16,0.72,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a23fffff-0301,Las Matas (1),Baruta,Baruta,0,25,0.6,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5a25fffff-0901,Gavilán (2),El Hatillo,El Hatillo,0,53,1.89,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a25fffff-0301,Serrucho (1),Baruta,Baruta,0,54,1.52,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5a27fffff-0901,Las Matas (7),El Hatillo,El Hatillo,0,1,0.16,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a27fffff-0301,Las Matas (3),Baruta,Baruta,0,5,0.09,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5a29fffff,Gavilán (3),El Hatillo,El Hatillo,0,16,0.25,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a2bfffff,Las Matas (5),El Hatillo,El Hatillo,0,15,0.24,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a2dfffff,Gavilán (1),El Hatillo,El Hatillo,1,130,2.04,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a31fffff,Las Lomas (3),El Hatillo,El Hatillo,0,38,0.6,17.47,11.11,,857.0,85.71,,,,,,,0,0
+88674c5a33fffff,Puerta Negra (2),El Hatillo,El Hatillo,0,17,0.27,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a35fffff,Las Matas (3),El Hatillo,El Hatillo,0,30,0.48,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a37fffff,La Hoyadita (4),El Hatillo,El Hatillo,0,2,0.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a39fffff,Las Lomas (4),El Hatillo,El Hatillo,0,26,0.41,17.47,11.11,,214.25,42.86,,,,,,,0,0
+88674c5a3bfffff,Las Lomas (2),El Hatillo,El Hatillo,0,54,0.85,17.47,11.11,,122.43,0.0,,,,,,,0,1
+88674c5a3dfffff,Las Matas (2),El Hatillo,El Hatillo,0,33,0.52,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a41fffff,Urbanización Portón de Los Olivos,El Hatillo,El Hatillo,1,1449,22.79,17.47,11.11,6.9,3959.06,0.0,22.6,396,389,396,17,28,0,1
+88674c5a43fffff,La Unión (1),El Hatillo,El Hatillo,1,1697,26.69,17.47,11.11,0.0,,100.0,85.6,58,45,86,91,81,1,0
+88674c5a45fffff,Las Marías,El Hatillo,El Hatillo,1,1512,23.78,17.47,11.11,0.0,10761.05,57.14,62.0,160,155,196,57,67,0,0
+88674c5a47fffff,Los Robles (1),El Hatillo,El Hatillo,1,1789,28.13,17.47,11.11,0.0,31317.0,85.71,78.9,95,93,101,79,79,0,0
+88674c5a49fffff,El Arroyo (2),El Hatillo,El Hatillo,1,881,13.86,17.47,11.11,0.0,5471.66,42.86,,,,,,,0,0
+88674c5a4bfffff,La Unión (2),El Hatillo,El Hatillo,1,777,12.22,17.47,11.11,0.0,15658.5,71.43,,,,,,,0,0
+88674c5a4dfffff,El Hatillo (1),El Hatillo,El Hatillo,1,3041,47.83,17.47,11.11,6.58,1876.07,0.0,15.2,456,456,456,2,28,0,2
+88674c5a51fffff,Margarita (4),El Hatillo,El Hatillo,0,70,1.1,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a53fffff,Margarita (5),El Hatillo,El Hatillo,0,41,0.64,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a55fffff,"El Hatillo, outer area (2)",El Hatillo,El Hatillo,1,109,1.71,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a57fffff,Margarita (6),El Hatillo,El Hatillo,0,9,0.14,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a59fffff,Margarita (2),El Hatillo,El Hatillo,0,80,1.26,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a5bfffff,Margarita (1),El Hatillo,El Hatillo,0,95,1.49,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a5dfffff,"El Hatillo, outer area (1)",El Hatillo,El Hatillo,1,459,7.22,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a61fffff,Parque Residencial Oripoto (1),El Hatillo,El Hatillo,1,157,2.47,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a63fffff,Loma Larga,El Hatillo,El Hatillo,0,86,1.35,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a65fffff-0901,Colinas de Caricar (1),El Hatillo,El Hatillo,1,257,4.97,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a65fffff-0301,Colinas de Caricar (2),Baruta,Baruta,0,48,4.01,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5a67fffff,Parque Residencial Oripoto (2),El Hatillo,El Hatillo,1,139,2.18,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a69fffff,Oripoto (1),El Hatillo,El Hatillo,1,440,6.92,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a6bfffff,Altos del Halcón,El Hatillo,El Hatillo,1,447,7.03,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a6dfffff,Oripoto (2),El Hatillo,El Hatillo,0,47,0.74,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5a89fffff,San José de Turgua (2),Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5a8dfffff,San Joaquín (3),Baruta,Baruta,0,3,0.05,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5aa9fffff,Caucagüita (3),Baruta,Baruta,0,2,0.03,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5aadfffff,Caucagüita (4),Baruta,Baruta,0,2,0.03,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5ac1fffff,San José de Turgua (3),El Hatillo,El Hatillo,0,3,0.05,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ac3fffff-0901,San José de Turgua (1),El Hatillo,El Hatillo,0,26,0.81,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ac3fffff-0301,San José de Turgua (1),Baruta,Baruta,0,21,0.66,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5ac5fffff,San Joaquín (3),El Hatillo,El Hatillo,0,8,0.13,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ac7fffff-0901,San Joaquín (1),El Hatillo,El Hatillo,0,32,0.78,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ac7fffff-0301,San Joaquín (2),Baruta,Baruta,0,14,0.62,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5acbfffff,San José de Turgua (2),El Hatillo,El Hatillo,0,8,0.13,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ad9fffff-0901,El Aguacate (4),El Hatillo,El Hatillo,0,2,0.3,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ad9fffff-0301,El Aguacate (2),Baruta,Baruta,0,11,0.3,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5addfffff-0901,El Aguacate (3),El Hatillo,El Hatillo,0,3,0.34,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5addfffff-0301,El Aguacate (1),Baruta,Baruta,0,16,0.29,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5ae1fffff-0901,Caucagüita (1),El Hatillo,El Hatillo,0,26,0.45,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ae1fffff-0301,Caucagüita (5),Baruta,Baruta,0,2,0.35,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5ae3fffff,Caucagüita (1),Baruta,Baruta,0,35,0.55,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5ae5fffff,Puerta Negra (1),El Hatillo,El Hatillo,0,67,1.05,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ae7fffff-0901,Caucagüita (2),El Hatillo,El Hatillo,0,25,1.06,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5ae7fffff-0301,Caucagüita (2),Baruta,Baruta,0,34,0.85,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5ae9fffff,"El Hatillo, outer area (12)",El Hatillo,El Hatillo,0,5,0.08,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5aebfffff-0901,San Joaquín (2),El Hatillo,El Hatillo,0,24,0.66,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5aebfffff-0301,San Joaquín (1),Baruta,Baruta,0,15,0.55,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5aedfffff,Puerta Negra (3),El Hatillo,El Hatillo,0,5,0.08,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5b01fffff,Monte Elena (5),Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b03fffff,"Baruta, outer area (25)",Baruta,Baruta,0,7,0.11,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b05fffff,"Baruta, outer area (6)",Baruta,Baruta,1,355,5.58,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b07fffff,"Baruta, outer area (26)",Baruta,Baruta,0,7,0.11,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b09fffff,Monte Elena (4),Baruta,Baruta,0,41,0.64,16.77,12.13,,11037.0,85.71,,,,,,,0,0
+88674c5b0bfffff,"Baruta, outer area (28)",Baruta,Baruta,0,4,0.06,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b0dfffff,Monte Elena (3),Baruta,Baruta,1,255,4.01,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b11fffff,Serrucho (4),Baruta,Baruta,0,23,0.36,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b15fffff,"Baruta, outer area (37)",Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b17fffff,"Baruta, outer area (32)",Baruta,Baruta,0,2,0.03,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b19fffff,Serrucho (2),Baruta,Baruta,0,44,0.69,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b1bfffff,Serrucho (3),Baruta,Baruta,0,42,0.66,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b1dfffff,Serrucho (5),Baruta,Baruta,0,20,0.31,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b21fffff-0301,"Baruta, outer area (7)",Baruta,Baruta,1,204,14.42,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b23fffff,"Baruta, outer area (2)",Baruta,Baruta,1,1388,22.07,16.77,12.13,0.0,,100.0,82.6,72,54,108,89,77,0,0
+88674c5b27fffff-0301,"Baruta, outer area (41)",Baruta,Baruta,0,0,0.0,16.77,12.13,,,,,,,,,,0,0
+88674c5b29fffff-0301,"Baruta, outer area (4)",Baruta,Baruta,1,425,15.17,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b2bfffff,"Baruta, outer area (1)",Baruta,Baruta,1,2847,44.7,16.77,12.13,0.0,,100.0,94.0,22,22,34,95,92,1,0
+88674c5b31fffff,"Baruta, outer area (9)",Baruta,Baruta,1,170,2.67,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b33fffff,"Baruta, outer area (11)",Baruta,Baruta,1,103,1.62,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b35fffff,"Baruta, outer area (5)",Baruta,Baruta,1,359,5.64,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b37fffff,"Baruta, outer area (10)",Baruta,Baruta,1,124,1.95,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b39fffff,"Baruta, outer area (22)",Baruta,Baruta,0,11,0.17,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b3bfffff,"Baruta, outer area (18)",Baruta,Baruta,0,28,0.44,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b3dfffff,"Baruta, outer area (3)",Baruta,Baruta,1,818,12.84,16.77,12.13,0.0,,100.0,,,,,,,0,0
+88674c5b41fffff,El Placer (1),Baruta,Baruta,1,746,11.72,16.77,12.13,0.0,2759.25,42.86,,,,,,,0,0
+88674c5b43fffff,Los Guayabitos (1),Baruta,Baruta,1,216,3.39,16.77,12.13,,1576.71,0.0,,,,,,,0,1
+88674c5b45fffff,El Placer (2),Baruta,Baruta,1,679,10.67,16.77,12.13,0.0,,100.0,,,,,,,0,0
+88674c5b47fffff,Monte Elena (1),Baruta,Baruta,1,1343,21.1,16.77,12.13,0.0,3679.0,57.14,40.4,251,167,387,15,66,0,0
+88674c5b49fffff,Barrio Los Picapiedras,Baruta,Baruta,1,2098,32.97,16.77,12.13,0.0,,100.0,88.9,42,38,66,92,86,1,0
+88674c5b4bfffff,Monterrey (1),Baruta,Baruta,1,610,9.59,16.77,12.13,0.0,2759.25,42.86,,,,,,,0,0
+88674c5b4dfffff,La Limonera (2),Baruta,Baruta,1,673,10.57,16.77,12.13,0.0,,100.0,,,,,,,0,0
+88674c5b51fffff,Colinas de Caricar (5),Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b53fffff-0901,Gavilán (4),El Hatillo,El Hatillo,0,6,0.68,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5b53fffff-0301,Gavilán,Baruta,Baruta,0,33,0.6,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b55fffff,Los Guayabitos (3),Baruta,Baruta,0,30,0.47,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b57fffff,Serrucho (6),Baruta,Baruta,0,1,0.02,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b59fffff,Colinas de Caricar (1),Baruta,Baruta,0,75,1.18,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b5bfffff-0901,Colinas de Caricar (2),El Hatillo,El Hatillo,0,9,0.51,17.47,11.11,,,100.0,,,,,,,0,0
+88674c5b5bfffff-0301,Colinas de Caricar (3),Baruta,Baruta,0,19,0.41,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b5dfffff,Los Guayabitos (2),Baruta,Baruta,0,31,0.49,16.77,12.13,,11037.0,85.71,,,,,,,0,0
+88674c5b61fffff-0301,"Baruta, outer area (38)",Baruta,Baruta,0,1,0.03,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b61fffff-0110,"El Valle, outer area (11)",El Valle,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674c5b63fffff-0301,"Baruta, outer area (8)",Baruta,Baruta,1,183,3.43,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b69fffff,"Baruta, outer area (23)",Baruta,Baruta,0,11,0.17,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b6bfffff,Monte Elena (2),Baruta,Baruta,1,599,9.41,16.77,12.13,0.0,,100.0,,,,,,,0,0
+88674c5b6dfffff-0301,"Baruta, outer area (39)",Baruta,Baruta,0,1,0.17,16.77,12.13,,,100.0,,,,,,,0,0
+88674c5b6dfffff-0110,"El Valle, outer area (9)",El Valle,Libertador,0,5,0.09,21.72,8.21,,,100.0,,,,,,,0,0
+88674cc903fffff,"Caucagüita, outer area (8)",Caucagüita,Sucre,0,3,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc911fffff,"Caucagüita, outer area (12)",Caucagüita,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc913fffff,"Caucagüita, outer area (9)",Caucagüita,Sucre,0,3,0.05,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc915fffff,"Caucagüita, outer area (4)",Caucagüita,Sucre,0,10,0.16,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc917fffff,"Caucagüita, outer area (7)",Caucagüita,Sucre,0,7,0.11,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc91dfffff,"Caucagüita, outer area (13)",Caucagüita,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc933fffff,"Caucagüita, outer area (5)",Caucagüita,Sucre,0,10,0.16,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc939fffff-1902,"Caucagüita, outer area (14)",Caucagüita,Sucre,0,1,0.02,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc939fffff-1901,"Petare, outer area (5)",Petare,Sucre,0,1,0.06,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc93bfffff,"Caucagüita, outer area (2)",Caucagüita,Sucre,0,15,0.24,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc981fffff-1902,Ramón Brazón,Caucagüita,Sucre,0,6,0.13,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc983fffff-1902,Brisas de Araguaney (2),Caucagüita,Sucre,0,0,0.0,23.16,7.36,,,,,,,,,,0,0
+88674cc985fffff,El Placer (2),Caucagüita,Sucre,0,10,0.16,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc987fffff,El Aguacate,Caucagüita,Sucre,1,1964,30.97,23.16,7.36,0.0,,100.0,87.4,50,42,75,91,84,1,0
+88674cc989fffff-1902,"Caucagüita, outer area (10)",Caucagüita,Sucre,0,3,0.11,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc98dfffff,"Caucagüita, outer area (3)",Caucagüita,Sucre,0,12,0.19,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9a1fffff,Caucagüita (1),Caucagüita,Sucre,1,6459,101.82,23.16,7.36,0.0,9232.8,28.57,67.4,146,85,214,52,83,0,0
+88674cc9a3fffff,Parque Caiza (4),Caucagüita,Sucre,0,86,1.36,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9a5fffff,Terrazas de Caucagüita,Caucagüita,Sucre,1,1194,18.82,23.16,7.36,8.38,6594.86,0.0,34.1,303,283,307,40,28,0,1
+88674cc9a7fffff,Parque Caiza (3),Caucagüita,Sucre,1,154,2.43,23.16,7.36,,4395.22,57.14,,,,,,,0,0
+88674cc9a9fffff,Caucagüita (2),Caucagüita,Sucre,1,2670,42.1,23.16,7.36,0.0,,100.0,93.1,26,26,39,95,92,1,0
+88674cc9abfffff,El Placer (1),Caucagüita,Sucre,1,4856,76.56,23.16,7.36,0.0,,100.0,98.9,5,5,5,99,99,1,0
+88674cc9adfffff,Quintana,Caucagüita,Sucre,1,1064,16.77,23.16,7.36,0.0,11541.0,42.86,60.4,167,164,184,61,60,0,0
+88674cc9b1fffff,Barrio Los Trailes (2),Caucagüita,Sucre,0,30,0.47,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9b3fffff,Carimao (4),Caucagüita,Sucre,0,56,0.88,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9b5fffff,Carimao (5),Caucagüita,Sucre,0,38,0.6,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9b7fffff,Carimao (2),Caucagüita,Sucre,0,77,1.21,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9b9fffff-1902,Barrio Los Trailes (1),Caucagüita,Sucre,1,334,10.92,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9bbfffff-1902,Barrio Los Trailes (3),Caucagüita,Sucre,0,1,0.03,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9bdfffff,Brisas de Araguaney (1),Caucagüita,Sucre,1,635,10.01,23.16,7.36,0.0,,100.0,,,,,,,0,0
+88674cc9e3fffff,El Milagro (1),Caucagüita,Sucre,0,9,0.14,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9e5fffff,"Caucagüita, outer area (6)",Caucagüita,Sucre,0,9,0.14,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9e7fffff,El Milagro (2),Caucagüita,Sucre,0,4,0.06,23.16,7.36,,,100.0,,,,,,,0,0
+88674cc9edfffff,"Caucagüita, outer area (1)",Caucagüita,Sucre,0,30,0.47,23.16,7.36,,,100.0,,,,,,,0,0
+88674e9053fffff-0113,"Macarao, outer area (34)",Macarao,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674e9211fffff,"Macarao, outer area (16)",Macarao,Libertador,0,9,0.14,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9213fffff,"Macarao, outer area (5)",Macarao,Libertador,0,31,0.49,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9217fffff,"Macarao, outer area (27)",Macarao,Libertador,0,2,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+88674e921bfffff,"Macarao, outer area (25)",Macarao,Libertador,0,3,0.05,21.72,8.21,,,100.0,,,,,,,0,0
+88674e923bfffff,"Macarao, outer area (28)",Macarao,Libertador,0,2,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9241fffff-0107,"El Junquito, outer area (2)",El Junquito,Libertador,1,378,6.99,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9245fffff-0113,"Macarao, outer area (10)",Macarao,Libertador,0,15,8.87,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9245fffff-0107,"El Junquito, outer area (3)",El Junquito,Libertador,1,354,7.02,21.72,8.21,,,100.0,,,,,,,0,0
+88674e924bfffff-0113,"Macarao, outer area (8)",Macarao,Libertador,0,21,1.34,21.72,8.21,,,100.0,,,,,,,0,0
+88674e924bfffff-0107,"El Junquito, outer area (9)",El Junquito,Libertador,0,46,1.05,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9265fffff-0113,"Macarao, outer area (30)",Macarao,Libertador,0,1,0.02,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9265fffff-0107,"El Junquito, outer area (33)",El Junquito,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674e9269fffff-0107,"El Junquito, outer area (7)",El Junquito,Libertador,0,80,2.18,21.72,8.21,,,100.0,,,,,,,0,0
+88674e926dfffff-0107,"El Junquito, outer area (14)",El Junquito,Libertador,0,21,0.49,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9283fffff-0113,"Macarao, outer area (35)",Macarao,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674e9289fffff,"Macarao, outer area (26)",Macarao,Libertador,0,3,0.05,21.72,8.21,,,100.0,,,,,,,0,0
+88674e928bfffff-0113,Las Lomitas (2),Macarao,Libertador,0,5,0.1,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9299fffff-0113,Las Lomitas (1),Macarao,Libertador,0,6,0.87,21.72,8.21,,,100.0,,,,,,,0,0
+88674e92abfffff-0113,"Macarao, outer area (36)",Macarao,Libertador,0,0,0.0,21.72,8.21,,,,,,,,,,0,0
+88674e92c1fffff,"Macarao, outer area (19)",Macarao,Libertador,0,6,0.09,21.72,8.21,,,100.0,,,,,,,0,0
+88674e92c9fffff,Macarao (3),Macarao,Libertador,0,88,1.38,21.72,8.21,,,100.0,,,,,,,0,0
+88674e92cdfffff,"Macarao, outer area (29)",Macarao,Libertador,0,2,0.03,21.72,8.21,,,100.0,,,,,,,0,0
+88674e92d1fffff,El Carite (2),Macarao,Libertador,1,664,10.4,21.72,8.21,0.0,,100.0,,,,,,,0,0
+88674e92d3fffff,El Carite (1),Macarao,Libertador,1,702,11.0,21.72,8.21,0.0,,100.0,,,,,,,0,0
+88674e92d5fffff,El Carite (5),Macarao,Libertador,0,50,0.78,21.72,8.21,,,100.0,,,,,,,0,0
+88674e92d7fffff-0113,El Carite (3),Macarao,Libertador,1,199,3.73,21.72,8.21,,,100.0,,,,,,,0,0
+88674e92d9fffff,El Carmen (4),Macarao,Libertador,1,343,5.38,21.72,8.21,,,100.0,,,,,,,0,0
+88674e92dbfffff,El Carite (4),Macarao,Libertador,0,74,1.16,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9341fffff-0113,"Macarao, outer area (31)",Macarao,Libertador,0,1,0.2,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9347fffff-0113,"Macarao, outer area (18)",Macarao,Libertador,0,8,0.16,21.72,8.21,,,100.0,,,,,,,0,0
+88674e934bfffff-0113,"Macarao, outer area (6)",Macarao,Libertador,0,28,0.86,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9359fffff,"Macarao, outer area (21)",Macarao,Libertador,0,4,0.06,21.72,8.21,,,100.0,,,,,,,0,0
+88674e9363fffff-0113,"Macarao, outer area (22)",Macarao,Libertador,0,4,0.07,21.72,8.21,,,100.0,,,,,,,0,0
+88674e936bfffff-0113,"Macarao, outer area (17)",Macarao,Libertador,0,9,0.33,21.72,8.21,,,100.0,,,,,,,0,0
