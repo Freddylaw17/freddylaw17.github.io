@@ -112,6 +112,8 @@ ordered by **churches per 10,000 residents, highest first**. When a new map is a
      `#ffffcc`→`#800026` ramp and "Lower / Higher" (23 px), and a one-line source credit at the bottom (16 px);
    - on the right: the map's default area colours with white borders, grey for areas with few or no
      residents, and the church points as purple dots with a white rim. No tiles, buttons or panels.
+   - Then run `python3 tools/home_webp.py <city>`: it writes `<name>.webp` and `<name>-800.webp` beside the PNG
+     and wraps the card image in `<picture>` with lazy loading (first card loads first, second at once, the rest lazily).
    - For any map built on the London/NYC page template, add the city to `CITIES` in
      `tools/make_home_previews.js` and run it (instructions at the top of the file): it reads the
      colours and counts from the live page, so nothing is typed by hand. Tokyo has its own
@@ -127,7 +129,29 @@ card in rank order. The front page is English only, and it never says how many c
 are (in the intro, the notes or the meta descriptions) or lists the cities in a description, because
 new cities keep arriving.
 
+Freddy confirmed on 23 Dec 2026 to keep this order (most churches per 10,000 residents first).
+The line under the intro says "Last updated <date>" (update it when a map changes), the ODbL licence and a
+link to /privacy/; the head links /favicon.svg.
+
 `tests/home_cards_check.js` (run by `.github/workflows/check-home.yml`) fails if any card breaks
-this layout, if a figure does not match its count and population, if the order is wrong, or if the page
+this layout, if a card image lacks its WebP copies or lazy loading, if "Last updated" is older than a map in
+this repository, if a figure does not match its count and population, if the order is wrong, or if the page
 states a number of cities or maps:
 `node tests/home_cards_check.js`.
+
+## Privacy and analytics (rule set 23 Dec 2026)
+
+Every page carries the same analytics code, written by `python3 tools/analytics.py` (run it after adding
+or rebuilding any page; never paste a Google tag by hand):
+
+- The Google tag loads only if the visitor has not switched analytics off on https://churchmaps.org/privacy/
+  (stored in this browser as `localStorage["cm-analytics"]="off"`) and the browser does not send Global
+  Privacy Control. Google signals and ad personalisation are off, so the data serves statistics only.
+  The cookieless Cloudflare beacon on the home page follows the same switch.
+- Maps graded `"coverage": "public"` in `tools/home_cities.json` (only public, recognised church buildings,
+  because of law or safety) load **no analytics at all**. They keep a local `gtag()` that only fills an
+  in-page array, so the maps' own usage-event code still runs and sends nothing.
+- Every home-page city must be in `tools/home_cities.json` (country, region, lat, lon, coverage), and
+  /privacy/ must name exactly the maps that load no analytics.
+
+`tests/privacy_check.py` (run by `.github/workflows/check-privacy.yml` on every PR) fails otherwise.

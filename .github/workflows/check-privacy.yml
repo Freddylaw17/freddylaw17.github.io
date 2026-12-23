@@ -1,0 +1,17 @@
+name: Privacy and analytics checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  privacy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Every page follows the analytics rule; no analytics on public-buildings-only maps
+        run: python3 tests/privacy_check.py
