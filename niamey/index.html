@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Free map of 23 publicly listed churches in Niamey, Catholic and Protestant, with 160 quartiers and villages coloured by residents, growth, wealth and road…">
 <link rel="canonical" href="https://churchmaps.org/niamey/">
+<link rel="alternate" hreflang="en" href="https://churchmaps.org/niamey/"><link rel="alternate" hreflang="fr" href="https://churchmaps.org/niamey/fr/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/niamey/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
 <title>Niamey church map: churches and 160 quartiers and villages | Church Maps</title>
@@ -843,7 +844,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>
 <body>
-<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Niamey Churches and Niamey Data</h1><p>A free, open map of 23 publicly listed church buildings in Niamey, the capital of Niger: the 9 Catholic parishes of the city named by the Archdiocese of Niamey, and Protestant and evangelical churches named on OpenStreetMap, among them the Evangelical Church of the Republic of Niger (EERN), Baptist, Assemblies of God and Seventh-day Adventist churches. Each was checked by hand. Colours show 160 quartiers and villages of the Niamey Capital District (1,581,430 residents, WorldPop 2025 estimate) by residents, growth, household wealth and road distance to the nearest church. Private gatherings are never shown.</p><p>The interactive map needs JavaScript. Data: <a href="/niamey/data/niamey_churches.csv">niamey_churches.csv</a> · <a href="/niamey/data/niamey_churches.geojson">niamey_churches.geojson</a> · <a href="/niamey/data/niamey_areas.csv">niamey_areas.csv</a></p><p>Also: <a href="/lagos/">Lagos church map</a> · <a href="/algiers/">Algiers church map</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/niamey/facts/">Key facts</a> · <a href="/niamey/churches/">Full list of churches</a> · <a href="/niamey/data/niamey_areas.csv">niamey_areas.csv</a> · <a href="/niamey/data/niamey_churches.csv">niamey_churches.csv</a> · <a href="/niamey/data/niamey_churches.geojson">niamey_churches.geojson</a></p></div></noscript>
+<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Niamey Churches and Niamey Data</h1><p>A free, open map of 23 publicly listed church buildings in Niamey, the capital of Niger: the 9 Catholic parishes of the city named by the Archdiocese of Niamey, and Protestant and evangelical churches named on OpenStreetMap, among them the Evangelical Church of the Republic of Niger (EERN), Baptist, Assemblies of God and Seventh-day Adventist churches. Each was checked by hand. Colours show 160 quartiers and villages of the Niamey Capital District (1,581,430 residents, WorldPop 2025 estimate) by residents, growth, household wealth and road distance to the nearest church. Private gatherings are never shown.</p><p>The interactive map needs JavaScript. <a href="/niamey/fr/" hreflang="fr" lang="fr">Version française</a>. Data: <a href="/niamey/data/niamey_churches.csv">niamey_churches.csv</a> · <a href="/niamey/data/niamey_churches.geojson">niamey_churches.geojson</a> · <a href="/niamey/data/niamey_areas.csv">niamey_areas.csv</a></p><p>Also: <a href="/lagos/">Lagos church map</a> · <a href="/algiers/">Algiers church map</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/niamey/facts/">Key facts</a> · <a href="/niamey/churches/">Full list of churches</a> · <a href="/niamey/data/niamey_areas.csv">niamey_areas.csv</a> · <a href="/niamey/data/niamey_churches.csv">niamey_churches.csv</a> · <a href="/niamey/data/niamey_churches.geojson">niamey_churches.geojson</a></p></div></noscript>
 <div class="shell" id="shell">
 <header class="topbar">
   <div class="brand"><h1 class="title">Niamey Churches and <em>Niamey Data</em> <span class="pv">Version 1.0</span></h1>
@@ -853,7 +854,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <button data-v="map" aria-pressed="true">Map</button><button data-v="find" aria-pressed="false">Findings</button>
       <button data-v="table" aria-pressed="false">Compare<span class="lg"> table</span></button><button data-v="about" aria-pressed="false">Method<span class="lg"> and sources</span></button>
     </nav>
-    <button type="button" class="uxcopy" id="uxcopy">Copy link</button>
+    <a class="uxcopy langsw" id="langsw" href="/niamey/fr/" hreflang="fr" lang="fr" title="Version française (same view)">Français</a><button type="button" class="uxcopy" id="uxcopy">Copy link</button>
   </div>
 </header>
 <div class="notice" role="note"><b>Only publicly listed churches.</b> This map shows <span id="ntot"></span> church buildings in Niamey that a public source lists: the Catholic parishes named by the Archdiocese of Niamey and Protestant and evangelical churches named on open maps<span id="nd" hidden></span><span id="ns" hidden></span>. It is far from every church in the city. Private gatherings are never shown. There are no religion figures for the quartiers.</div>
@@ -1037,8 +1038,8 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
   g.fillText('Niamey Churches and Niamey Data',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString()+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
-  g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/dubai · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
-  cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='dubai_church_map.png';a.click()},'image/png')}
+  g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/niamey · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
+  cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='niamey_church_map.png';a.click()},'image/png')}
 const SMALL=matchMedia('(max-width:860px)').matches;setTimeout(siteZ,0);
 function fit(){map.fitBounds(SMALL?[[13.46,2.05],[13.58,2.20]]:SGB,{paddingTopLeft:[SMALL?8:230,8],paddingBottomRight:[8,SMALL?40:8]})}fit();
 
@@ -1201,6 +1202,8 @@ function hash(){const p=new URLSearchParams();if(S.view!='map')p.set('v',S.view)
   $('#abouthead').textContent='About this list: '+D.cong.length.toLocaleString()+' Niamey churches with a source';dseg();findings();about();recolour();render();
   const c=p.get('c')&&D.cong.find(o=>o.id==p.get('c'));if(c)openCong(c,true);if(['find','table','about'].includes(p.get('v')))setView(p.get('v'))})();
 
+
+[['langsw','/niamey/fr/']].forEach(([id,o])=>{const a=document.getElementById(id);if(a){const u=()=>{a.href=o+location.hash};u();addEventListener('hashchange',u);a.addEventListener('click',u)}});
 </script>
 <script src="../vendor/track.js" data-map="Niamey"></script>
 <script id="phonefix-js">
