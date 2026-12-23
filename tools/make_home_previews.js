@@ -18,11 +18,13 @@ const CITIES={
  geneva:{page:'geneva/',name:'Grand Genève',areas:'224 communes and sectors',legend:'Church Presence Gap Index',attr:'FSO · OCSTAT · swisstopo · INSEE · IGN · © OpenStreetMap contributors'},
  jakarta:{page:'jakarta/',name:'Jakarta',areas:'267 kelurahan',legend:'Church Presence Gap Index',attr:'Satu Data Jakarta · Jakarta Satu · © OpenStreetMap contributors',bounds:[[-6.375,106.68],[-6.085,106.98]]},
  bangkok:{page:'bangkok/',name:'Bangkok',areas:'169 subdistricts',legend:'Church Presence Gap Index',attr:'NSO 2025 Census · WorldPop · Overture Maps · © OpenStreetMap contributors'},
+ brussels:{page:'brussels/',name:'Brussels',areas:'145 neighbourhoods',legend:'Church Presence Gap Index',attr:'Statbel · IBSA/perspective.brussels · Eurostat · WorldPop · CACPE · © OpenStreetMap contributors'},
  amsterdam:{page:'amsterdam/',name:'Amsterdam',size:66,areas:'110 districts',legend:'Church Presence Gap Index',attr:'CBS · Kadaster/PDOK · church lists · © OpenStreetMap contributors'},
  madrid:{page:'madrid/',name:'Madrid',areas:'131 neighbourhoods',legend:'Church Presence Gap Index',attr:'Ayuntamiento de Madrid · INE · Archdiocese · RER · © OpenStreetMap contributors'},
  istanbul:{page:'istanbul/',name:'Istanbul',areas:'963 neighbourhoods',legend:'Distance to a church',attr:'TÜİK via citypopulation.de · TeK · © OpenStreetMap contributors',resOnly:true},
  toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},
  'kuala-lumpur':{page:'kuala-lumpur/',name:'Kuala Lumpur',size:58,areas:'52 constituencies',legend:'Church Presence Gap Index',attr:'DOSM (CC BY 4.0) · WorldPop · church directories · © OpenStreetMap contributors'},
+ vienna:{page:'vienna/',name:'Vienna',areas:'250 census districts',legend:'Church Presence Gap Index',attr:'Stadt Wien – data.wien.gv.at (CC BY 4.0) · Wikidata · © OpenStreetMap contributors'},
  mumbai:{page:'mumbai/',name:'Mumbai',areas:'227 electoral wards',legend:'Church Presence Gap Index',attr:'Census of India 2011 · DataMeet · Archdiocese of Bombay · © OpenStreetMap contributors'},
  dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
 };
