@@ -1,0 +1,32 @@
+name: Kyiv map checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'kyiv/**'
+      - 'tests/kyiv_check.js'
+      - '.github/workflows/check-kyiv.yml'
+  pull_request:
+    paths:
+      - 'kyiv/**'
+      - 'tests/kyiv_check.js'
+      - '.github/workflows/check-kyiv.yml'
+permissions:
+  contents: read
+jobs:
+  kyiv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Both languages, legend behaviour, privacy and leftover English
+        run: node tests/kyiv_check.js
