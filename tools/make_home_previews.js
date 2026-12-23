@@ -17,6 +17,7 @@ const CITIES={
  frankfurt:{page:'frankfurt/',name:'Frankfurt',areas:'Rhine-Main · 587 areas',legend:'Church Presence Gap Index',attr:'Zensus 2022 · BKG · Wikidata · © OpenStreetMap contributors'},
  geneva:{page:'geneva/',name:'Grand Genève',areas:'224 communes and sectors',legend:'Church Presence Gap Index',attr:'FSO · OCSTAT · swisstopo · INSEE · IGN · © OpenStreetMap contributors'},
  jakarta:{page:'jakarta/',name:'Jakarta',areas:'267 kelurahan',legend:'Church Presence Gap Index',attr:'Satu Data Jakarta · Jakarta Satu · © OpenStreetMap contributors',bounds:[[-6.375,106.68],[-6.085,106.98]]},
+ amsterdam:{page:'amsterdam/',name:'Amsterdam',size:66,areas:'110 districts',legend:'Church Presence Gap Index',attr:'CBS · Kadaster/PDOK · church lists · © OpenStreetMap contributors'},
  istanbul:{page:'istanbul/',name:'Istanbul',areas:'963 neighbourhoods',legend:'Distance to a church',attr:'TÜİK via citypopulation.de · TeK · © OpenStreetMap contributors',resOnly:true},
  toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},
  mumbai:{page:'mumbai/',name:'Mumbai',areas:'227 electoral wards',legend:'Church Presence Gap Index',attr:'Census of India 2011 · DataMeet · Archdiocese of Bombay · © OpenStreetMap contributors'},
@@ -32,7 +33,7 @@ async function grab(page,cfg){
 }
 function html(cfg,d){
  const pinned=d.pts.length,dot=cfg.dot?cfg.dot(pinned):pinned.toLocaleString('en-GB')+' mapped';
- const size=cfg.name.length<=8?92:cfg.name.length<=10?80:62;
+ const size=cfg.size||(cfg.name.length<=8?92:cfg.name.length<=10?80:62);
  return `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#eef0f5;font-family:"DejaVu Sans",Verdana,sans-serif;color:#17192a}
 canvas{position:absolute;left:0;top:0}.t{position:absolute;left:45px}</style><canvas id="c" width="1200" height="630"></canvas>
 <div class="t" style="top:88px;font-size:30px;font-weight:700">ChurchMaps</div>
