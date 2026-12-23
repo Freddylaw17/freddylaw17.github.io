@@ -223,6 +223,7 @@ async function amsterdamCheck(b,base,url,reAll,reFilt,reMid,reRange,reOther,reEn
   await setSel(p,'#wm','pov');ok(reFilt.test(await text(p,'#wlegend')),'legend says area colours ignore filters');
   await p.evaluate(()=>{const n=NT.find(x=>x.res&&x.gr);openNta(n,n._l)});ok(reMid.test(await text(p,'#card .refline')),'district card gives the middle district');
   ok(reRange.test(await text(p,'#card')),'district card gives the Gap Index rank range');
+  ok(await p.evaluate(()=>Number.isInteger(D.gap.n)&&D.gap.n===NT.filter(n=>n.gr).length),'Gap Index count of ranked districts is a number that matches the ranked districts');
   ok(await p.evaluate(()=>!/\+31\s?6|\b06[\s-]?\d{8}\b|\b06[\s-]\d{2}|\+32\s?4\d|\+352\s?6\d{2}|\b6[2-9]1[\s.]?\d{3}[\s.]?\d{3}\b|\b04\d{2}[\s\/.]?\d{2}[\s.]?\d{2}|[\w.-]+@[\w-]+\.[a-z]{2,}/i.test(JSON.stringify(D.cong.map(c=>[c.n,c.a,c.dn,c.w])))),'no mobile number or e-mail address in the church data');
   ok(await p.evaluate(()=>D.cong.filter(c=>c.p=='area').every(c=>!c.a)),'no address is shown for a church placed at its district centre');
   ok(await p.evaluate(src=>!new RegExp(src,'i').test(D.cong.map(c=>c.n).join('|')),(excl||/jehova|latter|laatste dagen|nieuw-?apostolisch|new apostolic|apostolisch genootschap|christian science|christengemeenschap|t[ée]moins de j[ée]hovah|getuigen van jehova|n[ée]o-?apostolique|kimbangu|antoinis/).source),'no non-mainstream group is listed');
