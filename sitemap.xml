@@ -170,10 +170,13 @@
   <url><loc>https://churchmaps.org/nairobi/sw/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/sw/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/kampala/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/fr/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/addis-ababa/am/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/cairo/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/cairo/ar/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/shenzhen/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://churchmaps.org/shenzhen/facts/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://churchmaps.org/shenzhen/district/</loc><lastmod>2026-12-11</lastmod></url>
@@ -530,6 +533,10 @@
   <url><loc>https://churchmaps.org/buenos-aires/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/buenos-aires/es/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/buenos-aires/es/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/cairo/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/cairo/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/cairo/ar/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/cairo/ar/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/dar-es-salaam/sw/facts/</loc><lastmod>2026-12-23</lastmod></url>
@@ -556,6 +563,8 @@
   <url><loc>https://churchmaps.org/jakarta/id/churches/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://churchmaps.org/johannesburg/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/johannesburg/churches/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/kampala/facts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://churchmaps.org/kampala/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/facts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/churches/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://churchmaps.org/kinshasa/fr/facts/</loc><lastmod>2026-12-23</lastmod></url>
