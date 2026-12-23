@@ -1,0 +1,1345 @@
+hex_code,area,municipality,province,residential,residents_model_end_2023,residents_per_hectare,municipality_aged_under_15_pct_2019,municipality_aged_65_plus_pct_2019,churches_per_10000,residents_per_church_15min_walk,no_church_15min_walk_pct,gap_index,gap_rank,gap_rank_p5,gap_rank_p95,gap_part_residents_per_church,gap_part_residents_beyond_walk,gap_robust_top_fifth,churches_on_map
+8844324241fffff-013,Cayo Hueso (1),Plaza de la Revolución,La Habana,1,13489,266.85,10.24,22.37,0.74,12066.87,0.0,33.1,249,228,253,43,23,0,1
+8844324241fffff-003,Cayo Hueso (2),Centro Habana,La Habana,1,9083,416.52,13.08,16.64,0.0,18183.18,0.0,40.2,198,171,214,57,23,0,0
+8844324243fffff-013,Vedado (7),Plaza de la Revolución,La Habana,1,275,16.87,10.24,22.37,,14961.06,0.0,,,,,,,0,0
+8844324245fffff-003,Cayo Hueso (1),Centro Habana,La Habana,1,11712,213.59,13.08,16.64,0.0,15081.03,0.0,37.0,220,196,231,51,23,0,0
+8844324249fffff,Vedado (2),Plaza de la Revolución,La Habana,1,8333,114.4,10.24,22.37,2.4,6359.36,0.0,23.5,308,298,308,23,23,0,2
+884432424bfffff,Vedado (1),Plaza de la Revolución,La Habana,1,13399,183.92,10.24,22.37,0.75,7943.9,0.0,26.9,288,272,289,30,23,0,1
+884432424dfffff-004,Centro Habana,Cerro,La Habana,1,500,181.51,13.95,17.25,0.0,13331.86,0.0,,,,,,,0,0
+884432424dfffff-013,Cayo Hueso (2),Plaza de la Revolución,La Habana,1,3914,196.95,10.24,22.37,0.0,14574.88,0.0,36.6,223,201,234,50,23,0,0
+884432424dfffff-003,Centro Habana,Centro Habana,La Habana,1,15434,307.46,13.08,16.64,0.0,16772.94,0.0,38.5,209,183,222,54,23,0,0
+884432425dfffff-013,Vedado (8),Plaza de la Revolución,La Habana,1,228,13.46,10.24,22.37,,20505.7,0.0,,,,,,,0,0
+8844324261fffff-003,Colón (2),Centro Habana,La Habana,1,508,59.62,13.08,16.64,0.0,6478.07,0.0,,,,,,,0,0
+8844324261fffff-008,La Cabaña (3),La Habana del Este,La Habana,0,69,16.47,14.0,18.17,,5119.25,0.0,,,,,,,0,0
+8844324261fffff-009,Colón (2),La Habana Vieja,La Habana,1,408,31.97,13.6,15.4,,3646.73,0.0,,,,,,,0,0
+8844324265fffff-008,La Cabaña (1),La Habana del Este,La Habana,1,264,6.08,14.0,18.17,,2639.91,0.0,,,,,,,0,1
+8844324265fffff-014,Casablanca (4),Regla,La Habana,0,20,10.28,15.78,15.0,,2054.86,0.0,,,,,,,0,0
+8844324265fffff-009,La Cabaña,La Habana Vieja,La Habana,0,76,11.74,13.6,15.4,,2100.41,0.0,,,,,,,0,0
+8844324267fffff-008,La Cabaña (4),La Habana del Este,La Habana,0,57,1.82,14.0,18.17,,7455.49,0.0,,,,,,,0,0
+8844324269fffff-003,Colón (1),Centro Habana,La Habana,1,20692,315.42,13.08,16.64,1.45,5969.35,0.0,22.0,319,310,319,21,23,0,3
+884432426dfffff,Colón (1),La Habana Vieja,La Habana,1,15247,211.61,13.6,15.4,3.94,2504.45,0.0,12.9,380,380,380,2,23,0,6
+8844324301fffff,Villa Panamericana (4),La Habana del Este,La Habana,1,517,7.11,14.0,18.17,0.0,8121.57,71.43,,,,,,,0,0
+8844324303fffff-008,Camilo Cienfuegos (Habana del Este) (5),La Habana del Este,La Habana,0,13,0.3,14.0,18.17,,2900.56,20.0,,,,,,,0,0
+8844324305fffff,Villa Panamericana (3),La Habana del Este,La Habana,1,3226,44.35,14.0,18.17,0.0,,100.0,91.4,28,28,40,93,90,1,0
+8844324307fffff-008,Villa Panamericana (5),La Habana del Este,La Habana,0,81,1.28,14.0,18.17,,,100.0,,,,,,,0,0
+8844324309fffff-008,Camilo Cienfuegos (Habana del Este) (4),La Habana del Este,La Habana,1,204,3.16,14.0,18.17,,,100.0,,,,,,,0,0
+8844324309fffff-014,"Regla, outer area (6)",Regla,La Habana,0,43,5.3,15.78,15.0,,,100.0,,,,,,,0,0
+884432430bfffff,Camilo Cienfuegos (Habana del Este) (1),La Habana del Este,La Habana,1,1414,19.43,14.0,18.17,7.07,2320.45,0.0,12.8,381,381,381,2,23,0,1
+884432430dfffff,Residencial Vía Túnel (1),La Habana del Este,La Habana,1,1683,23.14,14.0,18.17,0.0,30574.11,57.14,62.1,151,140,159,65,59,0,0
+884432431dfffff-008,Camilo Cienfuegos (Habana del Este) (6),La Habana del Este,La Habana,0,10,0.59,14.0,18.17,,2320.45,0.0,,,,,,,0,0
+8844324321fffff-008,Cojímar (1),La Habana del Este,La Habana,1,4652,65.96,14.0,18.17,2.15,15578.29,0.0,37.6,214,190,227,52,23,0,1
+8844324323fffff-008,Cojímar (2),La Habana del Este,La Habana,0,17,2.08,14.0,18.17,,15578.29,0.0,,,,,,,0,0
+8844324325fffff,Zona 3,La Habana del Este,La Habana,1,1328,18.26,14.0,18.17,0.0,5873.32,0.0,21.5,322,316,322,20,23,0,0
+8844324329fffff,Villa Panamericana (1),La Habana del Este,La Habana,1,7090,97.48,14.0,18.17,0.0,21809.6,28.57,70.9,120,74,151,60,82,0,0
+884432432bfffff,Villa Panamericana (2),La Habana del Este,La Habana,1,6164,84.87,14.0,18.17,0.0,27262.0,42.86,75.1,95,55,138,64,87,0,0
+884432432dfffff,Zona 5 (2),La Habana del Este,La Habana,1,2455,33.76,14.0,18.17,0.0,21809.6,28.57,57.1,160,157,174,60,54,0,0
+884432433dfffff-008,Villa Panamericana (6),La Habana del Este,La Habana,0,0,0.0,14.0,18.17,,,,,,,,,,0,0
+8844324341fffff,El Almendro (2),Regla,La Habana,1,2449,33.66,15.78,15.0,0.0,,100.0,87.9,39,39,54,90,86,1,0
+8844324343fffff,"Regla, outer area (2)",Regla,La Habana,1,863,11.89,15.78,15.0,0.0,28726.27,71.43,,,,,,,0,0
+8844324345fffff-008,El Almendro,La Habana del Este,La Habana,1,180,50.72,14.0,18.17,,,100.0,,,,,,,0,0
+8844324345fffff-014,El Almendro (1),Regla,La Habana,1,5966,86.28,15.78,15.0,0.0,,100.0,96.6,11,11,15,97,96,1,0
+8844324347fffff-008,Residencial Vía Túnel (2),La Habana del Este,La Habana,0,38,3.26,14.0,18.17,,,100.0,,,,,,,0,0
+8844324347fffff-014,El Almendro (4),Regla,La Habana,1,333,5.45,15.78,15.0,,,100.0,,,,,,,0,0
+8844324349fffff-014,Regla (1),Regla,La Habana,1,917,14.21,15.78,15.0,0.0,4970.77,50.0,,,,,,,0,0
+884432434bfffff-014,"Regla, outer area (4)",Regla,La Habana,1,215,6.78,15.78,15.0,,12311.26,33.33,,,,,,,0,0
+884432434dfffff-007,Cruz Verde (3),Guanabacoa,La Habana,0,49,7.71,16.19,14.63,,4694.43,0.0,,,,,,,0,0
+884432434dfffff-014,Cruz Verde,Regla,La Habana,1,1104,16.63,15.78,15.0,0.0,,100.0,71.0,119,89,137,77,65,0,0
+8844324351fffff,Braulio Coroneaux (1),La Habana del Este,La Habana,1,557,7.78,14.0,18.17,0.0,48441.2,85.71,,,,,,,0,0
+8844324353fffff-008,"La Habana del Este, outer area (79)",La Habana del Este,La Habana,0,4,0.14,14.0,18.17,,,100.0,,,,,,,0,0
+8844324355fffff-008,Camilo Cienfuegos (Habana del Este) (2),La Habana del Este,La Habana,1,1238,19.85,14.0,18.17,0.0,13922.69,83.33,54.0,171,156,203,47,61,0,0
+8844324355fffff-014,Camilo Cienfuegos (Habana del Este),Regla,La Habana,1,350,33.66,15.78,15.0,,,100.0,,,,,,,0,0
+8844324357fffff-008,Camilo Cienfuegos (Habana del Este) (3),La Habana del Este,La Habana,1,931,14.39,14.0,18.17,0.0,4060.78,42.86,,,,,,,0,0
+8844324359fffff-008,Braulio Coroneaux (2),La Habana del Este,La Habana,1,434,18.88,14.0,18.17,,2944.88,0.0,,,,,,,0,0
+8844324359fffff-014,Casablanca (1),Regla,La Habana,1,1592,32.0,15.78,15.0,12.56,2182.21,0.0,12.5,383,383,383,2,23,0,2
+884432435bfffff,La Cabaña (2),La Habana del Este,La Habana,1,224,3.1,14.0,18.17,,8832.55,42.86,,,,,,,0,0
+884432435dfffff,Braulio Coroneaux,Regla,La Habana,1,6440,89.26,15.78,15.0,1.55,4490.34,0.0,18.2,341,339,341,13,23,0,1
+8844324361fffff,Bahía (2),La Habana del Este,La Habana,1,2956,40.65,14.0,18.17,0.0,15287.06,14.29,50.5,178,176,192,51,50,0,0
+8844324363fffff,Antonio Guiteras (1),La Habana del Este,La Habana,1,2017,27.73,14.0,18.17,4.96,13103.19,0.0,34.0,242,217,247,45,23,0,1
+8844324365fffff,"La Habana del Este, outer area (4)",La Habana del Este,La Habana,1,478,6.57,14.0,18.17,,,100.0,,,,,,,0,0
+8844324367fffff,Antonio Guiteras (2),La Habana del Este,La Habana,1,437,6.01,14.0,18.17,,45861.17,71.43,,,,,,,0,0
+8844324369fffff-007,Chibás,Guanabacoa,La Habana,1,2355,65.17,16.19,14.63,0.0,54690.05,75.0,74.6,100,85,117,71,79,0,0
+8844324369fffff-008,Bahía (3),La Habana del Este,La Habana,1,2794,83.79,14.0,18.17,0.0,39309.57,66.67,73.7,105,80,128,68,80,0,0
+8844324369fffff-014,Chibás (1),Regla,La Habana,1,460,141.99,15.78,15.0,,,100.0,,,,,,,0,0
+884432436bfffff-008,Bahía (1),La Habana del Este,La Habana,1,6160,89.68,14.0,18.17,0.0,13103.19,0.0,34.1,241,216,246,45,23,0,0
+884432436bfffff-014,El Almendro (3),Regla,La Habana,1,615,151.98,15.78,15.0,0.0,13103.19,0.0,,,,,,,0,0
+884432436dfffff-007,El Roble (2),Guanabacoa,La Habana,0,34,5.16,16.19,14.63,,13672.51,0.0,,,,,,,0,0
+884432436dfffff-008,El Roble (2),La Habana del Este,La Habana,1,437,6.61,14.0,18.17,,,100.0,,,,,,,0,0
+8844324a49fffff-008,Celimar (1),La Habana del Este,La Habana,1,324,6.13,14.0,18.17,,,100.0,,,,,,,0,0
+8844324a4dfffff-008,Celimar (6),La Habana del Este,La Habana,1,102,1.62,14.0,18.17,,,100.0,,,,,,,0,0
+8844324a6dfffff-008,Tarará (6),La Habana del Este,La Habana,0,1,0.17,14.0,18.17,,1897.36,0.0,,,,,,,0,0
+8844324b49fffff-008,Santa María del Mar (3),La Habana del Este,La Habana,1,194,3.86,14.0,18.17,,,100.0,,,,,,,0,0
+8844324b4dfffff-008,"La Habana del Este, outer area (22)",La Habana del Este,La Habana,0,32,0.82,14.0,18.17,,,100.0,,,,,,,0,0
+8844325001fffff-002,Aldabó (2),Boyeros,La Habana,1,2078,32.45,15.59,14.88,0.0,14363.76,50.0,55.2,168,154,194,49,61,0,0
+8844325001fffff-001,Los Pinos (3),Arroyo Naranjo,La Habana,1,207,23.7,16.42,14.03,,4627.49,0.0,,,,,,,0,0
+8844325003fffff,Miraflores (1),Boyeros,La Habana,1,3447,47.36,15.59,14.88,0.0,6456.28,28.57,41.8,194,161,290,24,60,0,0
+8844325005fffff,Los Pinos (2),Arroyo Naranjo,La Habana,1,2574,35.37,16.42,14.03,0.0,9581.17,28.57,45.2,185,176,249,35,55,0,0
+8844325007fffff-002,Miraflores (3),Boyeros,La Habana,1,578,59.43,15.59,14.88,0.0,4627.49,0.0,,,,,,,0,0
+8844325007fffff-001,Los Pinos (1),Arroyo Naranjo,La Habana,1,2733,43.35,16.42,14.03,7.32,3370.32,0.0,14.6,368,368,368,6,23,0,2
+8844325009fffff,Aldabó (1),Boyeros,La Habana,1,2689,36.95,15.59,14.88,0.0,28498.5,71.43,72.4,111,78,137,64,80,0,0
+884432500bfffff,Comunidad Cerro Pelado,Boyeros,La Habana,1,4138,56.85,15.59,14.88,0.0,,100.0,93.7,21,21,28,95,93,1,0
+884432500dfffff-002,Reparto Arday,Boyeros,La Habana,1,1267,24.43,15.59,14.88,0.0,,100.0,74.4,102,78,123,80,69,0,0
+884432500dfffff-001,Reparto Arday,Arroyo Naranjo,La Habana,1,373,17.84,16.42,14.03,,,100.0,,,,,,,0,0
+8844325011fffff-002,Altahabana (2),Boyeros,La Habana,1,402,12.18,15.59,14.88,,,100.0,,,,,,,0,0
+8844325011fffff-004,Ciudad de la Construcción,Cerro,La Habana,1,1244,31.25,13.95,17.25,0.0,,100.0,73.6,106,80,126,80,68,0,0
+8844325013fffff-011,El Husillo (2),Marianao,La Habana,1,424,11.4,14.51,15.46,,,100.0,,,,,,,0,0
+8844325013fffff-004,Reparto Martí (2),Cerro,La Habana,1,743,20.85,13.95,17.25,0.0,,100.0,,,,,,,0,0
+8844325015fffff-002,Ciudad de la Construcción,Boyeros,La Habana,1,642,11.98,15.59,14.88,0.0,28009.21,40.0,,,,,,,0,0
+8844325015fffff-004,Reparto Antonio Maceo (3),Cerro,La Habana,1,591,30.73,13.95,17.25,0.0,16805.53,0.0,,,,,,,0,0
+8844325017fffff,Reparto Antonio Maceo (2),Cerro,La Habana,1,6525,89.62,13.95,17.25,0.0,,100.0,97.2,10,10,13,98,97,1,0
+8844325019fffff-002,Puente Nuevo,Boyeros,La Habana,1,952,17.42,15.59,14.88,0.0,,100.0,,,,,,,0,0
+8844325019fffff-011,Puente Nuevo (2),Marianao,La Habana,1,443,24.38,14.51,15.46,,,100.0,,,,,,,0,0
+884432501bfffff,Puente Nuevo (3),Marianao,La Habana,1,179,2.5,14.51,15.46,,,100.0,,,,,,,0,0
+884432501dfffff,Altahabana (1),Boyeros,La Habana,1,3927,53.94,15.59,14.88,0.0,,100.0,93.0,23,23,32,94,92,1,0
+8844325021fffff,Callejas,Arroyo Naranjo,La Habana,1,4453,61.21,16.42,14.03,4.49,3105.26,0.0,14.0,371,371,371,5,23,0,2
+8844325023fffff,Santa Amalia,Arroyo Naranjo,La Habana,1,3136,43.1,16.42,14.03,0.0,4020.64,0.0,17.1,349,348,349,11,23,0,0
+8844325025fffff,Párraga (3),Arroyo Naranjo,La Habana,1,4632,63.68,16.42,14.03,2.16,3401.36,0.0,14.7,367,367,367,6,23,0,1
+8844325027fffff,Arroyo Apolo,Arroyo Naranjo,La Habana,1,6022,82.78,16.42,14.03,1.66,6167.06,0.0,22.4,316,307,316,21,23,0,1
+8844325029fffff,Porvenir,Arroyo Naranjo,La Habana,1,4006,55.06,16.42,14.03,0.0,5696.67,14.29,35.4,230,190,313,19,52,0,0
+884432502bfffff,Poey,Arroyo Naranjo,La Habana,1,2128,29.25,16.42,14.03,4.7,3685.12,0.0,15.5,361,360,361,7,23,0,1
+884432502dfffff,Párraga (1),Arroyo Naranjo,La Habana,1,5863,80.6,16.42,14.03,5.12,3663.66,0.0,15.3,362,361,362,7,23,0,3
+8844325031fffff-006,Sevillano (1),Diez de Octubre,La Habana,1,9601,155.99,13.75,18.33,0.0,16175.33,0.0,38.3,211,185,224,53,23,0,0
+8844325031fffff-001,Sevillano (2),Arroyo Naranjo,La Habana,1,554,49.3,16.42,14.03,0.0,11774.47,0.0,,,,,,,0,0
+8844325033fffff-006,La Floresta,Diez de Octubre,La Habana,1,9033,138.36,13.75,18.33,1.11,21905.1,0.0,41.9,193,161,210,60,23,0,1
+8844325033fffff-004,Casino Deportivo,Cerro,La Habana,1,1152,153.37,13.95,17.25,0.0,18120.66,0.0,40.1,200,172,215,57,23,0,0
+8844325035fffff-006,Sevillano (2),Diez de Octubre,La Habana,1,5240,126.59,13.75,18.33,0.0,8032.35,0.0,27.2,286,269,287,31,23,0,0
+8844325035fffff-001,Sevillano (1),Arroyo Naranjo,La Habana,1,1254,39.96,16.42,14.03,7.97,10757.91,0.0,31.7,258,234,259,40,23,0,1
+8844325037fffff,Víbora (1),Diez de Octubre,La Habana,1,10921,150.05,13.75,18.33,0.0,15186.11,0.0,37.1,217,195,230,51,23,0,0
+8844325039fffff-002,Miraflores (2),Boyeros,La Habana,1,1160,33.89,15.59,14.88,8.62,5883.47,0.0,21.6,321,315,321,20,23,0,1
+8844325039fffff-006,Sevillano (3),Diez de Octubre,La Habana,1,152,78.91,13.75,18.33,,11616.1,0.0,,,,,,,0,0
+8844325039fffff-001,Miraflores,Arroyo Naranjo,La Habana,1,882,24.76,16.42,14.03,0.0,5623.66,0.0,,,,,,,0,0
+884432503bfffff-006,Casino Deportivo,Diez de Octubre,La Habana,1,1603,138.9,13.75,18.33,0.0,11616.1,0.0,32.6,252,230,255,42,23,0,0
+884432503bfffff-004,Reparto Antonio Maceo (1),Cerro,La Habana,1,9390,153.98,13.95,17.25,0.0,17424.15,0.0,39.3,204,177,218,55,23,0,0
+884432503dfffff,Patricio Lumumba,Arroyo Naranjo,La Habana,1,751,10.32,16.42,14.03,0.0,4380.71,0.0,,,,,,,0,0
+8844325041fffff,"Boyeros, outer area (29)",Boyeros,La Habana,0,25,0.34,15.59,14.88,,,100.0,,,,,,,0,0
+8844325043fffff,Aldabó (3),Boyeros,La Habana,0,72,0.99,15.59,14.88,,9499.5,14.29,,,,,,,0,0
+8844325045fffff,El Trigal (2),Boyeros,La Habana,1,649,8.92,15.59,14.88,0.0,10182.76,57.14,,,,,,,0,0
+8844325047fffff,Fortuna (2),Boyeros,La Habana,1,260,3.57,15.59,14.88,,,100.0,,,,,,,0,0
+8844325049fffff,"Boyeros, outer area (13)",Boyeros,La Habana,1,103,1.42,15.59,14.88,,,100.0,,,,,,,0,0
+884432504bfffff,María del Carmen (3),Boyeros,La Habana,0,58,0.8,15.59,14.88,,56997.0,85.71,,,,,,,0,0
+884432504dfffff,Trébol (2),Boyeros,La Habana,1,587,8.07,15.59,14.88,0.0,5413.52,0.0,,,,,,,0,0
+8844325051fffff,Capdevila (1),Boyeros,La Habana,1,5875,80.7,15.59,14.88,1.7,6499.01,0.0,23.8,307,297,307,24,23,0,1
+8844325053fffff-002,Residencial Almendares,Boyeros,La Habana,1,3948,69.7,15.59,14.88,0.0,29871.99,60.0,75.0,97,59,136,65,85,0,0
+8844325053fffff-011,Residencial Almendares,Marianao,La Habana,1,1577,97.49,14.51,15.46,0.0,,100.0,80.2,70,60,95,85,76,0,0
+8844325055fffff,Comunidad Médicos (2),Boyeros,La Habana,1,2594,35.64,15.59,14.88,3.86,6301.96,0.0,22.9,312,302,312,22,23,0,1
+8844325057fffff,Comunidad Médicos (1),Boyeros,La Habana,1,7410,101.78,15.59,14.88,0.0,83641.57,85.71,84.1,52,17,107,72,96,0,0
+8844325059fffff-002,Capdevila (3),Boyeros,La Habana,1,637,16.26,15.59,14.88,0.0,11948.8,0.0,,,,,,,0,0
+8844325059fffff-011,Capdevila (2),Marianao,La Habana,1,764,22.72,14.51,15.46,0.0,35846.39,66.67,,,,,,,0,0
+884432505bfffff-002,Capdevila (4),Boyeros,La Habana,1,115,12.3,15.59,14.88,,11948.8,0.0,,,,,,,0,0
+884432505bfffff-011,Capdevila (1),Marianao,La Habana,1,1089,17.16,14.51,15.46,0.0,23897.59,50.0,56.8,162,149,186,62,52,0,0
+884432505dfffff,Capdevila (2),Boyeros,La Habana,1,1353,18.59,15.59,14.88,0.0,5860.41,0.0,21.4,323,318,323,19,23,0,0
+8844325061fffff-002,Capri,Boyeros,La Habana,1,672,70.28,15.59,14.88,0.0,12978.86,0.0,,,,,,,0,0
+8844325061fffff-001,Llansó,Arroyo Naranjo,La Habana,1,3242,51.31,16.42,14.03,0.0,6285.07,0.0,22.7,314,305,314,22,23,0,0
+8844325063fffff-002,Vieja Linda,Boyeros,La Habana,0,89,47.63,15.59,14.88,,,100.0,,,,,,,0,0
+8844325063fffff-001,Vieja Linda,Arroyo Naranjo,La Habana,1,2479,34.97,16.42,14.03,0.0,15853.74,42.86,57.3,158,150,180,52,62,0,0
+8844325065fffff,Güinera (1),Arroyo Naranjo,La Habana,1,6056,83.27,16.42,14.03,0.0,9033.51,0.0,28.4,280,262,281,33,23,0,0
+8844325067fffff,Rosario,Arroyo Naranjo,La Habana,1,3239,44.53,16.42,14.03,6.17,4026.3,0.0,17.3,348,347,348,11,23,0,2
+8844325069fffff-002,El Trigal (1),Boyeros,La Habana,1,1791,34.28,15.59,14.88,0.0,6289.48,0.0,22.8,313,303,313,22,23,0,0
+8844325069fffff-001,Caturla,Arroyo Naranjo,La Habana,1,513,25.03,16.42,14.03,19.49,6289.48,0.0,,,,,,,0,1
+884432506bfffff,Fortuna (1),Boyeros,La Habana,1,869,11.97,15.59,14.88,0.0,90852.0,85.71,,,,,,,0,0
+884432506dfffff,Ponce (1),Arroyo Naranjo,La Habana,1,2010,27.64,16.42,14.03,0.0,9962.22,28.57,44.7,187,186,240,37,53,0,0
+8844325081fffff-012,Kohly,Playa,La Habana,1,491,57.24,12.32,18.65,,11263.42,0.0,,,,,,,0,0
+8844325081fffff-013,Alturas del Vedado (2),Plaza de la Revolución,La Habana,1,2994,46.58,10.24,22.37,0.0,22201.75,33.33,60.2,154,152,158,61,60,0,0
+8844325083fffff-012,Alturas de Miramar (2),Playa,La Habana,1,1695,76.24,12.32,18.65,0.0,22201.75,33.33,56.4,164,155,182,61,52,0,0
+8844325083fffff-013,Barrio El Fanguito (2),Plaza de la Revolución,La Habana,1,3145,62.11,10.24,22.37,0.0,14282.79,0.0,36.1,226,204,236,49,23,0,0
+8844325085fffff,Alturas del Vedado (1),Plaza de la Revolución,La Habana,1,5526,75.86,10.24,22.37,0.0,13791.22,14.29,51.4,177,168,205,47,56,0,0
+8844325087fffff,Nuevo Vedado (2),Plaza de la Revolución,La Habana,1,6021,82.64,10.24,22.37,0.0,9268.36,0.0,28.9,276,257,277,34,23,0,0
+8844325089fffff-012,Altura del Bosque,Playa,La Habana,1,3552,51.24,12.32,18.65,0.0,3423.31,0.0,14.8,366,366,366,6,23,0,0
+8844325089fffff-013,El Bosque (2),Plaza de la Revolución,La Habana,1,148,41.84,10.24,22.37,,4139.52,0.0,,,,,,,0,0
+884432508bfffff,Nicanor del Campo,Playa,La Habana,1,8011,109.94,12.32,18.65,2.5,7648.88,0.0,26.4,292,276,293,29,23,0,2
+884432508dfffff-004,Puentes Grandes (3),Cerro,La Habana,1,101,31.42,13.95,17.25,,8786.67,0.0,,,,,,,0,0
+884432508dfffff-013,El Bosque (1),Plaza de la Revolución,La Habana,1,2372,34.23,10.24,22.37,0.0,5336.05,0.0,20.1,328,325,328,17,23,0,0
+8844325091fffff-012,Alturas de Miramar (3),Playa,La Habana,1,1550,38.45,12.32,18.65,0.0,23161.62,25.0,55.3,167,153,193,61,49,0,0
+8844325095fffff-012,Barrio El Fanguito,Playa,La Habana,1,3874,65.35,12.32,18.65,0.0,41837.62,80.0,78.7,77,47,123,68,89,0,0
+8844325095fffff-013,Barrio El Fanguito (3),Plaza de la Revolución,La Habana,1,706,53.26,10.24,22.37,0.0,11657.47,0.0,,,,,,,0,0
+8844325097fffff-012,"Playa, outer area (8)",Playa,La Habana,0,19,1.96,12.32,18.65,,14824.59,0.0,,,,,,,0,0
+8844325099fffff-012,Miramar (2),Playa,La Habana,1,4574,69.55,12.32,18.65,2.19,12218.02,0.0,33.5,246,223,250,44,23,0,1
+884432509dfffff,Alturas de Miramar (1),Playa,La Habana,1,5921,81.24,12.32,18.65,0.0,11166.54,0.0,32.0,255,232,257,40,23,0,0
+88443250a1fffff-004,Cerro (2),Cerro,La Habana,1,1163,67.22,13.95,17.25,0.0,13269.83,0.0,34.5,237,213,243,46,23,0,0
+88443250a1fffff-013,"Plaza de la Revolución, outer area (2)",Plaza de la Revolución,La Habana,1,4047,72.88,10.24,22.37,2.47,6894.39,0.0,24.5,304,293,304,26,23,0,1
+88443250a3fffff,Vedado (6),Plaza de la Revolución,La Habana,1,4819,66.16,10.24,22.37,4.15,5575.2,0.0,20.4,327,323,327,17,23,0,2
+88443250a5fffff,Atarés (1),Cerro,La Habana,1,10965,150.58,13.95,17.25,0.0,14959.8,0.0,36.9,221,198,232,50,23,0,0
+88443250a7fffff-004,Los Sitios (2),Cerro,La Habana,1,3251,113.67,13.95,17.25,0.0,21159.93,0.0,41.2,195,165,211,59,23,0,0
+88443250a7fffff-013,Vedado (5),Plaza de la Revolución,La Habana,1,5455,123.34,10.24,22.37,1.83,13707.92,0.0,34.9,233,209,240,46,23,0,1
+88443250a9fffff-004,Cerro (3),Cerro,La Habana,1,958,63.93,13.95,17.25,0.0,5829.06,0.0,,,,,,,0,0
+88443250a9fffff-013,Aldecoa (1),Plaza de la Revolución,La Habana,1,4007,69.27,10.24,22.37,0.0,6225.37,0.0,22.6,315,306,315,22,23,0,0
+88443250abfffff,Nuevo Vedado (3),Plaza de la Revolución,La Habana,1,4994,68.56,10.24,22.37,2.0,5601.35,0.0,20.5,326,322,326,18,23,0,1
+88443250adfffff,Cerro (1),Cerro,La Habana,1,6414,88.09,13.95,17.25,3.12,7915.09,0.0,26.8,289,273,290,30,23,0,2
+88443250b1fffff,"Plaza de la Revolución, outer area (1)",Plaza de la Revolución,La Habana,1,6525,89.55,10.24,22.37,1.53,4417.13,0.0,17.9,343,341,343,12,23,0,1
+88443250b3fffff-013,"Plaza de la Revolución, outer area (4)",Plaza de la Revolución,La Habana,1,261,12.21,10.24,22.37,,9542.31,0.0,,,,,,,0,0
+88443250b5fffff,Vedado (3),Plaza de la Revolución,La Habana,1,6824,93.67,10.24,22.37,2.93,4816.0,0.0,19.1,334,332,334,15,23,0,2
+88443250b7fffff-013,Vedado (4),Plaza de la Revolución,La Habana,1,6131,92.18,10.24,22.37,1.63,12101.09,0.0,33.2,248,227,252,43,23,0,1
+88443250b9fffff,Barrio El Fanguito (1),Plaza de la Revolución,La Habana,1,6388,87.67,10.24,22.37,3.13,4569.14,0.0,18.3,340,338,340,13,23,0,2
+88443250bbfffff-012,"Playa, outer area (4)",Playa,La Habana,1,203,21.53,12.32,18.65,,8367.52,0.0,,,,,,,0,0
+88443250bbfffff-013,"Plaza de la Revolución, outer area (3)",Plaza de la Revolución,La Habana,1,494,17.6,10.24,22.37,,5208.81,0.0,,,,,,,0,1
+88443250bdfffff,Nuevo Vedado (1),Plaza de la Revolución,La Habana,1,6086,83.54,10.24,22.37,1.64,3814.03,0.0,16.4,354,353,354,9,23,0,1
+88443250c1fffff,Alturas de Belén (2),Marianao,La Habana,1,1891,25.96,14.51,15.46,0.0,37318.35,71.43,68.9,129,115,135,67,71,0,0
+88443250c3fffff-011,Alturas de Belén (3),Marianao,La Habana,1,420,40.49,14.51,15.46,,3938.47,0.0,,,,,,,0,0
+88443250c3fffff-012,La Ceiba (1),Playa,La Habana,1,6184,98.97,12.32,18.65,4.85,3750.17,0.0,15.9,358,357,358,8,23,0,3
+88443250c5fffff-011,El Husillo (3),Marianao,La Habana,1,187,2.67,14.51,15.46,,61506.67,85.71,,,,,,,0,0
+88443250c5fffff-004,El Husillo,Cerro,La Habana,0,14,4.93,13.95,17.25,,,100.0,,,,,,,0,0
+88443250c7fffff-011,El Husillo (1),Marianao,La Habana,1,595,20.23,14.51,15.46,0.0,4139.52,0.0,,,,,,,0,0
+88443250c7fffff-012,La Ceiba (2),Playa,La Habana,1,1640,49.39,12.32,18.65,6.1,3526.89,0.0,15.1,364,363,364,7,23,0,1
+88443250c7fffff-004,Puentes Grandes (1),Cerro,La Habana,1,208,37.08,13.95,17.25,,4139.52,0.0,,,,,,,0,0
+88443250c7fffff-013,Puentes Grandes,Plaza de la Revolución,La Habana,1,186,40.28,10.24,22.37,,4139.52,0.0,,,,,,,0,1
+88443250c9fffff,Finlay (1),Marianao,La Habana,1,2950,40.49,14.51,15.46,3.39,6959.75,0.0,24.9,301,287,301,26,23,0,1
+88443250cbfffff-011,Alturas de Belén (1),Marianao,La Habana,1,2326,34.65,14.51,15.46,0.0,17132.93,14.29,51.5,176,169,200,55,48,0,0
+88443250cbfffff-012,Buenavista (5),Playa,La Habana,1,484,84.36,12.32,18.65,,11968.89,0.0,,,,,,,0,0
+88443250cdfffff,Finlay (2),Marianao,La Habana,1,234,3.21,14.51,15.46,,103965.0,85.71,,,,,,,0,0
+88443250d1fffff,Buenavista (2),Playa,La Habana,1,6951,95.37,12.32,18.65,2.88,7477.09,0.0,26.2,294,277,294,29,23,0,2
+88443250d3fffff,Miramar (1),Playa,La Habana,1,5704,78.25,12.32,18.65,1.75,8665.66,0.0,28.1,282,265,283,33,23,0,1
+88443250d5fffff,Almendares,Playa,La Habana,1,7968,109.34,12.32,18.65,1.26,3718.2,0.0,15.7,359,358,359,8,23,0,1
+88443250d7fffff,La Sierra,Playa,La Habana,1,7147,98.06,12.32,18.65,0.0,6133.76,0.0,22.3,317,308,317,21,23,0,0
+88443250d9fffff,Buenavista (3),Playa,La Habana,1,6152,84.41,12.32,18.65,0.0,19399.25,28.57,68.4,133,89,158,59,78,0,0
+88443250dbfffff,Querejeta (2),Playa,La Habana,1,3320,45.54,12.32,18.65,0.0,6755.86,0.0,24.1,306,296,306,25,23,0,0
+88443250ddfffff,Buenavista (1),Playa,La Habana,1,7710,105.8,12.32,18.65,1.3,7157.9,0.0,25.5,299,285,299,28,23,0,1
+88443250e1fffff,Primelles (2),Cerro,La Habana,1,4396,60.37,13.95,17.25,0.0,114417.17,85.71,82.3,58,36,99,73,91,0,0
+88443250e3fffff-004,Aldecoa,Cerro,La Habana,1,1284,34.13,13.95,17.25,0.0,11156.75,0.0,31.8,257,233,258,40,23,0,0
+88443250e3fffff-013,Aldecoa (2),Plaza de la Revolución,La Habana,1,1305,37.06,10.24,22.37,7.66,16345.31,0.0,38.4,210,184,223,53,23,0,1
+88443250e5fffff-006,Palatino,Diez de Octubre,La Habana,1,1922,78.96,13.75,18.33,5.2,24098.81,0.0,42.9,190,155,208,62,23,0,1
+88443250e5fffff-004,Palatino (2),Cerro,La Habana,1,4246,87.61,13.95,17.25,0.0,28464.24,0.0,43.8,188,146,207,64,23,0,0
+88443250e7fffff,Palatino (1),Cerro,La Habana,1,6768,92.94,13.95,17.25,0.0,10196.56,0.0,30.9,264,241,265,38,23,0,0
+88443250e9fffff,Reparto Martí (1),Cerro,La Habana,1,2216,30.48,13.95,17.25,0.0,,100.0,86.5,43,42,61,89,84,1,0
+88443250ebfffff-011,El Husillo (4),Marianao,La Habana,0,5,1.3,14.51,15.46,,8786.67,0.0,,,,,,,0,0
+88443250ebfffff-004,Puentes Grandes (2),Cerro,La Habana,1,173,2.51,13.95,17.25,,9929.73,28.57,,,,,,,0,0
+88443250edfffff,Primelles (1),Cerro,La Habana,1,9806,134.68,13.95,17.25,0.0,63422.33,57.14,83.4,55,22,110,71,96,0,0
+8844325101fffff,El Calvario (3),Arroyo Naranjo,La Habana,1,199,2.74,16.42,14.03,,7467.0,42.86,,,,,,,0,0
+8844325103fffff,Las Lajas (1),Arroyo Naranjo,La Habana,0,67,0.92,16.42,14.03,,22783.98,71.43,,,,,,,0,0
+8844325105fffff-001,"Arroyo Naranjo, outer area (49)",Arroyo Naranjo,La Habana,0,4,0.09,16.42,14.03,,,100.0,,,,,,,0,0
+8844325105fffff-015,Prosperidad (2),San Miguel del Padrón,La Habana,0,6,0.23,16.91,13.18,,,100.0,,,,,,,0,0
+8844325107fffff-001,Las Lajas (2),Arroyo Naranjo,La Habana,0,15,0.23,16.42,14.03,,,100.0,,,,,,,0,0
+8844325107fffff-015,María Luisa (2),San Miguel del Padrón,La Habana,0,6,0.85,16.91,13.18,,,100.0,,,,,,,0,0
+8844325109fffff,El Calvario (1),Arroyo Naranjo,La Habana,1,1462,20.11,16.42,14.03,0.0,4266.86,0.0,17.8,344,343,344,12,23,0,0
+884432510bfffff,El Retiro (3),Arroyo Naranjo,La Habana,1,1678,23.08,16.42,14.03,5.96,3765.14,0.0,16.2,355,354,355,9,23,0,1
+884432510dfffff,Trece de Agosto (1),Arroyo Naranjo,La Habana,1,313,4.31,16.42,14.03,,,100.0,,,,,,,0,0
+8844325111fffff,El Moro,Arroyo Naranjo,La Habana,1,2546,35.01,16.42,14.03,0.0,11682.09,28.57,48.3,181,177,222,42,55,0,0
+8844325113fffff-006,Vista Alegre (1),Diez de Octubre,La Habana,1,8405,156.17,13.75,18.33,0.0,101401.43,80.0,85.1,48,14,101,73,97,0,0
+8844325113fffff-001,Vista Alegre,Arroyo Naranjo,La Habana,1,933,49.33,16.42,14.03,0.0,,100.0,,,,,,,0,0
+8844325115fffff,El Cuervo,Arroyo Naranjo,La Habana,1,622,8.55,16.42,14.03,0.0,,100.0,,,,,,,0,0
+8844325117fffff,Reparto La Solita (1),Arroyo Naranjo,La Habana,1,1733,23.83,16.42,14.03,0.0,,100.0,82.3,59,52,84,87,78,0,0
+8844325119fffff,Mantilla (1),Arroyo Naranjo,La Habana,1,6526,89.74,16.42,14.03,1.53,4176.83,0.0,17.5,346,345,346,12,23,0,1
+884432511bfffff,Mantilla (2),Arroyo Naranjo,La Habana,1,4349,60.27,16.42,14.03,2.3,9231.39,0.0,28.7,277,259,278,34,23,0,1
+884432511dfffff,El Retiro (1),Arroyo Naranjo,La Habana,1,2921,40.17,16.42,14.03,3.42,7957.41,0.0,27.1,287,270,288,31,23,0,1
+8844325121fffff,Bellavista,San Miguel del Padrón,La Habana,1,5949,81.88,16.91,13.18,1.68,9775.2,0.0,29.6,271,251,272,36,23,0,1
+8844325123fffff,La Rosita (1),San Miguel del Padrón,La Habana,1,1980,27.25,16.91,13.18,0.0,14882.55,0.0,36.7,222,200,233,50,23,0,0
+8844325125fffff,San Francisco de Paula,San Miguel del Padrón,La Habana,1,13828,190.35,16.91,13.18,1.45,9420.88,0.0,29.1,274,254,275,35,23,0,2
+8844325127fffff,Las Piedras,San Miguel del Padrón,La Habana,1,6484,89.24,16.91,13.18,0.0,11791.68,14.29,50.4,179,162,219,42,59,0,0
+8844325129fffff-005,Trece de Agosto (4),Cotorro,La Habana,0,1,0.57,16.53,14.23,,,100.0,,,,,,,0,0
+8844325129fffff-015,Prosperidad (1),San Miguel del Padrón,La Habana,0,52,0.73,16.91,13.18,,79487.1,71.43,,,,,,,0,0
+884432512bfffff,La Rosita (2),San Miguel del Padrón,La Habana,0,40,0.55,16.91,13.18,,52991.4,57.14,,,,,,,0,0
+884432512dfffff-005,La Lolita (1),Cotorro,La Habana,1,318,17.68,16.53,14.23,,,100.0,,,,,,,0,0
+884432512dfffff-015,Villa Alegre,San Miguel del Padrón,La Habana,1,2724,49.83,16.91,13.18,0.0,18260.24,40.0,60.7,153,143,162,57,64,0,0
+8844325131fffff,Reparto Tejas,San Miguel del Padrón,La Habana,1,10457,143.85,16.91,13.18,0.0,22777.82,0.0,42.3,192,160,209,61,23,0,0
+8844325133fffff,Afán,San Miguel del Padrón,La Habana,1,5590,76.89,16.91,13.18,0.0,,100.0,96.3,12,12,16,97,95,1,0
+8844325135fffff,Diezmero,San Miguel del Padrón,La Habana,1,11835,162.83,16.91,13.18,1.69,14019.32,0.0,35.4,231,207,238,47,23,0,2
+8844325137fffff,Núñez,San Miguel del Padrón,La Habana,1,2829,38.92,16.91,13.18,0.0,5232.27,0.0,19.8,330,328,330,16,23,0,0
+8844325139fffff-001,Ampliación de San Matías,Arroyo Naranjo,La Habana,1,818,18.01,16.42,14.03,0.0,,100.0,,,,,,,0,0
+8844325139fffff-015,Veracruz,San Miguel del Padrón,La Habana,1,1487,54.52,16.91,13.18,0.0,,100.0,79.0,76,64,100,84,74,0,0
+884432513bfffff-001,Reparto La Solita (2),Arroyo Naranjo,La Habana,1,1118,67.99,16.42,14.03,0.0,,100.0,71.6,116,87,134,78,65,0,0
+884432513bfffff-015,San Matias,San Miguel del Padrón,La Habana,1,11595,206.08,16.91,13.18,0.0,,100.0,99.6,2,2,2,100,99,1,0
+884432513dfffff,María Luisa (1),San Miguel del Padrón,La Habana,1,7859,109.51,16.91,13.18,0.0,21623.66,28.57,71.8,115,67,152,60,84,0,0
+8844325141fffff,Ciudad Jardín (2),Arroyo Naranjo,La Habana,1,1541,21.2,16.42,14.03,0.0,,100.0,79.5,73,62,98,84,75,0,0
+8844325143fffff,Reparto Eléctrico (1),Arroyo Naranjo,La Habana,1,4163,57.27,16.42,14.03,0.0,,100.0,94.2,19,19,26,95,93,1,0
+8844325145fffff,Parcelación Moderna (2),Arroyo Naranjo,La Habana,1,181,2.49,16.42,14.03,,,100.0,,,,,,,0,0
+8844325147fffff,Ciudad Jardín (1),Arroyo Naranjo,La Habana,1,2766,38.06,16.42,14.03,0.0,,100.0,89.9,33,33,46,92,88,1,0
+884432514bfffff,Reparto Eléctrico (2),Arroyo Naranjo,La Habana,1,2750,37.83,16.42,14.03,0.0,,100.0,89.7,34,34,48,91,88,1,0
+8844325151fffff,El Comodoro (2),Arroyo Naranjo,La Habana,1,296,4.07,16.42,14.03,,65955.0,71.43,,,,,,,0,0
+8844325153fffff,Párraga (2),Arroyo Naranjo,La Habana,1,5761,79.22,16.42,14.03,1.74,5283.66,0.0,20.0,329,327,329,16,23,0,1
+8844325155fffff,El Calvario (2),Arroyo Naranjo,La Habana,1,473,6.51,16.42,14.03,,5973.6,28.57,,,,,,,0,0
+8844325157fffff,El Retiro (2),Arroyo Naranjo,La Habana,1,2330,32.04,16.42,14.03,0.0,5092.97,14.29,32.0,256,202,324,15,48,0,0
+8844325159fffff,El Comodoro (1),Arroyo Naranjo,La Habana,1,1121,15.42,16.42,14.03,0.0,104992.67,85.71,66.1,146,109,158,73,59,0,0
+884432515bfffff,Güinera (2),Arroyo Naranjo,La Habana,1,1766,24.28,16.42,14.03,0.0,6554.68,14.29,35.8,228,201,292,24,47,0,0
+884432515dfffff,Reparto Eléctrico (3),Arroyo Naranjo,La Habana,1,368,5.06,16.42,14.03,,,100.0,,,,,,,0,0
+8844325161fffff,Trece de Agosto (2),Cotorro,La Habana,1,135,1.88,16.53,14.23,,,100.0,,,,,,,0,0
+8844325163fffff-001,Trece de Agosto (2),Arroyo Naranjo,La Habana,0,43,2.46,16.42,14.03,,,100.0,,,,,,,0,0
+8844325163fffff-005,Trece de Agosto (3),Cotorro,La Habana,1,116,2.68,16.53,14.23,,,100.0,,,,,,,0,0
+8844325163fffff-015,Trece de Agosto,San Miguel del Padrón,La Habana,0,90,7.56,16.91,13.18,,,100.0,,,,,,,0,0
+8844325165fffff,"Cotorro, outer area (39)",Cotorro,La Habana,0,33,0.45,16.53,14.23,,,100.0,,,,,,,0,0
+8844325167fffff,La Lolita (3),Cotorro,La Habana,0,28,0.39,16.53,14.23,,,100.0,,,,,,,0,0
+8844325169fffff-001,Parcelación Moderna (3),Arroyo Naranjo,La Habana,1,177,4.75,16.42,14.03,,,100.0,,,,,,,0,0
+8844325169fffff-005,Trece de Agosto (1),Cotorro,La Habana,1,180,5.08,16.53,14.23,,,100.0,,,,,,,0,0
+884432516bfffff,Parcelación Moderna (1),Arroyo Naranjo,La Habana,1,996,13.74,16.42,14.03,0.0,,100.0,,,,,,,0,0
+884432516dfffff,"Cotorro, outer area (40)",Cotorro,La Habana,0,28,0.39,16.53,14.23,,,100.0,,,,,,,0,0
+8844325181fffff-006,Luyanó (2),Diez de Octubre,La Habana,1,360,21.69,13.75,18.33,,30232.21,0.0,,,,,,,0,0
+8844325181fffff-015,Virgen del Camino (2),San Miguel del Padrón,La Habana,1,395,20.69,16.91,13.18,,,100.0,,,,,,,0,0
+8844325181fffff-014,Virgen del Camino (1),Regla,La Habana,1,653,19.18,15.78,15.0,0.0,60464.43,50.0,,,,,,,0,0
+8844325181fffff-009,Luyanó (2),La Habana Vieja,La Habana,0,65,21.53,13.6,15.4,,30232.21,0.0,,,,,,,0,0
+8844325183fffff-014,"Regla, outer area (1)",Regla,La Habana,1,1889,72.52,15.78,15.0,0.0,,100.0,84.0,53,48,75,88,80,1,0
+8844325183fffff-009,"La Habana Vieja, outer area",La Habana Vieja,La Habana,1,2670,82.42,13.6,15.4,0.0,32366.12,33.33,61.1,152,139,165,65,57,0,0
+8844325185fffff-015,Virgen del Camino (3),San Miguel del Padrón,La Habana,1,111,8.24,16.91,13.18,,,100.0,,,,,,,0,0
+8844325185fffff-014,Virgen del Camino (2),Regla,La Habana,1,450,7.59,15.78,15.0,,,100.0,,,,,,,0,0
+8844325187fffff-014,"Regla, outer area (3)",Regla,La Habana,1,421,9.21,15.78,15.0,,,100.0,,,,,,,0,0
+8844325189fffff,Lawton (3),Diez de Octubre,La Habana,1,7686,105.62,13.75,18.33,0.0,12188.3,0.0,33.4,247,224,251,43,23,0,0
+884432518bfffff-006,Luyanó (1),Diez de Octubre,La Habana,1,7466,151.77,13.75,18.33,1.34,12700.29,0.0,33.8,244,219,248,44,23,0,1
+884432518bfffff-009,Luyanó (1),La Habana Vieja,La Habana,1,3607,152.93,13.6,15.4,0.0,14532.93,0.0,36.5,224,202,235,49,23,0,0
+884432518dfffff-006,Virgen del Camino,Diez de Octubre,La Habana,1,985,41.68,13.75,18.33,0.0,13635.15,0.0,,,,,,,0,0
+884432518dfffff-015,Virgen del Camino (1),San Miguel del Padrón,La Habana,1,1957,39.84,16.91,13.18,0.0,18663.61,20.0,53.7,172,162,192,58,49,0,0
+8844325191fffff-004,Atarés (3),Cerro,La Habana,1,607,156.03,13.95,17.25,0.0,17452.66,0.0,,,,,,,0,0
+8844325191fffff-003,Los Sitios (2),Centro Habana,La Habana,1,6742,264.06,13.08,16.64,1.48,7734.11,0.0,26.5,291,275,292,30,23,0,1
+8844325191fffff-009,Jesús María (2),La Habana Vieja,La Habana,1,6147,141.7,13.6,15.4,0.0,10661.29,0.0,31.4,260,236,261,39,23,0,0
+8844325193fffff,Barrio Chino (1),Centro Habana,La Habana,1,31080,426.85,13.08,16.64,1.29,9139.53,0.0,28.6,278,260,279,34,23,0,4
+8844325195fffff-009,Jesús María (3),La Habana Vieja,La Habana,1,2930,61.8,13.6,15.4,3.41,8274.89,0.0,27.7,284,267,285,32,23,0,1
+8844325197fffff-003,Barrio Chino (2),Centro Habana,La Habana,1,6381,366.21,13.08,16.64,1.57,4910.68,0.0,19.2,333,331,333,15,23,0,1
+8844325197fffff-009,Jesús María (1),La Habana Vieja,La Habana,1,10881,196.49,13.6,15.4,1.84,3832.28,0.0,16.6,352,351,352,10,23,0,2
+8844325199fffff-004,Atarés (2),Cerro,La Habana,1,10666,176.41,13.95,17.25,0.94,16869.17,0.0,38.7,207,182,221,54,23,0,1
+8844325199fffff-009,Atarés (3),La Habana Vieja,La Habana,1,1980,160.41,13.6,15.4,0.0,18903.63,0.0,40.9,196,167,212,58,23,0,0
+884432519bfffff-004,Los Sitios (1),Cerro,La Habana,1,3794,139.38,13.95,17.25,2.64,14214.05,0.0,35.7,229,206,237,48,23,0,1
+884432519bfffff-003,Los Sitios (1),Centro Habana,La Habana,1,10768,236.17,13.08,16.64,0.0,13303.99,0.0,34.7,235,212,242,46,23,0,0
+884432519dfffff,Atarés (1),La Habana Vieja,La Habana,1,6523,90.51,13.6,15.4,1.53,17548.85,0.0,39.7,201,174,216,56,23,0,1
+88443251a1fffff-007,Ciruela,Guanabacoa,La Habana,1,189,14.68,16.19,14.63,,2692.61,0.0,,,,,,,0,0
+88443251a1fffff-014,Modelo (1),Regla,La Habana,1,1920,32.07,15.78,15.0,0.0,6316.25,0.0,23.2,310,300,310,23,23,0,0
+88443251a3fffff,La Loma (1),Regla,La Habana,1,4018,55.23,15.78,15.0,2.49,2238.44,0.0,12.6,382,382,382,2,23,0,1
+88443251a5fffff,Habana Nueva (1),Guanabacoa,La Habana,1,1173,16.13,16.19,14.63,0.0,3287.8,0.0,14.3,370,370,370,5,23,0,0
+88443251a7fffff-007,Habana Nueva (2),Guanabacoa,La Habana,1,329,20.92,16.19,14.63,,9518.79,0.0,,,,,,,0,0
+88443251a7fffff-014,Ciruela,Regla,La Habana,1,2603,45.66,15.78,15.0,0.0,14278.18,33.33,52.6,174,165,199,48,57,0,0
+88443251a9fffff-015,Barrio Obrero,San Miguel del Padrón,La Habana,1,497,21.47,16.91,13.18,,28859.86,50.0,,,,,,,0,0
+88443251a9fffff-007,Martín Perez,Guanabacoa,La Habana,0,31,9.09,16.19,14.63,,3754.71,0.0,,,,,,,0,0
+88443251a9fffff-014,Barrio Obrero,Regla,La Habana,1,920,19.92,15.78,15.0,0.0,18773.57,80.0,,,,,,,0,0
+88443251abfffff,Modelo (2),Regla,La Habana,1,1473,20.25,15.78,15.0,0.0,11513.05,42.86,47.3,182,182,226,41,53,0,0
+88443251adfffff-015,Martín Perez,San Miguel del Padrón,La Habana,1,181,38.01,16.91,13.18,,3754.71,0.0,,,,,,,0,0
+88443251adfffff-007,Mañana (1),Guanabacoa,La Habana,1,1048,16.17,16.19,14.63,9.54,3754.71,0.0,16.1,356,355,356,9,23,0,1
+88443251adfffff-014,Mañana,Regla,La Habana,1,111,35.24,15.78,15.0,,3754.71,0.0,,,,,,,0,0
+88443251b1fffff-009,La Habana Vieja (3),La Habana Vieja,La Habana,0,12,2.38,13.6,15.4,,2960.39,0.0,,,,,,,0,0
+88443251b3fffff-014,Casablanca (2),Regla,La Habana,1,251,50.48,15.78,15.0,,1657.91,0.0,,,,,,,0,0
+88443251b3fffff-009,La Habana Vieja (2),La Habana Vieja,La Habana,1,1962,57.45,13.6,15.4,15.29,1691.83,0.0,12.2,385,385,385,1,23,0,3
+88443251b5fffff-014,Regla (2),Regla,La Habana,1,473,14.13,15.78,15.0,,1376.59,0.0,,,,,,,0,2
+88443251b7fffff-014,Casablanca (3),Regla,La Habana,1,104,8.81,15.78,15.0,,2535.84,0.0,,,,,,,0,0
+88443251b9fffff-014,"Regla, outer area (5)",Regla,La Habana,1,172,6.4,15.78,15.0,,13737.25,33.33,,,,,,,0,0
+88443251bbfffff-009,La Habana Vieja (1),La Habana Vieja,La Habana,1,12952,184.24,13.6,15.4,3.09,2560.88,0.0,13.0,379,379,379,3,23,0,4
+88443251bdfffff-014,La Loma (2),Regla,La Habana,1,248,8.68,15.78,15.0,,2668.26,33.33,,,,,,,0,0
+88443251c1fffff,Lawton (4),Diez de Octubre,La Habana,1,5122,70.43,13.75,18.33,0.0,16937.02,14.29,54.6,170,166,175,54,55,0,0
+88443251c3fffff,Lawton (1),Diez de Octubre,La Habana,1,10581,145.41,13.75,18.33,0.0,11926.9,0.0,33.0,250,229,254,43,23,0,0
+88443251c5fffff,Central (1),Diez de Octubre,La Habana,1,10997,151.17,13.75,18.33,0.0,47723.04,71.43,84.3,51,11,116,70,99,0,0
+88443251c7fffff,Lawton (2),Diez de Octubre,La Habana,1,9156,125.85,13.75,18.33,2.18,13635.15,0.0,34.8,234,210,241,46,23,0,2
+88443251c9fffff-006,Víbora Park (2),Diez de Octubre,La Habana,1,2337,133.88,13.75,18.33,0.0,8923.21,0.0,28.2,281,263,282,33,23,0,0
+88443251c9fffff-001,Víbora Park (1),Arroyo Naranjo,La Habana,1,2337,42.26,16.42,14.03,0.0,12492.6,0.0,33.6,245,221,249,44,23,0,0
+88443251cbfffff,Víbora Park (1),Diez de Octubre,La Habana,1,9712,133.46,13.75,18.33,3.09,9413.38,0.0,29.0,275,256,276,35,23,0,3
+88443251cdfffff-006,Vista Alegre (2),Diez de Octubre,La Habana,1,1183,78.06,13.75,18.33,0.0,,100.0,73.3,107,81,127,79,67,0,0
+88443251cdfffff-001,Víbora Park (2),Arroyo Naranjo,La Habana,1,1419,24.64,16.42,14.03,0.0,86526.71,80.0,68.9,130,113,135,72,66,0,0
+88443251d1fffff,Santos Suárez (1),Diez de Octubre,La Habana,1,10710,147.13,13.75,18.33,1.87,9137.19,0.0,28.5,279,261,280,34,23,0,2
+88443251d3fffff-006,Buenos Aires,Diez de Octubre,La Habana,1,728,132.52,13.75,18.33,0.0,7796.15,0.0,,,,,,,0,0
+88443251d3fffff-004,Buenos Aires,Cerro,La Habana,1,9881,146.8,13.95,17.25,1.01,8265.59,0.0,27.6,285,268,286,32,23,0,1
+88443251d5fffff,Jesús del Monte,Diez de Octubre,La Habana,1,11049,151.81,13.75,18.33,0.91,13822.0,0.0,35.2,232,208,239,47,23,0,1
+88443251d7fffff-006,Santos Suárez (2),Diez de Octubre,La Habana,1,8795,166.39,13.75,18.33,1.14,10518.13,0.0,31.3,261,237,262,39,23,0,1
+88443251d7fffff-004,Santos Suárez,Cerro,La Habana,1,1148,184.32,13.95,17.25,0.0,9902.48,0.0,29.9,270,250,271,36,23,0,0
+88443251d7fffff-009,Atarés (2),La Habana Vieja,La Habana,1,2298,167.67,13.6,15.4,0.0,18657.43,0.0,40.6,197,170,213,58,23,0,0
+88443251d9fffff,Víbora (2),Diez de Octubre,La Habana,1,10154,139.49,13.75,18.33,0.0,15309.1,0.0,37.4,216,192,229,51,23,0,0
+88443251dbfffff-006,El Canal,Diez de Octubre,La Habana,1,3305,142.9,13.75,18.33,3.03,7827.94,0.0,26.7,290,274,291,30,23,0,1
+88443251dbfffff-004,El Canal,Cerro,La Habana,1,7868,158.38,13.95,17.25,0.0,6315.01,0.0,23.1,311,301,311,23,23,0,0
+88443251ddfffff,Loma del Chaple,Diez de Octubre,La Habana,1,10564,145.15,13.75,18.33,0.0,15406.58,0.0,37.5,215,191,228,52,23,0,0
+88443251e1fffff,Carolina,San Miguel del Padrón,La Habana,1,3639,50.03,16.91,13.18,2.75,7225.16,0.0,25.6,298,284,298,28,23,0,1
+88443251e3fffff,La Rosalía,San Miguel del Padrón,La Habana,1,4160,57.2,16.91,13.18,2.4,7141.7,0.0,25.4,300,286,300,27,23,0,1
+88443251e5fffff,Alturas de Luyanó,San Miguel del Padrón,La Habana,1,3727,51.25,16.91,13.18,0.0,25252.38,42.86,69.6,126,96,142,63,76,0,0
+88443251e7fffff,Ciudamar,San Miguel del Padrón,La Habana,1,3380,46.47,16.91,13.18,0.0,9629.01,0.0,29.4,273,253,274,35,23,0,0
+88443251e9fffff-006,Central (2),Diez de Octubre,La Habana,1,1050,33.54,13.75,18.33,0.0,,100.0,68.7,132,97,147,76,62,0,0
+88443251e9fffff-001,Central (1),Arroyo Naranjo,La Habana,1,291,10.59,16.42,14.03,,,100.0,,,,,,,0,0
+88443251e9fffff-015,California,San Miguel del Padrón,La Habana,1,448,32.14,16.91,13.18,,12403.51,0.0,,,,,,,0,0
+88443251ebfffff-006,Juanelo,Diez de Octubre,La Habana,1,849,46.92,13.75,18.33,0.0,27270.31,50.0,,,,,,,0,0
+88443251ebfffff-015,Juanelo,San Miguel del Padrón,La Habana,1,2445,44.88,16.91,13.18,0.0,6945.36,0.0,24.7,302,289,302,26,23,0,0
+88443251edfffff-001,Central (2),Arroyo Naranjo,La Habana,1,193,18.24,16.42,14.03,,,100.0,,,,,,,0,0
+88443251edfffff-015,Central,San Miguel del Padrón,La Habana,1,3431,55.22,16.91,13.18,0.0,,100.0,91.9,26,26,37,94,90,1,0
+8844325201fffff,José Machado (2),Boyeros,La Habana,1,2647,36.37,15.59,14.88,0.0,45125.0,85.71,76.5,89,63,122,69,84,0,0
+8844325203fffff,José Machado (3),Boyeros,La Habana,1,762,10.47,15.59,14.88,13.12,6446.43,0.0,,,,,,,0,1
+8844325205fffff,Mazorra,Boyeros,La Habana,1,2949,40.52,15.59,14.88,0.0,47031.0,71.43,75.9,90,70,120,69,82,0,0
+8844325207fffff,José Machado (1),Boyeros,La Habana,1,4160,57.15,15.59,14.88,0.0,11281.25,42.86,59.9,155,91,220,41,79,0,0
+8844325209fffff,Abel Santamaría (2),Boyeros,La Habana,1,2082,28.6,15.59,14.88,0.0,8318.75,42.86,44.8,186,168,258,32,57,0,0
+884432520bfffff,Reparto Inav,Boyeros,La Habana,1,348,4.78,15.59,14.88,,,100.0,,,,,,,0,0
+884432520dfffff,Abel Santamaría (1),Boyeros,La Habana,1,4377,60.14,15.59,14.88,0.0,,100.0,94.7,18,18,25,96,94,1,0
+8844325211fffff,"Boyeros, outer area (10)",Boyeros,La Habana,1,126,1.73,15.59,14.88,,,100.0,,,,,,,0,0
+8844325213fffff-002,"Boyeros, outer area (41)",Boyeros,La Habana,0,9,0.37,15.59,14.88,,,100.0,,,,,,,0,0
+8844325213fffff-011,"Marianao, outer area (5)",Marianao,La Habana,0,27,0.56,14.51,15.46,,,100.0,,,,,,,0,0
+8844325215fffff,"Boyeros, outer area (3)",Boyeros,La Habana,1,532,7.31,15.59,14.88,0.0,9025.0,28.57,,,,,,,0,0
+8844325217fffff,"Boyeros, outer area (32)",Boyeros,La Habana,0,18,0.25,15.59,14.88,,,100.0,,,,,,,0,0
+8844325219fffff,Finca Palo Blanco (1),Boyeros,La Habana,1,190,2.61,15.59,14.88,,,100.0,,,,,,,0,0
+884432521bfffff-002,Finca Palo Blanco (4),Boyeros,La Habana,0,6,0.13,15.59,14.88,,,100.0,,,,,,,0,0
+884432521bfffff-011,Finca Palo Blanco (1),Marianao,La Habana,0,4,0.14,14.51,15.46,,,100.0,,,,,,,0,0
+884432521dfffff,"Boyeros, outer area (18)",Boyeros,La Habana,0,66,0.91,15.59,14.88,,22562.5,71.43,,,,,,,0,0
+8844325221fffff,Río Verde (1),Boyeros,La Habana,1,4295,59.03,15.59,14.88,2.33,10478.27,0.0,31.2,262,238,263,39,23,0,1
+8844325223fffff,Río Verde (3),Boyeros,La Habana,1,214,2.94,15.59,14.88,,,100.0,,,,,,,0,0
+8844325225fffff,Nazareno (2),Boyeros,La Habana,1,124,1.7,15.59,14.88,,4996.65,0.0,,,,,,,0,0
+8844325227fffff,Trébol (3),Boyeros,La Habana,0,40,0.55,15.59,14.88,,15410.04,57.14,,,,,,,0,0
+8844325229fffff,Baluarte,Boyeros,La Habana,1,5274,72.48,15.59,14.88,1.9,7407.76,0.0,25.9,296,281,296,28,23,0,1
+884432522bfffff,Río Verde (2),Boyeros,La Habana,1,2597,35.69,15.59,14.88,0.0,41271.5,71.43,73.7,104,82,127,68,79,0,0
+884432522dfffff,Nazareno (1),Boyeros,La Habana,1,2326,31.97,15.59,14.88,0.0,5904.84,0.0,21.8,320,312,320,20,23,0,0
+8844325231fffff,Río Cristal (2),Boyeros,La Habana,1,115,1.58,15.59,14.88,,,100.0,,,,,,,0,0
+8844325233fffff-002,María del Carmen (2),Boyeros,La Habana,1,524,8.0,15.59,14.88,0.0,,100.0,,,,,,,0,0
+8844325233fffff-011,María del Carmen,Marianao,La Habana,0,82,11.19,14.51,15.46,,,100.0,,,,,,,0,0
+8844325235fffff,Río Cristal (1),Boyeros,La Habana,1,517,7.1,15.59,14.88,0.0,,100.0,,,,,,,0,0
+8844325237fffff,María del Carmen (1),Boyeros,La Habana,1,1023,14.05,15.59,14.88,0.0,,100.0,67.4,138,104,153,74,60,0,0
+8844325239fffff,Fontanar (2),Boyeros,La Habana,1,2952,40.55,15.59,14.88,0.0,7520.83,14.29,39.4,202,192,271,29,50,0,0
+884432523bfffff,"Boyeros, outer area (35)",Boyeros,La Habana,0,14,0.19,15.59,14.88,,,100.0,,,,,,,0,0
+884432523dfffff,Fontanar (1),Boyeros,La Habana,1,5173,71.07,15.59,14.88,0.0,,100.0,95.0,17,17,24,96,94,1,0
+8844325241fffff,Santa Cecilia (2),Boyeros,La Habana,1,382,5.25,15.59,14.88,,,100.0,,,,,,,0,0
+8844325243fffff,Wajay (2),Boyeros,La Habana,1,1286,17.67,15.59,14.88,7.78,4753.57,0.0,18.9,335,333,335,14,23,0,1
+8844325245fffff,"Boyeros, outer area (8)",Boyeros,La Habana,1,178,2.45,15.59,14.88,,,100.0,,,,,,,0,0
+8844325247fffff,Abel Santamaría (4),Boyeros,La Habana,1,193,2.65,15.59,14.88,,,100.0,,,,,,,0,0
+8844325249fffff,Santa Cecilia (3),Boyeros,La Habana,1,362,4.97,15.59,14.88,,,100.0,,,,,,,0,0
+884432524bfffff,Santa Cecilia (1),Boyeros,La Habana,1,1717,23.59,15.59,14.88,0.0,33275.0,85.71,69.3,127,107,138,65,73,0,0
+884432524dfffff,Santa Cecilia (4),Boyeros,La Habana,0,93,1.28,15.59,14.88,,,100.0,,,,,,,0,0
+8844325251fffff,Finca Milagros (2),Boyeros,La Habana,1,429,5.89,15.59,14.88,,4291.92,42.86,,,,,,,0,0
+8844325253fffff,Finca Milagros (1),Boyeros,La Habana,1,807,11.08,15.59,14.88,0.0,2892.0,42.86,,,,,,,0,0
+8844325255fffff,Wajay (1),Boyeros,La Habana,1,1875,25.76,15.59,14.88,0.0,4753.57,0.0,18.9,336,334,336,14,23,0,0
+8844325257fffff,Finca Milagros (3),Boyeros,La Habana,1,278,3.82,15.59,14.88,,,100.0,,,,,,,0,0
+8844325259fffff,Camilo Cienfuegos (2),Boyeros,La Habana,1,487,6.69,15.59,14.88,,,100.0,,,,,,,0,0
+884432525bfffff,Julio Trigo,Boyeros,La Habana,1,720,9.89,15.59,14.88,13.89,1652.57,0.0,,,,,,,0,1
+884432525dfffff,Wajay (3),Boyeros,La Habana,0,49,0.67,15.59,14.88,,6655.0,28.57,,,,,,,0,0
+8844325261fffff,Panamerican (3),Boyeros,La Habana,1,715,9.83,15.59,14.88,0.0,,100.0,,,,,,,0,0
+8844325263fffff,Panamerican (2),Boyeros,La Habana,1,2083,28.63,15.59,14.88,0.0,23515.5,42.86,59.7,156,149,163,62,57,0,0
+8844325265fffff,Boyeros,Boyeros,La Habana,1,2723,37.44,15.59,14.88,0.0,12742.2,28.57,50.1,180,171,211,44,56,0,0
+8844325267fffff,Panamerican (1),Boyeros,La Habana,1,3447,47.38,15.59,14.88,0.0,6060.12,0.0,22.2,318,309,318,21,23,0,0
+8844325269fffff,"Boyeros, outer area (31)",Boyeros,La Habana,0,19,0.26,15.59,14.88,,,100.0,,,,,,,0,0
+884432526bfffff,Abel Santamaría (3),Boyeros,La Habana,1,642,8.82,15.59,14.88,0.0,,100.0,,,,,,,0,0
+884432526dfffff,Alturas del Aeropuerto (2),Boyeros,La Habana,1,537,7.38,15.59,14.88,0.0,,100.0,,,,,,,0,0
+8844325281fffff,Alturas de La Lisa,La Lisa,La Habana,1,13003,179.37,15.82,14.94,1.54,9668.94,0.0,29.5,272,252,273,36,23,0,2
+8844325283fffff-010,El Hueco,La Lisa,La Habana,1,1592,31.79,15.82,14.94,0.0,7391.36,0.0,25.8,297,282,297,28,23,0,0
+8844325283fffff-011,Cocosolo (2),Marianao,La Habana,1,349,33.78,14.51,15.46,,11980.36,0.0,,,,,,,0,0
+8844325283fffff-012,El Hueco,Playa,La Habana,1,1028,82.48,12.32,18.65,0.0,10167.3,0.0,30.3,268,247,269,37,23,0,0
+8844325285fffff,El Palmar (1),Marianao,La Habana,1,15069,209.46,14.51,15.46,0.0,35542.0,28.57,79.5,74,31,130,66,93,0,0
+8844325287fffff-010,Los Pocitos,La Lisa,La Habana,1,914,148.14,15.82,14.94,0.0,11497.3,0.0,,,,,,,0,0
+8844325287fffff-011,Cocosolo (1),Marianao,La Habana,1,10508,157.55,14.51,15.46,0.95,17476.02,0.0,39.4,203,176,217,55,23,0,1
+8844325289fffff,Novoa (1),La Lisa,La Habana,1,12531,171.97,15.82,14.94,0.0,15854.57,0.0,38.0,212,186,225,53,23,0,0
+884432528bfffff,La Lisa,La Lisa,La Habana,1,10230,140.37,15.82,14.94,2.93,6346.47,0.0,23.3,309,299,309,23,23,0,3
+884432528dfffff-010,Novoa (2),La Lisa,La Habana,1,620,18.85,15.82,14.94,0.0,23134.22,33.33,,,,,,,0,0
+884432528dfffff-011,Novoa (1),Marianao,La Habana,1,802,20.07,14.51,15.46,0.0,38441.43,50.0,,,,,,,0,0
+8844325291fffff,Cubanacán (2),Playa,La Habana,1,1247,17.11,12.32,18.65,0.0,,100.0,73.8,103,79,124,80,68,0,0
+8844325293fffff,Flores (2),Playa,La Habana,1,1388,19.04,12.32,18.65,0.0,3835.16,0.0,16.8,351,350,351,10,23,0,0
+8844325295fffff,Cubanacán (1),Playa,La Habana,1,1535,21.06,12.32,18.65,0.0,47659.68,71.43,67.0,142,124,143,70,64,0,0
+8844325297fffff,Cubanacán (4),Playa,La Habana,1,872,11.96,12.32,18.65,0.0,5395.76,14.29,,,,,,,0,0
+8844325299fffff-010,Alturas de la Coronela (2),La Lisa,La Habana,1,1032,17.56,15.82,14.94,0.0,,100.0,68.0,136,100,151,75,61,0,0
+8844325299fffff-012,Atabey (3),Playa,La Habana,1,644,45.61,12.32,18.65,0.0,,100.0,,,,,,,0,0
+884432529bfffff,Atabey (1),Playa,La Habana,1,2243,30.76,12.32,18.65,0.0,47747.67,85.71,75.4,93,76,118,70,81,0,0
+884432529dfffff-010,Versalles,La Lisa,La Habana,1,622,18.83,15.82,14.94,0.0,10167.3,0.0,,,,,,,0,0
+884432529dfffff-012,Barrio Nuevo,Playa,La Habana,1,1949,48.9,12.32,18.65,0.0,10167.3,0.0,30.3,269,248,270,37,23,0,0
+88443252a1fffff,Los Ángeles (2),Marianao,La Habana,1,9734,133.64,14.51,15.46,0.0,184608.0,85.71,86.6,42,7,95,74,99,0,0
+88443252a3fffff,Los Quemados (1),Marianao,La Habana,1,7160,98.28,14.51,15.46,2.79,5169.1,0.0,19.7,331,329,331,16,23,0,2
+88443252a5fffff,Puente Nuevo (1),Marianao,La Habana,1,2222,30.51,14.51,15.46,0.0,,100.0,86.7,41,41,60,90,84,1,0
+88443252a7fffff,Pogolotti,Marianao,La Habana,1,3656,50.19,14.51,15.46,0.0,17484.28,42.86,65.5,149,102,166,56,75,0,0
+88443252a9fffff,El Palmar (2),Marianao,La Habana,1,7293,100.12,14.51,15.46,0.0,,100.0,98.3,6,6,8,99,98,1,0
+88443252abfffff,Los Ángeles (1),Marianao,La Habana,1,21164,290.51,14.51,15.46,0.0,21376.84,28.57,77.7,83,23,151,59,96,0,0
+88443252adfffff,Manuel Martínez Prieto (5),Marianao,La Habana,0,56,0.77,14.51,15.46,,,100.0,,,,,,,0,0
+88443252b1fffff,Zamora (2),Marianao,La Habana,1,1291,17.73,14.51,15.46,0.0,28034.98,42.86,57.9,157,144,183,64,52,0,0
+88443252b3fffff,Querejeta (5),Playa,La Habana,1,742,10.38,12.32,18.65,0.0,62033.07,85.71,,,,,,,0,0
+88443252b5fffff,Los Quemados (2),Marianao,La Habana,1,2639,36.22,14.51,15.46,0.0,5601.84,0.0,20.6,325,321,325,18,23,0,0
+88443252b7fffff-011,Buenavista,Marianao,La Habana,1,327,8.05,14.51,15.46,,94748.33,75.0,,,,,,,0,0
+88443252b7fffff-012,Buenavista (4),Playa,La Habana,1,636,19.71,12.32,18.65,0.0,71061.25,66.67,,,,,,,0,0
+88443252b9fffff-011,Zamora (1),Marianao,La Habana,1,2331,33.32,14.51,15.46,0.0,18110.38,14.29,52.6,175,166,196,56,49,0,0
+88443252b9fffff-012,Zamora,Playa,La Habana,1,237,81.24,12.32,18.65,,,100.0,,,,,,,0,0
+88443252bbfffff-011,Zamora (3),Marianao,La Habana,0,70,5.89,14.51,15.46,,,100.0,,,,,,,0,0
+88443252bbfffff-012,Cubanacán (3),Playa,La Habana,1,881,14.44,12.32,18.65,0.0,44309.33,80.0,,,,,,,0,0
+88443252bdfffff,Marianao,Marianao,La Habana,1,2816,38.65,14.51,15.46,3.55,6936.59,0.0,24.6,303,291,303,26,23,0,1
+88443252c1fffff-010,Bello 26 (4),La Lisa,La Habana,0,5,0.82,15.82,14.94,,,100.0,,,,,,,0,0
+88443252c1fffff-011,Bello 26 (1),Marianao,La Habana,0,57,0.85,14.51,15.46,,,100.0,,,,,,,0,0
+88443252c3fffff,Bello 26 (2),La Lisa,La Habana,1,5402,74.99,15.82,14.94,0.0,,100.0,95.7,14,14,19,97,95,1,0
+88443252c5fffff,"Marianao, outer area (2)",Marianao,La Habana,0,63,0.86,14.51,15.46,,,100.0,,,,,,,0,0
+88443252c7fffff-010,Novoa (3),La Lisa,La Habana,1,318,14.66,15.82,14.94,,,100.0,,,,,,,0,0
+88443252c7fffff-011,Novoa (2),Marianao,La Habana,1,800,15.63,14.51,15.46,0.0,,100.0,,,,,,,0,0
+88443252c9fffff,El Cano (4),La Lisa,La Habana,0,67,0.93,15.82,14.94,,13130.0,71.43,,,,,,,0,0
+88443252cbfffff-010,Bello 26 (3),La Lisa,La Habana,1,1556,21.85,15.82,14.94,0.0,26260.0,85.71,66.6,144,118,144,63,70,0,0
+88443252cbfffff-011,Bello 26 (2),Marianao,La Habana,0,38,22.78,14.51,15.46,,,100.0,,,,,,,0,0
+88443252cdfffff-010,"La Lisa, outer area (9)",La Lisa,La Habana,0,0,0.0,15.82,14.94,,,,,,,,,,0,0
+88443252cdfffff-011,"Marianao, outer area (6)",Marianao,La Habana,0,2,0.03,14.51,15.46,,,100.0,,,,,,,0,0
+88443252d1fffff,Arimao (2),La Lisa,La Habana,1,6918,94.91,15.82,14.94,0.0,,100.0,98.1,7,7,9,98,98,1,0
+88443252d3fffff,La Coronela (1),La Lisa,La Habana,1,1083,14.85,15.82,14.94,0.0,,100.0,69.7,124,93,144,76,63,0,0
+88443252d5fffff,Arimao (1),La Lisa,La Habana,1,10091,138.46,15.82,14.94,0.0,54048.26,42.86,82.0,61,29,115,70,94,0,0
+88443252d7fffff,Alturas de la Coronela (1),La Lisa,La Habana,1,2402,32.95,15.82,14.94,0.0,23506.44,57.14,66.6,145,112,147,62,72,0,0
+88443252d9fffff,Arroyo Arenas (1),La Lisa,La Habana,1,9567,131.24,15.82,14.94,1.05,17083.29,0.0,39.0,205,178,219,55,23,0,1
+88443252dbfffff,San Agustín,La Lisa,La Habana,1,7740,106.16,15.82,14.94,0.0,,100.0,98.8,4,4,4,99,98,1,0
+88443252ddfffff,Bello 26 (1),La Lisa,La Habana,1,5551,76.16,15.82,14.94,0.0,59791.5,71.43,81.4,65,34,112,71,92,0,0
+88443252e1fffff,Manuel Martínez Prieto (3),Marianao,La Habana,1,1491,20.47,14.51,15.46,0.0,,100.0,79.3,75,63,99,84,74,0,0
+88443252e3fffff,Manuel Martínez Prieto (4),Marianao,La Habana,1,1270,17.43,14.51,15.46,0.0,,100.0,74.6,101,77,121,80,69,0,0
+88443252e5fffff-002,"Boyeros, outer area (7)",Boyeros,La Habana,1,209,36.17,15.59,14.88,,,100.0,,,,,,,0,0
+88443252e5fffff-011,Manuel Martínez Prieto (2),Marianao,La Habana,1,3393,50.61,14.51,15.46,0.0,,100.0,91.6,27,27,38,93,90,1,0
+88443252e7fffff,Manuel Martínez Prieto (1),Marianao,La Habana,1,5329,73.17,14.51,15.46,0.0,,100.0,95.5,15,15,20,96,95,1,0
+88443252e9fffff-002,"Boyeros, outer area (45)",Boyeros,La Habana,0,6,0.39,15.59,14.88,,,100.0,,,,,,,0,0
+88443252e9fffff-011,"Marianao, outer area (3)",Marianao,La Habana,0,28,0.49,14.51,15.46,,,100.0,,,,,,,0,0
+88443252ebfffff,"Marianao, outer area (1)",Marianao,La Habana,1,578,7.93,14.51,15.46,0.0,,100.0,,,,,,,0,0
+88443252edfffff-002,"Boyeros, outer area (6)",Boyeros,La Habana,1,216,3.24,15.59,14.88,,,100.0,,,,,,,0,0
+88443252edfffff-011,"Marianao, outer area (4)",Marianao,La Habana,0,28,4.61,14.51,15.46,,,100.0,,,,,,,0,0
+8844325301fffff-002,El Globo (1),Boyeros,La Habana,1,451,8.39,15.59,14.88,,,100.0,,,,,,,0,0
+8844325301fffff-001,El Globo (1),Arroyo Naranjo,La Habana,1,116,6.13,16.42,14.03,,,100.0,,,,,,,0,0
+8844325303fffff-002,La Esperanza,Boyeros,La Habana,0,19,2.77,15.59,14.88,,,100.0,,,,,,,0,0
+8844325303fffff-001,La Esperanza (2),Arroyo Naranjo,La Habana,1,135,2.05,16.42,14.03,,,100.0,,,,,,,0,0
+8844325305fffff-002,El Globo (4),Boyeros,La Habana,0,40,2.45,15.59,14.88,,,100.0,,,,,,,0,0
+8844325305fffff-001,El Globo (2),Arroyo Naranjo,La Habana,1,101,1.79,16.42,14.03,,,100.0,,,,,,,0,0
+8844325307fffff,El Globo (3),Arroyo Naranjo,La Habana,0,77,1.06,16.42,14.03,,,100.0,,,,,,,0,0
+8844325309fffff,El Globo (3),Boyeros,La Habana,0,59,0.81,15.59,14.88,,,100.0,,,,,,,0,0
+884432530bfffff,Finca América (1),Boyeros,La Habana,1,206,2.83,15.59,14.88,,,100.0,,,,,,,0,0
+884432530dfffff,El Globo (2),Boyeros,La Habana,1,144,1.98,15.59,14.88,,,100.0,,,,,,,0,0
+8844325311fffff-002,Las Cañas,Boyeros,La Habana,1,544,13.05,15.59,14.88,0.0,2494.32,0.0,,,,,,,0,0
+8844325311fffff-001,Las Cañas,Arroyo Naranjo,La Habana,1,296,9.53,16.42,14.03,,5592.93,33.33,,,,,,,0,0
+8844325313fffff,García,Boyeros,La Habana,1,2459,33.8,15.59,14.88,0.0,3352.43,0.0,14.4,369,369,369,5,23,0,0
+8844325315fffff,La Esperanza (3),Arroyo Naranjo,La Habana,0,8,0.11,16.42,14.03,,,100.0,,,,,,,0,0
+8844325317fffff-002,Parajón,Boyeros,La Habana,0,23,6.29,15.59,14.88,,6289.48,0.0,,,,,,,0,0
+8844325317fffff-001,Ponce (2),Arroyo Naranjo,La Habana,1,311,4.5,16.42,14.03,,6289.48,0.0,,,,,,,0,0
+8844325319fffff,Calabazar (1),Boyeros,La Habana,1,2424,33.33,15.59,14.88,8.25,2843.58,0.0,13.7,374,374,374,4,23,0,2
+884432531bfffff,Trébol (1),Boyeros,La Habana,1,1800,24.74,15.59,14.88,5.56,2762.46,0.0,13.5,375,375,375,4,23,0,1
+884432531dfffff-002,Calabazar (2),Boyeros,La Habana,1,888,20.78,15.59,14.88,0.0,3815.73,0.0,,,,,,,0,0
+884432531dfffff-001,La Esperanza (1),Arroyo Naranjo,La Habana,1,455,15.17,16.42,14.03,,5723.59,33.33,,,,,,,0,0
+8844325321fffff,"Arroyo Naranjo, outer area (12)",Arroyo Naranjo,La Habana,1,623,8.57,16.42,14.03,0.0,,100.0,,,,,,,0,0
+8844325325fffff,"Arroyo Naranjo, outer area (18)",Arroyo Naranjo,La Habana,1,398,5.48,16.42,14.03,,,100.0,,,,,,,0,0
+8844325327fffff,"Arroyo Naranjo, outer area (23)",Arroyo Naranjo,La Habana,1,183,2.52,16.42,14.03,,,100.0,,,,,,,0,0
+8844325329fffff,"Arroyo Naranjo, outer area (35)",Arroyo Naranjo,La Habana,0,31,0.43,16.42,14.03,,,100.0,,,,,,,0,0
+884432532bfffff,"Arroyo Naranjo, outer area (39)",Arroyo Naranjo,La Habana,0,23,0.32,16.42,14.03,,,100.0,,,,,,,0,0
+884432532dfffff,"Arroyo Naranjo, outer area (30)",Arroyo Naranjo,La Habana,0,91,1.25,16.42,14.03,,,100.0,,,,,,,0,0
+8844325331fffff,"Arroyo Naranjo, outer area (36)",Arroyo Naranjo,La Habana,0,31,0.43,16.42,14.03,,,100.0,,,,,,,0,0
+8844325333fffff,Güinera (3),Arroyo Naranjo,La Habana,1,1474,20.27,16.42,14.03,0.0,,100.0,78.2,81,67,104,83,73,0,0
+8844325337fffff,"Arroyo Naranjo, outer area (5)",Arroyo Naranjo,La Habana,1,1841,25.32,16.42,14.03,0.0,,100.0,83.2,56,50,79,87,79,0,0
+8844325339fffff,"Arroyo Naranjo, outer area (42)",Arroyo Naranjo,La Habana,0,12,0.17,16.42,14.03,,,100.0,,,,,,,0,0
+884432533bfffff,Ponce (3),Arroyo Naranjo,La Habana,1,145,1.99,16.42,14.03,,44026.33,85.71,,,,,,,0,0
+884432533dfffff,"Arroyo Naranjo, outer area (38)",Arroyo Naranjo,La Habana,0,24,0.33,16.42,14.03,,,100.0,,,,,,,0,0
+8844325341fffff,"Boyeros, outer area (24)",Boyeros,La Habana,0,41,0.56,15.59,14.88,,,100.0,,,,,,,0,0
+8844325343fffff,"Boyeros, outer area (53)",Boyeros,La Habana,0,4,0.06,15.59,14.88,,,100.0,,,,,,,0,0
+8844325345fffff,"Boyeros, outer area (25)",Boyeros,La Habana,0,38,0.52,15.59,14.88,,,100.0,,,,,,,0,0
+8844325347fffff,"Boyeros, outer area (26)",Boyeros,La Habana,0,38,0.52,15.59,14.88,,,100.0,,,,,,,0,0
+8844325349fffff,Mulgoba Viejo (4),Boyeros,La Habana,0,29,0.4,15.59,14.88,,,100.0,,,,,,,0,0
+884432534bfffff,Mulgoba Viejo (3),Boyeros,La Habana,1,289,3.98,15.59,14.88,,,100.0,,,,,,,0,0
+884432534dfffff,"Boyeros, outer area (46)",Boyeros,La Habana,0,6,0.08,15.59,14.88,,,100.0,,,,,,,0,0
+8844325351fffff,Comunidad Lutgardita (1),Boyeros,La Habana,1,734,10.09,15.59,14.88,0.0,31855.5,71.43,,,,,,,0,0
+8844325353fffff,Berenguer (2),Boyeros,La Habana,1,649,8.92,15.59,14.88,0.0,7794.98,42.86,,,,,,,0,0
+8844325355fffff,Finca América (2),Boyeros,La Habana,0,81,1.11,15.59,14.88,,,100.0,,,,,,,0,0
+8844325357fffff,Berenguer (1),Boyeros,La Habana,1,1317,18.11,15.59,14.88,0.0,5734.08,28.57,33.9,243,201,311,19,49,0,0
+8844325359fffff,Reparto Lutgardita (2),Boyeros,La Habana,1,1518,20.87,15.59,14.88,0.0,15927.75,42.86,53.5,173,168,179,53,54,0,0
+884432535bfffff,Reparto Lutgardita (1),Boyeros,La Habana,1,2860,39.32,15.59,14.88,3.5,8298.59,0.0,27.8,283,266,284,32,23,0,1
+884432535dfffff,Comunidad Lutgardita (2),Boyeros,La Habana,1,183,2.52,15.59,14.88,,,100.0,,,,,,,0,0
+8844325361fffff,"Boyeros, outer area (28)",Boyeros,La Habana,0,35,0.48,15.59,14.88,,,100.0,,,,,,,0,0
+8844325363fffff-002,"Boyeros, outer area (23)",Boyeros,La Habana,0,44,0.72,15.59,14.88,,,100.0,,,,,,,0,0
+8844325363fffff-001,"Arroyo Naranjo, outer area (45)",Arroyo Naranjo,La Habana,0,6,0.53,16.42,14.03,,,100.0,,,,,,,0,0
+8844325365fffff-002,"Boyeros, outer area (47)",Boyeros,La Habana,0,6,0.1,15.59,14.88,,,100.0,,,,,,,0,0
+8844325365fffff-001,"Arroyo Naranjo, outer area (51)",Arroyo Naranjo,La Habana,0,1,0.07,16.42,14.03,,,100.0,,,,,,,0,0
+8844325367fffff-002,"Boyeros, outer area (38)",Boyeros,La Habana,0,13,0.58,15.59,14.88,,,100.0,,,,,,,0,0
+8844325367fffff-001,"Arroyo Naranjo, outer area (40)",Arroyo Naranjo,La Habana,0,21,0.42,16.42,14.03,,,100.0,,,,,,,0,0
+8844325369fffff,"Boyeros, outer area (2)",Boyeros,La Habana,1,815,11.22,15.59,14.88,0.0,,100.0,,,,,,,0,0
+884432536bfffff,"Boyeros, outer area (5)",Boyeros,La Habana,1,364,5.01,15.59,14.88,,,100.0,,,,,,,0,0
+884432536dfffff,Villena Revolución (5),Boyeros,La Habana,0,1,0.01,15.59,14.88,,,100.0,,,,,,,0,0
+8844325725fffff-012,Miramar (4),Playa,La Habana,0,70,6.07,12.32,18.65,,13728.81,0.0,,,,,,,0,0
+884432572dfffff-012,Miramar (3),Playa,La Habana,1,505,14.77,12.32,18.65,0.0,8007.61,0.0,,,,,,,0,0
+8844325741fffff-012,Flores (3),Playa,La Habana,1,303,9.99,12.32,18.65,,20463.29,66.67,,,,,,,0,0
+8844325745fffff-012,Reparto Náutico,Playa,La Habana,1,1343,30.95,12.32,18.65,7.45,4750.07,0.0,18.7,337,335,337,14,23,0,1
+8844325749fffff,Siboney (2),Playa,La Habana,1,1746,23.94,12.32,18.65,0.0,20351.83,71.43,63.4,150,128,159,59,68,0,0
+884432574bfffff-012,Jaimanitas (3),Playa,La Habana,1,139,4.87,12.32,18.65,,8722.21,33.33,,,,,,,0,0
+884432574dfffff,Flores (1),Playa,La Habana,1,2904,39.82,12.32,18.65,0.0,6821.1,0.0,24.4,305,294,305,25,23,0,0
+8844325761fffff-012,Querejeta (3),Playa,La Habana,1,3083,44.81,12.32,18.65,3.24,4569.21,0.0,18.4,339,337,339,13,23,0,1
+8844325765fffff,Querejeta (1),Playa,La Habana,1,6682,91.66,12.32,18.65,0.0,7081.53,14.29,42.8,191,166,278,27,59,0,0
+8844325767fffff-012,Querejeta (4),Playa,La Habana,1,2621,48.36,12.32,18.65,3.82,10685.71,0.0,31.6,259,235,260,40,23,0,1
+8844325769fffff-012,Romerillo (1),Playa,La Habana,1,2294,34.49,12.32,18.65,4.36,2741.36,0.0,13.4,376,376,376,3,23,0,1
+884432576dfffff,Romerillo (2),Playa,La Habana,1,2183,29.95,12.32,18.65,4.58,3521.44,0.0,14.9,365,364,365,6,23,0,1
+8844325801fffff,"Guanabacoa, outer area (53)",Guanabacoa,La Habana,0,22,0.3,16.19,14.63,,,100.0,,,,,,,0,0
+8844325803fffff,"Guanabacoa, outer area (36)",Guanabacoa,La Habana,0,70,0.96,16.19,14.63,,,100.0,,,,,,,0,0
+8844325807fffff,"Guanabacoa, outer area (43)",Guanabacoa,La Habana,0,43,0.59,16.19,14.63,,,100.0,,,,,,,0,0
+8844325809fffff,"Guanabacoa, outer area (13)",Guanabacoa,La Habana,1,418,5.76,16.19,14.63,,,100.0,,,,,,,0,0
+884432580bfffff,"Guanabacoa, outer area (1)",Guanabacoa,La Habana,1,3078,42.4,16.19,14.63,0.0,,100.0,90.7,30,30,43,93,89,1,0
+884432580dfffff,Peñalver (5),Guanabacoa,La Habana,0,6,0.08,16.19,14.63,,2107.8,28.57,,,,,,,0,0
+8844325811fffff,"Guanabacoa, outer area (75)",Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+8844325813fffff,"Guanabacoa, outer area (32)",Guanabacoa,La Habana,1,109,1.5,16.19,14.63,,,100.0,,,,,,,0,0
+8844325815fffff,Bacuranao (6),Guanabacoa,La Habana,0,7,0.1,16.19,14.63,,,100.0,,,,,,,0,0
+8844325817fffff,Bacuranao (2),Guanabacoa,La Habana,1,134,1.85,16.19,14.63,,,100.0,,,,,,,0,0
+8844325819fffff,"Guanabacoa, outer area (18)",Guanabacoa,La Habana,1,318,4.38,16.19,14.63,,,100.0,,,,,,,0,0
+884432581bfffff,"Guanabacoa, outer area (6)",Guanabacoa,La Habana,1,678,9.33,16.19,14.63,0.0,,100.0,,,,,,,0,0
+884432581dfffff,"Guanabacoa, outer area (8)",Guanabacoa,La Habana,1,505,6.95,16.19,14.63,0.0,,100.0,,,,,,,0,0
+8844325821fffff,"Guanabacoa, outer area (76)",Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+8844325823fffff,"Guanabacoa, outer area (84)",Guanabacoa,La Habana,0,1,0.01,16.19,14.63,,,100.0,,,,,,,0,0
+8844325825fffff,Jesús María (3),Guanabacoa,La Habana,0,32,0.44,16.19,14.63,,,100.0,,,,,,,0,0
+8844325827fffff,"Guanabacoa, outer area (65)",Guanabacoa,La Habana,0,10,0.14,16.19,14.63,,3569.7,85.71,,,,,,,0,0
+884432582dfffff,"Guanabacoa, outer area (85)",Guanabacoa,La Habana,0,1,0.01,16.19,14.63,,,100.0,,,,,,,0,0
+8844325831fffff,La Gallega (5),Guanabacoa,La Habana,0,45,0.62,16.19,14.63,,,100.0,,,,,,,0,0
+8844325833fffff,Bacuranao (4),Guanabacoa,La Habana,0,55,0.76,16.19,14.63,,,100.0,,,,,,,0,0
+8844325835fffff,La Gallega (4),Guanabacoa,La Habana,1,103,1.42,16.19,14.63,,,100.0,,,,,,,0,0
+8844325837fffff,La Gallega (3),Guanabacoa,La Habana,1,154,2.12,16.19,14.63,,,100.0,,,,,,,0,0
+8844325839fffff,"Guanabacoa, outer area (47)",Guanabacoa,La Habana,0,36,0.5,16.19,14.63,,,100.0,,,,,,,0,0
+884432583bfffff,Bacuranao (1),Guanabacoa,La Habana,1,293,4.04,16.19,14.63,,,100.0,,,,,,,0,0
+884432583dfffff,"Guanabacoa, outer area (69)",Guanabacoa,La Habana,0,5,0.07,16.19,14.63,,,100.0,,,,,,,0,0
+8844325841fffff,"Guanabacoa, outer area (31)",Guanabacoa,La Habana,1,119,1.64,16.19,14.63,,,100.0,,,,,,,0,0
+8844325843fffff,"Guanabacoa, outer area (9)",Guanabacoa,La Habana,1,483,6.65,16.19,14.63,,,100.0,,,,,,,0,0
+8844325845fffff,Peñalver (3),Guanabacoa,La Habana,0,48,0.66,16.19,14.63,,3513.0,57.14,,,,,,,0,0
+8844325847fffff,Peñalver (2),Guanabacoa,La Habana,0,72,0.99,16.19,14.63,,2634.75,42.86,,,,,,,0,0
+8844325849fffff,"Guanabacoa, outer area (12)",Guanabacoa,La Habana,1,435,5.99,16.19,14.63,,,100.0,,,,,,,0,0
+884432584bfffff,"Guanabacoa, outer area (33)",Guanabacoa,La Habana,0,96,1.32,16.19,14.63,,,100.0,,,,,,,0,0
+884432584dfffff,"Guanabacoa, outer area (49)",Guanabacoa,La Habana,0,31,0.43,16.19,14.63,,,100.0,,,,,,,0,0
+8844325851fffff,"Guanabacoa, outer area (40)",Guanabacoa,La Habana,0,57,0.78,16.19,14.63,,,100.0,,,,,,,0,0
+8844325853fffff,"Guanabacoa, outer area (30)",Guanabacoa,La Habana,1,152,2.09,16.19,14.63,,,100.0,,,,,,,0,0
+8844325855fffff,"Guanabacoa, outer area (2)",Guanabacoa,La Habana,1,1161,15.99,16.19,14.63,0.0,,100.0,72.4,112,84,131,78,66,0,0
+8844325857fffff,"Guanabacoa, outer area (11)",Guanabacoa,La Habana,1,445,6.13,16.19,14.63,,,100.0,,,,,,,0,0
+8844325859fffff,"Guanabacoa, outer area (5)",Guanabacoa,La Habana,1,701,9.65,16.19,14.63,0.0,,100.0,,,,,,,0,0
+884432585bfffff,"Guanabacoa, outer area (7)",Guanabacoa,La Habana,1,544,7.49,16.19,14.63,0.0,,100.0,,,,,,,0,0
+884432585dfffff,"Guanabacoa, outer area (17)",Guanabacoa,La Habana,1,329,4.53,16.19,14.63,,,100.0,,,,,,,0,0
+8844325861fffff,Peñalver (6),Guanabacoa,La Habana,0,6,0.08,16.19,14.63,,5269.5,71.43,,,,,,,0,0
+8844325867fffff,"Guanabacoa, outer area (86)",Guanabacoa,La Habana,0,1,0.01,16.19,14.63,,,100.0,,,,,,,0,0
+8844325869fffff,Peñalver (4),Guanabacoa,La Habana,0,31,0.43,16.19,14.63,,5269.5,71.43,,,,,,,0,0
+884432586bfffff,Peñalver (1),Guanabacoa,La Habana,1,1429,19.69,16.19,14.63,7.0,1505.57,0.0,12.0,387,387,387,1,23,0,1
+884432586dfffff,"Guanabacoa, outer area (28)",Guanabacoa,La Habana,1,160,2.21,16.19,14.63,,,100.0,,,,,,,0,0
+8844325881fffff,Colinas de Villareal (2),La Habana del Este,La Habana,1,363,5.0,14.0,18.17,,,100.0,,,,,,,0,0
+8844325883fffff,Zona 12,La Habana del Este,La Habana,1,1745,24.01,14.0,18.17,0.0,,100.0,82.6,57,51,83,87,78,0,0
+8844325885fffff,Colinas de Villareal (1),La Habana del Este,La Habana,1,447,6.15,14.0,18.17,,,100.0,,,,,,,0,0
+8844325887fffff,Colinas de Villareal (3),La Habana del Este,La Habana,1,116,1.6,14.0,18.17,,,100.0,,,,,,,0,0
+8844325889fffff,"La Habana del Este, outer area (3)",La Habana del Este,La Habana,1,580,7.98,14.0,18.17,0.0,,100.0,,,,,,,0,0
+884432588bfffff,Zona 8 (2),La Habana del Este,La Habana,1,1029,14.16,14.0,18.17,0.0,,100.0,67.7,137,102,152,75,61,0,0
+884432588dfffff,"La Habana del Este, outer area (6)",La Habana del Este,La Habana,1,156,2.15,14.0,18.17,,,100.0,,,,,,,0,0
+8844325891fffff-008,Zona 19,La Habana del Este,La Habana,1,4711,67.04,14.0,18.17,0.0,11196.97,28.57,55.7,165,122,225,41,71,0,0
+8844325895fffff,Zona 21,La Habana del Este,La Habana,1,6529,89.82,14.0,18.17,0.0,,100.0,97.4,9,9,12,98,97,1,0
+8844325897fffff-008,Zona 23,La Habana del Este,La Habana,0,8,0.79,14.0,18.17,,,100.0,,,,,,,0,0
+8844325899fffff,Zona 1 (1),La Habana del Este,La Habana,1,5883,80.92,14.0,18.17,1.7,4717.28,0.0,18.6,338,336,338,14,23,0,1
+884432589bfffff-008,Zona 1 (2),La Habana del Este,La Habana,1,318,7.2,14.0,18.17,,5724.43,0.0,,,,,,,0,1
+884432589dfffff,Zona 14,La Habana del Este,La Habana,1,3871,53.25,14.0,18.17,0.0,25078.76,57.14,72.9,109,69,141,63,83,0,0
+88443258a1fffff,"La Habana del Este, outer area (10)",La Habana del Este,La Habana,0,83,1.14,14.0,18.17,,,100.0,,,,,,,0,0
+88443258a3fffff,Celimar (4),La Habana del Este,La Habana,1,141,1.94,14.0,18.17,,,100.0,,,,,,,0,0
+88443258a5fffff,"La Habana del Este, outer area (43)",La Habana del Este,La Habana,0,14,0.19,14.0,18.17,,,100.0,,,,,,,0,0
+88443258a7fffff,Celimar (2),La Habana del Este,La Habana,1,296,4.08,14.0,18.17,,,100.0,,,,,,,0,0
+88443258a9fffff-007,"Guanabacoa, outer area (94)",Guanabacoa,La Habana,0,0,0.0,16.19,14.63,,,,,,,,,,0,0
+88443258a9fffff-008,"La Habana del Este, outer area (94)",La Habana del Este,La Habana,0,1,0.02,14.0,18.17,,,100.0,,,,,,,0,0
+88443258abfffff,Colinas de Villareal (4),La Habana del Este,La Habana,0,6,0.08,14.0,18.17,,,100.0,,,,,,,0,0
+88443258adfffff-007,"Guanabacoa, outer area (87)",Guanabacoa,La Habana,0,1,0.04,16.19,14.63,,,100.0,,,,,,,0,0
+88443258adfffff-008,"La Habana del Este, outer area (95)",La Habana del Este,La Habana,0,1,0.02,14.0,18.17,,,100.0,,,,,,,0,0
+88443258b1fffff-008,Micro X (3),La Habana del Este,La Habana,0,42,1.61,14.0,18.17,,,100.0,,,,,,,0,0
+88443258b5fffff-008,Celimar (3),La Habana del Este,La Habana,1,184,4.8,14.0,18.17,,,100.0,,,,,,,0,0
+88443258b9fffff,Micro X (1),La Habana del Este,La Habana,1,7563,104.07,14.0,18.17,0.0,,100.0,98.6,5,5,6,99,98,1,0
+88443258bdfffff,Micro X (2),La Habana del Este,La Habana,1,1686,23.2,14.0,18.17,0.0,,100.0,82.1,60,53,86,87,78,0,0
+88443258c1fffff-007,Santa Fe (4),Guanabacoa,La Habana,1,263,3.76,16.19,14.63,,,100.0,,,,,,,0,0
+88443258c1fffff-008,"La Habana del Este, outer area (46)",La Habana del Este,La Habana,0,13,4.77,14.0,18.17,,,100.0,,,,,,,0,0
+88443258c3fffff,"La Habana del Este, outer area (2)",La Habana del Este,La Habana,1,1353,18.86,14.0,18.17,0.0,,100.0,76.5,88,72,111,82,71,0,0
+88443258c5fffff,Santa Fe (6),Guanabacoa,La Habana,0,68,0.94,16.19,14.63,,,100.0,,,,,,,0,0
+88443258c7fffff-007,Santa Fe (7),Guanabacoa,La Habana,0,46,5.2,16.19,14.63,,,100.0,,,,,,,0,0
+88443258c7fffff-008,"La Habana del Este, outer area (5)",La Habana del Este,La Habana,1,433,6.79,14.0,18.17,,,100.0,,,,,,,0,0
+88443258c9fffff,Santa Fe (3),Guanabacoa,La Habana,1,514,7.07,16.19,14.63,0.0,,100.0,,,,,,,0,0
+88443258cbfffff-007,Santa Fe (5),Guanabacoa,La Habana,0,70,1.2,16.19,14.63,,,100.0,,,,,,,0,0
+88443258cbfffff-008,"La Habana del Este, outer area (31)",La Habana del Este,La Habana,0,22,1.56,14.0,18.17,,,100.0,,,,,,,0,0
+88443258cdfffff,Santa Fe (2),Guanabacoa,La Habana,1,1040,14.32,16.19,14.63,0.0,,100.0,68.4,134,98,148,75,62,0,0
+88443258d1fffff,Zona 11 (1),La Habana del Este,La Habana,1,6460,88.87,14.0,18.17,0.0,44686.67,57.14,79.8,71,39,121,69,91,0,0
+88443258d3fffff,Zona 5 (1),La Habana del Este,La Habana,1,3926,54.0,14.0,18.17,0.0,11404.59,0.0,32.3,253,231,256,41,23,0,0
+88443258d5fffff,Zona 10,La Habana del Este,La Habana,1,1057,14.54,14.0,18.17,0.0,134060.0,85.71,65.9,147,108,160,74,58,0,0
+88443258d7fffff,Zona 8 (1),La Habana del Este,La Habana,1,6808,93.66,14.0,18.17,1.47,15615.66,0.0,37.8,213,189,226,52,23,0,1
+88443258d9fffff,Zona 11 (3),La Habana del Este,La Habana,1,830,11.42,14.0,18.17,0.0,,100.0,,,,,,,0,0
+88443258dbfffff,Zona 9,La Habana del Este,La Habana,1,822,11.31,14.0,18.17,0.0,,100.0,,,,,,,0,0
+88443258ddfffff,Zona 11 (2),La Habana del Este,La Habana,1,1173,16.14,14.0,18.17,0.0,,100.0,73.1,108,82,129,79,67,0,0
+88443258e1fffff-007,"Guanabacoa, outer area (77)",Guanabacoa,La Habana,0,2,0.04,16.19,14.63,,,100.0,,,,,,,0,0
+88443258e1fffff-008,"La Habana del Este, outer area (90)",La Habana del Este,La Habana,0,2,0.07,14.0,18.17,,,100.0,,,,,,,0,0
+88443258e5fffff,"Guanabacoa, outer area (62)",Guanabacoa,La Habana,0,13,0.18,16.19,14.63,,,100.0,,,,,,,0,0
+88443258e7fffff,"Guanabacoa, outer area (78)",Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+88443258e9fffff,Bacuranao (5),Guanabacoa,La Habana,0,14,0.19,16.19,14.63,,,100.0,,,,,,,0,0
+88443258ebfffff-007,"Guanabacoa, outer area (79)",Guanabacoa,La Habana,0,2,0.09,16.19,14.63,,,100.0,,,,,,,0,0
+88443258ebfffff-008,"La Habana del Este, outer area (72)",La Habana del Este,La Habana,0,5,0.1,14.0,18.17,,,100.0,,,,,,,0,0
+88443258edfffff,Bacuranao (3),Guanabacoa,La Habana,0,95,1.31,16.19,14.63,,,100.0,,,,,,,0,0
+8844325901fffff,"Guanabacoa, outer area (63)",Guanabacoa,La Habana,0,11,0.15,16.19,14.63,,,100.0,,,,,,,0,0
+8844325903fffff-007,"Guanabacoa, outer area (80)",Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+8844325903fffff-008,"La Habana del Este, outer area (110)",La Habana del Este,La Habana,0,0,0.0,14.0,18.17,,,,,,,,,,0,0
+8844325909fffff,"Guanabacoa, outer area (64)",Guanabacoa,La Habana,0,11,0.15,16.19,14.63,,,100.0,,,,,,,0,0
+884432590bfffff,"Guanabacoa, outer area (42)",Guanabacoa,La Habana,0,45,0.62,16.19,14.63,,,100.0,,,,,,,0,0
+884432590dfffff-007,"Guanabacoa, outer area (88)",Guanabacoa,La Habana,0,1,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+884432590dfffff-008,"La Habana del Este, outer area (96)",La Habana del Este,La Habana,0,1,0.03,14.0,18.17,,,100.0,,,,,,,0,0
+8844325911fffff-007,Jesús María (4),Guanabacoa,La Habana,0,9,0.5,16.19,14.63,,1019.91,50.0,,,,,,,0,0
+8844325911fffff-008,Jesús María,La Habana del Este,La Habana,0,36,0.66,14.0,18.17,,849.93,40.0,,,,,,,0,0
+8844325913fffff-007,Las Minas (1),Guanabacoa,La Habana,1,194,4.72,16.19,14.63,,509.96,0.0,,,,,,,0,1
+8844325913fffff-008,Las Minas,La Habana del Este,La Habana,1,191,6.08,14.0,18.17,,509.96,0.0,,,,,,,0,0
+8844325915fffff-007,"Guanabacoa, outer area (95)",Guanabacoa,La Habana,0,0,0.0,16.19,14.63,,,,,,,,,,0,0
+8844325915fffff-008,"La Habana del Este, outer area (97)",La Habana del Este,La Habana,0,1,0.02,14.0,18.17,,,100.0,,,,,,,0,0
+8844325917fffff,Callejón San Alejandro (1),La Habana del Este,La Habana,0,29,0.4,14.0,18.17,,3569.7,85.71,,,,,,,0,0
+8844325919fffff,Jesús María (1),Guanabacoa,La Habana,1,170,2.34,16.19,14.63,,,100.0,,,,,,,0,0
+884432591bfffff,Jesús María (2),Guanabacoa,La Habana,0,46,0.64,16.19,14.63,,594.95,14.29,,,,,,,0,0
+884432591dfffff,Jesús María (5),Guanabacoa,La Habana,0,4,0.06,16.19,14.63,,,100.0,,,,,,,0,0
+8844325921fffff,"La Habana del Este, outer area (59)",La Habana del Este,La Habana,0,10,0.14,14.0,18.17,,,100.0,,,,,,,0,0
+8844325923fffff,"La Habana del Este, outer area (47)",La Habana del Este,La Habana,0,13,0.18,14.0,18.17,,,100.0,,,,,,,0,0
+8844325925fffff,"La Habana del Este, outer area (62)",La Habana del Este,La Habana,0,8,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+8844325927fffff,"La Habana del Este, outer area (80)",La Habana del Este,La Habana,0,4,0.06,14.0,18.17,,,100.0,,,,,,,0,0
+8844325929fffff,"La Habana del Este, outer area (91)",La Habana del Este,La Habana,0,2,0.03,14.0,18.17,,,100.0,,,,,,,0,0
+884432592bfffff,"La Habana del Este, outer area (38)",La Habana del Este,La Habana,0,16,0.22,14.0,18.17,,,100.0,,,,,,,0,0
+884432592dfffff,"La Habana del Este, outer area (44)",La Habana del Este,La Habana,0,14,0.19,14.0,18.17,,,100.0,,,,,,,0,0
+8844325931fffff,"La Habana del Este, outer area (21)",La Habana del Este,La Habana,0,33,0.46,14.0,18.17,,,100.0,,,,,,,0,0
+8844325933fffff,"La Habana del Este, outer area (14)",La Habana del Este,La Habana,0,58,0.8,14.0,18.17,,,100.0,,,,,,,0,0
+8844325935fffff,"La Habana del Este, outer area (68)",La Habana del Este,La Habana,0,7,0.1,14.0,18.17,,,100.0,,,,,,,0,0
+8844325937fffff,"La Habana del Este, outer area (26)",La Habana del Este,La Habana,0,24,0.33,14.0,18.17,,,100.0,,,,,,,0,0
+8844325939fffff-007,"Guanabacoa, outer area (89)",Guanabacoa,La Habana,0,1,0.58,16.19,14.63,,,100.0,,,,,,,0,0
+8844325939fffff-008,"La Habana del Este, outer area (11)",La Habana del Este,La Habana,0,72,1.02,14.0,18.17,,,100.0,,,,,,,0,0
+884432593bfffff,"La Habana del Este, outer area (35)",La Habana del Este,La Habana,0,19,0.26,14.0,18.17,,,100.0,,,,,,,0,0
+884432593dfffff,"La Habana del Este, outer area (53)",La Habana del Este,La Habana,0,11,0.15,14.0,18.17,,,100.0,,,,,,,0,0
+8844325941fffff,Arango (1),Guanabacoa,La Habana,1,147,2.03,16.19,14.63,,223.37,0.0,,,,,,,0,1
+8844325943fffff,Arango (3),Guanabacoa,La Habana,0,36,0.5,16.19,14.63,,312.72,28.57,,,,,,,0,0
+8844325945fffff,Arango (6),Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+8844325947fffff-007,Arango (7),Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,558.43,60.0,,,,,,,0,0
+8844325947fffff-008,"La Habana del Este, outer area (98)",La Habana del Este,La Habana,0,1,0.08,14.0,18.17,,,100.0,,,,,,,0,0
+8844325949fffff,Arango (2),Guanabacoa,La Habana,0,41,0.57,16.19,14.63,,390.9,42.86,,,,,,,0,0
+884432594bfffff,Arango (4),Guanabacoa,La Habana,0,26,0.36,16.19,14.63,,223.37,0.0,,,,,,,0,0
+8844325951fffff,"Guanabacoa, outer area (70)",Guanabacoa,La Habana,0,5,0.07,16.19,14.63,,,100.0,,,,,,,0,0
+8844325953fffff,"Guanabacoa, outer area (60)",Guanabacoa,La Habana,0,15,0.21,16.19,14.63,,,100.0,,,,,,,0,0
+8844325955fffff,"Guanabacoa, outer area (41)",Guanabacoa,La Habana,0,50,0.69,16.19,14.63,,,100.0,,,,,,,0,0
+8844325957fffff,"Guanabacoa, outer area (61)",Guanabacoa,La Habana,0,14,0.19,16.19,14.63,,,100.0,,,,,,,0,0
+8844325959fffff,"Guanabacoa, outer area (90)",Guanabacoa,La Habana,0,1,0.01,16.19,14.63,,,100.0,,,,,,,0,0
+884432595dfffff,Arango (5),Guanabacoa,La Habana,0,3,0.04,16.19,14.63,,1563.6,85.71,,,,,,,0,0
+8844325961fffff,"La Habana del Este, outer area (73)",La Habana del Este,La Habana,0,5,0.07,14.0,18.17,,,100.0,,,,,,,0,0
+8844325963fffff,"La Habana del Este, outer area (81)",La Habana del Este,La Habana,0,4,0.06,14.0,18.17,,,100.0,,,,,,,0,0
+8844325965fffff,"La Habana del Este, outer area (63)",La Habana del Este,La Habana,0,8,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+8844325967fffff,"La Habana del Este, outer area (23)",La Habana del Este,La Habana,0,32,0.44,14.0,18.17,,,100.0,,,,,,,0,0
+8844325969fffff-007,"Guanabacoa, outer area (91)",Guanabacoa,La Habana,0,1,0.02,16.19,14.63,,,100.0,,,,,,,0,0
+8844325969fffff-008,"La Habana del Este, outer area (99)",La Habana del Este,La Habana,0,1,0.04,14.0,18.17,,,100.0,,,,,,,0,0
+884432596bfffff-007,"Guanabacoa, outer area (92)",Guanabacoa,La Habana,0,1,0.12,16.19,14.63,,,100.0,,,,,,,0,0
+884432596bfffff-008,"La Habana del Este, outer area (69)",La Habana del Este,La Habana,0,7,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+8844325981fffff-007,Loma Barreras (2),Guanabacoa,La Habana,1,192,3.02,16.19,14.63,,,100.0,,,,,,,0,0
+8844325981fffff-008,Balcón de Santa María (4),La Habana del Este,La Habana,0,35,3.91,14.0,18.17,,,100.0,,,,,,,0,0
+8844325983fffff,Balcón de Santa María (2),La Habana del Este,La Habana,1,242,3.33,14.0,18.17,,,100.0,,,,,,,0,0
+8844325985fffff,Balcón de Santa María (2),Guanabacoa,La Habana,0,35,0.48,16.19,14.63,,,100.0,,,,,,,0,0
+8844325987fffff-007,Balcón de Santa María (3),Guanabacoa,La Habana,0,25,4.94,16.19,14.63,,,100.0,,,,,,,0,0
+8844325987fffff-008,Balcón de Santa María (1),La Habana del Este,La Habana,1,437,6.47,14.0,18.17,,,100.0,,,,,,,0,0
+8844325989fffff,Loma Barreras (1),Guanabacoa,La Habana,1,197,2.71,16.19,14.63,,8399.0,85.71,,,,,,,0,0
+884432598bfffff-007,Loma Barreras (3),Guanabacoa,La Habana,0,54,1.17,16.19,14.63,,,100.0,,,,,,,0,0
+884432598bfffff-008,Loma Barreras (1),La Habana del Este,La Habana,0,40,1.52,14.0,18.17,,,100.0,,,,,,,0,0
+884432598dfffff,"Guanabacoa, outer area (58)",Guanabacoa,La Habana,0,17,0.23,16.19,14.63,,,100.0,,,,,,,0,0
+8844325991fffff,Tarará (5),La Habana del Este,La Habana,0,4,0.06,14.0,18.17,,13281.5,85.71,,,,,,,0,0
+8844325993fffff-008,"La Habana del Este, outer area (8)",La Habana del Este,La Habana,0,96,1.66,14.0,18.17,,,100.0,,,,,,,0,0
+8844325995fffff,Tarará (3),La Habana del Este,La Habana,1,567,7.81,14.0,18.17,0.0,3320.38,42.86,,,,,,,0,0
+8844325997fffff-008,Tarará (4),La Habana del Este,La Habana,1,489,7.98,14.0,18.17,,1897.36,0.0,,,,,,,0,0
+8844325999fffff,"La Habana del Este, outer area (32)",La Habana del Este,La Habana,0,20,0.28,14.0,18.17,,,100.0,,,,,,,0,0
+884432599bfffff,Celimar (5),La Habana del Este,La Habana,1,106,1.46,14.0,18.17,,,100.0,,,,,,,0,0
+884432599dfffff,Loma Barreras (3),La Habana del Este,La Habana,0,1,0.01,14.0,18.17,,,100.0,,,,,,,0,0
+88443259a1fffff-007,"Guanabacoa, outer area (54)",Guanabacoa,La Habana,0,22,0.94,16.19,14.63,,,100.0,,,,,,,0,0
+88443259a1fffff-008,"La Habana del Este, outer area (15)",La Habana del Este,La Habana,0,58,1.18,14.0,18.17,,,100.0,,,,,,,0,0
+88443259a3fffff,Santa María del Mar (4),La Habana del Este,La Habana,1,171,2.36,14.0,18.17,,,100.0,,,,,,,0,0
+88443259a9fffff,"Guanabacoa, outer area (71)",Guanabacoa,La Habana,0,5,0.07,16.19,14.63,,,100.0,,,,,,,0,0
+88443259abfffff-007,Balcón de Santa María (1),Guanabacoa,La Habana,0,38,2.46,16.19,14.63,,,100.0,,,,,,,0,0
+88443259abfffff-008,Balcón de Santa María (3),La Habana del Este,La Habana,1,179,3.13,14.0,18.17,,,100.0,,,,,,,0,0
+88443259adfffff,"Guanabacoa, outer area (68)",Guanabacoa,La Habana,0,6,0.08,16.19,14.63,,,100.0,,,,,,,0,0
+88443259b1fffff-008,Mégano,La Habana del Este,La Habana,1,477,7.27,14.0,18.17,,11384.14,83.33,,,,,,,0,0
+88443259b5fffff-008,Santa María del Mar (2),La Habana del Este,La Habana,1,339,5.81,14.0,18.17,,,100.0,,,,,,,0,0
+88443259b9fffff,Tarará (2),La Habana del Este,La Habana,1,660,9.09,14.0,18.17,0.0,13281.5,85.71,,,,,,,0,0
+88443259bbfffff-008,Tarará (1),La Habana del Este,La Habana,1,909,12.89,14.0,18.17,11.0,1897.36,0.0,,,,,,,0,1
+88443259bdfffff,Santa María del Mar (1),La Habana del Este,La Habana,1,381,5.25,14.0,18.17,,,100.0,,,,,,,0,0
+88443259c1fffff,"Guanabacoa, outer area (59)",Guanabacoa,La Habana,0,17,0.23,16.19,14.63,,,100.0,,,,,,,0,0
+88443259c3fffff,Barreras (4),Guanabacoa,La Habana,0,6,0.08,16.19,14.63,,2099.75,42.86,,,,,,,0,0
+88443259c5fffff,Unidad Militar (3),Guanabacoa,La Habana,0,6,0.08,16.19,14.63,,1784.85,71.43,,,,,,,0,0
+88443259c7fffff,Unidad Militar (5),Guanabacoa,La Habana,0,3,0.04,16.19,14.63,,,100.0,,,,,,,0,0
+88443259c9fffff,La Gallega (2),Guanabacoa,La Habana,1,159,2.19,16.19,14.63,,,100.0,,,,,,,0,0
+88443259cbfffff,La Gallega (1),Guanabacoa,La Habana,1,200,2.76,16.19,14.63,,,100.0,,,,,,,0,0
+88443259cdfffff,Las Minas (2),Guanabacoa,La Habana,0,73,1.01,16.19,14.63,,713.94,28.57,,,,,,,0,0
+88443259d1fffff,Barreras (3),Guanabacoa,La Habana,0,25,0.34,16.19,14.63,,1679.8,28.57,,,,,,,0,0
+88443259d3fffff-007,"Guanabacoa, outer area (81)",Guanabacoa,La Habana,0,2,0.08,16.19,14.63,,,100.0,,,,,,,0,0
+88443259d3fffff-008,"La Habana del Este, outer area (82)",La Habana del Este,La Habana,0,4,0.09,14.0,18.17,,,100.0,,,,,,,0,0
+88443259d5fffff,Barreras (1),Guanabacoa,La Habana,1,1035,14.26,16.19,14.63,9.66,1199.86,0.0,11.7,389,389,389,0,23,0,1
+88443259d7fffff-007,Loma Barreras (4),Guanabacoa,La Habana,0,6,0.19,16.19,14.63,,1799.79,33.33,,,,,,,0,0
+88443259d7fffff-008,Loma Barreras (2),La Habana del Este,La Habana,0,11,0.27,14.0,18.17,,,100.0,,,,,,,0,0
+88443259d9fffff,"Guanabacoa, outer area (73)",Guanabacoa,La Habana,0,3,0.04,16.19,14.63,,,100.0,,,,,,,0,0
+88443259ddfffff,Barreras (2),Guanabacoa,La Habana,1,130,1.79,16.19,14.63,,1399.83,14.29,,,,,,,0,0
+88443259e1fffff,Unidad Militar (4),Guanabacoa,La Habana,0,5,0.07,16.19,14.63,,,100.0,,,,,,,0,0
+88443259e3fffff,"Guanabacoa, outer area (46)",Guanabacoa,La Habana,0,37,0.51,16.19,14.63,,,100.0,,,,,,,0,0
+88443259e5fffff-007,Avenida López (1),Guanabacoa,La Habana,0,75,1.15,16.19,14.63,,,100.0,,,,,,,0,0
+88443259e5fffff-008,"La Habana del Este, outer area (54)",La Habana del Este,La Habana,0,11,1.47,14.0,18.17,,,100.0,,,,,,,0,0
+88443259e7fffff,"Guanabacoa, outer area (66)",Guanabacoa,La Habana,0,9,0.12,16.19,14.63,,,100.0,,,,,,,0,0
+88443259e9fffff-007,Unidad Militar (2),Guanabacoa,La Habana,0,9,0.13,16.19,14.63,,,100.0,,,,,,,0,0
+88443259e9fffff-008,Callejón San Alejandro (2),La Habana del Este,La Habana,0,1,0.34,14.0,18.17,,,100.0,,,,,,,0,0
+88443259ebfffff,Unidad Militar (6),Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+88443259edfffff-007,Unidad Militar (1),Guanabacoa,La Habana,0,62,2.22,16.19,14.63,,,100.0,,,,,,,0,0
+88443259edfffff-008,"La Habana del Este, outer area (7)",La Habana del Este,La Habana,1,128,2.87,14.0,18.17,,,100.0,,,,,,,0,0
+8844325a01fffff,Residencial América,Cotorro,La Habana,1,308,4.24,16.53,14.23,,3637.33,57.14,,,,,,,0,0
+8844325a03fffff,Santa María del Rosario (4),Cotorro,La Habana,0,20,0.28,16.53,14.23,,5456.0,71.43,,,,,,,0,0
+8844325a05fffff,Santa María del Rosario (2),Cotorro,La Habana,1,289,3.98,16.53,14.23,,1818.67,14.29,,,,,,,0,0
+8844325a07fffff,Santa María del Rosario (3),Cotorro,La Habana,1,282,3.95,16.53,14.23,,1558.86,0.0,,,,,,,0,1
+8844325a09fffff,Magdalena – Torriente,Cotorro,La Habana,1,3659,50.4,16.53,14.23,0.0,10182.0,0.0,30.8,265,243,266,38,23,0,0
+8844325a0bfffff,Vedado Cotorro (2),Cotorro,La Habana,1,1105,15.22,16.53,14.23,0.0,,100.0,71.3,118,88,136,78,65,0,0
+8844325a0dfffff,Las Brisas (1),Cotorro,La Habana,1,1556,21.44,16.53,14.23,0.0,35637.0,71.43,65.7,148,134,148,66,65,0,0
+8844325a11fffff,La Yuca (1),San Miguel del Padrón,La Habana,1,377,5.24,16.91,13.18,,,100.0,,,,,,,0,0
+8844325a13fffff,Las Granjas (2),San Miguel del Padrón,La Habana,1,410,5.64,16.91,13.18,,,100.0,,,,,,,0,0
+8844325a15fffff-005,La Yuca (1),Cotorro,La Habana,1,112,1.65,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a15fffff-015,La Yuca (2),San Miguel del Padrón,La Habana,0,21,4.67,16.91,13.18,,,100.0,,,,,,,0,0
+8844325a17fffff-005,La Yuca (3),Cotorro,La Habana,0,21,3.27,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a17fffff-015,Cambute,San Miguel del Padrón,La Habana,1,499,9.03,16.91,13.18,,,100.0,,,,,,,0,0
+8844325a17fffff-007,Cambute (3),Guanabacoa,La Habana,0,42,3.83,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a19fffff-005,Reboredo,Cotorro,La Habana,1,455,26.21,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a19fffff-015,Siboney,San Miguel del Padrón,La Habana,1,4091,74.01,16.91,13.18,0.0,65219.29,60.0,78.6,79,56,111,71,86,0,0
+8844325a1bfffff,Reboredo,San Miguel del Padrón,La Habana,1,2298,31.63,16.91,13.18,0.0,37288.93,57.14,68.3,135,119,138,67,70,0,0
+8844325a1dfffff-005,La Yuca (2),Cotorro,La Habana,0,64,0.92,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a1dfffff-015,La Yuca (3),San Miguel del Padrón,La Habana,0,7,2.61,16.91,13.18,,,100.0,,,,,,,0,0
+8844325a21fffff-005,"Cotorro, outer area (24)",Cotorro,La Habana,1,111,4.58,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a21fffff-007,"Guanabacoa, outer area (19)",Guanabacoa,La Habana,1,265,5.48,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a23fffff,"Guanabacoa, outer area (16)",Guanabacoa,La Habana,1,334,4.6,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a25fffff,"Guanabacoa, outer area (4)",Guanabacoa,La Habana,1,761,10.49,16.19,14.63,0.0,,100.0,,,,,,,0,0
+8844325a27fffff,"Guanabacoa, outer area (14)",Guanabacoa,La Habana,1,370,5.1,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a29fffff,"Cotorro, outer area (10)",Cotorro,La Habana,1,419,5.77,16.53,14.23,,10912.0,85.71,,,,,,,0,0
+8844325a2bfffff-005,Santa María del Rosario (1),Cotorro,La Habana,1,935,13.48,16.53,14.23,0.0,1818.67,14.29,,,,,,,0,0
+8844325a2bfffff-007,Santa María del Rosario (2),Guanabacoa,La Habana,0,52,16.24,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a2dfffff-005,"Cotorro, outer area (31)",Cotorro,La Habana,0,68,1.31,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a2dfffff-007,"Guanabacoa, outer area (48)",Guanabacoa,La Habana,0,33,1.59,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a31fffff,"Guanabacoa, outer area (56)",Guanabacoa,La Habana,0,19,0.26,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a33fffff,"Guanabacoa, outer area (45)",Guanabacoa,La Habana,0,38,0.52,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a35fffff,"Guanabacoa, outer area (82)",Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a37fffff,"Guanabacoa, outer area (34)",Guanabacoa,La Habana,0,90,1.24,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a39fffff-005,Santa María del Rosario (5),Cotorro,La Habana,0,19,0.74,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a39fffff-007,Santa María del Rosario (3),Guanabacoa,La Habana,0,40,0.85,16.19,14.63,,7794.29,80.0,,,,,,,0,0
+8844325a3bfffff-005,La Yuca (4),Cotorro,La Habana,0,3,0.67,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a3bfffff-007,Cambute (2),Guanabacoa,La Habana,0,52,0.76,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a3dfffff-005,Santa María del Rosario (6),Cotorro,La Habana,0,6,1.36,16.53,14.23,,1558.86,0.0,,,,,,,0,0
+8844325a3dfffff-007,Santa María del Rosario (1),Guanabacoa,La Habana,1,113,1.66,16.19,14.63,,10912.0,85.71,,,,,,,0,0
+8844325a41fffff,Magdalena (2),Cotorro,La Habana,1,1760,24.25,16.53,14.23,0.0,35637.0,71.43,67.2,139,125,142,66,68,0,0
+8844325a43fffff,Cotorro,Cotorro,La Habana,1,1077,14.83,16.53,14.23,0.0,10182.0,0.0,30.5,267,246,268,38,23,0,0
+8844325a45fffff,Reparto Purísima,Cotorro,La Habana,1,1486,20.48,16.53,14.23,0.0,,100.0,78.7,78,65,101,84,74,0,0
+8844325a47fffff,Magdalena (1),Cotorro,La Habana,1,3862,53.21,16.53,14.23,2.59,10182.0,0.0,30.7,266,244,267,38,23,0,1
+8844325a49fffff,"Cotorro, outer area (33)",Cotorro,La Habana,0,59,0.81,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a4bfffff,"Cotorro, outer area (2)",Cotorro,La Habana,1,808,11.13,16.53,14.23,0.0,,100.0,,,,,,,0,0
+8844325a4dfffff,Hatuey (2),Cotorro,La Habana,0,64,0.88,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a51fffff,Residencial Paraíso (2),Cotorro,La Habana,1,431,5.93,16.53,14.23,,3068.57,0.0,,,,,,,0,1
+8844325a53fffff-005,San Pedro,Cotorro,La Habana,1,1073,19.84,16.53,14.23,0.0,3068.57,0.0,13.9,372,372,372,4,23,0,0
+8844325a53fffff-015,Merceditas,San Miguel del Padrón,La Habana,1,1036,55.87,16.91,13.18,0.0,26775.37,50.0,57.2,159,145,189,63,51,0,0
+8844325a55fffff,Vedado Cotorro (1),Cotorro,La Habana,1,2228,30.68,16.53,14.23,0.0,5962.12,28.57,37.1,218,184,304,20,54,0,0
+8844325a57fffff,Residencial Paraíso (3),Cotorro,La Habana,1,404,5.56,16.53,14.23,,4296.0,28.57,,,,,,,0,0
+8844325a59fffff,Residencial Paraíso (4),Cotorro,La Habana,0,57,0.78,16.53,14.23,,10740.0,71.43,,,,,,,0,0
+8844325a5bfffff,La Lolita (2),Cotorro,La Habana,1,123,1.69,16.53,14.23,,5370.0,42.86,,,,,,,0,0
+8844325a5dfffff,Residencial Paraíso (1),Cotorro,La Habana,1,821,11.31,16.53,14.23,0.0,10740.0,71.43,,,,,,,0,0
+8844325a61fffff,Lotería (2),Cotorro,La Habana,1,1645,22.67,16.53,14.23,0.0,,100.0,81.6,63,55,88,86,77,0,0
+8844325a63fffff,Las Brisas (2),Cotorro,La Habana,1,115,1.58,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a65fffff,Alberro (3),Cotorro,La Habana,1,292,4.02,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a67fffff,"Cotorro, outer area (43)",Cotorro,La Habana,0,23,0.32,16.53,14.23,,,100.0,,,,,,,0,0
+8844325a69fffff,Lotería (1),Cotorro,La Habana,1,2644,36.44,16.53,14.23,0.0,,100.0,88.8,37,37,51,91,87,1,0
+8844325a6bfffff,Bello Palmar,Cotorro,La Habana,1,5253,72.38,16.53,14.23,0.0,,100.0,95.2,16,16,22,96,94,1,0
+8844325a6dfffff,Alberro (1),Cotorro,La Habana,1,6754,93.1,16.53,14.23,0.0,,100.0,97.8,8,8,10,98,97,1,0
+8844325a81fffff,La Laguna (Villa Oliva) (1),Guanabacoa,La Habana,1,8235,113.31,16.19,14.63,0.0,,100.0,99.2,3,3,3,99,99,1,0
+8844325a83fffff,Nalón,Guanabacoa,La Habana,1,13825,190.2,16.19,14.63,0.0,87035.0,85.71,86.1,44,5,103,72,100,0,0
+8844325a85fffff,Federal,Guanabacoa,La Habana,1,3582,49.3,16.19,14.63,0.0,14042.5,71.43,67.0,143,58,193,48,86,0,0
+8844325a87fffff,Naranjo,Guanabacoa,La Habana,1,3863,53.16,16.19,14.63,0.0,,100.0,92.8,24,24,33,94,91,1,0
+8844325a89fffff,La Laguna (Villa Oliva) (2),Guanabacoa,La Habana,1,610,8.39,16.19,14.63,0.0,,100.0,,,,,,,0,0
+8844325a8bfffff,D'Beche (3),Guanabacoa,La Habana,0,39,0.54,16.19,14.63,,,100.0,,,,,,,0,0
+8844325a8dfffff,Villa María (1),Guanabacoa,La Habana,1,1858,25.57,16.19,14.63,0.0,5617.0,28.57,34.7,236,194,317,18,51,0,0
+8844325a91fffff,Guanabacoa (2),Guanabacoa,La Habana,1,1447,19.9,16.19,14.63,20.73,1666.64,0.0,12.1,386,386,386,1,23,0,3
+8844325a93fffff-007,Cruz Verde (1),Guanabacoa,La Habana,1,3173,46.3,16.19,14.63,0.0,3885.6,28.57,34.3,239,169,342,10,58,0,0
+8844325a93fffff-014,Chibás (2),Regla,La Habana,1,423,100.95,15.78,15.0,,,100.0,,,,,,,0,0
+8844325a95fffff,La Jata (2),Guanabacoa,La Habana,1,4857,66.81,16.19,14.63,0.0,4208.86,0.0,17.7,345,344,345,12,23,0,0
+8844325a97fffff,Guanabacoa (1),Guanabacoa,La Habana,1,5284,72.67,16.19,14.63,1.89,4463.84,0.0,18.0,342,340,342,13,23,0,1
+8844325a99fffff,Azotea,Guanabacoa,La Habana,1,539,7.41,16.19,14.63,0.0,3243.2,28.57,,,,,,,0,0
+8844325a9bfffff,Cruz Verde (2),Guanabacoa,La Habana,1,1023,14.08,16.19,14.63,9.78,2734.08,0.0,13.3,377,377,377,3,23,0,1
+8844325a9dfffff,D'Beche (1),Guanabacoa,La Habana,1,668,9.19,16.19,14.63,0.0,6988.96,42.86,,,,,,,0,0
+8844325aa1fffff,Los Naturalistas (1),Guanabacoa,La Habana,1,394,5.42,16.19,14.63,,,100.0,,,,,,,0,0
+8844325aa3fffff,Ricabar (2),Guanabacoa,La Habana,0,77,1.06,16.19,14.63,,,100.0,,,,,,,0,0
+8844325aa5fffff,"Guanabacoa, outer area (22)",Guanabacoa,La Habana,1,234,3.22,16.19,14.63,,,100.0,,,,,,,0,0
+8844325aa7fffff,Santa Fe (1),Guanabacoa,La Habana,1,1374,18.91,16.19,14.63,0.0,,100.0,76.9,87,71,110,82,72,0,0
+8844325aa9fffff,Los Naturalistas (3),Guanabacoa,La Habana,1,159,2.19,16.19,14.63,,14042.5,71.43,,,,,,,0,0
+8844325aabfffff,Los Naturalistas (2),Guanabacoa,La Habana,1,349,4.8,16.19,14.63,,,100.0,,,,,,,0,0
+8844325aadfffff,"Guanabacoa, outer area (10)",Guanabacoa,La Habana,1,462,6.36,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ab1fffff,La Lima (3),Guanabacoa,La Habana,1,429,5.9,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ab3fffff-007,El Roble (3),Guanabacoa,La Habana,0,20,3.18,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ab3fffff-008,El Roble (3),La Habana del Este,La Habana,1,269,4.05,14.0,18.17,,,100.0,,,,,,,0,0
+8844325ab5fffff,Ricabar (1),Guanabacoa,La Habana,1,208,2.86,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ab7fffff-007,La Lima (2),Guanabacoa,La Habana,1,1311,40.94,16.19,14.63,0.0,,100.0,75.4,94,74,116,81,70,0,0
+8844325ab7fffff-008,"La Habana del Este, outer area (1)",La Habana del Este,La Habana,1,2141,52.65,14.0,18.17,0.0,,100.0,85.8,46,44,66,89,83,1,0
+8844325ab9fffff,La Jata (1),Guanabacoa,La Habana,1,13033,179.31,16.19,14.63,0.0,,100.0,100.0,1,1,1,100,100,1,0
+8844325abbfffff-007,El Roble (1),Guanabacoa,La Habana,1,3109,49.4,16.19,14.63,0.0,41017.54,66.67,75.0,98,71,126,68,82,0,0
+8844325abbfffff-008,El Roble (1),La Habana del Este,La Habana,1,620,63.55,14.0,18.17,0.0,,100.0,,,,,,,0,0
+8844325abdfffff,La Lima (1),Guanabacoa,La Habana,1,5509,75.81,16.19,14.63,0.0,,100.0,96.0,13,13,18,97,95,1,0
+8844325ac1fffff,Alturas del Mirador del Diezmero (2),San Miguel del Padrón,La Habana,1,485,6.67,16.91,13.18,,,100.0,,,,,,,0,0
+8844325ac3fffff-015,Las Palmas (2),San Miguel del Padrón,La Habana,1,144,2.04,16.91,13.18,,6198.37,42.86,,,,,,,0,0
+8844325ac3fffff-007,Villa María (2),Guanabacoa,La Habana,0,2,1.03,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ac5fffff,Las Granjas (1),San Miguel del Padrón,La Habana,1,4144,57.06,16.91,13.18,0.0,,100.0,93.9,20,20,27,95,93,1,0
+8844325ac7fffff-015,Villa Nomar,San Miguel del Padrón,La Habana,0,86,2.21,16.91,13.18,,,100.0,,,,,,,0,0
+8844325ac7fffff-007,Villa Nomar (2),Guanabacoa,La Habana,0,32,0.95,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ac9fffff,Alturas del Mirador del Diezmero (1),San Miguel del Padrón,La Habana,1,5366,73.84,16.91,13.18,0.0,37528.13,42.86,75.9,91,62,128,67,85,0,0
+8844325acbfffff,Las Palmas (1),San Miguel del Padrón,La Habana,1,2221,30.56,16.91,13.18,0.0,5674.5,28.57,36.0,227,187,314,18,54,0,0
+8844325acdfffff,Alturas del Mirador del Diezmero (3),San Miguel del Padrón,La Habana,0,88,1.21,16.91,13.18,,,100.0,,,,,,,0,0
+8844325ad1fffff-015,Monterrey (1),San Miguel del Padrón,La Habana,1,488,10.44,16.91,13.18,,7083.86,50.0,,,,,,,0,0
+8844325ad1fffff-007,Monterrey (1),Guanabacoa,La Habana,1,115,4.43,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ad3fffff,Mañana (2),Guanabacoa,La Habana,1,376,5.17,16.19,14.63,,4380.5,14.29,,,,,,,0,0
+8844325ad5fffff-015,Monterrey (2),San Miguel del Padrón,La Habana,0,86,3.94,16.91,13.18,,3541.93,0.0,,,,,,,0,0
+8844325ad5fffff-007,Monterrey (2),Guanabacoa,La Habana,0,85,1.67,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ad7fffff,D'Beche (2),Guanabacoa,La Habana,0,65,0.89,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ad9fffff,Vista Hermosa,San Miguel del Padrón,La Habana,1,3516,48.36,16.91,13.18,0.0,8264.5,57.14,56.4,163,81,255,31,81,0,0
+8844325adbfffff-015,La Corea,San Miguel del Padrón,La Habana,1,876,14.51,16.91,13.18,0.0,22528.29,83.33,,,,,,,0,0
+8844325adbfffff-007,Mañana (3),Guanabacoa,La Habana,0,76,6.16,16.19,14.63,,3754.71,0.0,,,,,,,0,0
+8844325addfffff,Mirta,San Miguel del Padrón,La Habana,1,2279,31.35,16.91,13.18,8.78,3541.93,0.0,15.2,363,362,363,7,23,0,2
+8844325ae1fffff,Alturas de Villa María,Guanabacoa,La Habana,1,593,8.16,16.19,14.63,0.0,7021.25,42.86,,,,,,,0,0
+8844325ae3fffff,Mi Gloria (2),Guanabacoa,La Habana,1,381,5.24,16.19,14.63,,4012.14,0.0,,,,,,,0,1
+8844325ae5fffff,"Guanabacoa, outer area (26)",Guanabacoa,La Habana,1,181,2.49,16.19,14.63,,,100.0,,,,,,,0,0
+8844325ae7fffff,Mi Gloria (1),Guanabacoa,La Habana,1,733,10.09,16.19,14.63,0.0,14042.5,71.43,,,,,,,0,0
+8844325ae9fffff-015,Entronque de San Miguel,San Miguel del Padrón,La Habana,1,988,33.46,16.91,13.18,0.0,,100.0,,,,,,,0,0
+8844325ae9fffff-007,Entronque de San Miguel,Guanabacoa,La Habana,1,614,14.24,16.19,14.63,0.0,,100.0,,,,,,,0,0
+8844325aebfffff,Villa Nomar (1),Guanabacoa,La Habana,1,1202,16.8,16.19,14.63,0.0,7021.25,42.86,38.7,208,193,283,27,51,0,0
+8844325aedfffff,Cambute (1),Guanabacoa,La Habana,1,252,3.47,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b03fffff-007,"Guanabacoa, outer area (37)",Guanabacoa,La Habana,0,69,2.0,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b07fffff-007,"Guanabacoa, outer area (15)",Guanabacoa,La Habana,1,366,7.55,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b11fffff,"Guanabacoa, outer area (21)",Guanabacoa,La Habana,1,251,3.46,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b13fffff,"Guanabacoa, outer area (50)",Guanabacoa,La Habana,0,29,0.4,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b15fffff,"Guanabacoa, outer area (29)",Guanabacoa,La Habana,1,157,2.16,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b17fffff,"Guanabacoa, outer area (51)",Guanabacoa,La Habana,0,24,0.33,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b19fffff-007,"Guanabacoa, outer area (3)",Guanabacoa,La Habana,1,1085,17.34,16.19,14.63,0.0,,100.0,70.0,123,92,142,77,63,0,0
+8844325b1bfffff,"Guanabacoa, outer area (23)",Guanabacoa,La Habana,1,203,2.8,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b1dfffff-007,"Guanabacoa, outer area (57)",Guanabacoa,La Habana,0,19,1.06,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b21fffff-007,"Guanabacoa, outer area (25)",Guanabacoa,La Habana,1,200,3.46,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b25fffff-007,"Guanabacoa, outer area (55)",Guanabacoa,La Habana,0,22,0.4,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b27fffff,"Guanabacoa, outer area (44)",Guanabacoa,La Habana,0,43,0.59,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b2bfffff-007,"Guanabacoa, outer area (52)",Guanabacoa,La Habana,0,23,0.41,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b31fffff,"Guanabacoa, outer area (38)",Guanabacoa,La Habana,0,66,0.91,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b35fffff,"Guanabacoa, outer area (27)",Guanabacoa,La Habana,1,164,2.26,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b37fffff,"Guanabacoa, outer area (83)",Guanabacoa,La Habana,0,2,0.03,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b39fffff,"Guanabacoa, outer area (20)",Guanabacoa,La Habana,1,264,3.64,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b3bfffff,"Guanabacoa, outer area (67)",Guanabacoa,La Habana,0,7,0.1,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b3dfffff,"Guanabacoa, outer area (24)",Guanabacoa,La Habana,1,202,2.79,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b51fffff-005,"Cotorro, outer area (36)",Cotorro,La Habana,0,47,0.72,16.53,14.23,,,100.0,,,,,,,0,0
+8844325b51fffff-007,"Guanabacoa, outer area (72)",Guanabacoa,La Habana,0,5,0.78,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b53fffff-005,"Cotorro, outer area (52)",Cotorro,La Habana,0,8,0.81,16.53,14.23,,,100.0,,,,,,,0,0
+8844325b53fffff-007,"Guanabacoa, outer area (39)",Guanabacoa,La Habana,0,63,1.0,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b57fffff-007,"Guanabacoa, outer area (35)",Guanabacoa,La Habana,0,89,3.23,16.19,14.63,,,100.0,,,,,,,0,0
+8844325b59fffff,"Cotorro, outer area (1)",Cotorro,La Habana,1,2784,38.38,16.53,14.23,0.0,,100.0,90.2,32,32,45,92,88,1,0
+8844325b5bfffff,"Cotorro, outer area (23)",Cotorro,La Habana,1,163,2.25,16.53,14.23,,,100.0,,,,,,,0,0
+8844325b5dfffff-005,"Cotorro, outer area (38)",Cotorro,La Habana,0,40,2.3,16.53,14.23,,,100.0,,,,,,,0,0
+884432c833fffff-002,"Boyeros, outer area (48)",Boyeros,La Habana,0,6,0.1,15.59,14.88,,,100.0,,,,,,,0,0
+884432c837fffff-002,"Boyeros, outer area (12)",Boyeros,La Habana,1,112,1.7,15.59,14.88,,,100.0,,,,,,,0,0
+884432c881fffff-002,"Boyeros, outer area (61)",Boyeros,La Habana,0,1,0.09,15.59,14.88,,,100.0,,,,,,,0,0
+884432c887fffff-002,"Boyeros, outer area (62)",Boyeros,La Habana,0,1,0.02,15.59,14.88,,,100.0,,,,,,,0,0
+884432c88dfffff-002,"Boyeros, outer area (33)",Boyeros,La Habana,0,18,0.32,15.59,14.88,,,100.0,,,,,,,0,0
+884432c891fffff-002,"Boyeros, outer area (49)",Boyeros,La Habana,0,6,0.19,15.59,14.88,,,100.0,,,,,,,0,0
+884432c893fffff,"Boyeros, outer area (1)",Boyeros,La Habana,1,1620,22.24,15.59,14.88,0.0,,100.0,81.3,66,56,90,86,77,0,0
+884432c897fffff-002,"Boyeros, outer area (11)",Boyeros,La Habana,1,124,1.83,15.59,14.88,,,100.0,,,,,,,0,0
+884432c89bfffff-002,"Boyeros, outer area (22)",Boyeros,La Habana,0,48,0.92,15.59,14.88,,,100.0,,,,,,,0,0
+884432c89bfffff-010,"La Lisa, outer area (8)",La Lisa,La Habana,0,6,1.22,15.82,14.94,,,100.0,,,,,,,0,0
+884432c8a1fffff,"Boyeros, outer area (36)",Boyeros,La Habana,0,14,0.19,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8a3fffff,Santa Cecilia (7),Boyeros,La Habana,0,3,0.04,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8a5fffff,"Boyeros, outer area (15)",Boyeros,La Habana,0,87,1.2,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8a7fffff,Santa Cecilia (6),Boyeros,La Habana,0,5,0.07,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8a9fffff,"Boyeros, outer area (16)",Boyeros,La Habana,0,87,1.2,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8abfffff,"Boyeros, outer area (37)",Boyeros,La Habana,0,14,0.19,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8adfffff,El Rincón (7),Boyeros,La Habana,0,21,0.29,15.59,14.88,,5702.0,85.71,,,,,,,0,0
+884432c8b1fffff-002,"Boyeros, outer area (4)",Boyeros,La Habana,1,487,7.83,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8b3fffff,Camilo Cienfuegos (1),Boyeros,La Habana,1,570,7.83,15.59,14.88,0.0,,100.0,,,,,,,0,0
+884432c8b5fffff,Santa Cecilia (5),Boyeros,La Habana,0,91,1.25,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8b7fffff,Camilo Cienfuegos (3),Boyeros,La Habana,1,167,2.29,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8b9fffff-002,"Boyeros, outer area (58)",Boyeros,La Habana,0,2,0.15,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8bbfffff-002,"Boyeros, outer area (59)",Boyeros,La Habana,0,2,0.06,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8bdfffff,"Boyeros, outer area (50)",Boyeros,La Habana,0,6,0.08,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8e1fffff,"Boyeros, outer area (17)",Boyeros,La Habana,0,72,0.99,15.59,14.88,,1425.5,42.86,,,,,,,0,0
+884432c8e3fffff,"Boyeros, outer area (43)",Boyeros,La Habana,0,8,0.11,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8e5fffff,El Rincón (5),Boyeros,La Habana,0,93,1.28,15.59,14.88,,814.57,0.0,,,,,,,0,1
+884432c8e7fffff,El Rincón (3),Boyeros,La Habana,1,126,1.73,15.59,14.88,,814.57,0.0,,,,,,,0,0
+884432c8e9fffff-002,La Ceiba (1),Boyeros,La Habana,0,9,0.2,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8ebfffff-002,"Boyeros, outer area (30)",Boyeros,La Habana,0,22,0.35,15.59,14.88,,,100.0,,,,,,,0,0
+884432c8edfffff-002,La Ceiba (2),Boyeros,La Habana,0,3,0.08,15.59,14.88,,,100.0,,,,,,,0,0
+884432c913fffff-002,El Sapo (2),Boyeros,La Habana,1,150,16.31,15.59,14.88,,,100.0,,,,,,,0,0
+884432c917fffff-002,Ciudad de los Niños,Boyeros,La Habana,0,1,0.34,15.59,14.88,,,100.0,,,,,,,0,0
+884432c933fffff-002,"Boyeros, outer area (55)",Boyeros,La Habana,0,3,0.09,15.59,14.88,,,100.0,,,,,,,0,0
+884432c981fffff,Santiago de las Vegas (3),Boyeros,La Habana,1,249,3.42,15.59,14.88,,43801.0,71.43,,,,,,,0,0
+884432c983fffff,Santiago de las Vegas (1),Boyeros,La Habana,1,4816,66.23,15.59,14.88,4.15,2125.65,0.0,12.4,384,384,384,1,23,0,2
+884432c985fffff,Santa Elena (2),Boyeros,La Habana,1,199,2.74,15.59,14.88,,,100.0,,,,,,,0,0
+884432c987fffff,Santa Elena (1),Boyeros,La Habana,1,3093,42.54,15.59,14.88,0.0,4053.74,0.0,17.4,347,346,347,11,23,0,0
+884432c989fffff,El Cacahual (1),Boyeros,La Habana,1,175,2.41,15.59,14.88,,,100.0,,,,,,,0,0
+884432c98bfffff,Los Cocos (2),Boyeros,La Habana,1,159,2.19,15.59,14.88,,7300.84,42.86,,,,,,,0,0
+884432c98dfffff,Santa Susana (1),Boyeros,La Habana,1,119,1.64,15.59,14.88,,,100.0,,,,,,,0,0
+884432c991fffff,La Catalina (4),Boyeros,La Habana,0,49,0.67,15.59,14.88,,8451.18,42.86,,,,,,,0,0
+884432c993fffff,"Boyeros, outer area (42)",Boyeros,La Habana,0,9,0.12,15.59,14.88,,,100.0,,,,,,,0,0
+884432c995fffff,La Catalina (2),Boyeros,La Habana,1,860,11.82,15.59,14.88,0.0,2760.02,0.0,,,,,,,0,0
+884432c997fffff,"Boyeros, outer area (19)",Boyeros,La Habana,0,64,0.88,15.59,14.88,,,100.0,,,,,,,0,0
+884432c999fffff,La Catalina (3),Boyeros,La Habana,1,161,2.21,15.59,14.88,,21619.45,85.71,,,,,,,0,0
+884432c99bfffff,"Boyeros, outer area (21)",Boyeros,La Habana,0,52,0.71,15.59,14.88,,,100.0,,,,,,,0,0
+884432c99dfffff,La Catalina (1),Boyeros,La Habana,1,977,13.43,15.59,14.88,20.47,2881.61,0.0,,,,,,,0,2
+884432c9a1fffff,Comunidad CENPALAB (3),Boyeros,La Habana,1,137,1.89,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9a3fffff,Comunidad CENPALAB (1),Boyeros,La Habana,1,322,4.43,15.59,14.88,,39322.0,71.43,,,,,,,0,0
+884432c9a5fffff-002,Sierra Maestra (2),Boyeros,La Habana,0,81,1.42,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9a7fffff,Sierra Maestra (1),Boyeros,La Habana,1,235,3.23,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9a9fffff,Tirabeque (1),Boyeros,La Habana,1,248,3.41,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9abfffff,Comunidad CENPALAB (2),Boyeros,La Habana,1,287,3.95,15.59,14.88,,46774.09,85.71,,,,,,,0,0
+884432c9adfffff,Tirabeque (3),Boyeros,La Habana,1,172,2.37,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9b1fffff,Mulgoba (1),Boyeros,La Habana,1,4422,60.81,15.59,14.88,0.0,7113.16,14.29,40.2,199,185,279,27,53,0,0
+884432c9b3fffff,Alturas del Aeropuerto (1),Boyeros,La Habana,1,2888,39.71,15.59,14.88,0.0,,100.0,90.5,31,31,44,92,89,1,0
+884432c9b5fffff,Mulgoba Viejo (2),Boyeros,La Habana,1,701,9.64,15.59,14.88,0.0,13450.99,28.57,,,,,,,0,0
+884432c9b7fffff,Mulgoba Viejo (1),Boyeros,La Habana,1,2656,36.53,15.59,14.88,0.0,,100.0,89.0,36,36,50,91,87,1,0
+884432c9b9fffff,Santiago de las Vegas (2),Boyeros,La Habana,1,4011,55.16,15.59,14.88,2.49,2660.68,0.0,13.1,378,378,378,3,23,0,1
+884432c9bbfffff,Mulgoba (3),Boyeros,La Habana,1,115,1.58,15.59,14.88,,44254.98,71.43,,,,,,,0,0
+884432c9bdfffff,Mulgoba (2),Boyeros,La Habana,1,4118,56.64,15.59,14.88,4.86,3818.11,0.0,16.5,353,352,353,10,23,0,2
+884432c9c1fffff-002,Santa Susana (4),Boyeros,La Habana,0,42,0.6,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9c3fffff,El Cacahual (2),Boyeros,La Habana,1,114,1.57,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9c5fffff,El Sapo (3),Boyeros,La Habana,1,124,1.72,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9c7fffff,Santa Susana (2),Boyeros,La Habana,1,119,1.64,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9c9fffff-002,Tres Minutos,Boyeros,La Habana,0,13,4.54,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9cbfffff-002,El Cacahual (4),Boyeros,La Habana,0,24,0.35,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9cdfffff-002,El Sapo (1),Boyeros,La Habana,1,320,54.64,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9d1fffff,El Rincón (1),Boyeros,La Habana,1,640,8.8,15.59,14.88,0.0,,100.0,,,,,,,0,0
+884432c9d3fffff,El Rincón (6),Boyeros,La Habana,0,68,0.93,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9d5fffff,Los Cocos (1),Boyeros,La Habana,1,216,2.97,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9d7fffff,Los Cocos (3),Boyeros,La Habana,0,73,1.0,15.59,14.88,,22491.5,71.43,,,,,,,0,0
+884432c9d9fffff,El Rincón (4),Boyeros,La Habana,1,124,1.7,15.59,14.88,,2851.0,71.43,,,,,,,0,0
+884432c9dbfffff,El Rincón (2),Boyeros,La Habana,1,602,8.28,15.59,14.88,0.0,950.33,14.29,,,,,,,0,0
+884432c9ddfffff,El Cacahual (3),Boyeros,La Habana,0,98,1.35,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9e1fffff,Tirabeque (6),Boyeros,La Habana,0,23,0.32,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9e3fffff,Tirabeque (7),Boyeros,La Habana,0,18,0.25,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9e5fffff,Tirabeque (4),Boyeros,La Habana,1,141,1.94,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9e7fffff,Tirabeque (2),Boyeros,La Habana,1,238,3.28,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9e9fffff,El Sapo (4),Boyeros,La Habana,0,9,0.13,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9ebfffff,Santa Susana (3),Boyeros,La Habana,0,86,1.18,15.59,14.88,,,100.0,,,,,,,0,0
+884432c9edfffff-002,"Boyeros, outer area (51)",Boyeros,La Habana,0,6,0.09,15.59,14.88,,,100.0,,,,,,,0,0
+884432cc25fffff-010,Punta Brava (2),La Lisa,La Habana,1,298,8.02,15.82,14.94,,2371.07,0.0,,,,,,,0,0
+884432cc2dfffff-010,Punta Brava (3),La Lisa,La Habana,1,248,18.59,15.82,14.94,,2371.07,0.0,,,,,,,0,0
+884432cca5fffff-012,El Roble (3),Playa,La Habana,1,294,13.54,12.32,18.65,,7903.0,50.0,,,,,,,0,0
+884432ccadfffff-012,El Roble (4),Playa,La Habana,0,17,0.64,12.32,18.65,,,100.0,,,,,,,0,0
+884432cce1fffff-012,La Oca (1),Playa,La Habana,1,1424,41.75,12.32,18.65,0.0,,100.0,77.4,85,69,106,82,72,0,0
+884432cce3fffff-012,"Playa, outer area (6)",Playa,La Habana,1,181,9.35,12.32,18.65,,,100.0,,,,,,,0,0
+884432cce5fffff-012,La Oca (2),Playa,La Habana,0,11,1.64,12.32,18.65,,,100.0,,,,,,,0,0
+884432cce7fffff-012,"Playa, outer area (1)",Playa,La Habana,1,343,7.98,12.32,18.65,,,100.0,,,,,,,0,0
+884432ccebfffff-012,Playa Hollywood,Playa,La Habana,1,143,15.38,12.32,18.65,,,100.0,,,,,,,0,0
+884432cd01fffff-002,Valle Grande,Boyeros,La Habana,1,463,26.52,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd01fffff-010,Valle Grande (1),La Lisa,La Habana,1,1930,34.83,15.82,14.94,0.0,,100.0,84.5,50,47,73,88,81,1,0
+884432cd03fffff,Cruz de Piedra,La Lisa,La Habana,1,1052,14.43,15.82,14.94,0.0,,100.0,68.9,131,96,146,76,62,0,0
+884432cd05fffff-002,XX Aniversario del Granma,Boyeros,La Habana,1,519,7.78,15.59,14.88,0.0,,100.0,,,,,,,0,0
+884432cd05fffff-010,XX Aniversario del Granma (2),La Lisa,La Habana,0,62,10.14,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd07fffff,XX Aniversario del Granma (1),La Lisa,La Habana,1,981,13.46,15.82,14.94,0.0,,100.0,,,,,,,0,0
+884432cd09fffff,Valle Grande (2),La Lisa,La Habana,1,1087,14.92,15.82,14.94,0.0,,100.0,70.4,121,90,140,77,64,0,0
+884432cd0bfffff,Libertad,La Lisa,La Habana,1,377,5.17,15.82,14.94,,13809.0,71.43,,,,,,,0,0
+884432cd0dfffff-002,Finca Algibe (1),Boyeros,La Habana,1,495,7.02,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd0dfffff-010,Valle Grande (3),La Lisa,La Habana,0,21,9.04,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd11fffff-010,Villapol (2),La Lisa,La Habana,0,83,2.57,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd15fffff,La Concepción,La Lisa,La Habana,1,1161,15.93,15.82,14.94,0.0,,100.0,72.4,113,85,132,78,66,0,0
+884432cd17fffff-010,Villapol (1),La Lisa,La Habana,0,87,2.58,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd19fffff,XX Aniversario (2),La Lisa,La Habana,1,634,8.7,15.82,14.94,0.0,1928.64,0.0,,,,,,,0,0
+884432cd1bfffff-010,XX Aniversario (4),La Lisa,La Habana,0,7,0.66,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd1dfffff,XX Aniversario (1),La Lisa,La Habana,1,1030,14.13,15.82,14.94,0.0,5523.6,28.57,32.3,254,204,320,17,48,0,0
+884432cd21fffff-002,Finca Palo Blanco (3),Boyeros,La Habana,0,44,1.45,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd21fffff-010,Finca Palo Blanco (1),La Lisa,La Habana,0,81,1.91,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd23fffff,El Cano (3),La Lisa,La Habana,1,152,2.09,15.82,14.94,,6565.0,42.86,,,,,,,0,0
+884432cd25fffff,Finca Palo Blanco (2),Boyeros,La Habana,0,76,1.05,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd27fffff-010,Finca Palo Blanco (2),La Lisa,La Habana,0,10,0.16,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd27fffff-011,Finca Palo Blanco (2),Marianao,La Habana,0,2,0.19,14.51,15.46,,,100.0,,,,,,,0,0
+884432cd29fffff,El Chico (1),Boyeros,La Habana,1,282,3.87,15.59,14.88,,11568.0,85.71,,,,,,,0,0
+884432cd2bfffff-002,El Morado,Boyeros,La Habana,0,61,7.19,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd2bfffff-010,El Morado,La Lisa,La Habana,1,606,9.41,15.82,14.94,0.0,,100.0,,,,,,,0,0
+884432cd2dfffff,El Chico (2),Boyeros,La Habana,1,263,3.61,15.59,14.88,,1652.57,0.0,,,,,,,0,0
+884432cd31fffff,UCI-Novia del Mediodía (1),La Lisa,La Habana,1,1761,24.16,15.82,14.94,0.0,5031.04,28.57,32.9,251,198,326,15,51,0,0
+884432cd33fffff,Arroyo Arenas (2),La Lisa,La Habana,1,4133,56.7,15.82,14.94,0.0,17083.29,0.0,38.9,206,181,220,54,23,0,0
+884432cd35fffff,El Cano (1),La Lisa,La Habana,1,1480,20.31,15.82,14.94,6.76,3751.43,0.0,16.0,357,356,357,9,23,0,1
+884432cd37fffff,Arroyo Arenas (3),La Lisa,La Habana,1,1096,15.04,15.82,14.94,0.0,7424.0,0.0,26.0,295,280,295,29,23,0,0
+884432cd39fffff,UCI-Novia del Mediodía (3),La Lisa,La Habana,1,1063,14.58,15.82,14.94,0.0,,100.0,69.3,128,94,145,76,63,0,0
+884432cd3bfffff,UCI-Novia del Mediodía (2),La Lisa,La Habana,1,1285,17.63,15.82,14.94,0.0,,100.0,75.1,96,75,117,81,69,0,0
+884432cd3dfffff,El Cano (2),La Lisa,La Habana,1,521,7.15,15.82,14.94,0.0,5252.0,28.57,,,,,,,0,0
+884432cd41fffff,Lourdes (5),La Lisa,La Habana,0,34,0.47,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd43fffff,Lourdes (1),La Lisa,La Habana,1,184,2.52,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd45fffff-002,Finca Algibe (2),Boyeros,La Habana,1,241,3.49,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd45fffff-010,Finca Algibe (2),La Lisa,La Habana,0,17,4.52,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd47fffff-002,Finca Algibe (3),Boyeros,La Habana,0,58,1.69,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd47fffff-010,Finca Algibe (1),La Lisa,La Habana,0,85,2.21,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd49fffff,"La Lisa, outer area (1)",La Lisa,La Habana,1,191,2.62,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd4bfffff,Lourdes (3),La Lisa,La Habana,0,93,1.28,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd4dfffff-002,"Boyeros, outer area (20)",Boyeros,La Habana,0,63,2.71,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd4dfffff-010,"La Lisa, outer area (2)",La Lisa,La Habana,1,178,3.59,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd51fffff,Guatao (1),La Lisa,La Habana,1,490,6.72,15.82,14.94,,1184.73,0.0,,,,,,,0,0
+884432cd53fffff,Punta Brava (1),La Lisa,La Habana,1,3445,47.25,15.82,14.94,5.81,1494.44,0.0,11.9,388,388,388,0,23,0,2
+884432cd55fffff,Lourdes (2),La Lisa,La Habana,0,94,1.29,15.82,14.94,,,100.0,,,,,,,0,0
+884432cd57fffff,XX Aniversario (3),La Lisa,La Habana,1,520,7.13,15.82,14.94,19.23,2477.55,0.0,,,,,,,0,1
+884432cd59fffff-010,Guatao (2),La Lisa,La Habana,1,335,7.62,15.82,14.94,,1392.86,0.0,,,,,,,0,1
+884432cd5bfffff-010,Guatao (3),La Lisa,La Habana,0,26,0.77,15.82,14.94,,1164.78,0.0,,,,,,,0,0
+884432cd5dfffff,Lourdes (4),La Lisa,La Habana,0,87,1.19,15.82,14.94,,2437.5,42.86,,,,,,,0,0
+884432cd61fffff,Torrens (2),Boyeros,La Habana,1,111,1.52,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd63fffff,Torrens (3),Boyeros,La Habana,0,91,1.25,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd65fffff,Camilo Cienfuegos (4),Boyeros,La Habana,0,19,0.26,15.59,14.88,,11568.0,85.71,,,,,,,0,0
+884432cd67fffff,El Chico (3),Boyeros,La Habana,0,60,0.82,15.59,14.88,,2313.6,28.57,,,,,,,0,0
+884432cd69fffff,Torrens (1),Boyeros,La Habana,1,470,6.45,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd6bfffff,Torrens (4),Boyeros,La Habana,0,87,1.19,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd6dfffff,"Boyeros, outer area (54)",Boyeros,La Habana,0,4,0.05,15.59,14.88,,,100.0,,,,,,,0,0
+884432cd83fffff-012,Reparto Juan Manuel Márquez (3),Playa,La Habana,1,209,5.97,12.32,18.65,,,100.0,,,,,,,0,0
+884432cd85fffff-012,"Playa, outer area (5)",Playa,La Habana,1,203,4.18,12.32,18.65,,,100.0,,,,,,,0,0
+884432cd87fffff-012,"Playa, outer area (7)",Playa,La Habana,0,56,1.27,12.32,18.65,,,100.0,,,,,,,0,0
+884432cd8dfffff-012,"Playa, outer area (9)",Playa,La Habana,0,2,0.34,12.32,18.65,,,100.0,,,,,,,0,0
+884432cd91fffff-012,Santa Fe (2),Playa,La Habana,1,945,24.21,12.32,18.65,0.0,7549.33,25.0,,,,,,,0,0
+884432cd95fffff,Reparto Juan Manuel Márquez (2),Playa,La Habana,1,981,13.44,12.32,18.65,0.0,,100.0,,,,,,,0,0
+884432cd97fffff-012,Reparto Juan Manuel Márquez (4),Playa,La Habana,0,0,0.0,12.32,18.65,,,,,,,,,,0,0
+884432cd99fffff-012,Santa Fe (1),Playa,La Habana,1,4759,67.16,12.32,18.65,4.2,3951.5,0.0,17.0,350,349,350,11,23,0,2
+884432cd9dfffff-012,Reparto Juan Manuel Márquez (1),Playa,La Habana,1,1853,31.16,12.32,18.65,0.0,8053.93,40.0,43.4,189,175,264,31,56,0,0
+884432cda1fffff,Alameda del Siboney (1),Playa,La Habana,1,972,13.33,12.32,18.65,0.0,,100.0,,,,,,,0,0
+884432cda3fffff,Alameda del Siboney (2),Playa,La Habana,1,932,12.78,12.32,18.65,0.0,20351.83,71.43,,,,,,,0,0
+884432cda5fffff-010,Atabey,La Lisa,La Habana,1,172,12.9,15.82,14.94,,,100.0,,,,,,,0,0
+884432cda5fffff-012,Atabey (2),Playa,La Habana,1,1994,33.47,12.32,18.65,0.0,,100.0,84.8,49,46,71,88,81,1,0
+884432cda7fffff,Siboney (1),Playa,La Habana,1,2177,29.85,12.32,18.65,0.0,,100.0,86.1,45,43,65,89,83,1,0
+884432cda9fffff,"Playa, outer area (2)",Playa,La Habana,1,318,4.36,12.32,18.65,,,100.0,,,,,,,0,0
+884432cdabfffff,Alameda del Siboney (4),Playa,La Habana,1,188,2.58,12.32,18.65,,,100.0,,,,,,,0,0
+884432cdadfffff-010,La Coronela (2),La Lisa,La Habana,1,303,9.35,15.82,14.94,,,100.0,,,,,,,0,0
+884432cdadfffff-012,La Coronela,Playa,La Habana,1,981,24.22,12.32,18.65,0.0,,100.0,,,,,,,0,0
+884432cdb1fffff,Residencial Barlovento (1),Playa,La Habana,1,1825,25.01,12.32,18.65,0.0,6783.94,14.29,36.2,225,200,288,25,47,0,0
+884432cdb3fffff-012,Residencial Barlovento (4),Playa,La Habana,0,19,1.3,12.32,18.65,,,100.0,,,,,,,0,0
+884432cdb5fffff,Jaimanitas (1),Playa,La Habana,1,2582,35.39,12.32,18.65,3.87,5814.81,0.0,21.3,324,319,324,19,23,0,1
+884432cdb7fffff-012,Jaimanitas (2),Playa,La Habana,1,405,15.01,12.32,18.65,,5814.81,0.0,,,,,,,0,0
+884432cdb9fffff,Residencial Barlovento (3),Playa,La Habana,1,264,3.62,12.32,18.65,,,100.0,,,,,,,0,0
+884432cdbbfffff-012,Residencial Barlovento (2),Playa,La Habana,1,392,6.74,12.32,18.65,,,100.0,,,,,,,0,0
+884432cdbdfffff,Alameda del Siboney (3),Playa,La Habana,1,710,9.73,12.32,18.65,0.0,10175.92,42.86,,,,,,,0,0
+884432cdc5fffff-010,Juan de Díos Fraga (5),La Lisa,La Habana,0,6,0.96,15.82,14.94,,3688.14,0.0,,,,,,,0,0
+884432cdd3fffff-012,El Roble (1),Playa,La Habana,1,2793,42.09,12.32,18.65,0.0,9834.48,28.57,46.3,183,171,245,36,56,0,0
+884432cdd7fffff-012,El Roble (2),Playa,La Habana,1,471,22.87,12.32,18.65,,3951.5,0.0,,,,,,,0,0
+884432cddbfffff-012,"Playa, outer area (3)",Playa,La Habana,1,247,6.76,12.32,18.65,,,100.0,,,,,,,0,0
+884432cde1fffff-010,Juan de Díos Fraga (2),La Lisa,La Habana,1,1157,17.94,15.82,14.94,8.64,3688.14,0.0,15.6,360,359,360,8,23,0,1
+884432cde1fffff-012,El Francés (3),Playa,La Habana,1,392,46.45,12.32,18.65,,3688.14,0.0,,,,,,,0,0
+884432cde3fffff,El Francés (2),Playa,La Habana,1,488,6.69,12.32,18.65,,12908.5,71.43,,,,,,,0,0
+884432cde5fffff,El Francés (1),La Lisa,La Habana,1,1574,21.59,15.82,14.94,0.0,18031.35,57.14,57.0,161,160,168,56,58,0,0
+884432cde7fffff-010,El Francés (2),La Lisa,La Habana,1,1164,22.66,15.82,14.94,0.0,,100.0,72.8,110,83,130,79,67,0,0
+884432cde7fffff-012,El Francés (1),Playa,La Habana,1,1271,58.95,12.32,18.65,0.0,,100.0,74.9,99,76,120,81,69,0,0
+884432cde9fffff,Juan de Díos Fraga (3),La Lisa,La Habana,1,753,10.37,15.82,14.94,0.0,3688.14,0.0,,,,,,,0,0
+884432cdebfffff-010,Juan de Díos Fraga (4),La Lisa,La Habana,0,57,3.8,15.82,14.94,,3688.14,0.0,,,,,,,0,0
+884432cdebfffff-012,Juan de Díos Fraga,Playa,La Habana,1,296,9.77,12.32,18.65,,3688.14,0.0,,,,,,,0,0
+884432cdedfffff,Juan de Díos Fraga (1),La Lisa,La Habana,1,1160,15.91,15.82,14.94,0.0,6454.25,42.86,37.0,219,196,295,24,50,0,0
+884432cf21fffff-010,"La Lisa, outer area (7)",La Lisa,La Habana,0,7,0.85,15.82,14.94,,,100.0,,,,,,,0,0
+884432cf23fffff-010,"La Lisa, outer area (6)",La Lisa,La Habana,0,32,0.87,15.82,14.94,,,100.0,,,,,,,0,0
+884432cf27fffff-010,"La Lisa, outer area (5)",La Lisa,La Habana,1,123,2.04,15.82,14.94,,,100.0,,,,,,,0,0
+884432cf35fffff-010,"La Lisa, outer area (4)",La Lisa,La Habana,1,143,3.3,15.82,14.94,,,100.0,,,,,,,0,0
+884432cf37fffff-010,"La Lisa, outer area (3)",La Lisa,La Habana,1,172,3.5,15.82,14.94,,,100.0,,,,,,,0,0
+8845899409fffff-008,"La Habana del Este, outer area (85)",La Habana del Este,La Habana,0,3,0.12,14.0,18.17,,,100.0,,,,,,,0,0
+884589940bfffff-008,"La Habana del Este, outer area (100)",La Habana del Este,La Habana,0,1,0.04,14.0,18.17,,,100.0,,,,,,,0,0
+8845899411fffff-008,Brisas del Mar (4),La Habana del Este,La Habana,0,1,0.03,14.0,18.17,,,100.0,,,,,,,0,0
+8845899413fffff-008,Brisas del Mar (2),La Habana del Este,La Habana,1,137,2.57,14.0,18.17,,,100.0,,,,,,,0,0
+8845899417fffff-008,Brisas del Mar (3),La Habana del Este,La Habana,0,72,2.69,14.0,18.17,,,100.0,,,,,,,0,0
+8845899419fffff-008,"La Habana del Este, outer area (101)",La Habana del Este,La Habana,0,1,0.02,14.0,18.17,,,100.0,,,,,,,0,0
+884589941bfffff-008,Brisas del Mar (1),La Habana del Este,La Habana,1,165,2.35,14.0,18.17,,,100.0,,,,,,,0,0
+8845899441fffff,"La Habana del Este, outer area (74)",La Habana del Este,La Habana,0,5,0.07,14.0,18.17,,,100.0,,,,,,,0,0
+8845899445fffff-008,"La Habana del Este, outer area (111)",La Habana del Este,La Habana,0,0,0.0,14.0,18.17,,,,,,,,,,0,0
+8845899449fffff,"La Habana del Este, outer area (33)",La Habana del Este,La Habana,0,20,0.28,14.0,18.17,,,100.0,,,,,,,0,0
+884589944bfffff,"La Habana del Este, outer area (64)",La Habana del Este,La Habana,0,8,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+884589944dfffff-008,"La Habana del Este, outer area (36)",La Habana del Este,La Habana,0,19,0.59,14.0,18.17,,,100.0,,,,,,,0,0
+8845899451fffff,"La Habana del Este, outer area (102)",La Habana del Este,La Habana,0,1,0.01,14.0,18.17,,,100.0,,,,,,,0,0
+8845899453fffff,"La Habana del Este, outer area (18)",La Habana del Este,La Habana,0,39,0.54,14.0,18.17,,,100.0,,,,,,,0,0
+8845899455fffff,"La Habana del Este, outer area (20)",La Habana del Este,La Habana,0,34,0.47,14.0,18.17,,,100.0,,,,,,,0,0
+8845899457fffff,"La Habana del Este, outer area (27)",La Habana del Este,La Habana,0,23,0.32,14.0,18.17,,,100.0,,,,,,,0,0
+8845899459fffff,"La Habana del Este, outer area (86)",La Habana del Este,La Habana,0,3,0.04,14.0,18.17,,,100.0,,,,,,,0,0
+884589945bfffff,Guanabo Viejo (4),La Habana del Este,La Habana,0,20,0.28,14.0,18.17,,,100.0,,,,,,,0,0
+88458994c9fffff-008,Veneciana (2),La Habana del Este,La Habana,1,381,7.8,14.0,18.17,,,100.0,,,,,,,0,0
+88458994cdfffff-008,Veneciana (1),La Habana del Este,La Habana,1,458,8.1,14.0,18.17,,,100.0,,,,,,,0,0
+8845899601fffff,"La Habana del Este, outer area (70)",La Habana del Este,La Habana,0,7,0.1,14.0,18.17,,,100.0,,,,,,,0,0
+8845899603fffff,"La Habana del Este, outer area (45)",La Habana del Este,La Habana,0,14,0.19,14.0,18.17,,,100.0,,,,,,,0,0
+8845899605fffff,"La Habana del Este, outer area (65)",La Habana del Este,La Habana,0,8,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+8845899607fffff,"La Habana del Este, outer area (55)",La Habana del Este,La Habana,0,11,0.15,14.0,18.17,,,100.0,,,,,,,0,0
+8845899609fffff,"La Habana del Este, outer area (66)",La Habana del Este,La Habana,0,8,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+884589960bfffff,"La Habana del Este, outer area (40)",La Habana del Este,La Habana,0,15,0.21,14.0,18.17,,,100.0,,,,,,,0,0
+884589960dfffff,"La Habana del Este, outer area (87)",La Habana del Este,La Habana,0,3,0.04,14.0,18.17,,,100.0,,,,,,,0,0
+8845899611fffff,Campo Florido (3),La Habana del Este,La Habana,1,418,5.77,14.0,18.17,,5782.5,71.43,,,,,,,0,0
+8845899613fffff,Campo Florido (4),La Habana del Este,La Habana,0,65,0.9,14.0,18.17,,5782.5,71.43,,,,,,,0,0
+8845899615fffff,Campo Florido (2),La Habana del Este,La Habana,1,771,10.65,14.0,18.17,0.0,2891.25,42.86,,,,,,,0,0
+8845899617fffff,Campo Florido (1),La Habana del Este,La Habana,1,831,11.47,14.0,18.17,12.03,1652.14,0.0,,,,,,,0,1
+8845899619fffff,"La Habana del Este, outer area (16)",La Habana del Este,La Habana,0,55,0.76,14.0,18.17,,,100.0,,,,,,,0,0
+884589961bfffff,"La Habana del Este, outer area (56)",La Habana del Este,La Habana,0,11,0.15,14.0,18.17,,,100.0,,,,,,,0,0
+884589961dfffff,Campo Florido (5),La Habana del Este,La Habana,0,16,0.22,14.0,18.17,,,100.0,,,,,,,0,0
+8845899621fffff,"La Habana del Este, outer area (41)",La Habana del Este,La Habana,0,15,0.21,14.0,18.17,,,100.0,,,,,,,0,0
+8845899623fffff,"La Habana del Este, outer area (34)",La Habana del Este,La Habana,0,20,0.28,14.0,18.17,,,100.0,,,,,,,0,0
+8845899625fffff-008,"La Habana del Este, outer area (103)",La Habana del Este,La Habana,0,1,0.03,14.0,18.17,,,100.0,,,,,,,0,0
+8845899627fffff-008,"La Habana del Este, outer area (88)",La Habana del Este,La Habana,0,3,0.07,14.0,18.17,,,100.0,,,,,,,0,0
+8845899629fffff,"La Habana del Este, outer area (71)",La Habana del Este,La Habana,0,7,0.1,14.0,18.17,,,100.0,,,,,,,0,0
+884589962bfffff,"La Habana del Este, outer area (75)",La Habana del Este,La Habana,0,5,0.07,14.0,18.17,,,100.0,,,,,,,0,0
+8845899631fffff,Tivo Tivo (2),La Habana del Este,La Habana,1,125,1.73,14.0,18.17,,,100.0,,,,,,,0,0
+8845899633fffff,Tivo Tivo (6),La Habana del Este,La Habana,0,7,0.1,14.0,18.17,,,100.0,,,,,,,0,0
+8845899635fffff,Tivo Tivo (4),La Habana del Este,La Habana,0,14,0.19,14.0,18.17,,,100.0,,,,,,,0,0
+8845899637fffff,"La Habana del Este, outer area (83)",La Habana del Este,La Habana,0,4,0.06,14.0,18.17,,,100.0,,,,,,,0,0
+8845899639fffff,Tivo Tivo (3),La Habana del Este,La Habana,0,40,0.55,14.0,18.17,,,100.0,,,,,,,0,0
+884589963bfffff,Tivo Tivo (1),La Habana del Este,La Habana,1,314,4.34,14.0,18.17,,2313.0,28.57,,,,,,,0,0
+884589963dfffff,Tivo Tivo (5),La Habana del Este,La Habana,0,11,0.15,14.0,18.17,,,100.0,,,,,,,0,0
+8845899641fffff,"La Habana del Este, outer area (89)",La Habana del Este,La Habana,0,3,0.04,14.0,18.17,,,100.0,,,,,,,0,0
+8845899643fffff,"La Habana del Este, outer area (76)",La Habana del Este,La Habana,0,5,0.07,14.0,18.17,,,100.0,,,,,,,0,0
+8845899649fffff,"La Habana del Este, outer area (61)",La Habana del Este,La Habana,0,9,0.12,14.0,18.17,,,100.0,,,,,,,0,0
+884589964bfffff,"La Habana del Este, outer area (39)",La Habana del Este,La Habana,0,16,0.22,14.0,18.17,,,100.0,,,,,,,0,0
+884589964dfffff,"La Habana del Este, outer area (48)",La Habana del Este,La Habana,0,12,0.17,14.0,18.17,,,100.0,,,,,,,0,0
+8845899651fffff,"La Habana del Este, outer area (37)",La Habana del Este,La Habana,0,17,0.23,14.0,18.17,,,100.0,,,,,,,0,0
+8845899653fffff,"La Habana del Este, outer area (49)",La Habana del Este,La Habana,0,12,0.17,14.0,18.17,,,100.0,,,,,,,0,0
+8845899655fffff,"La Habana del Este, outer area (13)",La Habana del Este,La Habana,0,66,0.91,14.0,18.17,,,100.0,,,,,,,0,0
+8845899657fffff,"La Habana del Este, outer area (28)",La Habana del Este,La Habana,0,23,0.32,14.0,18.17,,,100.0,,,,,,,0,0
+8845899659fffff,"La Habana del Este, outer area (60)",La Habana del Este,La Habana,0,10,0.14,14.0,18.17,,,100.0,,,,,,,0,0
+884589965bfffff,"La Habana del Este, outer area (57)",La Habana del Este,La Habana,0,11,0.15,14.0,18.17,,,100.0,,,,,,,0,0
+884589965dfffff,"La Habana del Este, outer area (50)",La Habana del Este,La Habana,0,12,0.17,14.0,18.17,,,100.0,,,,,,,0,0
+8845899667fffff-008,"La Habana del Este, outer area (104)",La Habana del Este,La Habana,0,1,0.04,14.0,18.17,,,100.0,,,,,,,0,0
+8845899681fffff,Ampliación de Marbella (3),La Habana del Este,La Habana,1,168,2.32,14.0,18.17,,,100.0,,,,,,,0,0
+8845899683fffff,Ampliación de Marbella (1),La Habana del Este,La Habana,1,1868,25.77,14.0,18.17,0.0,14271.87,57.14,55.5,166,149,197,48,63,0,0
+8845899687fffff,Ampliación de Marbella (4),La Habana del Este,La Habana,0,79,1.09,14.0,18.17,,17900.08,71.43,,,,,,,0,0
+8845899689fffff,"La Habana del Este, outer area (29)",La Habana del Este,La Habana,0,23,0.32,14.0,18.17,,,100.0,,,,,,,0,0
+884589968bfffff,Ampliación de Marbella (2),La Habana del Este,La Habana,1,1087,14.99,14.0,18.17,0.0,,100.0,70.4,122,91,141,77,64,0,0
+884589968dfffff,"La Habana del Este, outer area (92)",La Habana del Este,La Habana,0,2,0.03,14.0,18.17,,,100.0,,,,,,,0,0
+8845899691fffff,Alturas de Boca Ciega,La Habana del Este,La Habana,1,1238,17.07,14.0,18.17,8.08,2845.33,0.0,13.8,373,373,373,4,23,0,1
+8845899693fffff-008,Boca Ciega (2),La Habana del Este,La Habana,0,29,1.21,14.0,18.17,,4268.0,33.33,,,,,,,0,0
+8845899695fffff,Marbella,La Habana del Este,La Habana,1,2162,29.96,14.0,18.17,0.0,3199.37,14.29,26.4,293,206,365,5,48,0,0
+8845899697fffff-008,Boca Ciega (3),La Habana del Este,La Habana,0,0,0.0,14.0,18.17,,,,,,,,,,0,0
+8845899699fffff-007,Alturas de Marbella,Guanabacoa,La Habana,0,1,0.44,16.19,14.63,,,100.0,,,,,,,0,0
+8845899699fffff-008,Alturas de Marbella (2),La Habana del Este,La Habana,0,18,0.26,14.0,18.17,,9958.67,71.43,,,,,,,0,0
+884589969bfffff,Boca Ciega (1),La Habana del Este,La Habana,1,130,1.79,14.0,18.17,,6639.11,57.14,,,,,,,0,0
+884589969dfffff,Alturas de Marbella (1),La Habana del Este,La Habana,1,1021,14.08,14.0,18.17,0.0,9958.67,71.43,45.7,184,179,242,37,55,0,0
+88458996a1fffff,Peñas Altas (2),La Habana del Este,La Habana,1,224,3.09,14.0,18.17,,,100.0,,,,,,,0,0
+88458996a3fffff,Sibarimar (3),La Habana del Este,La Habana,1,1141,15.74,14.0,18.17,0.0,,100.0,72.0,114,86,133,78,66,0,0
+88458996a5fffff,Peñas Altas (3),La Habana del Este,La Habana,0,15,0.21,14.0,18.17,,,100.0,,,,,,,0,0
+88458996a7fffff,Peñas Altas (1),La Habana del Este,La Habana,1,3662,50.54,14.0,18.17,0.0,,100.0,92.3,25,25,35,94,91,1,0
+88458996a9fffff,Guanabo Viejo (3),La Habana del Este,La Habana,0,29,0.4,14.0,18.17,,,100.0,,,,,,,0,0
+88458996abfffff,Sibarimar (4),La Habana del Este,La Habana,0,79,1.09,14.0,18.17,,,100.0,,,,,,,0,0
+88458996adfffff,Guanabo Viejo (1),La Habana del Este,La Habana,1,193,2.66,14.0,18.17,,,100.0,,,,,,,0,0
+88458996b1fffff-008,Guanabo (2),La Habana del Este,La Habana,0,57,3.29,14.0,18.17,,6857.67,0.0,,,,,,,0,0
+88458996b5fffff-008,Sibarimar (2),La Habana del Este,La Habana,1,1580,38.76,14.0,18.17,0.0,,100.0,80.4,69,59,94,85,76,0,0
+88458996b9fffff,Guanabo (1),La Habana del Este,La Habana,1,6801,93.95,14.0,18.17,2.94,5114.31,0.0,19.6,332,330,332,16,23,0,2
+88458996bbfffff-008,Guanabo (3),La Habana del Este,La Habana,0,3,0.33,14.0,18.17,,5114.31,0.0,,,,,,,0,0
+88458996bdfffff,Sibarimar (1),La Habana del Este,La Habana,1,4087,56.39,14.0,18.17,0.0,14368.59,57.14,67.1,140,64,187,49,85,0,0
+88458996c1fffff,"La Habana del Este, outer area (17)",La Habana del Este,La Habana,0,41,0.57,14.0,18.17,,,100.0,,,,,,,0,0
+88458996c3fffff,"La Habana del Este, outer area (105)",La Habana del Este,La Habana,0,1,0.01,14.0,18.17,,,100.0,,,,,,,0,0
+88458996c5fffff,"La Habana del Este, outer area (58)",La Habana del Este,La Habana,0,11,0.15,14.0,18.17,,,100.0,,,,,,,0,0
+88458996c7fffff,"La Habana del Este, outer area (77)",La Habana del Este,La Habana,0,5,0.07,14.0,18.17,,,100.0,,,,,,,0,0
+88458996c9fffff,"La Habana del Este, outer area (9)",La Habana del Este,La Habana,0,84,1.16,14.0,18.17,,,100.0,,,,,,,0,0
+88458996cbfffff,"La Habana del Este, outer area (19)",La Habana del Este,La Habana,0,35,0.48,14.0,18.17,,,100.0,,,,,,,0,0
+88458996cdfffff,"La Habana del Este, outer area (12)",La Habana del Este,La Habana,0,72,0.99,14.0,18.17,,,100.0,,,,,,,0,0
+88458996d1fffff-007,Agromar (1),Guanabacoa,La Habana,0,97,2.76,16.19,14.63,,,100.0,,,,,,,0,0
+88458996d1fffff-008,Jústiz (1),La Habana del Este,La Habana,1,133,3.57,14.0,18.17,,,100.0,,,,,,,0,0
+88458996d3fffff,Agromar (4),Guanabacoa,La Habana,0,3,0.04,16.19,14.63,,,100.0,,,,,,,0,0
+88458996d5fffff,Jústiz (3),La Habana del Este,La Habana,0,8,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+88458996d7fffff-007,Agromar (3),Guanabacoa,La Habana,0,9,0.31,16.19,14.63,,,100.0,,,,,,,0,0
+88458996d7fffff-008,Alturas de Marbella (3),La Habana del Este,La Habana,0,17,0.39,14.0,18.17,,,100.0,,,,,,,0,0
+88458996d9fffff-007,Avenida López (2),Guanabacoa,La Habana,0,8,0.44,16.19,14.63,,,100.0,,,,,,,0,0
+88458996d9fffff-008,Avenida López,La Habana del Este,La Habana,0,29,0.53,14.0,18.17,,,100.0,,,,,,,0,0
+88458996dbfffff,Agromar (2),Guanabacoa,La Habana,0,66,0.91,16.19,14.63,,,100.0,,,,,,,0,0
+88458996ddfffff,Jústiz (2),La Habana del Este,La Habana,0,13,0.18,14.0,18.17,,,100.0,,,,,,,0,0
+88458996e1fffff,"La Habana del Este, outer area (24)",La Habana del Este,La Habana,0,29,0.4,14.0,18.17,,,100.0,,,,,,,0,0
+88458996e3fffff,Guanabo Viejo (5),La Habana del Este,La Habana,0,4,0.06,14.0,18.17,,,100.0,,,,,,,0,0
+88458996e5fffff,"La Habana del Este, outer area (30)",La Habana del Este,La Habana,0,23,0.32,14.0,18.17,,,100.0,,,,,,,0,0
+88458996e7fffff,Guanabo Viejo (2),La Habana del Este,La Habana,0,60,0.83,14.0,18.17,,,100.0,,,,,,,0,0
+88458996e9fffff,"La Habana del Este, outer area (51)",La Habana del Este,La Habana,0,12,0.17,14.0,18.17,,5782.5,71.43,,,,,,,0,0
+88458996ebfffff,"La Habana del Este, outer area (84)",La Habana del Este,La Habana,0,4,0.06,14.0,18.17,,,100.0,,,,,,,0,0
+88458996edfffff,"La Habana del Este, outer area (25)",La Habana del Este,La Habana,0,26,0.36,14.0,18.17,,2891.25,42.86,,,,,,,0,0
+88458d2403fffff,"Arroyo Naranjo, outer area (2)",Arroyo Naranjo,La Habana,1,2311,31.86,16.42,14.03,0.0,,100.0,87.4,40,40,57,90,85,1,0
+88458d2407fffff,"Arroyo Naranjo, outer area (11)",Arroyo Naranjo,La Habana,1,830,11.44,16.42,14.03,0.0,,100.0,,,,,,,0,0
+88458d2411fffff,Managua (1),Arroyo Naranjo,La Habana,1,6575,90.61,16.42,14.03,1.52,13267.57,0.0,34.4,238,214,244,45,23,0,1
+88458d2413fffff,Managua (2),Arroyo Naranjo,La Habana,1,4226,58.23,16.42,14.03,0.0,13267.57,0.0,34.3,240,215,245,45,23,0,0
+88458d2415fffff,Managua (3),Arroyo Naranjo,La Habana,1,3780,52.1,16.42,14.03,0.0,46436.5,71.43,78.2,82,52,119,69,87,0,0
+88458d2417fffff,Managua (6),Arroyo Naranjo,La Habana,1,300,4.13,16.42,14.03,,23218.25,42.86,,,,,,,0,0
+88458d2419fffff,Managua (5),Arroyo Naranjo,La Habana,1,394,5.43,16.42,14.03,,92873.0,85.71,,,,,,,0,0
+88458d241bfffff,Managua (4),Arroyo Naranjo,La Habana,1,799,11.01,16.42,14.03,0.0,18574.6,28.57,,,,,,,0,0
+88458d241dfffff,"Arroyo Naranjo, outer area (13)",Arroyo Naranjo,La Habana,1,578,7.97,16.42,14.03,0.0,,100.0,,,,,,,0,0
+88458d2421fffff-001,"Arroyo Naranjo, outer area (41)",Arroyo Naranjo,La Habana,0,19,1.93,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2423fffff-001,"Arroyo Naranjo, outer area (52)",Arroyo Naranjo,La Habana,0,0,0.0,16.42,14.03,,,,,,,,,,0,0
+88458d2429fffff-001,"Arroyo Naranjo, outer area (43)",Arroyo Naranjo,La Habana,0,10,3.15,16.42,14.03,,,100.0,,,,,,,0,0
+88458d242bfffff,"Arroyo Naranjo, outer area (16)",Arroyo Naranjo,La Habana,1,468,6.47,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2431fffff-001,"Arroyo Naranjo, outer area (3)",Arroyo Naranjo,La Habana,1,2034,34.36,16.42,14.03,0.0,,100.0,85.3,47,45,68,89,82,1,0
+88458d2431fffff-005,"Cotorro, outer area (7)",Cotorro,La Habana,1,473,36.91,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2433fffff-001,"Arroyo Naranjo, outer area (14)",Arroyo Naranjo,La Habana,1,476,13.44,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2433fffff-005,"Cotorro, outer area (6)",Cotorro,La Habana,1,536,14.44,16.53,14.23,0.0,,100.0,,,,,,,0,0
+88458d2435fffff-005,"Cotorro, outer area (9)",Cotorro,La Habana,1,425,11.24,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2437fffff,"Cotorro, outer area (5)",Cotorro,La Habana,1,582,8.02,16.53,14.23,0.0,,100.0,,,,,,,0,0
+88458d2439fffff,"Arroyo Naranjo, outer area (1)",Arroyo Naranjo,La Habana,1,2497,34.42,16.42,14.03,0.0,,100.0,88.3,38,38,53,90,86,1,0
+88458d243bfffff,"Arroyo Naranjo, outer area (15)",Arroyo Naranjo,La Habana,1,471,6.49,16.42,14.03,,,100.0,,,,,,,0,0
+88458d243dfffff-001,"Arroyo Naranjo, outer area (17)",Arroyo Naranjo,La Habana,1,465,6.67,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2453fffff-001,"Arroyo Naranjo, outer area (44)",Arroyo Naranjo,La Habana,0,7,1.6,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2457fffff-001,"Arroyo Naranjo, outer area (47)",Arroyo Naranjo,La Habana,0,5,0.14,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2481fffff-001,Las Guásimas (1),Arroyo Naranjo,La Habana,1,6973,102.9,16.42,14.03,1.43,10464.43,0.0,31.1,263,239,264,39,23,0,1
+88458d2481fffff-005,Las Guásimas (3),Cotorro,La Habana,1,535,110.56,16.53,14.23,0.0,10464.43,0.0,,,,,,,0,0
+88458d2483fffff-001,Las Guásimas (5),Arroyo Naranjo,La Habana,1,491,11.27,16.42,14.03,,13080.54,20.0,,,,,,,0,0
+88458d2483fffff-005,Las Guásimas (4),Cotorro,La Habana,1,352,12.12,16.53,14.23,,20928.86,50.0,,,,,,,0,0
+88458d2485fffff-001,Las Guásimas (6),Arroyo Naranjo,La Habana,1,140,8.86,16.42,14.03,,20928.86,50.0,,,,,,,0,0
+88458d2485fffff-005,Las Guásimas (2),Cotorro,La Habana,1,541,9.53,16.53,14.23,0.0,52322.14,80.0,,,,,,,0,0
+88458d2487fffff,Las Guásimas (1),Cotorro,La Habana,1,869,11.97,16.53,14.23,0.0,14650.2,28.57,,,,,,,0,0
+88458d2489fffff,Las Guásimas (3),Arroyo Naranjo,La Habana,1,1577,21.72,16.42,14.03,0.0,73251.0,85.71,71.4,117,113,119,72,71,0,0
+88458d248bfffff,Las Guásimas (4),Arroyo Naranjo,La Habana,1,1358,18.7,16.42,14.03,0.0,18312.75,42.86,55.2,169,161,180,57,53,0,0
+88458d248dfffff,Las Guásimas (2),Arroyo Naranjo,La Habana,1,2056,28.32,16.42,14.03,0.0,36625.5,71.43,69.7,125,109,134,66,73,0,0
+88458d2491fffff,"Arroyo Naranjo, outer area (24)",Arroyo Naranjo,La Habana,1,158,2.18,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2493fffff,"Arroyo Naranjo, outer area (53)",Arroyo Naranjo,La Habana,0,0,0.0,16.42,14.03,,,,,,,,,,0,0
+88458d2495fffff-001,"Arroyo Naranjo, outer area (33)",Arroyo Naranjo,La Habana,0,51,1.86,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2495fffff-005,"Cotorro, outer area (28)",Cotorro,La Habana,0,89,1.97,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2497fffff-001,"Arroyo Naranjo, outer area (25)",Arroyo Naranjo,La Habana,1,158,6.04,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2497fffff-005,"Cotorro, outer area (16)",Cotorro,La Habana,1,301,6.48,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2499fffff,"Arroyo Naranjo, outer area (29)",Arroyo Naranjo,La Habana,0,98,1.35,16.42,14.03,,,100.0,,,,,,,0,0
+88458d249bfffff,"Arroyo Naranjo, outer area (34)",Arroyo Naranjo,La Habana,0,36,0.5,16.42,14.03,,,100.0,,,,,,,0,0
+88458d249dfffff,"Arroyo Naranjo, outer area (20)",Arroyo Naranjo,La Habana,1,299,4.12,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24a1fffff,"Cotorro, outer area (53)",Cotorro,La Habana,0,4,0.06,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24a3fffff,"Cotorro, outer area (49)",Cotorro,La Habana,0,11,0.15,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24a5fffff,"Cotorro, outer area (58)",Cotorro,La Habana,0,2,0.03,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24a7fffff,"Cotorro, outer area (15)",Cotorro,La Habana,1,305,4.2,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24a9fffff,"Cotorro, outer area (3)",Cotorro,La Habana,1,798,10.99,16.53,14.23,0.0,,100.0,,,,,,,0,0
+88458d24abfffff,"Cotorro, outer area (47)",Cotorro,La Habana,0,17,0.23,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24b1fffff,"Cotorro, outer area (19)",Cotorro,La Habana,1,214,2.95,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24b3fffff,"Cotorro, outer area (27)",Cotorro,La Habana,1,106,1.46,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24b5fffff,"Cotorro, outer area (48)",Cotorro,La Habana,0,13,0.18,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24b7fffff,"Cotorro, outer area (42)",Cotorro,La Habana,0,26,0.36,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24b9fffff,"Cotorro, outer area (26)",Cotorro,La Habana,1,108,1.49,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24bbfffff,"Cotorro, outer area (46)",Cotorro,La Habana,0,19,0.26,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24bdfffff,"Cotorro, outer area (14)",Cotorro,La Habana,1,324,4.46,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24c1fffff,"Arroyo Naranjo, outer area (48)",Arroyo Naranjo,La Habana,0,5,0.07,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24c3fffff,"Arroyo Naranjo, outer area (37)",Arroyo Naranjo,La Habana,0,25,0.34,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24c5fffff,"Arroyo Naranjo, outer area (22)",Arroyo Naranjo,La Habana,1,210,2.89,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24c7fffff,"Arroyo Naranjo, outer area (7)",Arroyo Naranjo,La Habana,1,1565,21.56,16.42,14.03,0.0,,100.0,79.8,72,61,97,85,75,0,0
+88458d24c9fffff,Reparto Frank País (3),Arroyo Naranjo,La Habana,1,1588,21.87,16.42,14.03,0.0,,100.0,80.7,68,58,93,85,76,0,0
+88458d24cbfffff,"Arroyo Naranjo, outer area (10)",Arroyo Naranjo,La Habana,1,1335,18.39,16.42,14.03,0.0,,100.0,75.9,92,73,114,81,70,0,0
+88458d24cdfffff,Reparto Frank País (1),Arroyo Naranjo,La Habana,1,4117,56.72,16.42,14.03,0.0,92873.0,85.71,81.6,64,41,105,73,90,0,0
+88458d24d1fffff,"Arroyo Naranjo, outer area (6)",Arroyo Naranjo,La Habana,1,1670,22.99,16.42,14.03,0.0,,100.0,81.8,62,54,87,86,77,0,0
+88458d24d3fffff,"Arroyo Naranjo, outer area (26)",Arroyo Naranjo,La Habana,1,121,1.67,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24d5fffff,"Arroyo Naranjo, outer area (9)",Arroyo Naranjo,La Habana,1,1409,19.4,16.42,14.03,0.0,,100.0,77.2,86,70,108,82,72,0,0
+88458d24d7fffff,"Arroyo Naranjo, outer area (8)",Arroyo Naranjo,La Habana,1,1481,20.39,16.42,14.03,0.0,,100.0,78.5,80,66,103,83,74,0,0
+88458d24d9fffff-002,"Boyeros, outer area (34)",Boyeros,La Habana,0,17,4.68,15.59,14.88,,,100.0,,,,,,,0,0
+88458d24d9fffff-001,"Arroyo Naranjo, outer area (21)",Arroyo Naranjo,La Habana,1,236,3.42,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24dbfffff,"Arroyo Naranjo, outer area (4)",Arroyo Naranjo,La Habana,1,1857,25.56,16.42,14.03,0.0,,100.0,83.6,54,49,77,88,80,1,0
+88458d24ddfffff,"Arroyo Naranjo, outer area (31)",Arroyo Naranjo,La Habana,0,77,1.06,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24e1fffff-001,"Arroyo Naranjo, outer area (32)",Arroyo Naranjo,La Habana,0,60,0.89,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24e1fffff-005,"Cotorro, outer area (54)",Cotorro,La Habana,0,4,0.83,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24e3fffff-001,"Arroyo Naranjo, outer area (28)",Arroyo Naranjo,La Habana,1,109,2.43,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24e3fffff-005,"Cotorro, outer area (30)",Cotorro,La Habana,0,72,2.59,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24e7fffff,"Cotorro, outer area (29)",Cotorro,La Habana,0,77,1.06,16.53,14.23,,,100.0,,,,,,,0,0
+88458d24e9fffff,"Arroyo Naranjo, outer area (27)",Arroyo Naranjo,La Habana,1,110,1.52,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24ebfffff,"Arroyo Naranjo, outer area (19)",Arroyo Naranjo,La Habana,1,340,4.68,16.42,14.03,,,100.0,,,,,,,0,0
+88458d24edfffff,"Arroyo Naranjo, outer area (50)",Arroyo Naranjo,La Habana,0,2,0.03,16.42,14.03,,,100.0,,,,,,,0,0
+88458d2581fffff,"Cotorro, outer area (55)",Cotorro,La Habana,0,4,0.06,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2585fffff,"Cotorro, outer area (56)",Cotorro,La Habana,0,4,0.06,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2587fffff,"Cotorro, outer area (32)",Cotorro,La Habana,0,60,0.83,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2589fffff,"Cotorro, outer area (59)",Cotorro,La Habana,0,2,0.03,16.53,14.23,,,100.0,,,,,,,0,0
+88458d258bfffff,"Cotorro, outer area (22)",Cotorro,La Habana,1,178,2.45,16.53,14.23,,,100.0,,,,,,,0,0
+88458d258dfffff,"Cotorro, outer area (41)",Cotorro,La Habana,0,27,0.37,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2591fffff,UM 1024 (2),Cotorro,La Habana,1,215,2.96,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2593fffff,Hatuey (1),Cotorro,La Habana,1,180,2.48,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2595fffff,UM 1024 (1),Cotorro,La Habana,1,1008,13.9,16.53,14.23,0.0,,100.0,67.1,141,106,155,74,60,0,0
+88458d2597fffff,Santa Ana (1),Cotorro,La Habana,1,3122,43.03,16.53,14.23,0.0,,100.0,91.1,29,29,42,93,89,1,0
+88458d2599fffff,UM 1024 (4),Cotorro,La Habana,0,7,0.1,16.53,14.23,,,100.0,,,,,,,0,0
+88458d259bfffff,Santa Ana (2),Cotorro,La Habana,0,52,0.72,16.53,14.23,,,100.0,,,,,,,0,0
+88458d259dfffff,UM 1024 (3),Cotorro,La Habana,1,173,2.38,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25a1fffff-005,Cuatro Caminos (2),Cotorro,La Habana,1,203,16.67,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25a9fffff,Cuatro Caminos (3),Cotorro,La Habana,0,92,1.27,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25abfffff-005,"Cotorro, outer area (12)",Cotorro,La Habana,1,391,6.61,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25adfffff-005,Cuatro Caminos (1),Cotorro,La Habana,1,2708,49.39,16.53,14.23,0.0,,100.0,89.4,35,35,49,91,88,1,0
+88458d25b1fffff,Loma de Tierra (3),Cotorro,La Habana,1,391,5.39,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25b3fffff,Alberro (2),Cotorro,La Habana,1,864,11.91,16.53,14.23,0.0,,100.0,,,,,,,0,0
+88458d25b5fffff-005,"Cotorro, outer area (51)",Cotorro,La Habana,0,9,0.58,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25b7fffff-005,"Cotorro, outer area (4)",Cotorro,La Habana,1,636,12.15,16.53,14.23,0.0,,100.0,,,,,,,0,0
+88458d25b9fffff,Loma de Tierra (2),Cotorro,La Habana,1,1434,19.77,16.53,14.23,0.0,,100.0,77.7,84,68,105,83,73,0,0
+88458d25bbfffff,Loma de Tierra (1),Cotorro,La Habana,1,4043,55.74,16.53,14.23,0.0,,100.0,93.4,22,22,30,95,92,1,0
+88458d25bdfffff-005,"Cotorro, outer area (21)",Cotorro,La Habana,1,195,3.11,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25c1fffff,"Cotorro, outer area (13)",Cotorro,La Habana,1,333,4.59,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25c3fffff,"Cotorro, outer area (18)",Cotorro,La Habana,1,279,3.85,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25c5fffff-005,"Cotorro, outer area (11)",Cotorro,La Habana,1,409,7.28,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25c7fffff,"Cotorro, outer area (25)",Cotorro,La Habana,1,110,1.52,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25c9fffff-005,"Cotorro, outer area (45)",Cotorro,La Habana,0,21,0.74,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25cbfffff,"Cotorro, outer area (17)",Cotorro,La Habana,1,285,3.93,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25cdfffff-005,"Cotorro, outer area (50)",Cotorro,La Habana,0,11,0.93,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25d1fffff,"Cotorro, outer area (60)",Cotorro,La Habana,0,2,0.03,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25d3fffff,"Cotorro, outer area (61)",Cotorro,La Habana,0,1,0.01,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25d5fffff,"Cotorro, outer area (8)",Cotorro,La Habana,1,432,5.96,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25d7fffff,"Cotorro, outer area (44)",Cotorro,La Habana,0,22,0.3,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25d9fffff,"Cotorro, outer area (20)",Cotorro,La Habana,1,205,2.83,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25dbfffff,"Cotorro, outer area (37)",Cotorro,La Habana,0,44,0.61,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25ddfffff,"Cotorro, outer area (34)",Cotorro,La Habana,0,53,0.73,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25e1fffff-005,La Portada (4),Cotorro,La Habana,0,63,2.1,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25e3fffff,La Portada (1),Cotorro,La Habana,1,697,9.61,16.53,14.23,0.0,,100.0,,,,,,,0,0
+88458d25e7fffff-005,La Portada (2),Cotorro,La Habana,1,171,4.58,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25e9fffff-005,"Cotorro, outer area (35)",Cotorro,La Habana,0,48,5.16,16.53,14.23,,,100.0,,,,,,,0,0
+88458d25ebfffff,La Portada (3),Cotorro,La Habana,1,158,2.18,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2681fffff-002,"Boyeros, outer area (27)",Boyeros,La Habana,0,37,1.25,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2683fffff,"Boyeros, outer area (52)",Boyeros,La Habana,0,6,0.08,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2687fffff-002,"Boyeros, outer area (9)",Boyeros,La Habana,1,170,2.54,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2687fffff-001,"Arroyo Naranjo, outer area (46)",Arroyo Naranjo,La Habana,0,6,1.9,16.42,14.03,,,100.0,,,,,,,0,0
+88458d268bfffff-002,"Boyeros, outer area (40)",Boyeros,La Habana,0,11,0.48,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2691fffff,Naroca (1),Boyeros,La Habana,1,544,7.49,15.59,14.88,0.0,,100.0,,,,,,,0,0
+88458d2693fffff,Naroca (5),Boyeros,La Habana,0,3,0.04,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2695fffff,Villena Revolución (1),Boyeros,La Habana,1,316,4.35,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2697fffff,Villena Revolución (4),Boyeros,La Habana,0,9,0.12,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2699fffff-002,Naroca (4),Boyeros,La Habana,0,87,1.99,15.59,14.88,,,100.0,,,,,,,0,0
+88458d269bfffff,Naroca (2),Boyeros,La Habana,1,342,4.71,15.59,14.88,,,100.0,,,,,,,0,0
+88458d269dfffff,Naroca (3),Boyeros,La Habana,1,102,1.41,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26a1fffff-001,Loma Blanca (5),Arroyo Naranjo,La Habana,0,5,0.19,16.42,14.03,,,100.0,,,,,,,0,0
+88458d26a3fffff,Loma Blanca (1),Arroyo Naranjo,La Habana,0,85,1.17,16.42,14.03,,,100.0,,,,,,,0,0
+88458d26a5fffff-001,Loma Blanca (2),Arroyo Naranjo,La Habana,0,72,1.57,16.42,14.03,,,100.0,,,,,,,0,0
+88458d26a7fffff,Reparto Frank País (2),Arroyo Naranjo,La Habana,1,1601,22.06,16.42,14.03,0.0,,100.0,81.1,67,57,92,86,77,0,0
+88458d26abfffff-001,Loma Blanca (4),Arroyo Naranjo,La Habana,0,10,0.26,16.42,14.03,,,100.0,,,,,,,0,0
+88458d26b1fffff,"Boyeros, outer area (56)",Boyeros,La Habana,0,3,0.04,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26b3fffff,"Boyeros, outer area (57)",Boyeros,La Habana,0,3,0.04,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26b5fffff-002,"Boyeros, outer area (63)",Boyeros,La Habana,0,1,0.16,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26b5fffff-001,Reparto Frank País (4),Arroyo Naranjo,La Habana,0,2,0.03,16.42,14.03,,,100.0,,,,,,,0,0
+88458d26b7fffff-002,"Boyeros, outer area (64)",Boyeros,La Habana,0,0,0.0,15.59,14.88,,,,,,,,,,0,0
+88458d26b7fffff-001,"Arroyo Naranjo, outer area (54)",Arroyo Naranjo,La Habana,0,0,0.0,16.42,14.03,,,,,,,,,,0,0
+88458d26b9fffff,Villena Revolución (3),Boyeros,La Habana,0,24,0.33,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26bbfffff,Villena Revolución (2),Boyeros,La Habana,0,26,0.36,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26bdfffff-002,"Boyeros, outer area (14)",Boyeros,La Habana,0,89,2.52,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26bdfffff-001,Loma Blanca (3),Arroyo Naranjo,La Habana,0,69,1.85,16.42,14.03,,,100.0,,,,,,,0,0
+88458d26d1fffff-002,"Boyeros, outer area (60)",Boyeros,La Habana,0,2,0.45,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26d3fffff-002,"Boyeros, outer area (44)",Boyeros,La Habana,0,7,0.35,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26d9fffff-002,"Boyeros, outer area (39)",Boyeros,La Habana,0,12,0.32,15.59,14.88,,,100.0,,,,,,,0,0
+88458d26dbfffff,Tirabeque (5),Boyeros,La Habana,0,28,0.39,15.59,14.88,,,100.0,,,,,,,0,0
+88458d2c99fffff-007,"Guanabacoa, outer area (93)",Guanabacoa,La Habana,0,1,0.08,16.19,14.63,,,100.0,,,,,,,0,0
+88458d2c9bfffff,"Guanabacoa, outer area (74)",Guanabacoa,La Habana,0,3,0.04,16.19,14.63,,,100.0,,,,,,,0,0
+88458d2ca1fffff-008,"La Habana del Este, outer area (106)",La Habana del Este,La Habana,0,1,0.16,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2ca3fffff-008,"La Habana del Este, outer area (78)",La Habana del Este,La Habana,0,5,0.1,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2ca5fffff-008,"La Habana del Este, outer area (42)",La Habana del Este,La Habana,0,15,0.36,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2ca7fffff,"La Habana del Este, outer area (52)",La Habana del Este,La Habana,0,12,0.17,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2cb7fffff,"La Habana del Este, outer area (107)",La Habana del Este,La Habana,0,1,0.01,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2d93fffff-008,"La Habana del Este, outer area (108)",La Habana del Este,La Habana,0,1,0.02,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2d99fffff,"La Habana del Este, outer area (93)",La Habana del Este,La Habana,0,2,0.03,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2d9bfffff,"La Habana del Este, outer area (67)",La Habana del Este,La Habana,0,8,0.11,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2d9dfffff-008,"La Habana del Este, outer area (109)",La Habana del Este,La Habana,0,1,0.02,14.0,18.17,,,100.0,,,,,,,0,0
+88458d2dd3fffff-008,"La Habana del Este, outer area (112)",La Habana del Este,La Habana,0,0,0.0,14.0,18.17,,,,,,,,,,0,0
+88458d2dd7fffff-008,"La Habana del Este, outer area (113)",La Habana del Este,La Habana,0,0,0.0,14.0,18.17,,,,,,,,,,0,0
+88458d2ed1fffff-005,"Cotorro, outer area (57)",Cotorro,La Habana,0,3,1.74,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2ed3fffff-005,Cuatro Caminos (4),Cotorro,La Habana,0,66,4.06,16.53,14.23,,,100.0,,,,,,,0,0
+88458d2edbfffff-005,Cuatro Caminos (5),Cotorro,La Habana,0,26,2.36,16.53,14.23,,,100.0,,,,,,,0,0
