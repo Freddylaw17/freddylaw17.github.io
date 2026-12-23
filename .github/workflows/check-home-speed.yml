@@ -1,0 +1,24 @@
+name: Home page speed budget
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'previews/**', 'favicon.*', 'tests/home_lighthouse.js', '.github/workflows/check-home-speed.yml']
+  pull_request:
+    paths: ['index.html', 'previews/**', 'favicon.*', 'tests/home_lighthouse.js', '.github/workflows/check-home-speed.yml']
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Lighthouse
+        run: npm install --no-save lighthouse@12
+      - name: Performance >= 0.90, accessibility, best practices and SEO at 100, first load under 900 KB
+        run: node tests/home_lighthouse.js

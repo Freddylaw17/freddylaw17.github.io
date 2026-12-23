@@ -131,6 +131,22 @@ are (in the intro, the notes or the meta descriptions) or lists the cities in a 
 new cities keep arriving.
 
 Freddy confirmed on 23 Dec 2026 to keep this order (most churches per 10,000 residents first).
+
+Generated parts (never edit by hand): `python3 tools/home_build.py` puts the cards in rank order and
+adds to each card its **coverage grade** and country from `tools/home_cities.json`, draws the world
+overview map (dots coloured by grade; land outline Natural Earth via `tools/world_land.json`), writes the
+search box and coverage filter, the "Last updated" date (newest `dateModified` among this repository's
+card maps), the JSON-LD list of maps, `/methods/` (every city with grade, basis, residents and notes) and
+`/changelog/` (from git history). Coverage grades, set from what each map itself reports:
+- `broad`: official, charity or denominational registers plus open maps, cross-checked, no large known gap;
+- `partial`: mainly open maps and directories; the map names groups often missing;
+- `low`: the map says most churches are not yet on any public list;
+- `public`: only public, recognised church buildings, because of law or safety (also: no analytics).
+To add a city: paste its card (any place) between `<!-- cards:start -->` and `<!-- cards:end -->`, add it
+to `tools/home_cities.json`, then run `python3 tools/home_webp.py <city>`, `python3 tools/home_build.py`
+and `python3 tools/analytics.py`. `check-home.yml` runs `home_build.py --check`;
+`check-home-speed.yml` runs `tests/home_lighthouse.js` (Lighthouse mobile and desktop: performance
+at least 0.90, accessibility, best practices and SEO 100, first load under 900 KB).
 The line under the intro says "Last updated <date>" (update it when a map changes), the ODbL licence and a
 link to /privacy/; the head links /favicon.svg.
 
@@ -152,6 +168,8 @@ or rebuilding any page; never paste a Google tag by hand):
 - Maps graded `"coverage": "public"` in `tools/home_cities.json` (only public, recognised church buildings,
   because of law or safety) load **no analytics at all**. They keep a local `gtag()` that only fills an
   in-page array, so the maps' own usage-event code still runs and sends nothing.
+- Page builders that write their own HTML (`tokyo/tools/build_pages.py`, `tools/ukevents_build.py`)
+  import `TRACK` from `tools/analytics.py` instead of keeping a copy of the tag.
 - Every home-page city must be in `tools/home_cities.json` (country, region, lat, lon, coverage), and
   /privacy/ must name exactly the maps that load no analytics.
 

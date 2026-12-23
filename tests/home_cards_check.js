@@ -13,7 +13,8 @@ const text=s=>s.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
 const cjk=html.match(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\uf900-\ufaff]/);
 if(cjk)fail('','non-English script on the home page: '+cjk[0]);
 
-const grid=html.slice(html.indexOf('<div class="grid">'),html.indexOf('<details id="counts">')).replace(/<\/div>\s*$/,'');
+const gridEnd=html.includes('<!-- cards:end -->')?html.indexOf('<!-- cards:end -->'):html.indexOf('<details id="counts">');
+const grid=html.slice(html.indexOf('<div class="grid">'),gridEnd).replace(/<\/div>\s*$/,'');
 const cards=grid.split(/(?=<a class="card)/).slice(1);
 if(cards.length<2)fail('','fewer than two city cards found');
 const rates=[];
