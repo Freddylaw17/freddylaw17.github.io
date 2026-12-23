@@ -1,0 +1,38 @@
+name: UK events nightly sync
+# Every morning: download the published CSV of the sheet's "Public" tab (ukevents/config.json csv_url),
+# screen every row, rebuild ukevents/ and publish if anything changed. Rows that fail screening are left
+# out and listed in ukevents/data/report.json; a sheet that suddenly loses most rows stops the run.
+# Does nothing until csv_url is set. Run by hand from the Actions tab with "Run workflow".
+on:
+  schedule:
+    - cron: '20 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ukevents-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Is the sheet connected?
+        id: cfg
+        run: echo "url=$(python3 -c "import json;print(json.load(open('ukevents/config.json')).get('csv_url',''))")" >> "$GITHUB_OUTPUT"
+      - name: Rebuild from the sheet
+        if: steps.cfg.outputs.url != ''
+        run: python3 tools/ukevents_build.py --fetch
+      - name: Check before publishing
+        if: steps.cfg.outputs.url != ''
+        run: SKIP_BROWSER=1 node tests/ukevents_check.js
+      - name: Publish if changed
+        if: steps.cfg.outputs.url != ''
+        run: |
+          git add -A ukevents
+          if git diff --cached --quiet -- ukevents/data/public.csv; then echo "Sheet unchanged"; exit 0; fi
+          git config user.name "churchmaps-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "UK events: nightly update from the sheet"
+          git push
