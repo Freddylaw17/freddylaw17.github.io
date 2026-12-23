@@ -3,7 +3,7 @@
 //   no phone numbers or e-mail addresses in the data, every church has at least two source links,
 //   only the hand-checked, officially open church buildings are shown (never a former church, a private gathering or
 //   a house church), only the allowed church families are used, no service times are shown,
-//   and area residents add up to the WorldPop 2025 total.
+//   and area residents add up to the WorldPop 2025 total. The French page /tunis/fr/ gets the same checks.
 // Run from the repository root:  node tests/tunis_check.js   (needs: npm i --no-save playwright@1)
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
 const ROOT=path.join(__dirname,'..');
@@ -47,5 +47,25 @@ srv.listen(0,'127.0.0.1',async()=>{const base='http://127.0.0.1:'+srv.address().
   const ev=await p.evaluate(()=>(window.dataLayer||[]).filter(a=>a[0]==='event').map(a=>a[1]));
   for(const e of ['search','select_content','export_image','share'])ok(ev.includes(e),'usage event "'+e+'" is sent');
   ok(!errs.length,'no JavaScript error'+(errs.length?': '+errs[0]:''));
+  // French page /tunis/fr/: same safety rules, French text, and a language button that keeps the map view
+  const f=await b.newPage({viewport:{width:1366,height:860}});const ferrs=[];f.on('pageerror',e=>ferrs.push(e.message));
+  await f.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+  await f.goto(base+'/tunis/fr/',{waitUntil:'load'});await f.waitForTimeout(2500);
+  ok((await f.$eval('html',h=>h.lang))==='fr','French page has lang="fr"');
+  const fd=await f.evaluate(()=>({txt:JSON.stringify(D.cong.map(c=>[c.n,c.a,c.t,c.w,c.note,c.src])),fams:[...new Set(D.cong.map(c=>c.g))].sort().join(''),
+    ok:D.cong.map(c=>c.id+'@'+c.la.toFixed(3)+','+c.lo.toFixed(3)).sort().join(' '),pop:NT.reduce((s,n)=>s+n.m.pop[0],0)}));
+  ok(fd.ok===d.ok,'French page shows exactly the same eight church buildings');
+  ok(/^[ACOP]+$/.test(fd.fams),'French page: only Catholic, Anglican, Reformed and Orthodox churches');
+  ok(!/\+?216[\s-]?\d|\b0\d[\s-]?\d{3}[\s-]?\d{4}\b|@[a-z0-9-]+\.[a-z]/i.test(fd.txt),'French page: no phone numbers or e-mail addresses');
+  ok(!/\b\d{1,2}\s?(h|:)\s?\d{2}\b|\b\d{1,2}\s?(am|pm)\b/i.test(fd.txt),'French page: no service times');
+  ok(!/house church|home group|convert|maison|[ée]glise de maison|acropolium|aouina|m[ée]grine|maxula|zmerli/i.test(fd.txt),'French page: no private gatherings or former churches');
+  ok(Math.abs(fd.pop-2995866)<10,'French page: area residents add up to 2,995,866');
+  ok(/Liste complète des églises/.test(await f.content()),'French page text is in French');
+  await f.evaluate(()=>openCong(D.cong[1],true));await f.waitForTimeout(600);const fh=await f.evaluate(()=>location.hash);
+  const lh=await f.evaluate(()=>{const a=document.getElementById('langsw');a.onclick.call(a);return a.getAttribute('href')});
+  ok(fh.length>1&&lh==='../'+fh,'language button to English keeps the map view ('+lh+')');
+  const eh=await p.evaluate(()=>{const a=document.getElementById('langsw');a.onclick.call(a);return a.getAttribute('href')});
+  ok(/^fr\/#./.test(eh)&&eh.slice(3)===(await p.evaluate(()=>location.hash)),'language button to French keeps the map view ('+eh+')');
+  ok(!ferrs.length,'French page: no JavaScript error'+(ferrs.length?': '+ferrs[0]:''));
  }catch(e){ok(false,'check stopped: '+e.message.split('\n')[0])}
  await b.close();srv.close();console.log(fails?fails+' FAILED':'PASS tunis_check');process.exit(fails?1:0)});
