@@ -71,6 +71,7 @@ const CITIES={
  'ho-chi-minh-city':{page:'ho-chi-minh-city/',name:'Ho Chi Minh City',size:52,areas:'168 wards and communes',legend:'Church Presence Gap Index',attr:'WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[10.35,105.95],[11.35,107.6]]},
  tehran:{page:'tehran/',name:'Tehran',areas:'374 neighbourhoods',legend:'Distance to a church',attr:'WorldPop · Wikidata · © OpenStreetMap contributors',bounds:[[35.55,50.98],[35.85,51.62]]},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
+ sanaa:{page:'sanaa/',name:'Sana’a',areas:'473 areas · 10 districts',legend:'Residents per km²',dot:n=>'0 public churches',attr:'Yemen Population Taskforce 2025 · OCHA · WorldPop · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
 async function grab(page,cfg){
