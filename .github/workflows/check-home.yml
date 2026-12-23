@@ -5,13 +5,16 @@ on:
     paths:
       - 'index.html'
       - 'previews/**'
+      - 'tokyo/preview*'
       - 'tests/home_cards_check.js'
+      - 'tools/home_webp.py'
       - '.github/workflows/check-home.yml'
   pull_request:
     paths:
       - 'index.html'
       - 'previews/**'
       - 'tests/home_cards_check.js'
+      - 'tools/home_webp.py'
       - '.github/workflows/check-home.yml'
 permissions:
   contents: read

@@ -23,13 +23,21 @@ for(const c of cards){
   if(!name){fail(id,'missing <h2> city name');continue}
   if(!/^<a class="card" href="\/[a-z-]+\/(?:[a-z]{2}\/)?"/.test(c))fail(id,'card must be <a class="card" href="/city/"> (no "wide" or other variants), linking to the English main address');
   if(!/<\/div>\s*<\/div>\s*<\/a>\s*$/.test(c.trim()))fail(id,'card markup is not closed with </div></div></a>');
-  // 1. Preview panel: a 1200 x 630 PNG drawn in the London style (tools/make_home_previews.js or the city's own tool)
-  const img=c.match(/<img src="([^"?]+)(?:\?[^"]*)?" width="1200" height="630" alt="([^"]+)">/);
-  if(!img)fail(id,'needs <img src="previews/<city>.png" width="1200" height="630" alt="..."> as the first element');
+  // 1. Preview panel: a 1200 x 630 PNG drawn in the London style (tools/make_home_previews.js or the city's own tool),
+  //    shown through <picture> with WebP copies and lazy loading (python3 tools/home_webp.py <city> writes both).
+  const img=c.match(/<picture><source type="image\/webp" srcset="([^" ]+) 800w, ([^" ]+) 1200w" sizes="[^"]+"><img src="([^"?]+)(?:\?[^"]*)?" width="1200" height="630" alt="([^"]+)"( fetchpriority="high"| loading="lazy")? decoding="async"><\/picture>/);
+  if(!img)fail(id,'needs <picture> with WebP sources around <img src="previews/<city>.png" width="1200" height="630" alt="...">: run python3 tools/home_webp.py <city>');
   else{
-    const f=path.join(ROOT,img[1].replace(/^\//,''));
-    if(!fs.existsSync(f))fail(id,'preview image not found: '+img[1]);
-    else{const b=fs.readFileSync(f);if(b.readUInt32BE(16)!==1200||b.readUInt32BE(20)!==630)fail(id,'preview image is not 1200 x 630: '+img[1])}
+    const f=path.join(ROOT,img[3].replace(/^\//,''));
+    if(!fs.existsSync(f))fail(id,'preview image not found: '+img[3]);
+    else{const b=fs.readFileSync(f);if(b.readUInt32BE(16)!==1200||b.readUInt32BE(20)!==630)fail(id,'preview image is not 1200 x 630: '+img[3])}
+    const base='/'+img[3].replace(/^\//,'').replace(/\.png$/,'');
+    if(img[1]!==base+'-800.webp'||img[2]!==base+'.webp')fail(id,'WebP sources must be '+base+'-800.webp and '+base+'.webp');
+    for(const w of [img[1],img[2]]){const wf=path.join(ROOT,w.replace(/^\//,''));
+      if(!fs.existsSync(wf)||fs.readFileSync(wf).toString('latin1',8,12)!=='WEBP')fail(id,'WebP preview missing: '+w+' (run python3 tools/home_webp.py '+id.toLowerCase()+')');
+      else if(fs.statSync(wf).mtimeMs+5e3<fs.statSync(f).mtimeMs&&!process.env.CI)fail(id,w+' is older than its PNG: run python3 tools/home_webp.py')}
+    const n=cards.indexOf(c),want=n===0?' fetchpriority="high"':(n===1?undefined:' loading="lazy"');
+    if(img[5]!==want)fail(id,'card '+(n+1)+' image must be '+(n===0?'fetchpriority="high"':n===1?'loaded at once (no loading attribute)':'loading="lazy"')+': run python3 tools/home_webp.py');
   }
   // 2. Name and listings
   if(!/<div class="city"><h2>[^<]+<\/h2><span class="count">[\d,]+ [a-z ]+<\/span><\/div>/.test(c))fail(id,'city line must be <h2>City</h2><span class="count">N listings</span>');
@@ -62,5 +70,12 @@ const counted=outsideCards.match(/\b(?:\d+|two|three|four|five|six|seven|eight|n
 if(counted)fail('','do not state how many cities or maps there are ("'+counted[0]+'")');
 for(const m of html.matchAll(/(?:name="description"|property="og:description"|"description":)\s*(?:content=)?"([^"]*)"/g))
   if(/London.*(?:New York|Hong Kong)/.test(m[1]))fail('','descriptions must not list cities: "'+m[1].slice(0,60)+'..."');
+// "Last updated" under the intro must not be older than the newest map in this repository.
+{const m=html.match(/<p class="meta">Last updated <time datetime="(\d{4}-\d\d-\d\d)">/);
+ if(!m)fail('','needs <p class="meta">Last updated <time datetime="YYYY-MM-DD">…</time> · licence · Privacy</p> under the intro');
+ else{let newest='';for(const c of cards){const slug=(c.match(/href="\/([a-z0-9-]+)\//)||[])[1];const f=path.join(ROOT,slug||'-','index.html');
+  if(fs.existsSync(f))for(const d of fs.readFileSync(f,'utf8').matchAll(/"dateModified":\s*"(\d{4}-\d\d-\d\d)/g))if(d[1]>newest)newest=d[1]}
+  if(newest&&m[1]<newest)fail('','"Last updated" says '+m[1]+' but a map changed on '+newest+': update the date (datetime and words) in index.html')}}
+if(!/<link rel="icon" href="\/favicon\.svg"/.test(html))fail('','favicon link missing from <head>');
 if(errors.length){console.error('Home page card check failed:\n- '+errors.join('\n- '));process.exit(1)}
 console.log('Home page cards OK: '+rates.map(r=>r[0]+' '+r[1]).join(' > '));
