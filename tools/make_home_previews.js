@@ -42,9 +42,11 @@ const CITIES={
  taipei:{page:'taipei/',name:'Taipei',areas:'1,495 villages',bounds:[[24.86,121.32],[25.24,121.74]],legend:'Church Presence Gap Index',attr:'MOI · MOF · CCNDA · GCatholic · © OpenStreetMap contributors'},
  johannesburg:{page:'johannesburg/',name:'Johannesburg',size:66,areas:'135 wards',legend:'Church Presence Gap Index',attr:'Stats SA Census 2011 · 2022 · Kontur · Overture Maps · © OpenStreetMap contributors'},
  'dar-es-salaam':{page:'dar-es-salaam/',name:'Dar es Salaam',areas:'102 wards',legend:'Church Presence Gap Index',attr:'NBS Census 2022 · WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[-7.15,39.03],[-6.58,39.50]]},
+ kampala:{page:'kampala/',name:'Kampala',areas:'96 parishes',legend:'Church Presence Gap Index',attr:'UBOS Census 2024 · WorldPop · Overture Maps · © OpenStreetMap contributors',bounds:[[0.235,32.52],[0.405,32.67]]},
  nairobi:{page:'nairobi/',name:'Nairobi',areas:'85 wards',legend:'Church Presence Gap Index',attr:'KNBS Census 2019 · WorldPop · GCatholic · Overture Maps · © OpenStreetMap contributors',bounds:[[-1.445,36.66],[-1.16,37.11]]},
  kinshasa:{page:'kinshasa/',name:'Kinshasa',areas:'404 health areas',legend:'Church Presence Gap Index',attr:'GRID3 · WorldPop · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[-4.56,15.15],[-4.30,15.52]]},
  'addis-ababa':{page:'addis-ababa/',name:'Addis Ababa',size:74,areas:'116 woredas · 11 sub-cities',legend:'Church Presence Gap Index',attr:'WorldPop · SSGI · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[8.83,38.64],[9.10,38.91]]},
+ cairo:{page:'cairo/',name:'Cairo',areas:'445 shiakhas · 64 districts',legend:'Church Presence Gap Index',attr:'WorldPop · CAPMAS/OCHA · Meta RWI · Overture Maps · © OpenStreetMap contributors',bounds:[[29.86,31.05],[30.20,31.55]]},
  riyadh:{page:'riyadh/',name:'Riyadh',areas:'189 districts',legend:'Road distance to a church',dot:n=>'0 public churches',attr:'GASTAT Census 2022 · Kontur · Saudi National Address · © OpenStreetMap contributors',resOnly:true},
 };
 const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
