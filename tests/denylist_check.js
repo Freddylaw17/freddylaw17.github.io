@@ -11,6 +11,8 @@
 // Found a real church that trips the check? Add it to ALLOW with a reason.
 // Found a non-church? Take it off with tools/remove_churches.py.
 // Five-city audit and whole-site scan, 24 Dec 2026: 80 listings removed.
+// Lagos/Manila recheck, 24 Dec 2026: Iglesia ni Cristo "locale congregation"
+// listings, youth churches (MFM "YC"), a men's ministry and a basketball court.
 //
 // It also fails when any page or download links to a website domain listed in
 // tools/bad_websites.tsv (church domains that lapsed and now show a casino,
@@ -28,7 +30,8 @@ const DENY = new RegExp('\\b(' + [
   'kingdom hall', 'sal[oó]n del reino', 'sal[aã]o do reino', "jehovah'?s witness", 'testemunhas de jeov', 'testigos de jehov',
   'latter-day', 'latter day saints', 'lds', 'mormon', 'sud', 's\\.u\\.d', 'santos dos [úu]ltimos', 'santos de los [úu]ltimos',
   'christian science', 'church of christ,? scientist', 'christian scientist', 'scientolog', 'cienciolog',
-  'unitarian', 'swedenborg', 'iglesia ni cristo',
+  'unitarian', 'swedenborg', 'iglesia ni cristo', 'iglesianicristo', 'locale congregation',
+  'youthchurch', 'mfm( [a-z]+)? yc', 'covered court', 'senior minister of',
   'spiritist', 'espiritis', 'esp[ií]rita', 'kardec', 'umbanda', 'candombl', 'ogum', 'orix[aá]',
   'rosicruc', 'eckankar', 'theosoph', 'free ?mason', 'masonic', 'grand lodge', 'illuminati', 'magick', 'wicca', 'pagan',
   "baha'?i", 'bahá', 'confucian', 'tao', 'taoist', 'daoist', 'shinto', 'tenrikyo', 'soka gakkai', 'seicho',
