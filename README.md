@@ -235,6 +235,15 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
   (darker = fewer churches per resident), kept apart from the Marine controls.
 - Phase 1 (home page) is done by `tools/home_build.py`. The other pages (About, Methods, city maps) still use the old
   purple look until phases 2 and 3.
+- Shared brand shell (`brand/`): `brand.css` (tokens, header, type, links, focus, buttons; scoped to `body.cm` and
+  `.cm-*` classes so it can sit beside a page's own CSS), `header.snippet` (skip link, lockup, Cities / Data / Methods /
+  About, Menu on phones), `fonts.snippet` (brand fonts + `brand.css`), and the kit's lockup/symbol SVGs. Page generators
+  put these into their pages; never paste a copy by hand.
+- `tests/brand_check.js` (workflow `check-brand.yml`) counts, over every page, what the guide asks for and rules out:
+  missing shell or brand fonts, the old purple `#3B2A8C`, Bricolage/Public Sans, "Church Maps" in two words, titles
+  not ending `| ChurchMaps`, yellow-red heat colours, "No church within", "Version" in the h1, no skip link. Each
+  count may fall but never rise above `brand/baseline.json`. After a clean-up run `node tests/brand_check.js --update`
+  to lock in the lower numbers; `--list <rule>` prints the pages behind a count. Target: 0 for every rule.
 
 The overview is calculated from city cards at build time. Never hard-code totals. Population is a mixed-year sum, not a unique headcount.
 
