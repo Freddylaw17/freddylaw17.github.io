@@ -1,44 +1,51 @@
 {
  "Aberystwyth University": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.43379,
   "lon": -4.01945,
-  "how": "OpenStreetMap search",
   "matched": "Aberystwyth University, Laura Place, Aberystwyth, Ceredigion, Cymru / Wales, SY23 2AU, United Kingdom"
  },
  "Assembly Buildings, Belfast": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 54.59614,
   "lon": -5.93383,
-  "how": "OpenStreetMap search",
   "matched": "Assembly Buildings, 2-10, Fisherwick Place, Linen Quarter, Weavers Cross, Belfast City District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT1 6DW, "
  },
  "Assembly Hall, Edinburgh": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 55.94919,
   "lon": -3.19489,
-  "how": "OpenStreetMap search",
   "matched": "General Assembly Hall, Castlehill, Abbeyhill, Old Town, City of Edinburgh, Alba / Scotland, EH1 2ND, United Kingdom"
  },
  "Bath & West Showground, Shepton Mallet": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 51.15558,
   "lon": -2.52749,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Royal Bath and West of England Showground, A371, Doulting, Prestleigh, Somerset, England, BA4 4NJ, United Kingdom"
  },
+ "Bradford": {
+  "how": "OpenStreetMap search; city only, venue not named",
+  "kind": "area",
+  "lat": 53.79442,
+  "lon": -1.75192,
+  "matched": "Bradford, West Yorkshire, England, BD1 1PH, United Kingdom"
+ },
  "Butlin's Minehead, Somerset": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 51.20352,
   "lon": -3.45462,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Butlins Minehead, Resort road, Alcombe, Minehead, Somerset, England, TA24 5SH, United Kingdom"
  },
  "Butlin's Skegness, Lincolnshire": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 53.18076,
   "lon": 0.35146,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Butlins Skegness, Ingoldmells, East Lindsey, Lincolnshire, Greater Lincolnshire, England, PE25 1NJ, United Kingdom"
  },
  "Cathedral TBC (2026: St Asaph)": {
@@ -51,17 +58,17 @@
   "kind": "many"
  },
  "Charlton Park, Wiltshire": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.60143,
   "lon": -2.06996,
-  "how": "OpenStreetMap search",
   "matched": "Charlton Park House, Charlton Road, St. Paul Malmesbury Without, Charlton, Wiltshire, England, SN16 9LL, United Kingdom"
  },
  "Church House, Westminster": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.49782,
   "lon": -0.12904,
-  "how": "OpenStreetMap search",
   "matched": "Church House, Great Smith Street, Westminster, Millbank, City of Westminster, Greater London, England, SW1P 3BL, United Kingdom"
  },
  "Churches across England": {
@@ -80,282 +87,331 @@
   "kind": "many"
  },
  "Cliff College, Calver, Derbyshire": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 53.26263,
   "lon": -1.62796,
-  "how": "OpenStreetMap search",
   "matched": "Cliff College, Baslow Road, Curbar CP, Baslow, Derbyshire Dales, Derbyshire, East Midlands, England, S32 3XG, United Kingdom"
  },
  "Clonard Monastery, Belfast": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 54.59989,
   "lon": -5.95699,
-  "how": "OpenStreetMap search",
   "matched": "Church of the Most Holy Redeemer (Clonard Monastery), Clonard Gardens, Edenderry, Clonard, Belfast City District, County Antrim, Northern Ireland / Tuaisceart É"
  },
  "Congress Theatre, Eastbourne": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 50.76279,
   "lon": 0.2834,
-  "how": "OpenStreetMap search",
   "matched": "Congress Theatre, Carlisle Road, Little Chelsea, Meads, Eastbourne, East Sussex, England, BN21 4JR, United Kingdom"
  },
+ "Denham Grove Hotel, Uxbridge": {
+  "how": "OpenStreetMap search",
+  "kind": "one",
+  "lat": 51.59756,
+  "lon": -0.50991,
+  "matched": "Denham Grove, Tilehouse Lane, Denham, Denham, Gerrards Cross and Chalfonts Community Board, Denham Green, Buckinghamshire, England, UB9 5DG, United Kingdom"
+ },
  "Durham Cathedral": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 54.77326,
   "lon": -1.57633,
-  "how": "OpenStreetMap search",
   "matched": "Durham Cathedral, The College, Crossgate, City of Durham, Durham, County Durham, North East, England, DH1 3EH, United Kingdom"
  },
  "Edinburgh": {
+  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "kind": "area",
   "lat": 55.95335,
   "lon": -3.18837,
-  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "matched": "City of Edinburgh, Alba / Scotland, United Kingdom"
  },
  "ExCeL London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.50811,
   "lon": 0.02971,
-  "how": "OpenStreetMap search",
   "matched": "Excel, 1, Western Gateway, Custom House, Silvertown, London Borough of Newham, Greater London, England, E16 1XL, United Kingdom"
  },
+ "Glantwymyn, near Machynlleth, Powys": {
+  "how": "checked by hand; village only, field site not yet mapped",
+  "kind": "area",
+  "lat": 52.62503,
+  "lon": -3.74012,
+  "matched": "Glantwymyn, Powys (Ordnance Survey place names via postcodes.io)"
+ },
  "Glastonbury Abbey, Somerset": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.14639,
   "lon": -2.71547,
-  "how": "OpenStreetMap search",
   "matched": "Glastonbury Abbey, Silver Street, Glastonbury Town Centre, Glastonbury, Somerset, England, BA6 8BU, United Kingdom"
  },
  "Hayes Conference Centre, Swanwick": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 53.06887,
   "lon": -1.38917,
-  "how": "OpenStreetMap search",
   "matched": "The Hayes - Main Conference Centre, The Hayes, Swanwick CP, Leabrooks, Amber Valley, Derbyshire, East Midlands, England, DE55 1AT, United Kingdom"
  },
  "High Leigh Conference Centre, Hoddesdon": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.76082,
   "lon": -0.026,
-  "how": "OpenStreetMap search",
   "matched": "High Leigh Conference Centre, Lord Street, High Leigh Garden Village, Hoddesdon, Broxbourne, Hertfordshire, England, EN11 8SG, United Kingdom"
  },
+ "Highgate House, Northamptonshire": {
+  "how": "OpenStreetMap search",
+  "kind": "one",
+  "lat": 52.33616,
+  "lon": -0.96023,
+  "matched": "Highgate House, Grooms Lane, Creaton, Teeton, Northampton, West Northamptonshire, England, NN6 8NN, United Kingdom"
+ },
  "Houses of Parliament, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.49939,
   "lon": -0.12448,
-  "how": "OpenStreetMap search",
   "matched": "Palace of Westminster, The Terrace, Westminster, Millbank, City of Westminster, Greater London, England, SW1A 0AA, United Kingdom"
  },
  "Iona Abbey, Isle of Iona": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 56.33503,
   "lon": -6.39136,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Iona Abbey, Sràid nam Marbh, Clachanach, Baile Mòr, Argyll and Bute, Alba / Scotland, PA76 6SQ, United Kingdom"
  },
  "Keswick, Cumbria": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 54.60098,
   "lon": -3.13758,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Keswick, Cumberland, England, United Kingdom"
  },
  "King's College Chapel, Cambridge": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.20478,
   "lon": 0.11654,
-  "how": "OpenStreetMap search",
   "matched": "King's College Chapel, King's Parade, Newnham, Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, CB2 1ST, United Kingdom"
  },
  "Little Walsingham, Norfolk": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.89424,
   "lon": 0.87345,
-  "how": "OpenStreetMap search",
   "matched": "Walsingham, North Norfolk, Norfolk, England, United Kingdom"
  },
  "London (2025: Emmanuel Centre)": {
+  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "kind": "area",
   "lat": 51.50745,
   "lon": -0.12777,
-  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "matched": "Greater London, England, United Kingdom"
  },
  "London (2025: indigo at The O2)": {
+  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "kind": "area",
   "lat": 51.50745,
   "lon": -0.12777,
-  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "matched": "Greater London, England, United Kingdom"
  },
  "London (2026: St Michael's, Chester Square)": {
+  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "kind": "area",
   "lat": 51.50745,
   "lon": -0.12777,
-  "how": "OpenStreetMap search; city only, venue not yet confirmed",
   "matched": "Greater London, England, United Kingdom"
  },
  "Magdalen College Tower, Oxford": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 51.75451,
   "lon": -1.24595,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Magdalen College, Mesopotamia Walk, Oxford, Oxfordshire, England, OX3 0EG, United Kingdom"
  },
  "Newark Showground, Nottinghamshire": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 53.09881,
   "lon": -0.76701,
-  "how": "OpenStreetMap search",
   "matched": "Newark Showground, Lincoln Road, Winthorpe, Newark on Trent, Newark and Sherwood, Nottinghamshire, East Midlands, England, NG24 2NY, United Kingdom"
  },
  "OVO Arena Wembley, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.558,
   "lon": -0.28279,
-  "how": "OpenStreetMap search",
   "matched": "OVO Arena Wembley, Engineers Way, Preston, Wembley, Greater London, England, HA9 0AA, United Kingdom"
  },
  "Padley Chapel, Grindleford, Derbyshire": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 53.30697,
   "lon": -1.63113,
-  "how": "OpenStreetMap search",
   "matched": "Padley Chapel, Main Road, Upper Padley, Grindleford, Derbyshire Dales, Derbyshire, East Midlands, England, S32 2HE, United Kingdom"
  },
  "Portglenone, County Antrim": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 54.87339,
   "lon": -6.47515,
-  "how": "OpenStreetMap search",
   "matched": "Portglenone, Mid and East Antrim District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT44 8AD, United Kingdom"
  },
  "Portstewart, Co. Londonderry": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 55.18291,
   "lon": -6.7187,
-  "how": "OpenStreetMap search",
   "matched": "Portstewart, Causeway Coast and Glens District, County Londonderry, Northern Ireland / Tuaisceart Éireann, BT55 7AG, United Kingdom"
+ },
+ "Reading": {
+  "how": "OpenStreetMap search; city only, venue not named",
+  "kind": "area",
+  "lat": 51.45642,
+  "lon": -0.97007,
+  "matched": "Reading, England, United Kingdom"
  },
  "Regional venues": {
   "kind": "many"
  },
  "Resorts World, Birmingham": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.44789,
   "lon": -1.71723,
-  "how": "OpenStreetMap search",
   "matched": "Cineworld, Pendigo Way, Middle Bickenhill, Bickenhill and Marston Green, Bickenhill, Birmingham, West Midlands, England, B40 1PU, United Kingdom"
  },
  "Riviera International Centre, Torquay": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 50.4646,
   "lon": -3.53874,
-  "how": "OpenStreetMap search",
   "matched": "Riviera International Conference Centre, Chestnut Avenue, Torre, Torquay, Torbay, Devon and Torbay, England, TQ2 5LZ, United Kingdom"
  },
  "Royal Albert Hall, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.50101,
   "lon": -0.17741,
-  "how": "OpenStreetMap search",
   "matched": "Royal Albert Hall, 4, Kensington Gore, Knightsbridge, City of Westminster, Greater London, England, SW7 2AP, United Kingdom"
  },
  "Royal Cornwall Events Centre, Wadebridge": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 50.51476,
   "lon": -4.86495,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Royal Cornwall Showground, Atlantic Highway, Edmonton, St. Breock, Whitecross, Kernow / Cornwall, England, PL27 7JE, United Kingdom"
  },
  "Sandown Park, Esher": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.37365,
   "lon": -0.35924,
-  "how": "OpenStreetMap search",
   "matched": "Sandown Park, Portsmouth Road, Esher, Elmbridge, Surrey, England, KT10 9HU, United Kingdom"
  },
  "Saul Church to Down Cathedral, Downpatrick": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 54.32758,
   "lon": -5.7217,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Cathedral Church of the Holy Trinity, English Street, Demesne of Down, Downpatrick, Newry, Mourne and Down District, Northern Ireland / Tuaisceart Éireann, BT30"
  },
  "St Albans Cathedral": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.75053,
   "lon": -0.34256,
-  "how": "OpenStreetMap search",
   "matched": "St Albans Cathedral, Waxhouse Gate, St Stephens, St Albans, Hertfordshire, England, AL1 1BY, United Kingdom"
  },
  "St Mary Magdalene, Sandringham": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.82835,
   "lon": 0.50876,
-  "how": "OpenStreetMap search",
   "matched": "Saint Mary Magdalene, Scotch Belt, Sandringham, King's Lynn and West Norfolk, Norfolk, England, PE35 6EH, United Kingdom"
  },
  "St Mary-le-Bow, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.51373,
   "lon": -0.09353,
-  "how": "OpenStreetMap search",
   "matched": "St. Mary-Le-Bow, Cheapside, St Paul's, City of London, Greater London, England, EC2V 6AU, United Kingdom"
  },
  "St Mellitus College, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.49338,
   "lon": -0.18776,
-  "how": "OpenStreetMap search",
   "matched": "St Mellitus Theological College, 24, Collingham Road, South Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, SW5 0NL, United Kingdo"
  },
  "St Winefride's Well, Holywell": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 53.27716,
   "lon": -3.22361,
-  "how": "OpenStreetMap search",
   "matched": "St Winefride's Well, Greenfield Street, Holywell, Flintshire, Cymru / Wales, CH8 7PN, United Kingdom"
  },
+ "Staverton Park, Daventry": {
+  "how": "checked by hand",
+  "kind": "one",
+  "lat": 52.24806,
+  "lon": -1.20121,
+  "matched": "Staverton Park Hotel, A425, Staverton, Daventry, NN11 6JT"
+ },
  "Telford International Centre": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.6735,
   "lon": -2.44286,
-  "how": "OpenStreetMap search",
   "matched": "International Centre, St Quentin Gate, Hollinswood, Great Dawley, Telford, Telford and Wrekin, England, TF3 4JH, United Kingdom"
  },
  "The Cenotaph, Whitehall, London": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 51.50268,
   "lon": -0.12609,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "The Cenotaph, Parliament Street, Westminster, Covent Garden, City of Westminster, Greater London, England, SW1A 2NH, United Kingdom"
+ },
+ "The Hayes Conference Centre, Swanwick": {
+  "how": "checked by hand",
+  "kind": "one",
+  "lat": 53.06887,
+  "lon": -1.38917,
+  "matched": "The Hayes - Main Conference Centre, The Hayes, Swanwick CP, Leabrooks, Amber Valley, Derbyshire, East Midlands, England, DE55 1AT, United Kingdom"
+ },
+ "The Net Church, Dartford": {
+  "how": "checked by hand; town only",
+  "kind": "area",
+  "lat": 51.44431,
+  "lon": 0.21807,
+  "matched": "Dartford, Kent"
  },
  "Town centres across the UK": {
   "kind": "many"
  },
  "Trafalgar Square, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.50742,
   "lon": -0.12836,
-  "how": "OpenStreetMap search",
   "matched": "Trafalgar Square, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 5DX, United Kingdom"
  },
  "Ulster University, Coleraine": {
+  "how": "OpenStreetMap search, checked by hand",
   "kind": "one",
   "lat": 55.15111,
   "lon": -6.67664,
-  "how": "OpenStreetMap search, checked by hand",
   "matched": "Ulster University at Coleraine, Cromore Road, University, Coleraine, Causeway Coast and Glens District, County Londonderry, Northern Ireland / Tuaisceart Éirean"
  },
  "University of York": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 53.94539,
   "lon": -1.03146,
-  "how": "OpenStreetMap search",
   "matched": "University of York, Lakeside Way, Heslington, York, York and North Yorkshire, England, YO10 5DD, United Kingdom"
  },
  "Venue TBC": {
@@ -365,6 +421,12 @@
   "kind": "tbc"
  },
  "Venue TBC (2026: Harrogate Convention Centre)": {
+  "kind": "tbc"
+ },
+ "Venue TBC (2026: ICC Birmingham)": {
+  "kind": "tbc"
+ },
+ "Venue TBC (2026: Stirling)": {
   "kind": "tbc"
  },
  "Venue TBC (2026: University of Warwick)": {
@@ -380,52 +442,52 @@
   "kind": "many"
  },
  "Westminster Abbey, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.4994,
   "lon": -0.12739,
-  "how": "OpenStreetMap search",
   "matched": "Westminster Abbey, 20, Dean's Yard, Westminster, Millbank, City of Westminster, Greater London, England, SW1P 3PA, United Kingdom"
  },
  "Westminster Hall, London": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.49992,
   "lon": -0.12536,
-  "how": "OpenStreetMap search",
   "matched": "Westminster Hall, New Palace Yard, Westminster, Millbank, City of Westminster, Greater London, England, SW1A 2JX, United Kingdom"
  },
  "Winchester Cathedral (rotation)": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 51.06073,
   "lon": -1.31325,
-  "how": "OpenStreetMap search",
   "matched": "Winchester Cathedral, Cathedral Close, The Close, Winchester, Hampshire, England, SO23 9LS, United Kingdom"
  },
  "Wintershall Estate, Surrey": {
+  "how": "postcode GU5 0LR from the organiser website (postcodes.io)",
   "kind": "one",
   "lat": 51.16537,
   "lon": -0.55232,
-  "how": "postcode GU5 0LR from the organiser website (postcodes.io)",
   "matched": "Wintershall, Bramley, Waverley"
  },
  "Wiston Estate, West Sussex": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 50.89888,
   "lon": -0.35668,
-  "how": "OpenStreetMap search",
   "matched": "Wiston Estate Office, Steyning Road, Wiston, Horsham, West Sussex, England, BN44 3DD, United Kingdom"
  },
  "Worcester Cathedral": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.18873,
   "lon": -2.22081,
-  "how": "OpenStreetMap search",
   "matched": "Cathedral Church of Christ and the Blessed Mary, the Virgin of Worcester, College Yard, Diglis, Worcester, Worcestershire, England, WR1 2LA, United Kingdom"
  },
  "Yarnfield Park, Staffordshire": {
+  "how": "OpenStreetMap search",
   "kind": "one",
   "lat": 52.89483,
   "lon": -2.19759,
-  "how": "OpenStreetMap search",
   "matched": "Yarnfield Park, Yarnfield and Cold Meece, Yarnfield, Stafford, Staffordshire, England, United Kingdom"
  }
 }
