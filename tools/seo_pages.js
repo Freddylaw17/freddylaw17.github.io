@@ -205,14 +205,14 @@ function accuracy(id,place){
  const cov=c.coverage!=null?`Comparing ${c.sources} suggests this map holds about ${c.coverage}% (${c.covci[0]}–${c.covci[1]}%) of all the churches in the area (Chapman capture–recapture estimate). ${c.covnote||'That share is probably too high: churches that are easy to find tend to be in both sources, so the estimated total is too low.'}`:`Coverage cannot be estimated yet: ${c.nocoverage}.`;
  const err=c.c?`${c.c} (${(100*c.c/c.n).toFixed(1)}%, 95% range ${c.cci[0]}–${c.cci[1]}%) ${c.c>1?'were errors':'was an error'}: ${c.errors}. ${c.c>1?'They have':'It has'} been removed, with others of the same kind found by ${c.errsearch||'a search of every map'}.`:`None was an error (95% range ${c.cci[0]}–${c.cci[1]}%).`;
  const html=`<h2>How accurate is this list?</h2>
-<p>On ${esc(when)} a random sample of ${c.n} of the churches on this map was checked by hand against independent evidence: an official register or parish list, a second open map, or the church's own working website or social page.</p>
+<p>${au.method==='screen'?`On ${esc(when)} a random sample of ${c.n} of the churches on this map was checked against independent evidence: a church at the same place in Overture Maps (a second open map built from other sources), or the church's own working website. Every sampled name was also read by hand for errors.`:`On ${esc(when)} a random sample of ${c.n} of the churches on this map was checked by hand against independent evidence: an official register or parish list, a second open map, or the church's own working website or social page.`}</p>
 <ul><li><b>${c.a} of ${c.n} (${pc(c.a,c.n)}%)</b> were confirmed by an independent source (95% range ${c.aci[0]}–${c.aci[1]}%).</li>
 <li><b>${c.b}</b> were found only in the source they came from: they look like real churches, but nothing else confirms them yet.</li>
 <li><b>Errors:</b> ${esc(err)}</li>
 <li><b>Coverage:</b> ${esc(cov)}</li>${c.before?`
 <li><b>Before the recheck:</b> ${esc(c.before)}</li>`:''}</ul>
 <p>Every verdict, with its evidence, is in the <a href="/${au.file}">sample file (CSV)</a>. Ranges are Wilson 95% intervals; a sample of ${c.n} can show large differences only.</p>`;
- const text=`In a hand check of ${c.n} randomly chosen churches on the ${place} map (${when}), ${c.a} (${pc(c.a,c.n)}%) were confirmed by an independent source, ${c.b} were found only in their original source, and ${c.c?c.c+' '+(c.c>1?'were errors, since removed':'was an error, since removed'):'none was an error'}. ${cov}`;
+ const text=`In a ${au.method==='screen'?'check':'hand check'} of ${c.n} randomly chosen churches on the ${place} map (${when}), ${c.a} (${pc(c.a,c.n)}%) were confirmed by an independent source, ${c.b} were found only in their original source, and ${c.c?c.c+' '+(c.c>1?'were errors, since removed':'was an error, since removed'):'none was an error'}. ${cov}`;
  return {html,text};
 }
 function factsPage(p,id,g,lb,alts,files,image){

@@ -119,7 +119,8 @@ def edit_data(city, path, keys):
             if a['ch'] is None or not a['pop']: continue
             before = sum(1 for c in info['cong'] if ckey(c) == akey(a))
             a['dp'] = DP
-            if abs(round(1e4 * before / a['pop'], a['dp']) - a['ch']) > 1.1 * 10 ** -a['dp']:
+            # populations are stored rounded, so allow 0.2% for very small areas
+            if abs(round(1e4 * before / a['pop'], a['dp']) - a['ch']) > max(1.1 * 10 ** -a['dp'], 0.002 * abs(a['ch'])):
                 sys.exit(f'{city}: recount of {a["n"]} ({before}) does not match the stored {a["ch"]}; not changing it')
     else:  # São Paulo: compact rows in D.cc
         rows = list(info['cc'])
@@ -183,7 +184,7 @@ def main():
         bom = open(f, 'rb').read(3) == b'\xef\xbb\xbf'
         with open(f, encoding='utf-8-sig', newline='') as h:
             rd = list(csv.reader(h))
-        hd = rd[0]; ni = hd.index('name'); ii = hd.index('id') if 'id' in hd else None
+        hd = rd[0]; ni = next(hd.index(k) for k in ('name', 'name_en', 'name_local', 'name_ko') if k in hd); ii = hd.index('id') if 'id' in hd else None
         keep = [hd] + [r for r in rd[1:] if not ((ii is not None and r[ii] in ids) or (ii is None and r[ni] in names))]
         raw = open(f, encoding='utf-8-sig', newline='').read()
         eol = '\r\n' if '\r\n' in raw[:5000] else '\n'
