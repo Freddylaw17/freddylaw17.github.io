@@ -22,3 +22,5 @@ jobs:
         run: node tests/seo_check.js
       - name: High-gap area pages (one per stable high-gap area, matching the map)
         run: node tests/area_pages_check.js
+      - name: No other faiths, excluded groups or non-congregations in any map's church list
+        run: node tests/denylist_check.js

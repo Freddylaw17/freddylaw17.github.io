@@ -1,0 +1,401 @@
+batch,city,sample_no,name,family_on_map,verdict,evidence_or_note
+1 (seed 20261224),lagos,0,Christ Apostolic Church God's Power Solution Center,Aladura and other African-instituted,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,1,Rainbow Bible Ministry Int'l,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,2,Rhema Chapel Ogudu,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,3,"The Redeemed Christian Church of God, fruitful Vine Parish",Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,4,St David Anglican Church Eko Akete,Anglican (Church of Nigeria),B,"Overture only, no second trace"
+1 (seed 20261224),lagos,5,Hoare's Memorial Methodist Cathedral,Methodist,A,web search: cathedral confirmed
+1 (seed 20261224),lagos,6,Atunbi Baptist Church,Baptist,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,7,Lfcikoga winner's chapel,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,8,St Joseph's Christ Church of the Lord,Aladura and other African-instituted,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,9,Csmc Sanctuary Of Peace And Comfort (Ayo Ni O),Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,10,Aduragbemi Church Page,Independent or not identified,B,name is a web page title
+1 (seed 20261224),lagos,11,"The Apostolic Church Nigeria, Bolade, Oshodi Area",Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,12,4sq Ajah District Hqtrs Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,13,Faith Alive Bible Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,14,CCC LULI Central Parish Overview,Aladura and other African-instituted,B,name is a web page title
+1 (seed 20261224),lagos,15,Freedomway Global Churches,Independent or not identified,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,16,King's Covenant International Church,Pentecostal and Charismatic,B,website points to a church in Tasmania (wrong link)
+1 (seed 20261224),lagos,17,Jubilee Nation International Churches Lagos,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,18,"Salvation Ministries, Ojota",Pentecostal and Charismatic,A,own website live
+1 (seed 20261224),lagos,19,Everlasting Covenant Christian Power Ministry,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,20,Wonderful Life Chapel International Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,21,The Redeemed Christian Church of God Maranatha Church Gbagada,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,22,"Surulere Baptist Church, Egan",Baptist,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,23,Fruitful Gospel Evangelistic Mission Int'l,Evangelical and other Protestant,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,24,Christ Fire Apostolic Ministry AKA Sure Mercy,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,25,"RCCG Lion of Judah Parish Idi-oro, Mushin, Lagos",Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,26,"Living Faith Church, Olowora",Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,27,Christ Divine Authority Ministries,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,28,Christ Embassy Isheri Idimu Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,29,RCCG Strong Grace Parish,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,30,"UMCAWings of Glory Assembly, Odogunyan, Lagos state, Nigeria.",Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,31,St Rose of Lima Catholic Church,Catholic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,32,The Revived Church -Trc,Independent or not identified,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,33,Biddins KINGS Ministries,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,34,"Christ for the World, Lagos",Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,35,Lifetime Miracles International Ministries,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,36,"St. Mary Catholic Church, Iba New Town",Catholic,A,Archdiocese of Lagos parish list
+1 (seed 20261224),lagos,37,C. A. C Gospel embassy ijegun lagos,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,38,God's Kingdom Christian Centre Int'l,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),lagos,39,City Of The Saints Int'L Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),sao-paulo,0,Casa de Oracao Nova Jerusalem,Other evangelical churches,A,IBGE census address list
+1 (seed 20261224),sao-paulo,1,Igreja Evangelica,"Evangelical, network not recorded",A,IBGE census address list
+1 (seed 20261224),sao-paulo,2,Igreja Pentecostal,Other Pentecostal,A,IBGE census address list
+1 (seed 20261224),sao-paulo,3,Oficina Igreja Assembleia,Assemblies of God,A,IBGE census address list
+1 (seed 20261224),sao-paulo,4,Igreja Pentecostal Lírio da Paz,Other Pentecostal,A,IBGE census address list
+1 (seed 20261224),sao-paulo,5,Igreja Assembleia de Deus,Assemblies of God,A,IBGE census address list
+1 (seed 20261224),sao-paulo,6,ADSM Jardim Santa Terezinha,Catholic,B,"unconfirmed; family ""Catholic"" doubtful"
+1 (seed 20261224),sao-paulo,7,Igreja Batista da Renovacao Espiritual,Baptist,A,IBGE census address list
+1 (seed 20261224),sao-paulo,8,Igreja Pentecostal Missão Evangélica,Other Pentecostal,B,"Overture only, no second trace"
+1 (seed 20261224),sao-paulo,9,Ebenézer Pedra de Ajuda,Other evangelical churches,A,own Linktree live
+1 (seed 20261224),sao-paulo,10,AD Belem Guacuri 67,Assemblies of God,A,IBGE census address list
+1 (seed 20261224),sao-paulo,11,Igreja Unidos do Deus Vivo,Other evangelical churches,A,IBGE census address list
+1 (seed 20261224),sao-paulo,12,1 Andar da Igreja da Graca,Neo-Pentecostal,A,IBGE census address list
+1 (seed 20261224),sao-paulo,13,Igreja (name not recorded),"Evangelical, network not recorded",A,census; no name recorded
+1 (seed 20261224),sao-paulo,14,Assembleia de Deus Ministerio o Grande Eu Sou,Assemblies of God,A,IBGE census address list
+1 (seed 20261224),sao-paulo,15,Igreja (name not recorded),"Evangelical, network not recorded",A,census; no name recorded
+1 (seed 20261224),sao-paulo,16,Igreja Batista,Baptist,A,IBGE census address list
+1 (seed 20261224),sao-paulo,17,Igreja Assembléia de Deus Jd. Maggi,Assemblies of God,B,"Overture only, no second trace"
+1 (seed 20261224),sao-paulo,18,Igreja Pentecostal Crescendo Em Fe,Other Pentecostal,A,IBGE census address list
+1 (seed 20261224),sao-paulo,19,Igreja (name not recorded),"Evangelical, network not recorded",A,census; no name recorded
+1 (seed 20261224),sao-paulo,20,sembleia de deus,Other Pentecostal,A,census; name cut off
+1 (seed 20261224),sao-paulo,21,Nossa Sra da Gloria,Catholic,A,IBGE census address list
+1 (seed 20261224),sao-paulo,22,Igreja Renovo no Altar,Other evangelical churches,A,IBGE census address list
+1 (seed 20261224),sao-paulo,23,Igreja (name not recorded),"Evangelical, network not recorded",A,census; no name recorded
+1 (seed 20261224),sao-paulo,24,Comunidade Cristã Vida Lauzane Paulista,Other evangelical churches,A,IBGE census address list
+1 (seed 20261224),sao-paulo,25,Igreja Evangélica Ebenézer,"Evangelical, network not recorded",A,IBGE census address list
+1 (seed 20261224),sao-paulo,26,Igreja Batista Novo Tempo,Adventist,A,census; family wrong (Baptist labelled Adventist)
+1 (seed 20261224),sao-paulo,27,Comunidade Apostólica Unção e Fé - Sede,Neo-Pentecostal,A,own YouTube channel live
+1 (seed 20261224),sao-paulo,28,Comunidade Crista Mana,Other evangelical churches,A,IBGE census address list
+1 (seed 20261224),sao-paulo,29,Igreja Mannancial de Adoradores,Baptist,A,IBGE census address list
+1 (seed 20261224),sao-paulo,30,Pentecostal Fonte Transbordante,Other Pentecostal,A,IBGE census address list
+1 (seed 20261224),sao-paulo,31,Igreja Pentecostal Pescador de Almas,Other Pentecostal,A,IBGE census address list
+1 (seed 20261224),sao-paulo,32,Paróquia Anglicana da Ressurreição,Catholic,A,census; family wrong (Anglican labelled Catholic)
+1 (seed 20261224),sao-paulo,33,Assembleia,Assemblies of God,A,IBGE census address list
+1 (seed 20261224),sao-paulo,34,Comunidade Da Graça Ermelimo Matarazzo,Neo-Pentecostal,B,"Overture only, no second trace"
+1 (seed 20261224),sao-paulo,35,Igreja Batista Fonte de Água Viva,Baptist,A,IBGE census address list
+1 (seed 20261224),sao-paulo,36,Igreja Presbiteriana da Aliança,"Presbyterian, Reformed and Congregational",B,"Overture only, no second trace"
+1 (seed 20261224),sao-paulo,37,Assembleia de Deus,Other Pentecostal,B,OpenStreetMap only
+1 (seed 20261224),sao-paulo,38,Igreja Adornada de Cristo,Other evangelical churches,A,IBGE census address list
+1 (seed 20261224),sao-paulo,39,Congregação Cristã no Brasil,Christian Congregation in Brazil,A,IBGE census address list
+1 (seed 20261224),manila,0,Chi Rho Lutheran Church,Lutheran,B,"Overture only, no second trace"
+1 (seed 20261224),manila,1,Holy Trinity Baptist Church,Baptist,B,"Overture only, no second trace"
+1 (seed 20261224),manila,2,Union Church of Manila,"Evangelical, network not identified",A,OSM + Overture; own website
+1 (seed 20261224),manila,3,Sandmeier United Methodist Church,"Methodist, Wesleyan and Nazarene",A,OSM + Overture
+1 (seed 20261224),manila,4,Jesus King Of Kings Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,5,Mandaluyong Bible Christian Church,"Evangelical, network not identified",A,OSM + Overture
+1 (seed 20261224),manila,6,Jesus is Lord Church,Pentecostal and charismatic,A,OSM + Overture
+1 (seed 20261224),manila,7,Del Monte United Methodist Church,"Methodist, Wesleyan and Nazarene",B,OpenStreetMap only
+1 (seed 20261224),manila,8,BNS Evangelical Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,9,First Baptist Church of Pildira,Baptist,B,"Overture only, no second trace"
+1 (seed 20261224),manila,10,United Christian Fellowship,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,11,Pamana bible baptist church,Baptist,B,"Overture only, no second trace"
+1 (seed 20261224),manila,12,River of God,"Evangelical, network not identified",A,own Linktree live
+1 (seed 20261224),manila,13,Jesus is Lord Church Timog,Pentecostal and charismatic,A,OSM + Overture
+1 (seed 20261224),manila,14,"Church of Christ, LP-Gatchalian","Evangelical networks (CCF, Alliance, Brethren and others)",A,own website live
+1 (seed 20261224),manila,15,"APFG Church, Brgy Batasan Hill, Q.c.","Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,16,Life Transformation Fellowship Christian Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,17,Unleashed For God's Glory,"Evangelical, network not identified",B,OpenStreetMap only
+1 (seed 20261224),manila,18,21st Mission Bible Centered Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,19,Church of San Nicolas de Tolentino,Catholic,A,GCatholic
+1 (seed 20261224),manila,20,CCF St. Francis,"Evangelical networks (CCF, Alliance, Brethren and others)",B,"Overture only, no second trace"
+1 (seed 20261224),manila,21,Valley 2 Southern Baptist Church,Baptist,B,"Overture only, no second trace"
+1 (seed 20261224),manila,22,Church of the Augustana in Southeast Asia - CASEA,"Evangelical, network not identified",A,own website live
+1 (seed 20261224),manila,23,Provident Protestant Reformed Church,"UCCP, Presbyterian and Reformed",B,"Overture only, no second trace"
+1 (seed 20261224),manila,24,Pentecostal Missionary Church of Christ,Pentecostal and charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),manila,25,Faithful,"Evangelical, network not identified",A,OSM + Overture; odd name but real
+1 (seed 20261224),manila,26,Word Community Church,"Evangelical, network not identified",A,own website live
+1 (seed 20261224),manila,27,Faith Grower Christian Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,28,Jesus Reigns Ministries,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,29,"Church of San Jose, Ang Tagapagtanggol",Catholic,A,GCatholic
+1 (seed 20261224),manila,30,Street Ministry and Disciples of Christ-SMDC,"Evangelical, network not identified",B,"doubtful: street ministry, maybe not a congregation"
+1 (seed 20261224),manila,31,NCCF Aftershock,"Evangelical, network not identified",B,"doubtful: campus fellowship, maybe not a congregation"
+1 (seed 20261224),manila,32,Malabon First Assembly of God,Pentecostal and charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),manila,33,Kristong Hari Parish,Catholic,A,GCatholic
+1 (seed 20261224),manila,34,Church of the Good Shepherd,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,35,Revival Fellowship Philippines,"Evangelical, network not identified",B,"Overture only, no second trace"
+1 (seed 20261224),manila,36,Christ the Victorious King Church,"Evangelical, network not identified",A,own Instagram live
+1 (seed 20261224),manila,37,JIL Caybiga Extension Church,Pentecostal and charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),manila,38,Four Square Gospel Church,"Evangelical, network not identified",B,Foursquare network not detected
+1 (seed 20261224),manila,39,Christ Our Hope Foursquare Church,Pentecostal and charismatic,B,"Overture only, no second trace"
+1 (seed 20261224),toronto,0,Church of Praise Full Gospel Fellowship,Pentecostal and Charismatic,B,OpenStreetMap only
+1 (seed 20261224),toronto,1,Lighthouse Churches of God in Christ of Canada,Independent and other,A,CRA charity register
+1 (seed 20261224),toronto,2,Yorkwoods Gate Community Church,Salvation Army,A,CRA charity register
+1 (seed 20261224),toronto,3,Toronto Chinese Good News Church,Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,4,Power of God International Faith Ministries,Independent and other,A,CRA charity register
+1 (seed 20261224),toronto,5,St Timothys Church,Catholic,A,CRA charity register
+1 (seed 20261224),toronto,6,Rexdale Alliance Church,"Methodist, Alliance and other Protestant",A,CRA charity register
+1 (seed 20261224),toronto,7,Harbour Light,Salvation Army,A,CRA register; doubtful: addiction ministry centre
+1 (seed 20261224),toronto,8,BANGIYA Parishad Toronto,Independent and other,C,"Hindu cultural association, not a church"
+1 (seed 20261224),toronto,9,Iglesia De Dios Generacion De Josue,Independent and other,A,CRA charity register
+1 (seed 20261224),toronto,10,Zimbabwe United Methodist Church in Canada,"Methodist, Alliance and other Protestant",A,CRA charity register
+1 (seed 20261224),toronto,11,The Apostolic Church International (Brampton) Canada,Pentecostal and Charismatic,C,"Brampton (outside the City of Toronto), not placed but counted"
+1 (seed 20261224),toronto,12,The Spring Community Church,Independent and other,B,OpenStreetMap only
+1 (seed 20261224),toronto,13,Rhema Christian Ministries Canada,Independent and other,A,CRA charity register
+1 (seed 20261224),toronto,14,East York/Scarborough B.M.E. Church,"Methodist, Alliance and other Protestant",A,CRA charity register
+1 (seed 20261224),toronto,15,Abundant Life Church of God,Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,16,Seventh-Day Adventist Church Mount Olive,Seventh-day Adventist,A,CRA charity register
+1 (seed 20261224),toronto,17,614 Church,Mennonite and Brethren,A,CRA charity register
+1 (seed 20261224),toronto,18,Faith United Ministries,Independent and other,A,CRA charity register
+1 (seed 20261224),toronto,19,Chosen People's Presbyterian Church,Presbyterian and Reformed,A,CRA charity register
+1 (seed 20261224),toronto,20,Friend of Nations Christian Reformed Church,Presbyterian and Reformed,A,CRA charity register
+1 (seed 20261224),toronto,21,The Lord's Chosen Charismatic Revival Ministry (Upper Room Branch),Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,22,The Church of the Torontonians,Independent and other,A,CRA register; confirmed on CanadaHelps
+1 (seed 20261224),toronto,23,Humberlea Worship Centre,Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,24,House of Zion Assembly,Baptist,B,OpenStreetMap only
+1 (seed 20261224),toronto,25,Redeemer Baptist Church,Baptist,A,CRA charity register
+1 (seed 20261224),toronto,26,Faith Tabernacle Apostolic,Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,27,Trinity-St. Paul's United Church,United Church,A,CRA charity register
+1 (seed 20261224),toronto,28,St. Louis-de-France Parish,Catholic,A,CRA charity register
+1 (seed 20261224),toronto,29,St Theodore Of Canterbury,Anglican,A,CRA charity register
+1 (seed 20261224),toronto,30,Salvation Army North Toronto Community Church,Salvation Army,A,CRA charity register
+1 (seed 20261224),toronto,31,Full Gospel Redemption Centre,Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,32,The Salvation Army Weyburn Corps,Salvation Army,A,CRA charity register
+1 (seed 20261224),toronto,33,Claim Life Deliverance Ministries,Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,34,Neulsarang Presbyterian Church,Presbyterian and Reformed,A,CRA charity register
+1 (seed 20261224),toronto,35,Iglesia Profetica Ciudad de Sion,Pentecostal and Charismatic,A,CRA charity register
+1 (seed 20261224),toronto,36,Church of the Holy Trinity,Anglican,A,CRA charity register
+1 (seed 20261224),toronto,37,St. Raphael's Greek Orthodox Church,Orthodox and Eastern,A,CRA charity register
+1 (seed 20261224),toronto,38,Church of the Prince of Peace,Independent and other,A,CRA charity register
+1 (seed 20261224),toronto,39,Oakwood Baptist Church,Baptist,A,CRA charity register
+1 (seed 20261224),jakarta,0,GBI METLAND MENTENG,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,1,GPDI EFERATA,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,2,IMANUEL,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,3,GPI SIDANG RAWASARI,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,4,Gereja Galvari,Other synods and independent,B,OpenStreetMap only
+1 (seed 20261224),jakarta,5,GPKdI Cilincing,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,6,GEREJA PENTAKOSTA INDONESIA SIDANG PULO GADUNG,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,7,FAMILY KASIH TUGU,Other synods and independent,A,Jakarta government list
+1 (seed 20261224),jakarta,8,GEREJA SUNGAI YORDAN JEMAAT SHEKINAH GLORY,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,9,Gereja Pantekosta,Pentecostal and charismatic,B,OpenStreetMap only
+1 (seed 20261224),jakarta,10,HKBP Rajawali-Pademangan,Lutheran and Batak churches,A,Jakarta government list
+1 (seed 20261224),jakarta,11,GPPI KASIH SAMARIA,Other synods and independent,A,Jakarta government list
+1 (seed 20261224),jakarta,12,GEREJA BATAK KARO PROTESTAN MAJELIS KLENDER,Reformed and mainline Protestant (PGI),A,Jakarta government list
+1 (seed 20261224),jakarta,13,ARK OF GOD,Other synods and independent,A,Jakarta government list
+1 (seed 20261224),jakarta,14,GSPDI FILADELFIA TANJUNG PRIOK,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,15,ALFA OMEGA,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,16,GEREJA KASIH KRISTUS INDONESIA JEMAAT FAMILY,Other synods and independent,A,Jakarta government list
+1 (seed 20261224),jakarta,17,GBI JEMAAT KAMPUNG BELAKANG,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,18,GEREJA KRISTEN PROTESTAN SIMALUNGUN JEMAAT CILILITAN,Lutheran and Batak churches,A,Jakarta government list
+1 (seed 20261224),jakarta,19,Gereja St. Fransiskus Asisi Tebet,Catholic,B,OpenStreetMap only
+1 (seed 20261224),jakarta,20,Gereja Protestan Haleluya,Other synods and independent,B,OpenStreetMap only
+1 (seed 20261224),jakarta,21,GEREJA SIDANG JEMAAT ALLAH LINGKUNGAN 3,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,22,GEREJA SIDANG JEMAAT ALLAH JGF,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,23,GPIB JEMAAT MENABUR KASIH JAKARTA UTARA,Reformed and mainline Protestant (PGI),A,Jakarta government list
+1 (seed 20261224),jakarta,24,GEREJA KASIH ANUGERAH-CITY BLESSING,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,25,Paroki Lubang Buaya – Kalvari,Catholic,A,Jakarta government list
+1 (seed 20261224),jakarta,26,Gereja Kristen Indonesia,Reformed and mainline Protestant (PGI),B,OpenStreetMap only
+1 (seed 20261224),jakarta,27,Gereja GKI,Reformed and mainline Protestant (PGI),A,Jakarta government list
+1 (seed 20261224),jakarta,28,GSJA KEMULIAAN,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,29,GEREJA KRISTEN ROTI HIDUP INDONESIA JEMAAT KOTA BERCAHAYA,Other synods and independent,A,Jakarta government list
+1 (seed 20261224),jakarta,30,HKBP PONDOK BAMBU MINGGU PAGI RESORT JAKARTA,Lutheran and Batak churches,A,Jakarta government list
+1 (seed 20261224),jakarta,31,GBI SAKURA,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,32,GPDI KASIH KARUNIA,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,33,GEREJA YESUS KRISTUS TUHAN GEREJA LOKAL JAMBLANG,Other synods and independent,A,Jakarta government list
+1 (seed 20261224),jakarta,34,GBI POINS SQUARE,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,35,Gereja Kristus Rahmani Indonesia Jemaat II,Evangelical,A,Jakarta government list
+1 (seed 20261224),jakarta,36,GBI RAWAJAYA,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,37,GPDI REHOBOT SYEBA,Pentecostal and charismatic,A,Jakarta government list
+1 (seed 20261224),jakarta,38,Gereja Katolik Santo Yohanes Penginjil Blok B,Catholic,A,Jakarta government list
+1 (seed 20261224),jakarta,39,GPSDI CIRACAS,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),lagos,0,RCCG Amen Tower,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,1,CCC Trinity Amazing Grace int'l,Aladura and other African-instituted,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,2,Grace Impact World Outreach Ministries,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,3,DCEM church LIVE,Independent or not identified,B,name looks like a web page title
+2 (seed 20261225),lagos,4,Kingsword International Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,5,Daniel Generation Ministry,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,6,Worldwide Christian Centre,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,7,CCC Ikeja 1 Cathedral,Aladura and other African-instituted,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,8,Narrow Way Bible Church.Matthew 7v14,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,9,The New Creature Evangelical Ministry Trade-Fair chapel,Evangelical and other Protestant,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,10,Gospel Reapers International Ministry,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,11,Way to salvation christ ministry,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,12,Abraham Covenant Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,13,"RCCG Higher Ground Parish, Ikorodu",Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,14,RCCG Rehoboth Chapel,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,15,"RCCG DYC, Dayspring Church",Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,16,CCC. Ebenezer Model Parish,Aladura and other African-instituted,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,17,GOD SHINE LIBRATION MINISTRY,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,18,The Radiant Church - Mainland Centre,Independent or not identified,A,own website live
+2 (seed 20261225),lagos,19,Emmanuel Baptist Church,Baptist,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,20,The True Church Of God,Pentecostal and Charismatic,B,website not reachable
+2 (seed 20261225),lagos,21,Everlasting Life Shabbath Assembly,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,22,Holy dove church of christ,Evangelical and other Protestant,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,23,"RCCG Beulah Chapel, IRAWO",Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,24,Mountain of Fire and Miracle Ministries,Pentecostal and Charismatic,B,"website is the network headquarters, not this branch"
+2 (seed 20261225),lagos,25,"RCCG Mega Church 2, Opebi",Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,26,Ecwa Yoruba Mushin,Evangelical and other Protestant,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,27,RCCG Shiloh Sanctuary,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,28,Anglican Church Epiphany Iba.,Anglican (Church of Nigeria),B,"Overture only, no second trace"
+2 (seed 20261225),lagos,29,The Redeemed Christian Church,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,30,Dominion Covenant Assembly,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,31,"RCCG Rock of Ages, Magodo",Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,32,God's Assembly Mission Bible Church Inc,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,33,"The Holy Church Of Apostle, Ori Oke Asegun, Poka Epe",Independent or not identified,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,34,Idi-Iroko SDA Church,Seventh-day Adventist,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,35,ROYAL Fortress Church,Independent or not identified,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,36,Supernatural Global Church,Independent or not identified,B,"Overture only, no second trace"
+2 (seed 20261225),lagos,37,"St Mary's Anglican Church, Ajasa",Anglican (Church of Nigeria),B,"Overture only, no second trace"
+2 (seed 20261225),lagos,38,Jesus Breed,Pentecostal and Charismatic,B,website not reachable
+2 (seed 20261225),lagos,39,Divine Fulfilment Glorious Church Int'l,Pentecostal and Charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),sao-paulo,0,AD A Gloria De Deus no Brasil,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,1,Igreja o Brasil para Cristo,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,2,Assembleia de Deus Belem,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,3,Assembleia de Deus,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,4,Igreja Casa do Oleiro de São Paulo - Zona Leste,Neo-Pentecostal,A,Overture + own website live
+2 (seed 20261225),sao-paulo,5,Imovel da Igreja Catolica,Catholic,A,"census; doubtful: ""property of the Catholic Church"", maybe not a place of worship"
+2 (seed 20261225),sao-paulo,6,Igreja Batista Bíblica em Paraisópolis,Baptist,A,IBGE census address list
+2 (seed 20261225),sao-paulo,7,Igreja (name not recorded),"Evangelical, network not recorded",A,census; no name recorded
+2 (seed 20261225),sao-paulo,8,Igreja Pentecotal,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,9,Catedral da Sé,Catholic,A,IBGE census address list
+2 (seed 20261225),sao-paulo,10,Igreja Crista Fazenda Morbi,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),sao-paulo,11,Igreja Assembleia de Deus Ministerio Vil,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,12,Comunidade Crista na Zona Leste,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),sao-paulo,13,Igreja Crista Tabernaculo da Adoracao,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),sao-paulo,14,Igreja Pentecostal,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,15,Igreja Assembleia de Deus Ministerio do Belem Setor 02 Sao Miguel,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,16,Igreja Apostolica Plenitude do Trono de Deus,Neo-Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,17,Divino Espírito Santo,Catholic,A,IBGE census address list
+2 (seed 20261225),sao-paulo,18,Comunidade São João Batista,Baptist,B,Overture only
+2 (seed 20261225),sao-paulo,19,Assembleia de Deus,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,20,MIP - Ministério Investimento Precioso,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),sao-paulo,21,Igreja Batista,Baptist,A,IBGE census address list
+2 (seed 20261225),sao-paulo,22,Igreja Pentecostal da Multiplicacao,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,23,Assembleia de Deus,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,24,Igreja Assembleia de Deus,Assemblies of God,A,IBGE census address list
+2 (seed 20261225),sao-paulo,25,Igreja Formosa Ebenezer,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),sao-paulo,26,Igreja Uniao Apostolica das Nacoes,Neo-Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,27,Igreja Renascer,Neo-Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,28,Igreja Salvacao do Maahiach,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),sao-paulo,29,Igreja Deus e Amor,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,30,Igreja (name not recorded),"Evangelical, network not recorded",A,census; no name recorded
+2 (seed 20261225),sao-paulo,31,Igreja Evangelica Pentecostal de Nosso Sr Jesus Cristo,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,32,Igreja Adventista do Setimo Dia,Adventist,A,IBGE census address list
+2 (seed 20261225),sao-paulo,33,Igreja (name not recorded),Assemblies of God,A,census; no name recorded
+2 (seed 20261225),sao-paulo,34,Igreja Pentecostal Nova Uniao em Cristo,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,35,Família Missionária,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),sao-paulo,36,Igreja Universal,Neo-Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,37,Lgreja Pentecostal,Other Pentecostal,A,IBGE census address list
+2 (seed 20261225),sao-paulo,38,AD.Deus Eterno Ministério Vila Arapua,Assemblies of God,B,Overture only
+2 (seed 20261225),sao-paulo,39,Igreja Evangélica - Comunidade Salvar,Other evangelical churches,A,IBGE census address list
+2 (seed 20261225),manila,0,Cornerstone,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,1,"Mount Zion, the Assembly of the Faithful","Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,2,Christ Ambassador Christian Fellowship Center,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,3,Victory Nova Bayan,Pentecostal and charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),manila,4,New Tribes Church Planters,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,5,Church of Christ the King,Catholic,A,GCatholic
+2 (seed 20261225),manila,6,John Mark United Methodist Church,"Methodist, Wesleyan and Nazarene",B,"Overture only, no second trace"
+2 (seed 20261225),manila,7,SAVED Church,"Evangelical, network not identified",A,own website live
+2 (seed 20261225),manila,8,Highway Hills United Methodist Church,"Methodist, Wesleyan and Nazarene",A,OSM + Overture
+2 (seed 20261225),manila,9,UCCP Rainbow 5,"UCCP, Presbyterian and Reformed",B,"Overture only, no second trace"
+2 (seed 20261225),manila,10,First Pasay Christian Reformed Church,"UCCP, Presbyterian and Reformed",B,OpenStreetMap only
+2 (seed 20261225),manila,11,Faithful Flock of Jesus Christian Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,12,Miramonte Evangelical Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,13,Jesus One Generation Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,14,Sampaloc SDA Church - Adventist Childrens' Ministry,Seventh-day Adventist,B,doubtful: children's ministry of an Adventist church
+2 (seed 20261225),manila,15,Cathedral of Praise South Campus,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,16,ICI Ministries,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,17,"Church of Christ, King of the Universe",Catholic,A,GCatholic
+2 (seed 20261225),manila,18,Christine Village,"Evangelical, network not identified",B,"doubtful: name is a subdivision, maybe not a church"
+2 (seed 20261225),manila,19,Sola Gratia Baptist Church - SGBC Santolan,Baptist,B,"Overture only, no second trace"
+2 (seed 20261225),manila,20,Camarin Community Bible Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,21,Psalm 100 Christian Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,22,Children of Light Church Philippines,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,23,Pentecostal Missionary Church of Christ (4th Watch),Pentecostal and charismatic,B,OpenStreetMap only
+2 (seed 20261225),manila,24,Christ the King Bldg,"Evangelical, network not identified",B,name is a building
+2 (seed 20261225),manila,25,Faith Baptist Church,Baptist,B,"Overture only, no second trace"
+2 (seed 20261225),manila,26,South Manila Alliance Church,"Evangelical networks (CCF, Alliance, Brethren and others)",B,"Overture only, no second trace"
+2 (seed 20261225),manila,27,Jesus Vision World Harvest Ministries Central Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,28,Bread Of Life Christian Church,Pentecostal and charismatic,B,"Overture only, no second trace"
+2 (seed 20261225),manila,29,Light of Life Christian Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,30,Church of the Holy Trinity,Catholic,A,GCatholic
+2 (seed 20261225),manila,31,Sambahang Kristiano sa Marulas,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,32,Shepherds Fold Baptist Church,Baptist,B,OpenStreetMap only
+2 (seed 20261225),manila,33,Jesus Christ Our Savior Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,34,Christ Grace And Faith - Navotas Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),manila,35,Victory Kids BGC,Pentecostal and charismatic,C,"children's ministry of Victory BGC, not a separate congregation"
+2 (seed 20261225),manila,36,Living Water Iemelif Church,"Methodist, Wesleyan and Nazarene",B,"Overture only, no second trace"
+2 (seed 20261225),manila,37,Bicutan Baptist Church,Baptist,B,OpenStreetMap only
+2 (seed 20261225),manila,38,New Life Presbyterian Church,"UCCP, Presbyterian and Reformed",B,"Overture only, no second trace"
+2 (seed 20261225),manila,39,Glorious Mountain Church,"Evangelical, network not identified",B,"Overture only, no second trace"
+2 (seed 20261225),toronto,0,Japanese Gospel Church of Toronto,Independent and other,A,CRA charity register
+2 (seed 20261225),toronto,1,Islington Baptist Church,Baptist,A,CRA charity register
+2 (seed 20261225),toronto,2,Victory Pentecostal Ministry Church of Toronto International,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,3,Immanuel Seventh-Day Adventist Church,Seventh-day Adventist,A,CRA charity register
+2 (seed 20261225),toronto,4,Toronto Se Hyoun Presbyterian Church,Presbyterian and Reformed,A,CRA charity register
+2 (seed 20261225),toronto,5,Melville Presbyterian Church West Hill,Presbyterian and Reformed,A,CRA charity register
+2 (seed 20261225),toronto,6,St. Elizabeth of Hungary R. C. Church,Catholic,A,CRA charity register
+2 (seed 20261225),toronto,7,Faith Healing Bible Church,Independent and other,A,CRA charity register
+2 (seed 20261225),toronto,8,World Saviour Evangelical Ministry International,Independent and other,A,CRA charity register
+2 (seed 20261225),toronto,9,Salem Mercy Missions,Mennonite and Brethren,A,CRA register; doubtful: mission organisation
+2 (seed 20261225),toronto,10,Vessels of Hope International,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,11,St Monica's Church,Anglican,A,CRA charity register
+2 (seed 20261225),toronto,12,Assemblies of the First Born Church in Canada,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,13,Grace Chinese Gospel Church,"Methodist, Alliance and other Protestant",A,CRA register; website belongs to a different church
+2 (seed 20261225),toronto,14,St. Mary of the Angels Parish,Catholic,A,CRA charity register
+2 (seed 20261225),toronto,15,Our Lady of Nineveh Chaldean Catholic Church,Catholic,A,CRA charity register
+2 (seed 20261225),toronto,16,Life Partners for Jesus Ministries,Independent and other,A,CRA charity register
+2 (seed 20261225),toronto,17,International Pentecostal Worship and Gospel Fellowship,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,18,Saint Anne’s Ukrainian Orthodox Church,Orthodox and Eastern,A,CRA charity register
+2 (seed 20261225),toronto,19,Jesus the Anointed One Church Ontario,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,20,The Salvation Army Whitehorse Corps,Salvation Army,A,CRA charity register
+2 (seed 20261225),toronto,21,Mount Zion Apostolic Church - Toronto,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,22,Free Believers in Christ Fellowship International,Independent and other,B,OpenStreetMap only
+2 (seed 20261225),toronto,23,Lighthouse Assembly of God,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,24,Trinity House of Hope,Independent and other,A,"CRA register; doubtful: may be a charity house, not a congregation"
+2 (seed 20261225),toronto,25,The Holy Spirit Ministries Of All Nations,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,26,Metsinanat Evangelical Church,Independent and other,A,CRA charity register
+2 (seed 20261225),toronto,27,First United Methodist Church of Ontario,"Methodist, Alliance and other Protestant",A,CRA charity register
+2 (seed 20261225),toronto,28,St. Margaret's Anglican Church,Anglican,B,OpenStreetMap only; its website domain now shows a casino
+2 (seed 20261225),toronto,29,St Anne's Anglican Church,Anglican,A,CRA charity register
+2 (seed 20261225),toronto,30,St. Michael & All Angels Anglican Church,Anglican,A,CRA charity register
+2 (seed 20261225),toronto,31,Park Lawn Baptist Church,Baptist,A,CRA charity register
+2 (seed 20261225),toronto,32,Windsor Korean Grace Presbyterian Church,Presbyterian and Reformed,A,CRA charity register
+2 (seed 20261225),toronto,33,Saint Thomas's Anglican Church,Anglican,A,CRA charity register
+2 (seed 20261225),toronto,34,Joyful Christian Church,Independent and other,A,CRA charity register
+2 (seed 20261225),toronto,35,The Church Assembly in Toronto,Independent and other,A,CRA charity register
+2 (seed 20261225),toronto,36,Christian Family Worship Centre,"Methodist, Alliance and other Protestant",A,CRA charity register
+2 (seed 20261225),toronto,37,Ennerdale Road Baptist Church,Baptist,A,CRA charity register
+2 (seed 20261225),toronto,38,Life Changing Revival Church,Pentecostal and Charismatic,A,CRA charity register
+2 (seed 20261225),toronto,39,Corpus Christi Roman Catholic Church,Catholic,A,CRA charity register
+2 (seed 20261225),jakarta,0,GKRI Jemaat Gunung Sinai,Evangelical,A,Jakarta government list
+2 (seed 20261225),jakarta,1,GEREJA SIDANG JEMAAT ALLAH ELPG,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,2,GEREJA JKI GENERASI YOSUA,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,3,GBI JL. MANGGA BESAR,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,4,GBI JL JATINEGARA BARAT NO 195,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,5,Huria Kristen Batak Protestan (HKBP) Jatiwaringin,Lutheran and Batak churches,A,Jakarta government list
+2 (seed 20261225),jakarta,6,HURIA KRISTEN INDONESIA JEMAAT KALIDERES,Lutheran and Batak churches,A,Jakarta government list
+2 (seed 20261225),jakarta,7,HURIA KRISTEN BATAK PROTESTAN JEMAAT TRIDARMA,Lutheran and Batak churches,A,Jakarta government list
+2 (seed 20261225),jakarta,8,FILADELFIA MUNDU,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,9,GPDI EL SHADDAI,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,10,GPDI BETLEHEM,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,11,Gereja Pemberita Injil,Evangelical,A,Jakarta government list
+2 (seed 20261225),jakarta,12,JL. BANGKA IV NO.37,Pentecostal and charismatic,A,government list; name is an address
+2 (seed 20261225),jakarta,13,GPDI PEKAYON,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,14,BATU KARANG,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,15,GSJA ROYAL MINISTRIES,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,16,GPDI GRAHA SUNTER PRATAMA,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,17,AOG KAIROS EHM,Other synods and independent,A,Jakarta government list
+2 (seed 20261225),jakarta,18,GBI RAWAWADAS,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,19,GEREJA KRISTUS YESUS PURI INDAH,Evangelical,A,Jakarta government list
+2 (seed 20261225),jakarta,20,GEREJA KRISTEN INJILI DI INDONESIA JEMAAT JAKARTA RAYA,Evangelical,A,Jakarta government list
+2 (seed 20261225),jakarta,21,GSJA CWS FELLOWSHIP,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,22,Gereja Santo Andreas,Catholic,A,Jakarta government list
+2 (seed 20261225),jakarta,23,KLASIS MISSIO DEI JEMAAT SANGKAKALA SENTRA TIMUR,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,24,GBI PADEMANGAN,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,25,Gereja Katholik Santo Philipus Rasul,Catholic,B,OpenStreetMap only
+2 (seed 20261225),jakarta,26,GSJA JALAN PERINTIS,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,27,YEHUDA,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,28,GPIB Bukit Zaitun,Reformed and mainline Protestant (PGI),A,Jakarta government list
+2 (seed 20261225),jakarta,29,PETRA JAKARTA,Other synods and independent,A,Jakarta government list
+2 (seed 20261225),jakarta,30,GPDI MORIA,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,31,GEREJA KRISTEN SETIA INDONESI JEMAAT API KEMULIAAN,Other synods and independent,A,Jakarta government list
+2 (seed 20261225),jakarta,32,HKI Menteng Pulo,Lutheran and Batak churches,B,OpenStreetMap only
+2 (seed 20261225),jakarta,33,Gereja Isa Almasih,Evangelical,B,OpenStreetMap only
+2 (seed 20261225),jakarta,34,GEREJA YORDAN,Other synods and independent,A,Jakarta government list
+2 (seed 20261225),jakarta,35,GPI SIDANG PURI GARDENA,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,36,GEREJA PENTAKOSTA CIJANTUNG,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,37,GKA KINGDOM PULO GADUNG,Evangelical,A,Jakarta government list
+2 (seed 20261225),jakarta,38,SHINE,Pentecostal and charismatic,A,Jakarta government list
+2 (seed 20261225),jakarta,39,GSJA IES CHRIST THE KING,Pentecostal and charismatic,A,Jakarta government list

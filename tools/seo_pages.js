@@ -197,6 +197,23 @@ function patchMap(p,id,lb,files){
  return h!==before;
 }
 
+// Hand-checked samples of a map's listings (tools/accuracy_audits.json), shown on its English facts page.
+const AUDITS=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,'tools','accuracy_audits.json'),'utf8')).audits}catch(e){return []}})();
+function accuracy(id,place){
+ const au=[...AUDITS].reverse().find(x=>x.cities&&x.cities[id]);if(!au)return null;
+ const c=au.cities[id],pc=(k,n)=>Math.round(100*k/n),when=new Date(au.date+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+ const cov=c.coverage!=null?`Comparing ${c.sources} suggests this map holds about ${c.coverage}% (${c.covci[0]}–${c.covci[1]}%) of all the churches in the area (Chapman capture–recapture estimate). That share is probably too high: churches that are easy to find tend to be in both sources, so the estimated total is too low.`:`Coverage cannot be estimated yet: ${c.nocoverage}.`;
+ const err=c.c?`${c.c} (${(100*c.c/c.n).toFixed(1)}%, 95% range ${c.cci[0]}–${c.cci[1]}%) ${c.c>1?'were errors':'was an error'}: ${c.errors}. ${c.c>1?'They have':'It has'} been removed, with others of the same kind found by a search of every map.`:`None was an error (95% range ${c.cci[0]}–${c.cci[1]}%).`;
+ const html=`<h2>How accurate is this list?</h2>
+<p>On ${esc(when)} a random sample of ${c.n} of the churches on this map was checked by hand against independent evidence: an official register or parish list, a second open map, or the church's own working website or social page.</p>
+<ul><li><b>${c.a} of ${c.n} (${pc(c.a,c.n)}%)</b> were confirmed by an independent source (95% range ${c.aci[0]}–${c.aci[1]}%).</li>
+<li><b>${c.b}</b> were found only in the source they came from: they look like real churches, but nothing else confirms them yet.</li>
+<li><b>Errors:</b> ${esc(err)}</li>
+<li><b>Coverage:</b> ${esc(cov)}</li></ul>
+<p>Every verdict, with its evidence, is in the <a href="/${au.file}">sample file (CSV)</a>. Ranges are Wilson 95% intervals; a sample of ${c.n} can show large differences only.</p>`;
+ const text=`In a hand check of ${c.n} randomly chosen churches on the ${place} map (${when}), ${c.a} (${pc(c.a,c.n)}%) were confirmed by an independent source, ${c.b} were found only in their original source, and ${c.c?c.c+' '+(c.c>1?'were errors, since removed':'was an error, since removed'):'none was an error'}. ${cov}`;
+ return {html,text};
+}
 function factsPage(p,id,g,lb,alts,files,image){
  const url=SITE+p+'facts/',map=SITE+p,ds=g.dataset||{};
  const city=(g.h1||ds.name||id).trim(),v=ds.version||'',d=ds.dateModified||'';
@@ -209,6 +226,8 @@ function factsPage(p,id,g,lb,alts,files,image){
  const parts=g.about.split(/<h3>/).slice(1);
  for(const s of parts){const q=s.split('</h3>')[0].replace(/<[^>]+>/g,'').trim();const a=s.split('</h3>')[1].replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
   if(/[?？]\s*$/.test(q)&&a)qa.push({q,a:a.length>1200?a.slice(0,a.lastIndexOf(' ',1200))+' …':a})}
+ const acc=g.lang.startsWith('en')?accuracy(id,ds.spatialCoverage?.name||city):null;
+ if(acc)qa.push({q:`How accurate is the ${ds.spatialCoverage?.name||city} church list?`,a:acc.text});
  const ld={'@context':'https://schema.org','@graph':[
   {'@type':'WebPage','@id':url,url,name:title,inLanguage:g.lang,dateModified:d||undefined,isPartOf:{'@id':SITE+'#site'},about:{'@id':map+'#dataset'},
    breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Church Maps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},{'@type':'ListItem',position:3,name:lb.factsShort,item:url}]}},
@@ -220,6 +239,7 @@ function factsPage(p,id,g,lb,alts,files,image){
 <p class="note">${esc(lb.note)} ${esc(fill(lb.src,{url:map,v,d}))}</p>
 <p><a class="cta" href="/${p}">${esc(lb.open)}</a> &nbsp; <a href="/${p}churches/">${esc(lb.list)}</a>${p===id+'/'&&fs.existsSync(path.join(ROOT,id,'areas','index.html'))?' · <a href="/'+id+'/areas/">High-gap areas, one page each</a>':''}</p>
 <section>${g.find}</section>
+${acc?`<section>${acc.html}</section>`:''}
 ${quote}
 <section>${g.about}</section>
 <h2>${esc(lb.dl)}</h2><ul>${files.map(x=>`<li><a href="/${x.file}">${esc(x.name)}</a></li>`).join('')}<li><a href="/${p}churches/">${esc(lb.list)}</a></li></ul>
