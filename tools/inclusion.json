@@ -1,30 +1,9 @@
 {
   "updated": "2026-12-24",
   "about": "One definition of a church for every ChurchMaps map. Read by tools/inclusion.py (used by tools/inclusion_fix.py for the maps and key facts pages, and by tools/home_build.py for the Methods page). Checked by tests/inclusion_check.py. Patterns are case-insensitive regular expressions that work the same in Python and JavaScript. family_re is tested against a family's name in the map data (D.fam), name_re against each listing's name.",
-  "rule": "A church on these maps is a congregation that meets for Christian worship and confesses Jesus Christ as Lord and the Trinity as the Nicene Creed states it. Every map uses this one test. Catholic, Orthodox, Oriental Orthodox, Anglican, Protestant, Adventist, Pentecostal and independent churches that meet it are counted.",
-  "separate_intro": "Some groups meet the test on paper, but other churches are divided over them. They are counted, and each map shows them as their own family, so you can hide them and see the figure without them.",
+  "rule": "A church on these maps is a congregation that meets for Christian worship and confesses Jesus Christ as Lord and the Trinity as the Nicene Creed states it. Every map uses this one test. Catholic, Orthodox, Oriental Orthodox, Anglican, Protestant, Adventist, Pentecostal, New Apostolic, African-instituted (such as Celestial Church of Christ and Cherubim and Seraphim), Universal Church and independent churches that meet it are counted.",
+  "separate_intro": "Where other churches are divided over whether a group's teaching meets the test, the group is counted but shown as its own family, so you can hide it and see the figure without it.",
   "separate": [
-    {
-      "id": "new-apostolic",
-      "label": "New Apostolic Church",
-      "why": "Confesses the Trinity, but its teaching on today’s apostles and on sacraments for the dead is not shared by most churches. Some national councils of churches accept it as a member or guest; others do not.",
-      "family_re": "new apostolic|neuapostol|nouvelle apostolique|nueva apost[oó]lica|nova apost[oó]lica|nya apostoliska",
-      "name_re": "new apostolic church|neuapostolische|[ée]glise n(ouvelle|éo)[- ]apostolique|iglesia nueva apost[oó]lica|igreja nova apost[oó]lica"
-    },
-    {
-      "id": "african-spiritual",
-      "label": "African-instituted spiritual and prophetic churches (Celestial Church of Christ, Cherubim and Seraphim, Kimbanguist, Zionist, Musama Disco Christo, Twelve Apostles, Mpeve ya Longo, Akorino and similar)",
-      "why": "Most confess the Trinity, but other churches weigh their founders’ revelations, prophets and practices differently. Some belong to national and world councils of churches; others do not.",
-      "family_re": "spiritual|zionist|mpeve ya longo",
-      "name_re": "celestial church|cherubim|\\bc ?& ?s\\b|\\bc and s\\b|\\bc\\. ?c\\. ?c\\.? |kimbanguist|kimbanguiste|simon kimbangu|musama disco|twelve apostles church|mpeve ya longo|akorino|wakorino"
-    },
-    {
-      "id": "universal-church",
-      "label": "Universal Church of the Kingdom of God (UCKG, IURD)",
-      "why": "Confesses the Trinity; its teaching and practice on giving and healing are contested by many other churches.",
-      "family_re": "",
-      "name_re": "universal church of the kingdom|universal church \\(uckg\\)|reino de (deus|dios)|\\biurd\\b|\\buckg\\b|centre d.accueil universel|^(iglesia|igreja) universal( \\(| -|$)"
-    },
     {
       "id": "local-churches",
       "label": "Local churches associated with Witness Lee (召會)",
@@ -47,6 +26,6 @@
     "Shincheonji",
     "World Mission Society Church of God"
   ],
-  "rates": "Each map gives its figure per 10,000 residents twice: with these groups and without them. Area colours, walking distances and Gap Index scores count every listing, including them.",
+  "rates": "A map that lists any such group gives its figure per 10,000 residents twice: with the group and without it. Area colours, walking distances and Gap Index scores count every listing.",
   "exceptions": "Maps that show only public church buildings (for example Tehran, Karachi or Riyadh) list fewer groups, because only recognised, public churches are shown there for safety. The London, Hong Kong, Tokyo, Shenzhen, São Paulo and Jakarta maps are built differently and follow their own notes until their next rebuild."
 }

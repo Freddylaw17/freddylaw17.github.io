@@ -198,11 +198,11 @@ the public-buildings wording, the rank-1 area card, the area search and the pray
 ## One definition of a church (rule set 24 Dec 2026)
 
 Freddy chose one rule for every map (24 Dec 2026): a church is a congregation that confesses Christ and the
-Trinity as the Nicene Creed states it. Groups that meet the test but that other churches are divided over
-(New Apostolic, African spiritual churches such as Celestial and Cherubim and Seraphim,
-the Universal Church, Witness Lee local churches) stay counted, are shown as their own family that the
-reader can switch off, and get the rate both with and without them. Seventh-day Adventists affirm the
-Trinity and are counted like every other church (Freddy, 24 Dec 2026). Groups that fail the test are left off
+Trinity as the Nicene Creed states it ("Follow nicea credo and trinity"). Seventh-day Adventist, New Apostolic,
+African-instituted (Celestial, Cherubim and Seraphim, Kimbanguist, Zionist) and Universal Church congregations
+meet it and are counted like every other church. Only groups whose teaching on the Trinity other churches
+question (today the Witness Lee local churches; none on the current maps) are shown as their own family that
+the reader can switch off, with the rate both with and without them. Groups that fail the test are left off
 (`tests/denylist_check.js` keeps their names off).
 
 - **`tools/inclusion.json`** is the single list: the rule, each group shown separately with why and with the
@@ -216,7 +216,7 @@ Trinity and are counted like every other church (Freddy, 24 Dec 2026). Groups th
   **`python3 tests/inclusion_check.py`**. `.github/workflows/check-inclusion.yml` runs the check on every
   pull request.
 - About 25 maps were first built with notes that left New Apostolic or similar groups out. Their key facts
-  pages say so; the groups are added as their own family when each map is next rebuilt from its sources.
+  pages say so; those groups are counted when each map is next rebuilt from its sources.
 
 ## Brand (Marine edition 1.2, 24 Dec 2026)
 

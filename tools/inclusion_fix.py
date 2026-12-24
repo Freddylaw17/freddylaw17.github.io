@@ -4,8 +4,8 @@
     python3 tools/inclusion_fix.py --all            every template map page and English key facts page
     python3 tools/inclusion_fix.py lagos frankfurt  only these cities (all their language pages)
 
-Some groups meet the site's test but other churches are divided over them (New Apostolic,
-Seventh-day Adventist, African spiritual churches, Universal Church ...). They stay counted.
+Groups whose teaching other churches are divided over (today only the Witness Lee local churches)
+stay counted but are shown separately.
 This adds, on every template map page where the map lists any of them:
   * a line under the summary: listings per 10,000 residents with them and without them,
     with a link to the Methods page section that names the groups and says why;
@@ -155,8 +155,8 @@ def facts_section(city, st, R):
     t = open(os.path.join(ROOT, city, 'facts', 'index.html'), encoding='utf-8').read()
     body = re.sub(r'<!-- inclusion:start -->.*?<!-- inclusion:end -->', '', t, flags=re.S)
     if re.search(r'left out|leaves? out|excluded|not counted', body, re.I):
-        out.append('<p>Where this page says a group was left out, that note comes from the map’s first build. Under the site-wide rule, '
-                   'groups shown separately are added as their own family when the map is next rebuilt from its sources.</p>')
+        out.append('<p>Where this page says a group such as the New Apostolic Church was left out, that note comes from the map’s first build. '
+                   'Under the site-wide rule, groups that meet the test are counted when the map is next rebuilt from its sources.</p>')
     out += ['</section>', FACTS_END]
     return '\n'.join(out)
 
