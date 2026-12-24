@@ -9,7 +9,8 @@ What it does (rules in README "Home page cards"):
 - cards stay ordered by churches per 10,000 residents, highest first (Freddy confirmed 23 Dec 2026);
 - every card gets its coverage grade and country from tools/home_cities.json and an id for the
   world map; its <picture> markup is kept exactly as tools/home_webp.py wrote it;
-- a search box and a coverage filter at the top, above the world map and the cards (shown only with JavaScript; moved up 24 Dec 2026 so it is on the first phone screen);
+- a search box and a coverage filter at the top, above the world map and the cards (shown only with JavaScript; moved up 24 Dec 2026 so it is on the first phone screen),
+  and a Compact list button (the default on phones, choice kept in localStorage) that hides the pictures and descriptions;
 - the world overview map is drawn from tools/world_land.json (Natural Earth, public domain) and the
   lat/lon in tools/home_cities.json;
 - "Last updated" is the newest dateModified of the card maps that live in this repository;
@@ -116,6 +117,7 @@ TOOLS = '''  <div class="tools" id="tools" hidden>
     <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos, Brazil"></label>
     <label><span>Coverage</span><select id="cov"><option value="">All</option>''' + ''.join(
     f'<option value="{k}">{l}</option>' for k, l, _ in COVERAGE) + '''</select></label>
+    <button type="button" class="viewtog" id="viewtog" aria-pressed="false">Compact list</button>
   </div>
   <p class="none" id="none" hidden>No city matches. Try another name or set Coverage to All.</p>'''
 
@@ -125,6 +127,11 @@ const $=id=>document.getElementById(id),q=$('q'),cov=$('cov'),none=$('none');
 const cards=[...document.querySelectorAll('.grid a.card')],rank={broad:0,partial:1,low:2,public:3};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const send=(n,p)=>{try{if(typeof gtag==='function')gtag('event',n,p||{})}catch(e){}};
+const grid=document.querySelector('.grid'),vt=$('viewtog');
+function view(c){grid.classList.toggle('compact',c);vt.setAttribute('aria-pressed',c);vt.textContent=c?'Show pictures':'Compact list'}
+let saved=null;try{saved=localStorage.getItem('cmView')}catch(e){}
+view(saved?saved==='compact':matchMedia('(max-width:710px)').matches);
+vt.addEventListener('click',()=>{const c=!grid.classList.contains('compact');view(c);try{localStorage.setItem('cmView',c?'compact':'cards')}catch(e){}send('home_view',{view:c?'compact':'cards'})});
 const p=new URLSearchParams(location.search);
 if(p.get('q'))q.value=p.get('q');if(rank[p.get('cov')]!==undefined)cov.value=p.get('cov');
 function apply(push){
@@ -164,6 +171,16 @@ CSS = '''
 .tools[hidden],.none[hidden],.card[hidden]{display:none}
 .tools label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted)}
 .tools .find{flex:1 1 240px}
+.viewtog{font:inherit;font-size:15px;font-weight:600;color:var(--accent);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer}
+.viewtog:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.grid.compact{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.grid.compact .card picture,.grid.compact .card .desc,.grid.compact .card .action,.grid.compact .rate small{display:none}
+.grid.compact .card .copy{padding:12px 14px}
+.grid.compact .rate{margin:8px 0 0;padding:8px 0 0;border-bottom:0;gap:10px}
+.grid.compact .rate strong{font-size:26px}
+.grid.compact .unit{font-size:13px}
+@media(max-width:900px){.grid.compact{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid.compact{grid-template-columns:1fr}}
 .tools input,.tools select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 11px;min-height:44px}
 .tools input:focus-visible,.tools select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
 .none{font-size:14px;color:var(--muted);margin:8px 0}
