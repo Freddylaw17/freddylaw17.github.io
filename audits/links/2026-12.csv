@@ -2655,9 +2655,7 @@ www.ecgchurch.org,ok,200,https://www.ecgchurch.org/,,3,johannesburg nairobi
 edigospel.com,unreachable,,http://Edigospel.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,nairobi
 www.elimkenya.org,ok,200,https://www.elimkenya.org/,,1,nairobi
 www.gnccumoja.com,unreachable,,http://www.gnccumoja.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,nairobi
-johnkaasha48gmail.com,unreachable,,http://Johnkaasha48gmail.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,nairobi
 eshishebu-kag-church.org,unreachable,,http://eshishebu-kag-church.org/,URLError: <urlopen error [Errno -2] Name or service not known>,1,nairobi
-jamesmwaura2030agmail.com,unreachable,,http://Jamesmwaura2030agmail.com/,URLError: <urlopen error [Errno -2] Name or service not known>,3,nairobi
 www.highwayofholinessintl.org,ok,200,https://juliussuubi.org/,,1,nairobi
 highwayofholinessintl.org,ok,200,https://juliussuubi.org/,,1,nairobi
 www.activefaithchristianchurch.weebly.com,error,403,http://www.activefaithchristianchurch.weebly.com/,,1,nairobi
@@ -5186,7 +5184,6 @@ www.centralcongoumc.org,ok,200,https://centralcongoumc.org/,,1,kinshasa
 galilee.com,ok,200,https://galilee.com/,,2,kinshasa
 www.cmapministries.com,unreachable,,http://www.cmapministries.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,kinshasa
 cmkbinza.org,unreachable,,https://cmkbinza.org,URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>,1,kinshasa
-www.chriscomakala1gmail.com,unreachable,,http://www.chriscomakala1gmail.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,kinshasa
 www.christianfamilychurchdrckkin.com,unreachable,,http://www.christianfamilychurchDrckkin.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,kinshasa
 infosnewsafrica.net,unreachable,,http://infosnewsafrica.net/,URLError: <urlopen error [Errno -2] Name or service not known>,1,kinshasa
 www.daghewardmillsbooks.org,ok,200,https://daghewardmillsbooks.org/,,1,kinshasa
@@ -8795,7 +8792,6 @@ www.cushianchurch.org,unreachable,,http://WWW.CUSHIANCHURCH.ORG/,URLError: <urlo
 rechurchza.com,unreachable,,https://rechurchza.com/contact/,URLError: <urlopen error [Errno 104] Connection reset by peer>,1,johannesburg
 www.erc.org.za,ok,200,https://www.erc.org.za/,,1,johannesburg
 www.activefaith.church,ok,200,https://www.activefaith.church/,,1,johannesburg
-gmail.com,ok,200,https://accounts.google.com/v3/signin/identifier?continue=https://mail.google.com/mail/u/0/&emr=1&followup=https://mail.google.com/mail/u/0/&osid=1&passive=1209600&service=mail&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S507218356:1798099099880701,,4,bogota buenos-aires johannesburg
 www.mvbc.org.za,ok,200,http://www.mvbc.org.za/,,1,johannesburg
 www.rolic.org,ok,200,https://rolic.org/,,1,johannesburg
 www.churchoftheholyghost.co.za,ok,200,http://www.churchoftheholyghost.co.za/,,1,johannesburg
@@ -8971,7 +8967,6 @@ www.itshelegumbi25.co.za,unreachable,,http://www.itshelegumbi25.co.za/,URLError:
 www.rhema.co.za,ok,200,https://www.rhema.co.za/,,1,johannesburg
 lifelivingchristiancentre.com,unreachable,,http://lifelivingchristiancentre.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,johannesburg
 www.diplomatsassembly.co.za,ok,200,http://www.diplomatsassembly.co.za/,,1,johannesburg
-holyamourapostolicchurch.gmail.com,unreachable,,http://holyamourapostolicchurch.gmail.com/,URLError: <urlopen error [Errno -2] Name or service not known>,1,johannesburg
 cityofglorychurch.websites.co.in,ok,200,https://cityofglorychurch.com.free/,,1,johannesburg
 www.ieadpe.org.br,ok,200,https://www.ieadpe.org.br/,,1,johannesburg
 www.clfc.org.za,unreachable,,http://www.clfc.org.za/,URLError: <urlopen error [Errno -2] Name or service not known>,1,johannesburg
