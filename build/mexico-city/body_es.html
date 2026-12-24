@@ -1,0 +1,81 @@
+<body>
+<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Iglesias de la Ciudad de México y datos de la ciudad</h1><p>Un mapa libre y gratuito de 2,554 iglesias con fuente pública en las 16 alcaldías de la Ciudad de México: 2,486 registradas por el INEGI en el DENUE y 68 solo en OpenStreetMap, en 2,453 áreas geoestadísticas básicas (AGEB). Los colores muestran habitantes, religión en el Censo 2020, escolaridad, crecimiento, acceso a pie a las iglesias y un índice de brecha de presencia de iglesias.</p><p>Es un directorio con fuentes y vacíos declarados, no un censo. El mapa interactivo necesita JavaScript. <a href="/mexico-city/" hreflang="en" lang="en">English version</a></p><p>También: <a href="/madrid/es/">mapa de iglesias de Madrid</a> · <a href="/">Church Maps</a>. Hecho por Freddy Law.</p><p class="seo-links"><a href="/mexico-city/facts/">Key facts</a></p></div></noscript>
+<div class="shell" id="shell">
+<header class="topbar">
+  <div class="brand"><h1 class="title">Iglesias de la Ciudad de México <em>y datos de la ciudad</em> <span class="pv">Versión 1.0</span></h1>
+  <div class="byline">Hecho por <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · las 16 alcaldías de la Ciudad de México · un directorio con fuentes y vacíos declarados · 23 de diciembre de 2026 · <a href="/mexico-city/" hreflang="en" lang="en">English</a></div></div>
+  <div class="uxhdr">
+    <nav class="views" aria-label="Vista">
+      <button data-v="map" aria-pressed="true">Mapa</button><button data-v="find" aria-pressed="false">Hallazgos</button>
+      <button data-v="table" aria-pressed="false">Tabla<span class="lg"> comparativa</span></button><button data-v="about" aria-pressed="false">Método<span class="lg"> y fuentes</span></button>
+    </nav>
+    <a class="uxcopy uxlang" id="uxlang" href="/mexico-city/" hreflang="en" lang="en" data-short="EN" title="View this map in English" aria-label="View this map in English">English</a><button type="button" class="uxcopy" id="uxcopy">Copiar enlace</button>
+  </div>
+</header>
+<div class="notice" role="note"><b>Un directorio con fuentes, no un censo.</b> Se muestran <span id="ntot"></span> iglesias: <span id="nd"></span> registradas por el INEGI en el DENUE y <span id="ns"></span> solo en OpenStreetMap. A menudo faltan congregaciones pequeñas que se reúnen en casas y cuartos rentados. Pocos puntos en una zona quiere decir "no recogido", no "sin iglesia". Se dejan fuera los Testigos de Jehová, los mormones, La Luz del Mundo, los grupos unicitarios y los espiritualistas.</div>
+
+<div class="app" id="app">
+  <aside class="side" id="side">
+    <div class="uxtabs" role="group" aria-label="Panel lateral"><button class="uxtab" data-p="c" aria-pressed="true">Iglesias</button><button class="uxtab" data-p="w" aria-pressed="false">Zonas</button><button class="uxtab" data-p="x" aria-pressed="false">Capas</button></div>
+
+    <div class="pane" id="pane-c">
+      <div class="pad">
+        <h2 id="abouthead"></h2>
+        <div class="fgrid" style="grid-template-columns:1fr 1fr"><div><label class="lbl" for="fd">Familia</label><select id="fd"></select></div><div><label class="lbl" for="ft">Fuente</label><select id="ft"><option value="">Cualquiera</option><option value="d">DENUE del INEGI</option><option value="s">Solo OpenStreetMap</option></select></div></div>
+        <div class="fgrid">
+          <div><label class="lbl" for="fb">Alcaldía</label><select id="fb"></select></div>
+          <div><label class="lbl" for="fl">Idioma o comunidad</label><select id="fl"></select></div>
+          <div><label class="lbl" for="fp">Ubicación</label><select id="fp"><option value="">Cualquiera</option><option value="building">En el edificio de la iglesia</option><option value="address">En la ubicación del DENUE</option><option value="area">Centro de la zona (departamento)</option></select></div>
+        </div>
+      </div>
+      <div class="findbox"><input class="search" id="q" type="search" autocomplete="off" placeholder="Iglesia, colonia o calle" aria-label="Buscar una iglesia"></div>
+      <div class="listhead"><span class="count" id="count" role="status" aria-live="polite"></span>
+        <button class="xbtn" id="xcopy" title="Copiar las iglesias de esta lista para pegarlas en una hoja de cálculo">Copiar lista</button><button class="xbtn" id="xcsv" title="Descargar las iglesias de esta lista como archivo CSV">CSV</button>
+        <select id="sort" aria-label="Ordenar la lista"><option value="n">Orden: nombre</option><option value="b">Orden: alcaldía</option><option value="nt">Orden: zona</option><option value="g">Orden: familia</option></select>
+        <span class="listkey">En cada fila: la iglesia, su familia y su zona, y la evidencia (DENUE del INEGI, o solo OpenStreetMap). No hay clasificación: la asistencia y las cuentas no se publican.</span></div>
+      <div class="list" id="list" role="list"></div>
+    </div>
+
+    <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
+      <h2>Datos de la ciudad: colorear las zonas</h2>
+      <div class="fld"><label class="lbl" for="wm">Colorear las 2,397 zonas habitadas según</label><select id="wm"></select><div class="hint" id="wmnote"></div></div>
+      <div class="fld"><label class="lbl" for="wm2">Comparar con una segunda medida (opcional)</label><select id="wm2"></select><div class="hint">Marca las zonas en el cuarto más alto en ambas medidas, y muestra cuánto van juntas.</div></div>
+      <div class="fld"><label class="lbl" for="wsch">Escala de color</label><select id="wsch"><option value="cb">Apta para daltonismo: rojo oscuro (más alto) a amarillo claro</option><option value="mono">Un color, de claro a oscuro</option></select></div>
+      <div class="fld"><label class="lbl" for="wunit">Mostrar cifras por</label><select id="wunit"><option value="nta">2,453 zonas (AGEB)</option><option value="bor">16 alcaldías (ponderadas por habitantes)</option></select></div>
+      <div class="fld"><label class="lbl" for="wpts">Puntos de iglesias</label><select id="wpts"><option value="auto">Automático: se ven al acercarse</option><option value="all">Mostrar siempre</option><option value="none">Ocultar los puntos</option></select></div>
+      <div class="fld"><label class="lbl" for="wdot">Estilo de los puntos</label><select id="wdot"><option value="auto">Automático: puntos oscuros pequeños cuando las zonas tienen color</option><option value="colour">Color por denominación</option><option value="dark">Puntos oscuros pequeños</option></select></div>
+      <label class="chk"><input type="checkbox" id="wcc"> <span>Marcar las <span id="ncc"></span> zonas que siguen en el quinto más alto del índice de brecha con casi cualquier ponderación</span></label><div class="hint">Pase el cursor sobre una zona para ver su nombre. Tóquela para ver sus cifras. El índice de brecha de presencia de iglesias sigue al mapa de Londres con cuatro partes de igual peso: sin religión o con otra religión (el censo pregunta la religión), menor escolaridad, habitantes por iglesia a 15 minutos a pie, y crecimiento. <a href="#" data-go="about">Cómo se construyen los datos</a></div>
+    </div></div>
+
+    <div class="pane" id="pane-x" hidden><div class="pad" style="overflow:auto">
+      <h2>Capas del mapa</h2>
+      <div class="fld"><label class="lbl" for="xbase">Mapa base</label><select id="xbase"><option value="plain">Simple</option><option value="sat">Foto satelital</option></select><div class="hint">Satélite: Esri World Imagery (Maxar, Earthstar Geographics). Los colores de las zonas se vuelven semitransparentes.</div></div>
+      <label class="chk"><input type="checkbox" id="xbor" checked> Límites de las alcaldías</label>
+      <label class="chk"><input type="checkbox" id="xlab" checked> Nombres de las alcaldías (al acercarse)</label>
+      <label class="chk"><input type="checkbox" id="xnp"> Atenuar las zonas con pocos o ningún habitante</label>
+      <h2 style="margin-top:16px">Transporte</h2>
+      <label class="chk"><input type="checkbox" id="xsub"> Líneas de Metro, Tren Ligero, Suburbano, El Insurgente, Cablebús y Metrobús</label>
+      <div class="fld"><label class="lbl" for="xst">Estaciones</label><select id="xst"><option value="none">Ocultar estaciones</option><option value="all">Todas las estaciones</option><option value="ada">Solo Metro y Tren Ligero</option></select></div>
+      <div hidden><select id="xnh"><option value="">-</option><option value="b">-</option></select></div>
+      <div hidden><select id="xsc"><option value="">-</option><option value="c">-</option><option value="k">-</option><option value="m">-</option><option value="e">-</option><option value="p">-</option><option value="y">-</option></select></div>
+      <div class="hint">Pase el cursor sobre una estación para ver su nombre. Líneas y estaciones: © colaboradores de OpenStreetMap (el Metrobús se muestra por sus carriles). No se dibujan las rutas de trolebús ni de autobús.</div>
+    </div></div>
+  </aside>
+
+  <main class="main" id="mainmap">
+    <div id="map" aria-label="Mapa de las zonas y las iglesias de la Ciudad de México"></div>
+    <div class="zoomhint" id="zoomhint" hidden>Acérquese para ver las iglesias <button id="shownow">Mostrarlas ahora</button></div>
+    <button type="button" class="sidetog" id="sidetog" aria-expanded="true">◀ Ocultar panel</button>
+    <div class="wlegend" id="wlegend"></div>
+    <div class="mapbtns"><button class="pill" id="blegend">Ocultar leyenda ▾</button><button class="pill" id="bpts"></button><button class="pill" id="bexp" title="Descargar el mapa tal como se ve ahora, en imagen PNG. La foto satelital no se incluye.">Exportar imagen</button></div>
+    <div class="card" id="card" hidden tabindex="-1" role="region" aria-label="Detalles de la iglesia o zona elegida"></div>
+  </main>
+</div>
+
+<section class="view" id="view-find" hidden><div class="view-in" id="findIn"></div></section>
+<section class="view" id="view-table" hidden><div class="view-in" style="max-width:1200px"><div class="tbar"><b id="tcount"></b><button class="xbtn" id="tcsv">CSV</button><span class="hint" style="margin:0">La búsqueda y los filtros del mapa también se aplican aquí. Toque un encabezado para ordenar, o una fila para abrir la iglesia.</span></div><div class="tscroll"><table id="tbl"></table></div></div></section>
+<section class="view" id="view-about" hidden><div class="view-in" id="aboutIn"></div></section>
+</div>
+
+
+

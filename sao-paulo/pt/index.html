@@ -878,7 +878,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Copiar as igrejas desta lista para colar numa planilha">Copiar lista</button><button class="xbtn" id="xcsv" title="Baixar as igrejas desta lista como arquivo CSV">CSV</button>
         <select id="sort" aria-label="Ordenar lista"><option value="n">Ordem: nome</option><option value="b">Ordem: subprefeitura</option><option value="nt">Ordem: distrito</option><option value="g">Ordem: família</option></select>
         <span class="listkey">Em cada linha: a igreja, sua família e distrito, e a fonte (cadastro do censo, OpenStreetMap ou Overture Maps). Não há ranking: a frequência não é publicada.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1069,7 +1069,7 @@ function drawPts(){const vis=ptsVisible();const dark=S.dot=='dark'||(S.dot=='aut
 function render(){const fk=[S.den,S.tier,S.bor,S.lang,S.prec,S.q].join('\u0001');if(fk!==FKEY){QF=fold(S.q);F=D.cong.filter(pass);FKEY=fk}const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString(LOC)+' de '+D.cong.length.toLocaleString(LOC):'Todas as '+D.cong.length.toLocaleString(LOC))+' igrejas mostradas';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'sem localização')+(c.b?', '+esc(c.b):'')+'</span></span><span class="r">'+(c.ti=='c'?'Censo':c.ti=='o'?'OpenStreetMap':'Overture')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Mostrar mais '+Math.min(60,rows.length-S.limit)+'';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

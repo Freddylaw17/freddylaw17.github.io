@@ -876,7 +876,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Bu listedeki kiliseleri tabloya yapıştırmak için kopyalayın">Listeyi kopyala</button><button class="xbtn" id="xcsv" title="Bu listedeki kiliseleri CSV dosyası olarak indirin">CSV</button>
         <select id="sort" aria-label="Listeyi sırala"><option value="n">Sırala: ad</option><option value="b">Sırala: ilçe</option><option value="nt">Sırala: mahalle</option><option value="g">Sırala: aile</option></select>
         <span class="listkey">Her satırda: kilise, geleneği ve mahallesi; kilise binası mı yoksa kiralık ya da paylaşılan mekânda toplanan bir cemaat mi olduğu. Sıralama yoktur: katılım ve mali bilgiler yayımlanmaz.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1046,7 +1046,7 @@ const KINDC={d:'bina',s:'cemaat'};
 function render(){F=D.cong.filter(pass);const any=anyFilter();
   $('#count').textContent=(any?N(F.length)+' / '+N(D.cong.length):'Tüm '+N(D.cong.length))+' kilise gösteriliyor';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.dn)+' · '+esc(c.nt?c.nt+', '+c.b:(c.b||'yerleştirilmedi'))+'</span></span><span class="r">'+KINDC[c.ti]+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Daha fazla göster ('+Math.min(60,rows.length-S.limit)+')';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

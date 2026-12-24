@@ -880,7 +880,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Скопировать храмы из списка для вставки в таблицу">Копировать список</button><button class="xbtn" id="xcsv" title="Скачать храмы из списка в формате CSV">CSV</button>
         <select id="sort" aria-label="Сортировка"><option value="n">Сортировка: название</option><option value="b">Сортировка: район города</option><option value="nt">Sort: area</option><option value="g">Сортировка: конфессия</option></select>
         <span class="listkey">В каждой строке: церковь, конфессия и район, а также подтверждение (два источника и больше или один). Ранжирования по размеру нет.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1058,7 +1058,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString(LOC)+' of '+D.cong.length.toLocaleString(LOC):'Все '+D.cong.length.toLocaleString(LOC))+' храмов показаны';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'не размещён')+'</span></span><span class="r">'+(c.ti=='d'?'два источника и больше':'один источник')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Показать '+Math.min(60,rows.length-S.limit)+' more';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

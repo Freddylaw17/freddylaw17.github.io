@@ -1,0 +1,232 @@
+{
+ "_about": "Walking access and Gap Index carried forward after the 24 Dec 2026 listing removals (tools/rebuild/). 'consistency' compares a rebuild on open inputs (Overture Maps 2026-12-16.0 streets, WorldPop 2020 residents) with the published figures, using the church list the figures were built from (git dc32b37^1). 'effect' compares the pages before and after tools/rebuild/apply.py.",
+ "date": "2026-12-24",
+ "cities": {
+  "accra": {
+   "consistency": {
+    "areas": 482,
+    "ppc_spearman": 0.984,
+    "ppc_median_ratio": 1.006,
+    "ppc_within_25pct": 0.857,
+    "beyond_spearman": 0.974
+   },
+   "effect": {
+    "areas_with_new_access": 10,
+    "largest_increase_pct": 5.7,
+    "rank_changes": 46,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "auckland": {
+   "consistency": {
+    "areas": 568,
+    "ppc_spearman": 0.978,
+    "ppc_median_ratio": 0.998,
+    "ppc_within_25pct": 0.924,
+    "beyond_spearman": 0.886
+   },
+   "effect": {
+    "areas_with_new_access": 7,
+    "largest_increase_pct": 10.1,
+    "rank_changes": 88,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "bogota": {
+   "consistency": {
+    "areas": 1005,
+    "ppc_spearman": 0.959,
+    "ppc_median_ratio": 1.0,
+    "ppc_within_25pct": 0.878,
+    "beyond_spearman": 0.392
+   },
+   "effect": {
+    "areas_with_new_access": 43,
+    "largest_increase_pct": 36.0,
+    "rank_changes": 529,
+    "stable_added": [
+     "Arborizadora Alta I"
+    ],
+    "stable_removed": []
+   }
+  },
+  "buenos-aires": {
+   "consistency": {
+    "areas": 1357,
+    "ppc_spearman": 0.97,
+    "ppc_median_ratio": 0.996,
+    "ppc_within_25pct": 0.946,
+    "beyond_spearman": 0.601
+   },
+   "effect": {
+    "areas_with_new_access": 115,
+    "largest_increase_pct": 120.0,
+    "rank_changes": 940,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "johannesburg": {
+   "consistency": {
+    "areas": 134,
+    "ppc_spearman": 0.986,
+    "ppc_median_ratio": 1.006,
+    "ppc_within_25pct": 0.925,
+    "beyond_spearman": 0.963
+   },
+   "effect": {
+    "areas_with_new_access": 10,
+    "largest_increase_pct": 15.0,
+    "rank_changes": 20,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "lagos": {
+   "consistency": {
+    "areas": 367,
+    "ppc_spearman": 0.985,
+    "ppc_median_ratio": 0.998,
+    "ppc_within_25pct": 0.918,
+    "beyond_spearman": 0.61
+   },
+   "effect": {
+    "areas_with_new_access": 25,
+    "largest_increase_pct": 6.1,
+    "rank_changes": 103,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "lima": {
+   "consistency": {
+    "areas": 1635,
+    "ppc_spearman": 0.908,
+    "ppc_median_ratio": 1.003,
+    "ppc_within_25pct": 0.71,
+    "beyond_spearman": 0.648
+   },
+   "effect": {
+    "areas_with_new_access": 34,
+    "largest_increase_pct": 24.6,
+    "rank_changes": 775,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "manila": {
+   "consistency": {
+    "areas": 1356,
+    "ppc_spearman": 0.938,
+    "ppc_median_ratio": 0.992,
+    "ppc_within_25pct": 0.94,
+    "beyond_spearman": 0.675
+   },
+   "effect": {
+    "areas_with_new_access": 194,
+    "largest_increase_pct": 8.2,
+    "rank_changes": 1113,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "nairobi": {
+   "consistency": {
+    "areas": 85,
+    "ppc_spearman": 0.989,
+    "ppc_median_ratio": 0.998,
+    "ppc_within_25pct": 0.953,
+    "beyond_spearman": 0.843
+   },
+   "effect": {
+    "areas_with_new_access": 6,
+    "largest_increase_pct": 5.1,
+    "rank_changes": 2,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "santiago": {
+   "consistency": {
+    "areas": 1641,
+    "ppc_spearman": 0.957,
+    "ppc_median_ratio": 0.992,
+    "ppc_within_25pct": 0.873,
+    "beyond_spearman": 0.661
+   },
+   "effect": {
+    "areas_with_new_access": 23,
+    "largest_increase_pct": 34.4,
+    "rank_changes": 942,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "sao-paulo": {
+   "consistency": {
+    "areas": 96,
+    "ppc_spearman": 0.999,
+    "ppc_median_ratio": 1.001,
+    "ppc_within_25pct": 0.99,
+    "beyond_spearman": 0.361
+   },
+   "effect": {
+    "areas_with_new_access": 15,
+    "largest_increase_pct": 1.6,
+    "rank_changes": 2,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "sydney": {
+   "consistency": {
+    "areas": 352,
+    "ppc_spearman": 0.94,
+    "ppc_median_ratio": 0.996,
+    "ppc_within_25pct": 0.901,
+    "beyond_spearman": 0.966
+   },
+   "effect": {
+    "areas_with_new_access": 20,
+    "largest_increase_pct": 23.8,
+    "rank_changes": 110,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "toronto": {
+   "consistency": {
+    "areas": 158,
+    "ppc_spearman": 0.96,
+    "ppc_median_ratio": 0.993,
+    "ppc_within_25pct": 0.918,
+    "beyond_spearman": 0.807
+   },
+   "effect": {
+    "areas_with_new_access": 44,
+    "largest_increase_pct": 14.2,
+    "rank_changes": 73,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  },
+  "vienna": {
+   "consistency": {
+    "areas": 248,
+    "ppc_spearman": 0.937,
+    "ppc_median_ratio": 1.064,
+    "ppc_within_25pct": 0.806,
+    "beyond_spearman": 0.718
+   },
+   "effect": {
+    "areas_with_new_access": 9,
+    "largest_increase_pct": 19.3,
+    "rank_changes": 61,
+    "stable_added": [],
+    "stable_removed": []
+   }
+  }
+ }
+}

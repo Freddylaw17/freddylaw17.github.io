@@ -1,0 +1,20 @@
+# Nearest public church buildings outside Yemen (officially recognised churches, publicly documented). None in Sanaa.
+import json
+O='https://www.openstreetmap.org/'
+def c(id,n,g,fm,t,b,a,la,lo,src,w='',note=''):
+    return dict(id=id,n=n,g=g,fm=fm,dn=t,t=t,tb='directory',a=a,z='',b=b,nt='',la=la,lo=lo,p='building',w=w,ti='d',ev='',lt=[],L=[],src=src,note=note,host='',site=b)
+CH=[
+ c('ER1','St Michael Church, Assab','O','Orthodox','Orthodox: Eritrean Orthodox Tewahedo Church','Eritrea','Assab, Eritrea',13.01453,42.74555,[O+'way/96390668','https://en.wikipedia.org/wiki/Religion_in_Eritrea'],note='The Eritrean Orthodox Church is one of the four religious bodies registered by the State of Eritrea. Building as mapped on OpenStreetMap; regular services not checked.'),
+ c('ER2',"St Mary's Church, Assab",'O','Orthodox','Orthodox: Eritrean Orthodox Tewahedo Church','Eritrea','Assab, Eritrea',13.0132,42.73087,[O+'node/7277664550','https://en.wikipedia.org/wiki/Religion_in_Eritrea'],note='Point as mapped on OpenStreetMap; regular services not checked.'),
+ c('DJ1','Cathedral of Our Lady of the Good Shepherd','C','Catholic','Catholic: Diocese of Djibouti (cathedral)','Djibouti','Djibouti City, Djibouti',11.60008,43.15131,['https://en.wikipedia.org/wiki/Our_Lady_of_the_Good_Shepherd_Cathedral,_Djibouti','https://gcatholic.org/churches/africa/4819',O+'way/228251516'],note='Dedicated in January 1964 on Boulevard de la République; the seat of the Catholic Diocese of Djibouti (Wikipedia, GCatholic).'),
+ c('DJ2','Ethiopian Orthodox Church, Djibouti','O','Orthodox','Orthodox: Ethiopian Orthodox Tewahedo Church','Djibouti','Djibouti City, Djibouti',11.60046,43.14868,[O+'node/1914075786'],note='Point as mapped on OpenStreetMap; regular services not checked.'),
+ c('ER3','Enda Mariam Cathedral','O','Orthodox','Orthodox: Eritrean Orthodox Tewahedo Church (cathedral)','Eritrea','Asmara, Eritrea',15.33988,38.94442,['https://en.wikipedia.org/wiki/Enda_Mariam_Cathedral',O+'way/120789231'],note="Asmara's Orthodox cathedral (Wikipedia)."),
+ c('ER4','Asmara Cathedral (Church of Our Lady of the Rosary)','C','Catholic','Catholic: Archeparchy of Asmara area, Latin church','Eritrea','Asmara, Eritrea',15.33674,38.93791,['https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_the_Rosary,_Asmara',O+'way/93787841'],note='The Latin Catholic cathedral on Harnet Avenue, completed in 1923 (Wikipedia).'),
+ c('ER5','Kidane Mehret Cathedral','C','Catholic','Catholic: Eritrean Catholic Church (cathedral)','Eritrea','Asmara, Eritrea',15.34095,38.93682,['https://www.wikidata.org/wiki/Q28800021',O+'way/120666025']),
+ c('ER6','Evangelical Lutheran Church, Asmara','P','Protestant','Protestant: Evangelical Lutheran Church of Eritrea','Eritrea','Asmara, Eritrea',15.34147,38.94724,[O+'way/533137793','https://en.wikipedia.org/wiki/Religion_in_Eritrea'],note='The Evangelical Lutheran Church of Eritrea is one of the four religious bodies registered by the State of Eritrea. Building as mapped on OpenStreetMap.'),
+ c('ER7','Greek Orthodox Church, Asmara','O','Orthodox','Orthodox: Greek Orthodox Patriarchate of Alexandria','Eritrea','Asmara, Eritrea',15.33915,38.93784,['https://www.wikidata.org/wiki/Q30589823',O+'way/1596114792']),
+ c('OM1','St Francis Xavier Church, Salalah','C','Catholic','Catholic: Apostolic Vicariate of Southern Arabia (parish)','Oman','Salalah, Oman',17.03065,54.1572,['https://en.wikipedia.org/wiki/St._Francis_Xavier_Church,_Salalah','https://gcatholic.org/churches/asia-mideast/16002'],note='A parish of the Apostolic Vicariate of Southern Arabia, which also covers Yemen. The new church on land granted by the Sultan opened in September 2019 (Wikipedia, AsiaNews).'),
+ c('OM2','Salalah Christian Centre','P','Protestant','Protestant and other churches: licensed Christian centre','Oman','Salalah, Oman',17.03098,54.1568,[O+'way/255539899','https://en.wikipedia.org/wiki/Christianity_in_Oman'],note='Church compound next to St Francis Xavier, as mapped on OpenStreetMap; it hosts several congregations.'),
+]
+json.dump(CH,open('/tmp/sa/build/abroad.json','w'),ensure_ascii=False,indent=0)
+print(len(CH))

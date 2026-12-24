@@ -880,7 +880,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Zkopírovat kostely z tohoto seznamu a vložit je do tabulky">Kopírovat seznam</button><button class="xbtn" id="xcsv" title="Stáhnout kostely z tohoto seznamu jako soubor CSV">CSV</button>
         <select id="sort" aria-label="Řadit seznam"><option value="n">Řadit: název</option><option value="b">Řadit: správní obvod</option><option value="nt">Řadit: území</option><option value="g">Řadit: církev</option></select>
         <span class="listkey">V každém řádku: kostel, jeho církev a území a ověření (dva zdroje, nebo jeden). Pořadí není: návštěvnost a finance se nezveřejňují.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1062,7 +1062,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString(LOC)+' of '+D.cong.length.toLocaleString(LOC):'Všech '+D.cong.length.toLocaleString(LOC))+' zobrazených kostelů';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'neumístěno')+'</span></span><span class="r">'+(c.ti=='d'?'dva zdroje':'jeden zdroj')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Zobrazit '+Math.min(60,rows.length-S.limit)+' more';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

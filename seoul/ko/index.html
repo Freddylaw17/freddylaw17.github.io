@@ -854,7 +854,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <button data-v="map" aria-pressed="true">지도</button><button data-v="find" aria-pressed="false">발견</button>
       <button data-v="table" aria-pressed="false">표<span class="lg">로 비교</span></button><button data-v="about" aria-pressed="false">방법<span class="lg">과 출처</span></button>
     </nav>
-    <a class="uxcopy" href="../" lang="en" hreflang="en" title="한국어 대신 영어로 보기" aria-label="한국어 대신 영어로 보기" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash" style="text-decoration:none">🌐 English</a> <button type="button" class="uxcopy" id="uxcopy">링크 복사</button>
+    <a class="uxcopy" href="../" lang="en" hreflang="en" title="한국어 대신 영어로 보기" aria-label="English (한국어 대신 영어로 보기)" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash" style="text-decoration:none">🌐 English</a> <button type="button" class="uxcopy" id="uxcopy">링크 복사</button>
   </div>
 </header>
 <div class="notice" role="note"><b>출처를 밝힌 목록이지 전수 조사가 아닙니다.</b> 교회 <span id="ntot"></span>곳: 천주교·예장합동·감리회 주소록 <span id="nd"></span>곳, 오픈스트리트맵에만 있는 곳 <span id="ns"></span>곳. 다른 개신교 교단 주소록은 읽지 못해 빠진 교회가 많습니다. 점이 적은 곳은 "수집되지 않음"이지 "교회 없음"이 아닙니다. 행정동 종교 수치는 추정치입니다.</div>
@@ -878,7 +878,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="이 목록의 교회를 복사해 스프레드시트에 붙여 넣기">목록 복사</button><button class="xbtn" id="xcsv" title="이 목록의 교회를 CSV 파일로 내려받기">CSV</button>
         <select id="sort" aria-label="목록 정렬"><option value="n">정렬: 이름</option><option value="b">정렬: 자치구</option><option value="nt">정렬: 행정동</option><option value="g">정렬: 교파</option></select>
         <span class="listkey">각 줄: 교회, 교파와 행정동, 근거(교단 주소록 또는 오픈스트리트맵). 순위는 없습니다. 출석과 재정은 공개되지 않습니다.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1045,7 +1045,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent='교회 '+(any?D.cong.length.toLocaleString()+'곳 중 '+F.length.toLocaleString():D.cong.length.toLocaleString())+'곳 표시';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'위치 없음')+(c.b?', '+esc(c.b):'')+'</span></span><span class="r">'+(c.ti=='d'?'주소록':'OSM')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent=Math.min(60,rows.length-S.limit)+'곳 더 보기';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}
