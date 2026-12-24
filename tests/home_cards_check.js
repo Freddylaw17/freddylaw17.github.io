@@ -45,6 +45,7 @@ for(const c of cards){
   // 3. Residents and source
   const pop=c.match(/<p class="pop">([\d,]+) residents · ([^<]+)<\/p>/);
   if(!pop)fail(id,'needs <p class="pop">N residents · source</p>');
+  if(/<span class="count">[\d,]+ churches<\/span>/.test(c))fail(id,'card count must say "listings" (or "church buildings" on public-buildings-only maps), not "churches"');
   // 4. Rate block, worded as London's, with the basis count stated
   const rate=c.match(/<div class="rate"><strong>([\d.]+)<\/strong><span class="unit">churches per 10,000 residents<small(?: lang="en")?>Based on (?:all )?([\d,]+) ([^<]+)<\/small><\/span><\/div>/);
   if(!rate){fail(id,'rate block must read <strong>X</strong> "churches per 10,000 residents" <small>Based on N ...</small>');continue}

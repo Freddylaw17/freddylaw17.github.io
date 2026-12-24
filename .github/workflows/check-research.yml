@@ -7,6 +7,9 @@ on:
       - 'nyc/index.html'
       - 'shenzhen/**'
       - 'tests/research_browser.py'
+      - 'tools/research_cities.py'
+      - 'tools/home_cities.json'
+      - '*/data/**'
       - '.github/workflows/check-research.yml'
 permissions:
   contents: read
@@ -21,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Every city with its data files is listed
+        run: python3 tools/research_cities.py --check
       - name: Check table totals and validation rules
         run: python -m unittest discover -s research
       - name: Install browser for preview

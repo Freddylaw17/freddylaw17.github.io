@@ -99,6 +99,8 @@ Every map's own build scripts are kept under `build/<city>/` (copied 24 Dec 2026
 - `python3 tools/rebuild/apply.py <city> <access.json>`: carries the effect of changed listings into the page: residents per church × (rebuilt now ÷ rebuilt before), share beyond a walk + (now − before); areas no changed church can reach keep their figures exactly. Then the Gap Index is recomputed with the same 1,000 seeded weightings (score, rank, rank range, stable top-fifth mark); edits every language page that carries its own data.
 - `python3 tools/rebuild/gap.py <city>`: rebuilds the Gap Index from the page's own figures and compares it with the published one.
 
+The **Data page** (`/research/`, linked as "Data" in the home header) ends with an "Every city" table written by `python3 tools/research_cities.py`: every home-page city with its map, key facts, full list and the files in `<city>/data/`. Re-run it after adding a city or a data file; `check-research.yml` runs it with `--check`.
+
 After `apply.py`, run `node tools/seo_pages.js <city>`, `node tools/area_pages.js <city>` and `python3 tools/home_build.py`. The robustness tables in each map's method notes (other walk limits, other need measures) are from the original builds and are not recomputed.
 
 First use (24 Dec 2026), the 14 maps that lost listings in the accuracy check: rank agreement of rebuilt with published residents per church was 0.91 (Lima) to 0.999 (São Paulo), 0.96 median; the Gap Index rebuilt from the page matched the published scores, ranks and stable areas exactly in Manila, Lagos and Toronto. The result in `audits/2026-12-24-rebuild.json`.
