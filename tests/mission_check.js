@@ -7,7 +7,10 @@
 //      and no summary mentions numbers of Christians;
 //   4. opening the area with most people beyond a walk shows the people line with rank 1;
 //   0. every template page with a 15-minute walk measure has the block (a rebuilt page can lose it);
-//   5. typing an area's name in the search offers that area, and choosing it opens its card.
+//   5. typing an area's name in the search offers that area, and choosing it opens its card;
+//   6. the "Use this map" row: its data link points to a page that exists; on public-buildings maps it has
+//      no prayer sheet and no form; elsewhere the prayer sheet opens, lists the rank-1 area first, repeats
+//      the summary figures, names no Christians and closes again.
 // Requests to other sites are blocked, so the result does not depend on the network.
 // Run from the repository root:  node tests/mission_check.js [city ...]   (needs: npm i --no-save playwright@1)
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
@@ -56,6 +59,19 @@ function independent(html){const m=html.match(/const D=(\{[\s\S]*?\});\s*\n/);if
     if(chips.some(c=>c.startsWith(top))){await p.evaluate(t=>{[...document.querySelectorAll('.mf-areas button')].find(x=>x.textContent.startsWith(t)).click()},top);await p.waitForTimeout(300);
      const h=await p.evaluate(()=>{const c=document.getElementById('card');return c&&!c.hidden?(c.querySelector('h2')||{}).textContent:''});
      good=ok(h&&h.includes(top),rel+': choosing it opens its card')&&good}}}
+  const use=await p.evaluate(()=>{const u=document.querySelector('.mf-use');if(!u)return null;return {pray:!!u.querySelector('button'),links:[...u.querySelectorAll('a')].map(a=>a.getAttribute('href'))}});
+  good=ok(use,rel+': "Use this map" row present')&&good;
+  if(use){for(const h of use.links.filter(h=>h.startsWith('/')))good=ok(fs.existsSync(path.join(ROOT,h,'index.html')),rel+': data link '+h+' exists')&&good;
+   if(pub)good=ok(!use.pray&&!use.links.some(h=>/docs\.google/.test(h)),rel+': no prayer sheet or form on a public-buildings map')&&good;
+   else{good=ok(use.pray,rel+': prayer sheet button')&&good;
+    if(use.pray){await p.click('.mf-use button');await p.waitForTimeout(200);
+     const sh=await p.evaluate(()=>{const d=document.getElementById('mf-sheet');if(!d)return null;return {open:d.open,first:(d.querySelector('ol li')||{}).textContent||'',text:d.textContent}});
+     good=ok(sh&&sh.open,rel+': prayer sheet opens')&&good;
+     if(sh&&r.mf&&r.mf.top.length){good=ok(sh.first.startsWith(r.mf.top[0][0]),rel+': sheet lists '+r.mf.top[0][0]+' first ('+sh.first.slice(0,60)+')')&&good;
+      good=ok(sh.text.includes(r.sum.split(/(?<=[.。])\s/)[0].slice(0,30)),rel+': sheet repeats the summary')&&good;
+      good=ok(!/christian|chrétien|cristian|christen|krześcij|христиан|مسيحي|נוצר|基督徒/i.test(sh.text),rel+': sheet names no Christians')&&good;
+      await p.evaluate(()=>[...document.querySelectorAll('#mf-sheet .mf-btns button')].pop().click());await p.waitForTimeout(100);
+      good=ok(await p.evaluate(()=>!document.getElementById('mf-sheet')),rel+': sheet closes')&&good}}}}
   good=ok(!errs.length,rel+': no JavaScript error '+errs.join(' | '))&&good;
   console.log((good?'  ok   ':'  --   ')+rel+'  '+r.sum.slice(0,140));
   await p.close()}

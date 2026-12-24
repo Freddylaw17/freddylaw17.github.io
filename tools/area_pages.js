@@ -83,7 +83,13 @@ async function grab(page,port,id){
   const gapDef=(typeof MEAS!=='undefined'&&MEAS.gap)?MEAS.gap[2]:'';
   return {lang:document.documentElement.lang||'en',city:document.title.split(/\s*(?:[:|]\s+|：\s*)/)[0].trim(),title:document.title,
    ds:{name:ds.name,version:ds.version,dateModified:ds.dateModified,spatial:ds.spatialCoverage&&ds.spatialCoverage.name},
-   n:props.filter(p=>p.gr).length,gapDef,areas:out,geo};
+   n:props.filter(p=>p.gr).length,gapDef,areas:out,geo,
+   // Areas by number of residents beyond a 15-minute walk (added 24 Dec 2026, mission-reader review):
+   // the Gap Index ranks rates, so large areas with many people far from a church can sit outside it.
+   walk15:!!(typeof MEAS!=='undefined'&&MEAS.beyond&&/15/.test(MEAS.beyond[0])),
+   people:props.filter(p=>p.res!==false&&p.m&&p.m.pop&&p.m.beyond&&p.m.pop[0]!=null&&p.m.beyond[0]!=null)
+    .map(p=>({id:p.id,n:p.n,b:p.b||'',pop:p.m.pop[0],share:p.m.beyond[0],far:p.m.pop[0]*p.m.beyond[0]/100}))
+    .sort((a,b)=>b.far-a.far).map((a,i)=>Object.assign(a,{rank:i+1})).slice(0,20)};
  });
 }
 
@@ -183,6 +189,19 @@ ${caution}
  return shell({url,title,desc,ld,body,image});
 }
 
+// Second list on the index page: the 20 areas with most residents beyond a 15-minute walk of any listed church.
+function peopleTable(id,g,slugs){
+ if(!g.walk15||!g.people||!g.people.length)return '';
+ const page=new Map(g.areas.map(a=>[a.id,a]));
+ const r=x=>x>=100000?Math.round(x/1000)*1000:x>=1000?Math.round(x/100)*100:Math.round(x/10)*10;
+ const inGap=g.people.filter(a=>page.has(a.id)).length;
+ return `<h2>By number of people: most residents far from a listed church</h2>
+<p>The Gap Index above ranks rates, so a small area can lead it while a large one with many more people far from a church does not. This list ranks the ${esc(unitOf(g.gapDef))} by how many residents have no church on the map within a 15-minute walk. ${inGap} of these 20 are also in the high-gap list above. Because many congregations are not listed, these are the most people it could be, not a count.</p>
+<div class="wrap"><table><thead><tr><th class="num">Rank</th><th>Area</th><th>Part of</th><th class="num">Residents</th><th class="num">Beyond a 15-minute walk</th><th class="num">Share</th></tr></thead><tbody>
+${g.people.map(a=>{const pg=page.get(a.id);return `<tr><td class="num">${a.rank}</td><td>${pg?`<a href="/${id}/areas/${slugs.get(pg)}/">${esc(a.n)}</a>`:esc(a.n)}</td><td>${esc(a.b)}</td><td class="num">${fmtN(a.pop)}</td><td class="num">about ${fmtN(r(a.far))}</td><td class="num">${a.share.toFixed(0)}%</td></tr>`}).join('\n')}
+</tbody></table></div>`;
+}
+
 function indexPage(id,g,slugs,image){
  const city=g.city,units=unitOf(g.gapDef),url=`${SITE}${id}/areas/`,map=`${SITE}${id}/`,d=g.ds.dateModified||'';
  const rows=g.areas.slice().sort((x,y)=>x.gr[0]-y.gr[0]);
@@ -199,6 +218,7 @@ function indexPage(id,g,slugs,image){
 <div class="wrap"><table><thead><tr><th class="num">Rank</th><th>Area</th><th>Part of</th><th class="num">Residents</th><th class="num">Score</th><th>Rank range</th><th class="num">Churches on the map</th></tr></thead><tbody>
 ${rows.map(a=>`<tr><td class="num">${a.gr[0]}</td><td><a href="/${id}/areas/${slugs.get(a)}/">${esc(a.n)}</a></td><td>${esc(a.b)}</td><td class="num">${fmtN(a.pop)}</td><td class="num">${a.score==null?'':a.score.toFixed(1)}</td><td>${rangeTxt(a.gr)}</td><td class="num">${a.inside}</td></tr>`).join('\n')}
 </tbody></table></div>
+${peopleTable(id,g,slugs)}
 <h2>How to read this list</h2><p>${esc(plain(g.gapDef).replace(/\s*Tap (a|an) [a-z ]+ for its rank range\.?$/i,''))}. The index compares ${esc(units)} within ${esc(city)} only and is not a count of believers. The church list is incomplete, so a high place can mean that churches there have not been collected yet. Local knowledge should always come first.</p>
 <p class="note">Generated from the interactive map, version ${esc(g.ds.version||'')}, updated ${esc(d)}. Licence: Open Database License (ODbL) 1.0.</p>`;
  return shell({url,title,desc,ld,body,image});
