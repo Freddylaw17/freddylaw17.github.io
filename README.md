@@ -193,6 +193,24 @@ compares the summary with an independent sum of the area data and with the page'
 the public-buildings wording, the rank-1 area card, the area search and the prayer sheet, and fails on any JavaScript error.
 `.github/workflows/check-mission.yml` runs it on every pull request.
 
+## Brand (Marine edition 1.1, 24 Dec 2026)
+
+Church Maps is Freddy Law's own ministry, so it has its own brand, never London City Mission's. The guide is
+`Church-Maps-Marine-Guide.pdf` with its kit `Church-Maps-Marine-Kit.zip` (logo SVGs, `church-maps.css`) on Freddy's Drive.
+
+- Colours: Marine `#1D426F` (actions, brand), Ink `#10263F` (text), Paper `#F7F6EF` (page), Mist `#E4EDF7` (selected
+  panels), Slate `#455C72` (supporting text). Dark mode: Ink page, panel `#183451`, Paper text, Mist links, Amber
+  `#FFBD58` primary buttons and focus with Ink text (never white on Amber).
+- Type: Lora 400 for page titles, DM Sans 400/700 for everything else; Noto Sans TC/SC/JP for Chinese and Japanese.
+- Controls: 6 px corners, 44 × 44 px targets, 3 px focus ring 2 px away (Ink on light, Amber on dark), underlined inline links.
+- Logo: folded map with a cross. Header uses the lockup (inline SVG, `currentColor`); `favicon.svg`, `favicon.ico`
+  and `apple-touch-icon.png` use the closed-seam small symbol on Marine; `previews/home-share.png` is the home link preview.
+- Words: say "listings", write Church Maps as two words, never imply that no church exists, never give a colour to
+  spiritual need. Data shading on maps uses the teal scale `#004640 #126960 #409887 #98CBB8 #E2F4EC`
+  (darker = fewer churches per resident), kept apart from the Marine controls.
+- Phase 1 (home page) is done by `tools/home_build.py`. The other pages (About, Methods, city maps) still use the old
+  purple look until phases 2 and 3.
+
 ## Home page cards (rule set 22 Dec 2026)
 
 Every city on the home page gets one card in the London / New York style, and the cards are

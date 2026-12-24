@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google tag --><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){try{if(localStorage.getItem('cm-analytics')==='off'||navigator.globalPrivacyControl===true)return}catch(e){}var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-SY36GE11P8',{allow_google_signals:false,allow_ad_personalization_signals:false})})();</script>
 <title>Church Maps: Free Maps of Churches in World Cities</title>
+<!-- brand:fonts --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Lora&display=swap" onload="this.onload=null;this.rel='stylesheet'"><script>document.documentElement.classList.add('js')</script><!-- /brand:fonts -->
 <meta name="description" content="Free, open maps of churches in world cities with census and community data, showing where people live far from a church. Sources, coverage and data downloads.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://churchmaps.org/">
@@ -12,7 +13,7 @@
 <meta property="og:title" content="Church Maps: Free Maps of Churches in World Cities">
 <meta property="og:description" content="Free, open maps of churches in world cities with census and community data, showing where people live far from a church. Sources, coverage and data downloads.">
 <meta property="og:url" content="https://churchmaps.org/">
-<meta property="og:image" content="https://churchmaps.org/previews/london.png">
+<meta property="og:image" content="https://churchmaps.org/previews/home-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Church Maps: Where do churches meet? Free maps of public church listings in world cities.">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f7f7fb;--panel:#fff;--ink:#17142e;--muted:#5b5875;--line:#e2e0ee;--accent:#3b2a8c;--accent-ink:#fff}
@@ -113,13 +114,13 @@ footer{padding:0 24px 40px;color:var(--muted)}
 .d-partial,.k.cov-partial,.cov-partial::before{fill:#c27c0e;background:#c27c0e}
 .d-low,.k.cov-low,.cov-low::before{fill:#c0392b;background:#c0392b}
 .d-public,.k.cov-public,.cov-public::before{fill:#6b6787;background:#6b6787}
-.world.byrate .b-0,.kb-0{fill:#d8d2f2;background:#d8d2f2}
-.world.byrate .b-1,.kb-1{fill:#a297db;background:#a297db}
-.world.byrate .b-2,.kb-2{fill:#6a5bb8;background:#6a5bb8}
-.world.byrate .b-3,.kb-3{fill:#33247f;background:#33247f}
+.world.byrate .b-0,.kb-0{fill:#004640;background:#004640}
+.world.byrate .b-1,.kb-1{fill:#126960;background:#126960}
+.world.byrate .b-2,.kb-2{fill:#409887;background:#409887}
+.world.byrate .b-3,.kb-3{fill:#98CBB8;background:#98CBB8}
 .world.byrate .b-p{fill:#9a97ab}
-.world.byrate circle{stroke:#33247f;stroke-width:1}
-.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #33247f}
+.world.byrate circle{stroke:#10263F;stroke-width:1}
+.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #10263F}
 .legend .lt{font-weight:600}
 .legend[hidden],.wmode[hidden]{display:none}
 .wmode{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;border:0;margin:0 0 6px;padding:0;font-size:14px}
@@ -153,20 +154,81 @@ footer{padding:0 24px 40px;color:var(--muted)}
 .cov span{font-weight:400;color:var(--muted)}
 .card:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
 @media(max-width:710px){.world{padding:8px}.world circle{r:7}}
+/* brand: Marine 1.1 */
+/* with JS on, show the search panel and map-mode switch from the first paint (the script unhides them later; showing them late moved the map, CLS) */
+.js .tools[hidden],.js .wmode[hidden]{display:flex}
+/* metric-matched fallbacks so the swap to DM Sans / Lora does not move the page (CLS); values measured from the Google Fonts latin files vs Arial/Liberation and Times/Liberation */
+@font-face{font-family:"DM Sans Fallback";font-weight:400;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica"),local("Roboto");size-adjust:104.8%;ascent-override:94.7%;descent-override:29.6%;line-gap-override:0%}
+@font-face{font-family:"DM Sans Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold"),local("Roboto Bold");size-adjust:102.3%;ascent-override:97%;descent-override:30.3%;line-gap-override:0%}
+@font-face{font-family:"Lora Fallback";src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("Times");size-adjust:114.5%;ascent-override:87.9%;descent-override:23.9%;line-gap-override:0%}
+:root{--bg:#F7F6EF;--panel:#fff;--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--accent:#1D426F;--accent-ink:#fff;--link:#1D426F;--focus:#10263F;--hl:#E4EDF7;--field:#6E8090;--logo:#1D426F;
+ --body:"DM Sans","DM Sans Fallback","Noto Sans TC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--display:Lora,"Lora Fallback",Georgia,serif;--r:6px}
+@media (prefers-color-scheme:dark){:root{--bg:#10263F;--panel:#183451;--ink:#F7F6EF;--muted:#E4EDF7;--line:#2B4A6B;--accent:#FFBD58;--accent-ink:#10263F;--link:#E4EDF7;--focus:#FFBD58;--hl:#1D426F;--field:#6E8AA8;--logo:#fff}
+ .d-broad,.k.cov-broad,.cov-broad::before{fill:#3FB57A;background:#3FB57A}.d-partial,.k.cov-partial,.cov-partial::before{fill:#E0A33A;background:#E0A33A}
+ .d-low,.k.cov-low,.cov-low::before{fill:#F07A6B;background:#F07A6B}.d-public,.k.cov-public,.cov-public::before{fill:#A9A6C4;background:#A9A6C4}
+ .world.byrate circle{stroke:#F7F6EF}.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #F7F6EF}}
+body{font:16px/1.5 var(--body)}
+a,.summary a,.src a,footer a,details a,.meta a,summary{color:var(--link)}
+.skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--accent);color:var(--accent-ink);padding:10px 14px;border-radius:var(--r);font-weight:700}
+.skip:focus{top:8px}
+.site{background:var(--panel);border-bottom:1px solid var(--line)}
+.site .in{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site .home{display:flex;align-items:center;min-height:44px;color:var(--logo)}
+.lockup{display:block;height:28px;width:auto}
+.site nav{display:flex;gap:4px}
+.site nav a,.menu div a{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:var(--r);min-height:44px;display:flex;align-items:center}
+.site nav a:hover,.menu div a:hover{background:var(--hl)}
+.menu{display:none;position:relative;margin:0;padding:0;border:0;background:none;border-radius:0;font-size:15px}
+.menu summary{list-style:none;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:var(--r);cursor:pointer}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:52px;z-index:5;min-width:190px;display:flex;flex-direction:column;padding:8px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 24px rgba(16,38,63,.16)}
+main,footer{max-width:1040px}
+main{padding-top:40px}
+h1{font:400 56px/64px var(--display);letter-spacing:-.01em;margin:0 0 8px}
+.lead{font-size:18px;line-height:29px;max-width:60ch;margin:0 0 24px}
+.tools{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;gap:12px 16px;margin:0 0 24px}
+.tools label{font-size:14px;font-weight:700;color:var(--ink)}
+.tools input,.tools select{border-radius:var(--r);border-color:var(--field);background:var(--bg)}
+.findbtn{white-space:nowrap;font:700 16px/22px var(--body);background:var(--accent);color:var(--accent-ink);border:0;border-radius:var(--r);padding:11px 18px;min-height:44px;cursor:pointer}
+.viewtog{border-radius:var(--r);color:var(--link);font-weight:700}
+.findbtn:focus-visible,.viewtog:focus-visible,.tools input:focus-visible,.tools select:focus-visible,.card:focus-visible,summary:focus-visible,a:focus-visible,.wmode input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.summary strong{font:700 22px/28px var(--body)}
+.card,.world,.gaps,details,.wide .art{border-radius:var(--r)}
+.card:hover,.card:focus-visible{border-color:var(--accent);transform:none}
+.card:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
+.card h2{font:700 22px/28px var(--body);letter-spacing:0}
+.rate strong{color:var(--ink);font-weight:700;letter-spacing:-.02em}
+.go{border-radius:var(--r);font-weight:700}
+.grid.compact .rate{min-height:0}
+.trust{margin:32px 0 8px}
+.trust h2{font:400 28px/36px var(--display);margin:0 0 12px}
+.trust ul{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.trust li{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;font-size:14px;line-height:21px;color:var(--muted)}
+.trust li strong{display:block;color:var(--ink);font-size:16px;line-height:24px;margin-bottom:4px}
+.trust p{font-size:14px;color:var(--muted);margin:8px 0 0}
+@media(max-width:767px){
+ .site .in{padding:8px 16px}.lockup{height:24px}.site nav{display:none}.menu{display:block}
+ main{padding-top:24px}h1{font-size:36px;line-height:43px}.lead{font-size:16px;line-height:24px;margin-bottom:16px}
+ .tools{padding:12px}.tools .find{flex-basis:100%}
+ .trust ul{grid-template-columns:1fr;gap:8px}.trust li{padding:12px}.trust h2{font-size:24px;line-height:30px}
+}
+@media(max-width:379px){h1{font-size:32px;line-height:38px}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
 /* home_build:end */
 </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Church Maps","url":"https://churchmaps.org/","description":"Free, open maps of churches in world cities, set against census and community data. Every listing has a public source, and each map states what it counts and what is likely missing. For churches, mission agencies and researchers.","inLanguage":"en","author":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"hasPart":[{"@type":"WebPage","name":"São Paulo church map: 21,284 churches by district","url":"https://churchmaps.org/sao-paulo/"},{"@type":"WebPage","name":"Auckland church map: 1,484 churches by neighbourhood","url":"https://churchmaps.org/auckland/"},{"@type":"WebPage","name":"Toronto church map: 1,744 churches by neighbourhood","url":"https://churchmaps.org/toronto/"},{"@type":"WebPage","name":"Luxembourg church map: 428 churches by commune","url":"https://churchmaps.org/luxembourg/"},{"@type":"WebPage","name":"Nairobi church map: 2,400 churches by ward","url":"https://churchmaps.org/nairobi/"},{"@type":"WebPage","name":"Frankfurt Rhine-Main church map: 3,111 churches by municipality and city district","url":"https://churchmaps.org/frankfurt/"},{"@type":"WebPage","name":"Accra church map: 3,035 churches in Greater Accra","url":"https://churchmaps.org/accra/"},{"@type":"WebPage","name":"Kampala church map: 891 churches by parish","url":"https://churchmaps.org/kampala/"},{"@type":"WebPage","name":"Lagos church map: 6,319 churches by ward","url":"https://churchmaps.org/lagos/"},{"@type":"WebPage","name":"Athens church map: 1,625 churches by area","url":"https://churchmaps.org/athens/"},{"@type":"WebPage","name":"Kinshasa church map: 3,701 churches by health area","url":"https://churchmaps.org/kinshasa/"},{"@type":"WebPage","name":"London church map","url":"https://churchmaps.org/london/"},{"@type":"WebPage","name":"Sydney church map: 1,962 churches by council and local area","url":"https://churchmaps.org/sydney/"},{"@type":"WebPage","name":"Seoul church map: 3,295 churches by district and dong","url":"https://churchmaps.org/seoul/"},{"@type":"WebPage","name":"Brussels church map: 415 churches by neighbourhood","url":"https://churchmaps.org/brussels/"},{"@type":"WebPage","name":"Geneva church map: 350 churches in Grand Genève","url":"https://churchmaps.org/geneva/"},{"@type":"WebPage","name":"Map of 2,644 New York City churches, by borough and neighbourhood","url":"https://churchmaps.org/nyc/"},{"@type":"WebPage","name":"Santiago church map: 1,832 churches in Gran Santiago","url":"https://churchmaps.org/santiago/"},{"@type":"WebPage","name":"Lisbon church map: 822 churches by parish","url":"https://churchmaps.org/lisbon/"},{"@type":"WebPage","name":"Johannesburg church map: 1,330 churches by ward","url":"https://churchmaps.org/johannesburg/"},{"@type":"WebPage","name":"Mexico City church map: 2,520 churches in the 16 alcaldías","url":"https://churchmaps.org/mexico-city/"},{"@type":"WebPage","name":"Manila church map: 3,669 churches in Metro Manila","url":"https://churchmaps.org/manila/"},{"@type":"WebPage","name":"Dublin church map: 388 churches by electoral division","url":"https://churchmaps.org/dublin/"},{"@type":"WebPage","name":"Bucharest church map: 602 churches by area","url":"https://churchmaps.org/bucharest/"},{"@type":"WebPage","name":"Oslo church map: 184 churches by area","url":"https://churchmaps.org/oslo/"},{"@type":"WebPage","name":"Madrid church map: 858 churches by neighbourhood","url":"https://churchmaps.org/madrid/"},{"@type":"WebPage","name":"Vienna church map: 471 churches by Zählbezirk","url":"https://churchmaps.org/vienna/"},{"@type":"WebPage","name":"Lima church map: 2,586 churches in Lima and Callao","url":"https://churchmaps.org/lima/"},{"@type":"WebPage","name":"Bogotá church map: 1,638 churches in the 20 localidades","url":"https://churchmaps.org/bogota/"},{"@type":"WebPage","name":"Budapest church map: 384 churches by area","url":"https://churchmaps.org/budapest/"},{"@type":"WebPage","name":"Milan church map: 314 churches by neighbourhood","url":"https://churchmaps.org/milan/"},{"@type":"WebPage","name":"Buenos Aires church map: 2,998 churches by census tract","url":"https://churchmaps.org/buenos-aires/"},{"@type":"WebPage","name":"Copenhagen church map: 301 churches by parish","url":"https://churchmaps.org/copenhagen/"},{"@type":"WebPage","name":"Hong Kong church map","url":"https://churchmaps.org/hk/"},{"@type":"WebPage","name":"Dar es Salaam church map: 1,090 churches by ward","url":"https://churchmaps.org/dar-es-salaam/"},{"@type":"WebPage","name":"Taipei church map: 1,219 churches by village","url":"https://churchmaps.org/taipei/"},{"@type":"WebPage","name":"Paris church map: 1,182 churches in Paris and the inner ring","url":"https://churchmaps.org/paris/"},{"@type":"WebPage","name":"Helsinki church map: 116 churches by area","url":"https://churchmaps.org/helsinki/"},{"@type":"WebPage","name":"Prague church map: 236 churches by area","url":"https://churchmaps.org/prague/"},{"@type":"WebPage","name":"Kyiv church map: 486 churches by area","url":"https://churchmaps.org/kyiv/"},{"@type":"WebPage","name":"Jakarta church map: 1.706 churches by kecamatan and kelurahan","url":"https://churchmaps.org/jakarta/"},{"@type":"WebPage","name":"Amsterdam church map: 142 churches by district","url":"https://churchmaps.org/amsterdam/"},{"@type":"WebPage","name":"Caracas church map: 361 churches in Caracas","url":"https://churchmaps.org/caracas/"},{"@type":"WebPage","name":"Stockholm church map: 142 churches by area","url":"https://churchmaps.org/stockholm/"},{"@type":"WebPage","name":"Singapore church map: 587 churches by planning area and subzone","url":"https://churchmaps.org/singapore/"},{"@type":"WebPage","name":"Warsaw church map: 224 churches by area","url":"https://churchmaps.org/warsaw/"},{"@type":"WebPage","name":"Havana church map: 182 public churches in Havana","url":"https://churchmaps.org/havana/"},{"@type":"WebPage","name":"Jerusalem church map: 92 churches by census area","url":"https://churchmaps.org/jerusalem/"},{"@type":"WebPage","name":"Addis Ababa church map: 373 churches by woreda","url":"https://churchmaps.org/addis-ababa/"},{"@type":"WebPage","name":"Moscow church map: 855 churches by district","url":"https://churchmaps.org/moscow/"},{"@type":"WebPage","name":"Phnom Penh church map: 157 churches, by sangkat","url":"https://churchmaps.org/phnom-penh/"},{"@type":"WebPage","name":"Bangkok church map: 536 churches by subdistrict","url":"https://churchmaps.org/bangkok/"},{"@type":"WebPage","name":"Luanda church map: 488 churches by area","url":"https://churchmaps.org/luanda/"},{"@type":"WebPage","name":"ChurchMaps Tokyo","url":"https://churchmaps.org/tokyo/"},{"@type":"WebPage","name":"Almaty church map: 92 registered churches by area","url":"https://churchmaps.org/almaty/"},{"@type":"WebPage","name":"Ho Chi Minh City church map: 476 churches, by ward","url":"https://churchmaps.org/ho-chi-minh-city/"},{"@type":"WebPage","name":"Kuala Lumpur church map: 280 churches in the Klang Valley","url":"https://churchmaps.org/kuala-lumpur/"},{"@type":"WebPage","name":"Cairo church map: 424 churches by shiakha","url":"https://churchmaps.org/cairo/"},{"@type":"WebPage","name":"Yangon church map: 124 churches by ward","url":"https://churchmaps.org/yangon/"},{"@type":"WebPage","name":"Niamey church map: churches and 160 quartiers and villages","url":"https://churchmaps.org/niamey/"},{"@type":"WebPage","name":"Istanbul church map: churches by neighbourhood and district","url":"https://churchmaps.org/istanbul/"},{"@type":"WebPage","name":"Mumbai church map: 126 churches by ward","url":"https://churchmaps.org/mumbai/"},{"@type":"WebPage","name":"Baghdad church map: 58 churches by mahalla","url":"https://churchmaps.org/baghdad/"},{"@type":"WebPage","name":"Doha church map: the Religious Complex and Qatar's census zones","url":"https://churchmaps.org/doha/"},{"@type":"WebPage","name":"Karachi church map: 77 churches by union council","url":"https://churchmaps.org/karachi/"},{"@type":"WebPage","name":"Dhaka church map: 33 public churches by ward","url":"https://churchmaps.org/dhaka/"},{"@type":"WebPage","name":"Shenzhen Churches and City Data","url":"https://churchmaps.org/shenzhen/"},{"@type":"WebPage","name":"Dubai church map: churches at Oud Metha and Jebel Ali, by community","url":"https://churchmaps.org/dubai/"},{"@type":"WebPage","name":"Tunis church map: open churches and 332 areas","url":"https://churchmaps.org/tunis/"},{"@type":"WebPage","name":"Casablanca church map: recognised churches and 33 areas","url":"https://churchmaps.org/casablanca/"},{"@type":"WebPage","name":"Khartoum church map: 21 public churches, Khartoum State","url":"https://churchmaps.org/khartoum/"},{"@type":"WebPage","name":"Tehran church map: 17 historic churches by neighbourhood","url":"https://churchmaps.org/tehran/"},{"@type":"WebPage","name":"Algiers church map: open churches and the 57 communes","url":"https://churchmaps.org/algiers/"},{"@type":"WebPage","name":"Kabul and the nearest churches abroad: districts, residents and distance","url":"https://churchmaps.org/kabul/"},{"@type":"WebPage","name":"Riyadh and the nearest churches abroad: districts, residents and distance","url":"https://churchmaps.org/riyadh/"},{"@type":"WebPage","name":"Sana'a and the nearest churches abroad: areas, residents and distance","url":"https://churchmaps.org/sanaa/"}],"dateModified":"2026-12-24","license":"https://opendatacommons.org/licenses/odbl/1-0/","publisher":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"}}</script>
 </head>
 <body>
+<a class="skip" href="#cities">Skip to the cities</a><header class="site"><div class="in"><a class="home" href="/"><svg class="lockup" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 78" fill="currentColor" role="img" aria-label="Church Maps"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/><path transform="translate(122 58) scale(0.06 -0.06)" d="M383 -12Q278 -12 202.5 33.5Q127 79 86.5 160.5Q46 242 46 349Q46 456 86.5 538.0Q127 620 202.5 666.0Q278 712 383 712Q510 712 591.0 649.0Q672 586 692 471H545Q532 527 490.5 558.5Q449 590 382 590Q320 590 275.5 560.5Q231 531 207.0 477.5Q183 424 183 349Q183 275 207.0 221.0Q231 167 275.5 138.0Q320 109 382 109Q449 109 490.0 138.5Q531 168 544 221H692Q672 112 591.0 50.0Q510 -12 383 -12Z"/><path transform="translate(166.28 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(203.36 58) scale(0.06 -0.06)" d="M254 -12Q193 -12 149.5 13.5Q106 39 83.0 88.5Q60 138 60 211V504H195V225Q195 164 220.5 133.0Q246 102 299 102Q333 102 359.0 117.5Q385 133 400.5 162.5Q416 192 416 235V504H550V0H432L421 82Q399 39 356.0 13.5Q313 -12 254 -12Z"/><path transform="translate(240.32000000000002 58) scale(0.06 -0.06)" d="M66 0V504H186L199 411Q217 444 244.5 467.0Q272 490 307.5 503.0Q343 516 386 516V373H340Q310 373 284.5 366.0Q259 359 240.0 343.5Q221 328 211.0 301.0Q201 274 201 233V0Z"/><path transform="translate(264.86 58) scale(0.06 -0.06)" d="M310 -12Q234 -12 175.0 22.0Q116 56 83.0 115.0Q50 174 50 250Q50 328 83.0 387.5Q116 447 175.0 481.5Q234 516 310 516Q407 516 473.0 465.0Q539 414 557 325H414Q405 360 376.5 380.0Q348 400 309 400Q274 400 246.5 382.5Q219 365 203.5 331.5Q188 298 188 252Q188 217 197.0 189.5Q206 162 222.0 142.5Q238 123 260.5 113.0Q283 103 309 103Q335 103 356.5 112.0Q378 121 393.0 137.5Q408 154 414 178H557Q539 91 472.5 39.5Q406 -12 310 -12Z"/><path transform="translate(301.28000000000003 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(338.36 58) scale(0.06 -0.06)" d=""/><path transform="translate(352.46000000000004 58) scale(0.06 -0.06)" d="M69 0V700H230L444 263L656 700H817V0H682V470L497 98H390L204 470V0Z"/><path transform="translate(405.62 58) scale(0.06 -0.06)" d="M236 -12Q173 -12 132.0 8.5Q91 29 71.5 63.5Q52 98 52 140Q52 186 75.5 221.0Q99 256 146.5 276.0Q194 296 266 296H391Q391 333 381.0 357.5Q371 382 350.0 394.0Q329 406 294 406Q256 406 229.5 389.5Q203 373 197 339H66Q71 393 101.5 432.5Q132 472 182.5 494.0Q233 516 295 516Q366 516 418.0 492.0Q470 468 498.0 423.0Q526 378 526 312V0H412L397 77Q386 57 371.0 41.0Q356 25 336.0 13.0Q316 1 291.0 -5.5Q266 -12 236 -12ZM268 92Q294 92 314.5 101.5Q335 111 350.0 127.5Q365 144 373.5 165.5Q382 187 385 212V213H282Q251 213 231.5 205.5Q212 198 203.0 184.0Q194 170 194 152Q194 132 203.0 119.0Q212 106 229.0 99.0Q246 92 268 92Z"/><path transform="translate(440.78 58) scale(0.06 -0.06)" d="M66 -220V504H186L201 434Q217 456 239.0 474.5Q261 493 291.5 504.5Q322 516 363 516Q434 516 488.0 481.0Q542 446 573.5 386.5Q605 327 605 251Q605 175 573.0 115.5Q541 56 487.0 22.0Q433 -12 364 -12Q308 -12 267.5 8.5Q227 29 201 65V-220ZM332 106Q372 106 402.5 124.0Q433 142 450.0 175.0Q467 208 467 251Q467 294 450.0 327.5Q433 361 402.5 379.5Q372 398 332 398Q293 398 262.5 379.5Q232 361 214.5 328.0Q197 295 197 252Q197 209 214.5 175.5Q232 142 262.5 124.0Q293 106 332 106Z"/><path transform="translate(480.08 58) scale(0.06 -0.06)" d="M272 -12Q203 -12 152.0 10.0Q101 32 72.0 71.0Q43 110 39 159H173Q178 140 190.0 124.5Q202 109 222.0 100.0Q242 91 270 91Q297 91 314.0 98.5Q331 106 339.5 119.0Q348 132 348 146Q348 167 336.0 178.5Q324 190 301.0 197.0Q278 204 245 211Q209 218 174.5 228.5Q140 239 113.0 255.0Q86 271 70.0 296.0Q54 321 54 358Q54 403 78.0 438.5Q102 474 148.0 495.0Q194 516 259 516Q350 516 403.0 475.0Q456 434 466 362H339Q333 385 312.5 398.5Q292 412 258 412Q222 412 203.0 399.0Q184 386 184 365Q184 351 196.5 340.0Q209 329 232.0 321.5Q255 314 288 307Q346 295 390.0 279.5Q434 264 459.0 235.5Q484 207 484 153Q484 105 458.0 67.5Q432 30 384.5 9.0Q337 -12 272 -12Z"/></svg></a><nav aria-label="Site"><a href="#cities">Cities</a><a href="/research/">Data</a><a href="/methods/">Methods</a><a href="/about/">About</a></nav><details class="menu"><summary>Menu</summary><div><a href="#cities">Cities</a><a href="/research/">Data</a><a href="/methods/">Methods</a><a href="/about/">About</a></div></details></div></header>
 <main>
-  <h1>Church Maps</h1>
-  <p class="lead">See where churches meet, and where many people live far from one. Free, open maps of churches in world cities, set against census and community data, for churches, mission agencies and researchers who want to pray, plan and plant with a clearer picture.<span>Every listing comes from a public source you can check: charity registers, denominational directories and open maps. Each card shows how complete its city’s list is, so read every figure with that in mind. In countries where Christians face legal limits or danger, a map shows only public, recognised church buildings and never private gatherings.</span><span>Data can be downloaded and cited by version, and automated checks run on every change to the site.</span></p>
-  <p class="meta">Last updated <time datetime="2026-12-24">24 December 2026</time> · Open data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="license">ODbL</a> · <a href="/about/">About</a> · <a href="/methods/">Methods and coverage</a> · <a href="/changelog/">What changed</a> · <a href="/privacy/">Privacy</a></p>
+  <h1>Where do churches meet?</h1>
+  <p class="lead">Explore public church listings in world cities alongside local population data, and see where many people live far from one.</p>
   <!-- cards:start -->
   <div class="tools" id="tools" hidden>
     <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos, Brazil"></label>
     <label><span>Coverage</span><select id="cov"><option value="">All</option><option value="broad">Broad coverage</option><option value="partial">Partial coverage</option><option value="low">Low coverage</option><option value="public">Public buildings only</option></select></label>
+    <button type="button" class="findbtn" id="findbtn">Find a city</button>
     <button type="button" class="viewtog" id="viewtog" aria-pressed="false">Compact list</button>
   </div>
   <p class="none" id="none" hidden>No city matches. Try another name or set Coverage to All.</p>
@@ -189,7 +251,7 @@ footer{padding:0 24px 40px;color:var(--muted)}
       <li><strong>Gospel gap.</strong> People with little or no contact with Christians. These maps do not measure it, and on public-buildings-only maps nothing about Christians is ever estimated. For people groups, see <a href="https://joshuaproject.net/" rel="noopener">Joshua Project</a>.</li>
     </ul>
   </details>
-  <div class="summary"><strong>Most churches per 10,000 residents first</strong><span>Coverage varies by city</span></div>
+  <div class="summary" id="cities"><strong>Most churches per 10,000 residents first</strong><span>Coverage varies by city</span></div>
   <p class="permean">Churches per 10,000 counts the churches on each city’s list, so it rises and falls with how complete that list is. It is not a measure of spiritual need.</p>
   <div class="grid">
     <a class="card" href="/sao-paulo/" id="c-sao-paulo" data-name="São Paulo" data-country="Brazil" data-coverage="broad">
@@ -1030,6 +1092,16 @@ footer{padding:0 24px 40px;color:var(--muted)}
     </a>
   </div>
   <!-- cards:end -->
+  <section class="trust" aria-labelledby="trust-h">
+    <h2 id="trust-h">How to read these maps</h2>
+    <ul>
+      <li><strong>Every listing has a public source.</strong> Charity registers, denominational directories and open maps. The maps are free and open, set against census and community data, for churches, mission agencies and researchers who want to pray, plan and plant with a clearer picture.</li>
+      <li><strong>Every card states its coverage.</strong> Broad, partial, low or public buildings only, so read every figure with that in mind. A sparse map is never a verdict on a community.</li>
+      <li><strong>Safety comes first.</strong> In countries where Christians face legal limits or danger, a map shows only public, recognised church buildings and never private gatherings.</li>
+    </ul>
+    <p>Data can be downloaded and cited by version, and automated checks run on every change to the site. Know of a change? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform" rel="noopener">Send us a public source we can check</a>.</p>
+    <p class="meta">Last updated <time datetime="2026-12-24">24 December 2026</time> · Open data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="license">ODbL</a> · <a href="/about/">About</a> · <a href="/methods/">Methods and coverage</a> · <a href="/changelog/">What changed</a> · <a href="/privacy/">Privacy</a></p>
+  </section>
   <details id="counts">
     <summary>How to read the figures and coverage</summary>
     <p>We divide each city’s eligible records from December 2026 by the population shown on its card, then multiply by 10,000. All cards are ordered by churches per 10,000 residents, from highest to lowest. Sources and definitions vary, so the rates cannot tell us which city has the greatest need. Each map has its own colour legend.</p>
@@ -1104,6 +1176,8 @@ const wf=$('world'),wm=$('wmode');
 if(wf&&wm){const lc=wf.querySelector('.lg-cov'),lr=wf.querySelector('.lg-rate');
  const setm=m=>{wf.classList.toggle('byrate',m==='rate');lc.hidden=m==='rate';lr.hidden=m!=='rate'};
  wm.addEventListener('change',e=>{setm(e.target.value);send('home_worldmode',{mode:e.target.value})});wm.hidden=false}
+$('findbtn').addEventListener('click',()=>{apply(1);const el=cards.find(c=>!c.hidden);if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true})}});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('findbtn').click()}});
 $('tools').hidden=false;apply(0);
 }catch(e){}})();
 </script>

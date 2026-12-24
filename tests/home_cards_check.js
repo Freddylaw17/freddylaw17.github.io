@@ -63,7 +63,7 @@ for(const c of cards){
 }
 for(let i=1;i<rates.length;i++)if(rates[i][1]>rates[i-1][1])
   fail('','order: '+rates[i][0]+' ('+rates[i][1]+') must come before '+rates[i-1][0]+' ('+rates[i-1][1]+'); cards are ordered by churches per 10,000 residents, highest first');
-if(!/<div class="summary"><strong>Most churches per 10,000 residents first<\/strong>/.test(html))fail('','summary line must say "Most churches per 10,000 residents first"');
+if(!/<div class="summary"[^>]*><strong>Most churches per 10,000 residents first<\/strong>/.test(html))fail('','summary line must say "Most churches per 10,000 residents first"');
 // No count of cities or maps anywhere on the page, including meta descriptions (Freddy 22 Dec 2026):
 // new cities keep arriving, so a number goes stale. Lists of city names in descriptions are banned for the same reason.
 const outsideCards=html.slice(0,html.indexOf('<div class="grid">'))+html.slice(html.indexOf('<details id="counts">'));

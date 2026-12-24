@@ -15,6 +15,10 @@ What it does (rules in README "Home page cards"):
   their figures count only public buildings (added 24 Dec 2026 for mission readers; card order unchanged);
 - a search box and a coverage filter at the top, above the world map and the cards (shown only with JavaScript; moved up 24 Dec 2026 so it is on the first phone screen),
   and a Compact list button (the default on phones, choice kept in localStorage) that hides the pictures and descriptions;
+- the look follows the Church Maps brand guide, Marine edition 1.1 (Freddy's Drive, 24 Dec 2026): Marine/Ink/Paper
+  colours, Lora headings and DM Sans text, a header with the Church Maps lockup and site links, the question
+  headline and one line above the search, a Find a city button, and the longer "how to read this" text as three
+  points after the cards (FONTS, HEADER, HERO, TRUST and the brand part of CSS below);
 - the world overview map is drawn from tools/world_land.json (Natural Earth, public domain) and the
   lat/lon in tools/home_cities.json;
 - "Last updated" is the newest dateModified of the card maps that live in this repository;
@@ -64,6 +68,29 @@ ODBL = 'https://opendatacommons.org/licenses/odbl/1-0/'
 CORRECTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform'
 FAVICON = ('<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48">'
            '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
+
+# Church Maps brand, Marine edition 1.1 (Church-Maps-Marine-Guide.pdf and Church-Maps-Marine-Kit.zip on Freddy's Drive).
+FONTS_URL = 'https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Lora&display=swap'
+FONTS = ('<!-- brand:fonts --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         f'<link rel="preload" as="style" href="{FONTS_URL}" onload="this.onload=null;this.rel=\'stylesheet\'"><script>document.documentElement.classList.add(\'js\')</script><!-- /brand:fonts -->')
+LOGO = ('<svg class="lockup" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 78" fill="currentColor" role="img" aria-label="Church Maps">'
+        + '<path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/><path transform="translate(122 58) scale(0.06 -0.06)" d="M383 -12Q278 -12 202.5 33.5Q127 79 86.5 160.5Q46 242 46 349Q46 456 86.5 538.0Q127 620 202.5 666.0Q278 712 383 712Q510 712 591.0 649.0Q672 586 692 471H545Q532 527 490.5 558.5Q449 590 382 590Q320 590 275.5 560.5Q231 531 207.0 477.5Q183 424 183 349Q183 275 207.0 221.0Q231 167 275.5 138.0Q320 109 382 109Q449 109 490.0 138.5Q531 168 544 221H692Q672 112 591.0 50.0Q510 -12 383 -12Z"/><path transform="translate(166.28 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(203.36 58) scale(0.06 -0.06)" d="M254 -12Q193 -12 149.5 13.5Q106 39 83.0 88.5Q60 138 60 211V504H195V225Q195 164 220.5 133.0Q246 102 299 102Q333 102 359.0 117.5Q385 133 400.5 162.5Q416 192 416 235V504H550V0H432L421 82Q399 39 356.0 13.5Q313 -12 254 -12Z"/><path transform="translate(240.32000000000002 58) scale(0.06 -0.06)" d="M66 0V504H186L199 411Q217 444 244.5 467.0Q272 490 307.5 503.0Q343 516 386 516V373H340Q310 373 284.5 366.0Q259 359 240.0 343.5Q221 328 211.0 301.0Q201 274 201 233V0Z"/><path transform="translate(264.86 58) scale(0.06 -0.06)" d="M310 -12Q234 -12 175.0 22.0Q116 56 83.0 115.0Q50 174 50 250Q50 328 83.0 387.5Q116 447 175.0 481.5Q234 516 310 516Q407 516 473.0 465.0Q539 414 557 325H414Q405 360 376.5 380.0Q348 400 309 400Q274 400 246.5 382.5Q219 365 203.5 331.5Q188 298 188 252Q188 217 197.0 189.5Q206 162 222.0 142.5Q238 123 260.5 113.0Q283 103 309 103Q335 103 356.5 112.0Q378 121 393.0 137.5Q408 154 414 178H557Q539 91 472.5 39.5Q406 -12 310 -12Z"/><path transform="translate(301.28000000000003 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(338.36 58) scale(0.06 -0.06)" d=""/><path transform="translate(352.46000000000004 58) scale(0.06 -0.06)" d="M69 0V700H230L444 263L656 700H817V0H682V470L497 98H390L204 470V0Z"/><path transform="translate(405.62 58) scale(0.06 -0.06)" d="M236 -12Q173 -12 132.0 8.5Q91 29 71.5 63.5Q52 98 52 140Q52 186 75.5 221.0Q99 256 146.5 276.0Q194 296 266 296H391Q391 333 381.0 357.5Q371 382 350.0 394.0Q329 406 294 406Q256 406 229.5 389.5Q203 373 197 339H66Q71 393 101.5 432.5Q132 472 182.5 494.0Q233 516 295 516Q366 516 418.0 492.0Q470 468 498.0 423.0Q526 378 526 312V0H412L397 77Q386 57 371.0 41.0Q356 25 336.0 13.0Q316 1 291.0 -5.5Q266 -12 236 -12ZM268 92Q294 92 314.5 101.5Q335 111 350.0 127.5Q365 144 373.5 165.5Q382 187 385 212V213H282Q251 213 231.5 205.5Q212 198 203.0 184.0Q194 170 194 152Q194 132 203.0 119.0Q212 106 229.0 99.0Q246 92 268 92Z"/><path transform="translate(440.78 58) scale(0.06 -0.06)" d="M66 -220V504H186L201 434Q217 456 239.0 474.5Q261 493 291.5 504.5Q322 516 363 516Q434 516 488.0 481.0Q542 446 573.5 386.5Q605 327 605 251Q605 175 573.0 115.5Q541 56 487.0 22.0Q433 -12 364 -12Q308 -12 267.5 8.5Q227 29 201 65V-220ZM332 106Q372 106 402.5 124.0Q433 142 450.0 175.0Q467 208 467 251Q467 294 450.0 327.5Q433 361 402.5 379.5Q372 398 332 398Q293 398 262.5 379.5Q232 361 214.5 328.0Q197 295 197 252Q197 209 214.5 175.5Q232 142 262.5 124.0Q293 106 332 106Z"/><path transform="translate(480.08 58) scale(0.06 -0.06)" d="M272 -12Q203 -12 152.0 10.0Q101 32 72.0 71.0Q43 110 39 159H173Q178 140 190.0 124.5Q202 109 222.0 100.0Q242 91 270 91Q297 91 314.0 98.5Q331 106 339.5 119.0Q348 132 348 146Q348 167 336.0 178.5Q324 190 301.0 197.0Q278 204 245 211Q209 218 174.5 228.5Q140 239 113.0 255.0Q86 271 70.0 296.0Q54 321 54 358Q54 403 78.0 438.5Q102 474 148.0 495.0Q194 516 259 516Q350 516 403.0 475.0Q456 434 466 362H339Q333 385 312.5 398.5Q292 412 258 412Q222 412 203.0 399.0Q184 386 184 365Q184 351 196.5 340.0Q209 329 232.0 321.5Q255 314 288 307Q346 295 390.0 279.5Q434 264 459.0 235.5Q484 207 484 153Q484 105 458.0 67.5Q432 30 384.5 9.0Q337 -12 272 -12Z"/>' + '</svg>')
+HEADER = ('<a class="skip" href="#cities">Skip to the cities</a><header class="site"><div class="in"><a class="home" href="/">' + LOGO + '</a>'
+          '<nav aria-label="Site"><a href="#cities">Cities</a><a href="/research/">Data</a><a href="/methods/">Methods</a><a href="/about/">About</a></nav>'
+          '<details class="menu"><summary>Menu</summary><div><a href="#cities">Cities</a><a href="/research/">Data</a>'
+          '<a href="/methods/">Methods</a><a href="/about/">About</a></div></details></div></header>')
+HERO = ('<h1>Where do churches meet?</h1>\n  <p class="lead">Explore public church listings in world cities alongside local population data, '
+        'and see where many people live far from one.</p>')
+TRUST = ('  <section class="trust" aria-labelledby="trust-h">\n'
+         '    <h2 id="trust-h">How to read these maps</h2>\n'
+         '    <ul>\n'
+         '      <li><strong>Every listing has a public source.</strong> Charity registers, denominational directories and open maps. The maps are free and open, set against census and community data, for churches, mission agencies and researchers who want to pray, plan and plant with a clearer picture.</li>\n'
+         '      <li><strong>Every card states its coverage.</strong> Broad, partial, low or public buildings only, so read every figure with that in mind. A sparse map is never a verdict on a community.</li>\n'
+         '      <li><strong>Safety comes first.</strong> In countries where Christians face legal limits or danger, a map shows only public, recognised church buildings and never private gatherings.</li>\n'
+         '    </ul>\n'
+         '    <p>Data can be downloaded and cited by version, and automated checks run on every change to the site. Know of a change? <a href="{corr}" rel="noopener">Send us a public source we can check</a>.</p>\n'
+         '    {meta}\n'
+         '  </section>')
 
 text = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
 
@@ -123,7 +150,7 @@ def world_map(cards, cities):
         lab = html.escape(f"{place}: {COV_LABEL[m['coverage']].lower()}, {c['value']:g} churches per 10,000")
         b = 'p' if m['coverage'] == 'public' else rate_bin(c['value'])
         dots.append(f'<a href="#c-{c["slug"]}" aria-label="{lab}" data-city="{c["slug"]}"><circle class="d-{m["coverage"]} b-{b}" cx="{x:.1f}" cy="{y:.1f}" r="5"><title>{lab}</title></circle></a>')
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"><path fill="#8a86a3" fill-opacity=".28" d="{land["d"]}"/></svg>\n')
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"><path fill="#455C72" fill-opacity=".24" d="{land["d"]}"/></svg>\n')
     lf = ROOT / 'previews/world-land.svg'
     if not lf.exists() or lf.read_text(encoding='utf8') != svg:
         lf.write_text(svg, encoding='utf8')
@@ -147,6 +174,7 @@ TOOLS = '''  <div class="tools" id="tools" hidden>
     <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos, Brazil"></label>
     <label><span>Coverage</span><select id="cov"><option value="">All</option>''' + ''.join(
     f'<option value="{k}">{l}</option>' for k, l, _ in COVERAGE) + '''</select></label>
+    <button type="button" class="findbtn" id="findbtn">Find a city</button>
     <button type="button" class="viewtog" id="viewtog" aria-pressed="false">Compact list</button>
   </div>
   <p class="none" id="none" hidden>No city matches. Try another name or set Coverage to All.</p>'''
@@ -182,6 +210,8 @@ const wf=$('world'),wm=$('wmode');
 if(wf&&wm){const lc=wf.querySelector('.lg-cov'),lr=wf.querySelector('.lg-rate');
  const setm=m=>{wf.classList.toggle('byrate',m==='rate');lc.hidden=m==='rate';lr.hidden=m!=='rate'};
  wm.addEventListener('change',e=>{setm(e.target.value);send('home_worldmode',{mode:e.target.value})});wm.hidden=false}
+$('findbtn').addEventListener('click',()=>{apply(1);const el=cards.find(c=>!c.hidden);if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true})}});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('findbtn').click()}});
 $('tools').hidden=false;apply(0);
 }catch(e){}})();
 </script>'''
@@ -201,13 +231,13 @@ CSS = '''
 .d-partial,.k.cov-partial,.cov-partial::before{fill:#c27c0e;background:#c27c0e}
 .d-low,.k.cov-low,.cov-low::before{fill:#c0392b;background:#c0392b}
 .d-public,.k.cov-public,.cov-public::before{fill:#6b6787;background:#6b6787}
-.world.byrate .b-0,.kb-0{fill:#d8d2f2;background:#d8d2f2}
-.world.byrate .b-1,.kb-1{fill:#a297db;background:#a297db}
-.world.byrate .b-2,.kb-2{fill:#6a5bb8;background:#6a5bb8}
-.world.byrate .b-3,.kb-3{fill:#33247f;background:#33247f}
+.world.byrate .b-0,.kb-0{fill:#004640;background:#004640}
+.world.byrate .b-1,.kb-1{fill:#126960;background:#126960}
+.world.byrate .b-2,.kb-2{fill:#409887;background:#409887}
+.world.byrate .b-3,.kb-3{fill:#98CBB8;background:#98CBB8}
 .world.byrate .b-p{fill:#9a97ab}
-.world.byrate circle{stroke:#33247f;stroke-width:1}
-.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #33247f}
+.world.byrate circle{stroke:#10263F;stroke-width:1}
+.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #10263F}
 .legend .lt{font-weight:600}
 .legend[hidden],.wmode[hidden]{display:none}
 .wmode{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;border:0;margin:0 0 6px;padding:0;font-size:14px}
@@ -241,6 +271,66 @@ CSS = '''
 .cov span{font-weight:400;color:var(--muted)}
 .card:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
 @media(max-width:710px){.world{padding:8px}.world circle{r:7}}
+/* brand: Marine 1.1 */
+/* with JS on, show the search panel and map-mode switch from the first paint (the script unhides them later; showing them late moved the map, CLS) */
+.js .tools[hidden],.js .wmode[hidden]{display:flex}
+/* metric-matched fallbacks so the swap to DM Sans / Lora does not move the page (CLS); values measured from the Google Fonts latin files vs Arial/Liberation and Times/Liberation */
+@font-face{font-family:"DM Sans Fallback";font-weight:400;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica"),local("Roboto");size-adjust:104.8%;ascent-override:94.7%;descent-override:29.6%;line-gap-override:0%}
+@font-face{font-family:"DM Sans Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold"),local("Roboto Bold");size-adjust:102.3%;ascent-override:97%;descent-override:30.3%;line-gap-override:0%}
+@font-face{font-family:"Lora Fallback";src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("Times");size-adjust:114.5%;ascent-override:87.9%;descent-override:23.9%;line-gap-override:0%}
+:root{--bg:#F7F6EF;--panel:#fff;--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--accent:#1D426F;--accent-ink:#fff;--link:#1D426F;--focus:#10263F;--hl:#E4EDF7;--field:#6E8090;--logo:#1D426F;
+ --body:"DM Sans","DM Sans Fallback","Noto Sans TC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--display:Lora,"Lora Fallback",Georgia,serif;--r:6px}
+@media (prefers-color-scheme:dark){:root{--bg:#10263F;--panel:#183451;--ink:#F7F6EF;--muted:#E4EDF7;--line:#2B4A6B;--accent:#FFBD58;--accent-ink:#10263F;--link:#E4EDF7;--focus:#FFBD58;--hl:#1D426F;--field:#6E8AA8;--logo:#fff}
+ .d-broad,.k.cov-broad,.cov-broad::before{fill:#3FB57A;background:#3FB57A}.d-partial,.k.cov-partial,.cov-partial::before{fill:#E0A33A;background:#E0A33A}
+ .d-low,.k.cov-low,.cov-low::before{fill:#F07A6B;background:#F07A6B}.d-public,.k.cov-public,.cov-public::before{fill:#A9A6C4;background:#A9A6C4}
+ .world.byrate circle{stroke:#F7F6EF}.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #F7F6EF}}
+body{font:16px/1.5 var(--body)}
+a,.summary a,.src a,footer a,details a,.meta a,summary{color:var(--link)}
+.skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--accent);color:var(--accent-ink);padding:10px 14px;border-radius:var(--r);font-weight:700}
+.skip:focus{top:8px}
+.site{background:var(--panel);border-bottom:1px solid var(--line)}
+.site .in{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site .home{display:flex;align-items:center;min-height:44px;color:var(--logo)}
+.lockup{display:block;height:28px;width:auto}
+.site nav{display:flex;gap:4px}
+.site nav a,.menu div a{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:var(--r);min-height:44px;display:flex;align-items:center}
+.site nav a:hover,.menu div a:hover{background:var(--hl)}
+.menu{display:none;position:relative;margin:0;padding:0;border:0;background:none;border-radius:0;font-size:15px}
+.menu summary{list-style:none;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:var(--r);cursor:pointer}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:52px;z-index:5;min-width:190px;display:flex;flex-direction:column;padding:8px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 24px rgba(16,38,63,.16)}
+main,footer{max-width:1040px}
+main{padding-top:40px}
+h1{font:400 56px/64px var(--display);letter-spacing:-.01em;margin:0 0 8px}
+.lead{font-size:18px;line-height:29px;max-width:60ch;margin:0 0 24px}
+.tools{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;gap:12px 16px;margin:0 0 24px}
+.tools label{font-size:14px;font-weight:700;color:var(--ink)}
+.tools input,.tools select{border-radius:var(--r);border-color:var(--field);background:var(--bg)}
+.findbtn{white-space:nowrap;font:700 16px/22px var(--body);background:var(--accent);color:var(--accent-ink);border:0;border-radius:var(--r);padding:11px 18px;min-height:44px;cursor:pointer}
+.viewtog{border-radius:var(--r);color:var(--link);font-weight:700}
+.findbtn:focus-visible,.viewtog:focus-visible,.tools input:focus-visible,.tools select:focus-visible,.card:focus-visible,summary:focus-visible,a:focus-visible,.wmode input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.summary strong{font:700 22px/28px var(--body)}
+.card,.world,.gaps,details,.wide .art{border-radius:var(--r)}
+.card:hover,.card:focus-visible{border-color:var(--accent);transform:none}
+.card:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
+.card h2{font:700 22px/28px var(--body);letter-spacing:0}
+.rate strong{color:var(--ink);font-weight:700;letter-spacing:-.02em}
+.go{border-radius:var(--r);font-weight:700}
+.grid.compact .rate{min-height:0}
+.trust{margin:32px 0 8px}
+.trust h2{font:400 28px/36px var(--display);margin:0 0 12px}
+.trust ul{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.trust li{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;font-size:14px;line-height:21px;color:var(--muted)}
+.trust li strong{display:block;color:var(--ink);font-size:16px;line-height:24px;margin-bottom:4px}
+.trust p{font-size:14px;color:var(--muted);margin:8px 0 0}
+@media(max-width:767px){
+ .site .in{padding:8px 16px}.lockup{height:24px}.site nav{display:none}.menu{display:block}
+ main{padding-top:24px}h1{font-size:36px;line-height:43px}.lead{font-size:16px;line-height:24px;margin-bottom:16px}
+ .tools{padding:12px}.tools .find{flex-basis:100%}
+ .trust ul{grid-template-columns:1fr;gap:8px}.trust li{padding:12px}.trust h2{font-size:24px;line-height:30px}
+}
+@media(max-width:379px){h1{font-size:32px;line-height:38px}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
 /* home_build:end */
 '''
 
@@ -288,7 +378,7 @@ def page_title(slug):
 def build_home(h, cities):
     s0, s1 = '<!-- cards:start -->', '<!-- cards:end -->'
     if s0 not in h:
-        g0 = h.index('<div class="summary">')
+        g0 = h.index('<div class="summary"')
         h = h[:g0] + s0 + '\n  ' + h[g0:]
         g1 = h.index('<details id="counts">')
         h = h[:g1] + s1 + '\n  ' + h[g1:]
@@ -301,7 +391,7 @@ def build_home(h, cities):
     if len(set(slugs)) != len(slugs):
         fail('a city has two cards')
     order = sorted(cards, key=lambda c: (-c['value'], html.unescape(c['name']).casefold()))
-    summary = re.search(r'<div class="summary">[\s\S]*?</div>', h[a:b]).group(0)
+    summary = re.sub(r'<div class="summary"[^>]*>', '<div class="summary" id="cities">', re.search(r'<div class="summary"[^>]*>[\s\S]*?</div>', h[a:b]).group(0))
     block = (s0 + '\n' + TOOLS + '\n' + world_map(cards, cities) + '\n' + GAPS + '\n  ' + summary + '\n  ' + PER10K_NOTE + '\n  <div class="grid">\n' +
              '\n'.join(card_html(c, cities[c['slug']]) for c in order) + '\n  </div>\n  ' + s1)
     h = h[:a] + block + h[b:]
@@ -326,7 +416,15 @@ def build_home(h, cities):
     meta = (f'<p class="meta">Last updated <time datetime="{upd}">{nice(upd)}</time> · Open data under the '
             f'<a href="{ODBL}" rel="license">ODbL</a> · <a href="/about/">About</a> · <a href="/methods/">Methods and coverage</a> · '
             f'<a href="/changelog/">What changed</a> · <a href="/privacy/">Privacy</a></p>')
-    h = re.sub(r'<p class="meta">.*?</p>', lambda m: meta, h, count=1)
+    h = re.sub(r'\n  <p class="meta">.*?</p>', '', h)
+    h = re.sub(r'\n  <section class="trust"[\s\S]*?</section>', '', h)
+    d0 = h.index('  <details id="counts">')
+    h = h[:d0] + TRUST.format(corr=CORRECTION, meta=meta) + '\n' + h[d0:]
+    h = re.sub(r'<h1>[\s\S]*?</h1>\s*<p class="lead">[\s\S]*?</p>', lambda m: HERO, h, count=1)
+    h = re.sub(r'\n?(?:<a class="skip"[^>]*>[^<]*</a>)?<header class="site">[\s\S]*?</header>', '', h)
+    h = h.replace('<body>\n<main>', '<body>\n' + HEADER + '\n<main>', 1)
+    h = re.sub(r'\n?<!-- brand:fonts -->[\s\S]*?<!-- /brand:fonts -->', '', h)
+    h = h.replace('</title>', '</title>\n' + FONTS, 1)
     h = re.sub(r'<footer>[\s\S]*?</footer>',
                f'<footer>Made by <a href="https://linktr.ee/freddylaw" rel="noopener">Freddy Law</a> · <a href="/about/">About</a> · '
                f'<a href="/privacy/">Privacy</a> · <a href="{CORRECTION}" rel="noopener">Report a correction</a></footer>', h)
