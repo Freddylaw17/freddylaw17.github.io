@@ -16,7 +16,7 @@ U='https://churchmaps.org/luanda/'
 DESC=f"Free map of {N:,} churches in Luanda, Angola, in {NU} areas of 16 municipalities, with 2024 census residents, relative wealth, growth and walking access."
 DESCL=f"Free map of {N:,} mainstream Christian churches in Luanda, Angola ({NB} municipalities, {NU} areas) for churches, denominations, mission groups and researchers planning where to serve. Churches from GCatholic.org, OpenStreetMap and Overture Maps: Catholic, Methodist, Congregational, Baptist, Adventist, Assembleia de Deus Pentecostal and other Pentecostal networks and independent ministries, with 2024 census residents, relative wealth, growth, walking access and a Church Presence Gap Index. A sourced directory with stated gaps: most Luanda churches are on no public list."
 H=f'Map of {N:,} churches in Luanda, by area'
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":U,"url":U,"name":H,"inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":U+"#dataset","name":"Luanda Churches and Data","url":U,"description":DESCL,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":"en","isAccessibleForFree":True,
   "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},
@@ -30,8 +30,8 @@ src=src[:i]+f'''<head>
 <link rel="alternate" hreflang="en" href="{U}"><link rel="alternate" hreflang="pt" href="{U}pt/"><link rel="alternate" hreflang="x-default" href="{U}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Luanda church map: {N:,} churches by area | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Luanda church map: {N:,} churches by area | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{H}">
 <meta property="og:description" content="{DESCL}">
 <meta property="og:url" content="{U}"><meta property="og:image" content="https://churchmaps.org/previews/luanda.png"><meta property="og:locale" content="en_GB">
@@ -39,7 +39,7 @@ src=src[:i]+f'''<head>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 
 '''+src[j:]
-cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Luanda Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in Luanda, the capital of Angola. {ND:,} are Catholic churches listed by GCatholic.org, and {NS:,} come from OpenStreetMap and Overture Maps only. They are Catholic, Methodist, Congregational, Baptist, Reformed, Adventist, Assembleia de Deus Pentecostal and other Pentecostal churches and independent ministries, across {NU} areas in the {NB} municipalities of Luanda Province. Area colours show residents from the 2024 census, relative wealth, growth, walking access to churches and a Church Presence Gap Index. Most Luanda churches are on no public list, so the map shows far fewer churches than there are.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. <a href="/luanda/pt/" hreflang="pt" lang="pt">Versão em português</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div>')
+cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Luanda Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in Luanda, the capital of Angola. {ND:,} are Catholic churches listed by GCatholic.org, and {NS:,} come from OpenStreetMap and Overture Maps only. They are Catholic, Methodist, Congregational, Baptist, Reformed, Adventist, Assembleia de Deus Pentecostal and other Pentecostal churches and independent ministries, across {NU} areas in the {NB} municipalities of Luanda Province. Area colours show residents from the 2024 census, relative wealth, growth, walking access to churches and a Church Presence Gap Index. Most Luanda churches are on no public list, so the map shows far fewer churches than there are.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. <a href="/luanda/pt/" hreflang="pt" lang="pt">Versão em português</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p></div>')
 rep('Lisbon Churches <em>and Data</em>','Luanda Churches <em>and Data</em>')
 rep(' · Lisbon Metropolitan Area · a sourced directory with stated gaps · 23 December 2026',' · Luanda Province · a sourced directory with stated gaps · 23 December 2026')
 rep('<a class="uxcopy langsw" id="langsw" href="/lisbon/pt/" hreflang="pt" lang="pt" title="Versão em português (same view)">Português</a>','<a class="uxcopy langsw" id="langsw" href="/luanda/pt/" hreflang="pt" lang="pt" title="Versão em português (same view)">Português</a>')

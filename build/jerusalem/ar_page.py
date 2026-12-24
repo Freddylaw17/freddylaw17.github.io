@@ -47,7 +47,7 @@ m = re.search(r'<meta property="og:description" content="([^"]+)">', H)
 if m and m.group(1) != DESC:
     H = H.replace(m.group(0), '<meta property="og:description" content="' + DESC + '">')
 H = rep_in(H, '<link rel="canonical" href="https://churchmaps.org/cairo/">', '<link rel="canonical" href="https://churchmaps.org/cairo/ar/">')
-H = re.sub(r'<title>[^<]*</title>', f'<title>خريطة كنائس القاهرة: {N} كنيسة حسب الشياخة | Church Maps</title>', H, count=1)
+H = re.sub(r'<title>[^<]*</title>', f'<title>خريطة كنائس القاهرة: {N} كنيسة حسب الشياخة | ChurchMaps</title>', H, count=1)
 ENOG = f'content="Map of {N:,} Cairo churches, by shiakha"'
 H = rep_in(H, ENOG, 'content="' + TITLE_OG + '"', H.count(ENOG))
 H = rep_in(H, '<meta property="og:url" content="https://churchmaps.org/cairo/">', '<meta property="og:url" content="https://churchmaps.org/cairo/ar/">')
@@ -73,7 +73,7 @@ NOS = ('<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;fo
        'مصنّفة إلى قبطية أرثوذكسية وكاثوليكية وإنجيلية (سنودس النيل) وأسقفية وإخوة وخمسينية وغيرها، بأسمائها بالعربية والإنجليزية. '
        'تبيّن ألوان الشياخات تقديرات السكان لعام 2025، والنمو منذ 2020، وثروة الأسر، وإمكانية الوصول إلى الكنائس سيراً، ومؤشر فجوة الحضور الكنسي من ثلاثة أجزاء.</p>'
        '<p>هذا دليل موثّق المصادر وليس تعداداً؛ كنائس كثيرة غير مدرجة بعد. تحتاج الخريطة التفاعلية إلى JavaScript. هذه الصفحة العربية مسودة أولى لم يراجعها متحدث أصلي بعد.</p>'
-       '<p>انظر أيضاً: <a href="/cairo/" lang="en" hreflang="en">English version</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps</a>. إعداد Freddy Law.</p></div></noscript>')
+       '<p>انظر أيضاً: <a href="/cairo/" lang="en" hreflang="en">English version</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps</a>. إعداد Freddy Law.</p></div></noscript>')
 s = s[:ni] + NOS + s[nj:]
 
 # findings + about

@@ -22,7 +22,7 @@ Fixes (phones only, max-width 860px; desktop is pixel-identical):
 12. Choosing a church or area in the list scrolls the map back into view, so the card that
     opens on the map is seen (before, on phones the card opened 500+ px above the screen and
     nothing seemed to happen; found in the UI/UX review of 24 Dec 2026).
-13. Every map shows a "Church Maps" link to the home page at the start of the byline (all
+13. Every map shows a "ChurchMaps" link to the home page at the start of the byline (all
     screen sizes; before, the only home link was in the no-JavaScript text).
 14. While the full legend is closed on a phone, a small legend (measure name, colour bar,
     Lowest/Highest) stays on the map, so the area colours are never unexplained. Tapping it
@@ -140,7 +140,7 @@ JS = r"""<script id="phonefix-js">
 
  // 13. visible link back to the home page
  var by=document.querySelector('.topbar .byline');
- if(by&&!by.querySelector('.pf-home')){var hm=document.createElement('a');hm.href='/';hm.className='pf-home';hm.textContent='Church Maps';hm.lang='en';by.insertBefore(document.createTextNode(' \u00b7 '),by.firstChild);by.insertBefore(hm,by.firstChild);}
+ if(by&&!by.querySelector('.pf-home')){var hm=document.createElement('a');hm.href='/';hm.className='pf-home';hm.textContent='ChurchMaps';hm.lang='en';by.insertBefore(document.createTextNode(' \u00b7 '),by.firstChild);by.insertBefore(hm,by.firstChild);}
  // 12. list choice on a phone: bring the map (and its card) into view
  var mapBox=document.querySelector('.main'), card=document.getElementById('card'), fromList=0;
  document.addEventListener('click',function(e){var t=e.target&&e.target.closest&&e.target.closest('.side button, .side a, aside button');fromList=t?Date.now():0},true);

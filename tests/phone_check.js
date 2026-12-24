@@ -86,7 +86,7 @@ async function check(b,base,pg,[w,h]){
     if(r.template){
       // the colours are explained while the full legend is closed, and there is a link home
       const m=await p.evaluate(()=>{const L=document.querySelector('.wlegend'),ramp=L&&L.querySelectorAll('.ramp > *').length>1,mi=document.querySelector('.pf-mini');
-        const o=[];if(!document.querySelector('.topbar a.pf-home[href="/"]'))o.push('no "Church Maps" home link in the header');
+        const o=[];if(!document.querySelector('.topbar a.pf-home[href="/"]'))o.push('no "ChurchMaps" home link in the header');
         if(L&&L.hidden&&ramp&&!(mi&&!mi.hidden&&mi.getBoundingClientRect().height>0))o.push('legend closed and no small legend on the map');return o});
       m.forEach(x=>ok(false,tag+' '+x));
       const opened=await p.evaluate(()=>{const L=document.querySelector('.wlegend'),b=document.getElementById('blegend');

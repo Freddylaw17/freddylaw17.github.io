@@ -1,6 +1,6 @@
 FR={
 "It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. ":"C’est un répertoire sourcé aux lacunes déclarées, pas un recensement. La carte interactive nécessite JavaScript. ",
-"Also: ":"Voir aussi : ","London church map":"Carte des églises de Londres","Church Maps home":"Accueil Church Maps",". Made by Freddy Law.":". Réalisé par Freddy Law.",
+"Also: ":"Voir aussi : ","London church map":"Carte des églises de Londres","ChurchMaps home":"Accueil ChurchMaps",". Made by Freddy Law.":". Réalisé par Freddy Law.",
 "and Data":"et données","Version 1.0":"Version 1.0","Made by ":"Réalisé par ","View":"Vue","Map":"Carte","Findings":"Constats","Compare":"Tableau"," table":" comparatif","Method":"Méthode"," and sources":" et sources",
 "Copy link":"Copier le lien","A sourced directory, not a census.":"Un répertoire sourcé, pas un recensement."," churches are shown: ":" églises sont affichées : ",
 " listed by a church body or church list and ":" répertoriées par une instance d’Église ou une liste d’églises et ","not collected":"non recensé",", not ":", et non ","no church":"aucune église",

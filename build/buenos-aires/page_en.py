@@ -16,7 +16,7 @@ U='https://churchmaps.org/buenos-aires/'
 DESC=f"Free map of {N:,} churches in Greater Buenos Aires by census tract, with Census 2022 residents, household deprivation, growth and walking access."
 DESCL=f"Free map of {N:,} mainstream Christian churches in Greater Buenos Aires (the City of Buenos Aires and 24 partidos, {NU:,} census tracts) for churches, parishes, mission groups and researchers planning where to serve. Catholic parish churches from GCatholic.org and the national register, evangelical, Protestant and Orthodox churches from OpenStreetMap and Overture Maps, with Census 2022 residents, household deprivation, growth, walking access and a Church Presence Gap Index. A sourced directory with stated gaps."
 H=f'Map of {N:,} churches in Greater Buenos Aires, by census tract'
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":U,"url":U,"name":H,"inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":U+"#dataset","name":"Buenos Aires Churches and Data","url":U,"description":DESCL,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":"en","isAccessibleForFree":True,
   "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},
@@ -30,8 +30,8 @@ src=src[:i]+f'''<head>
 <link rel="alternate" hreflang="en" href="{U}"><link rel="alternate" hreflang="es" href="{U}es/"><link rel="alternate" hreflang="x-default" href="{U}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Buenos Aires church map: {N:,} churches by census tract | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Buenos Aires church map: {N:,} churches by census tract | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{H}">
 <meta property="og:description" content="{DESCL}">
 <meta property="og:url" content="{U}"><meta property="og:image" content="https://churchmaps.org/previews/buenos-aires.png"><meta property="og:locale" content="en_GB">
@@ -39,7 +39,7 @@ src=src[:i]+f'''<head>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 
 '''+src[j:]
-cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Buenos Aires Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in Greater Buenos Aires, Argentina: the City of Buenos Aires and the 24 partidos around it. {ND:,} are Catholic parish churches, cathedrals and shrines in the GCatholic.org lists or the national register of Catholic parishes, and {NS:,} are evangelical, Protestant, Orthodox and other churches from OpenStreetMap and Overture Maps, across {NU:,} census tracts in {NB} partidos and comunas. Area colours show residents (Census 2022), household deprivation, growth since 2010, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. <a href="/buenos-aires/es/" hreflang="es" lang="es">Versión en español</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div>')
+cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Buenos Aires Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in Greater Buenos Aires, Argentina: the City of Buenos Aires and the 24 partidos around it. {ND:,} are Catholic parish churches, cathedrals and shrines in the GCatholic.org lists or the national register of Catholic parishes, and {NS:,} are evangelical, Protestant, Orthodox and other churches from OpenStreetMap and Overture Maps, across {NU:,} census tracts in {NB} partidos and comunas. Area colours show residents (Census 2022), household deprivation, growth since 2010, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. <a href="/buenos-aires/es/" hreflang="es" lang="es">Versión en español</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p></div>')
 rep('Madrid Churches <em>and Data</em>','Buenos Aires Churches <em>and Data</em>')
 rep(' · City of Madrid · a sourced directory with stated gaps · 23 December 2026',' · Greater Buenos Aires · a sourced directory with stated gaps · 23 December 2026')
 rep('<a class="uxcopy langsw" id="langsw" href="/madrid/es/" hreflang="es" lang="es" title="Versión en español (same view)">Español</a>','<a class="uxcopy langsw" id="langsw" href="/buenos-aires/es/" hreflang="es" lang="es" title="Versión en español (same view)">Español</a>')

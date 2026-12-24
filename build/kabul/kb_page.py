@@ -19,7 +19,7 @@ for r,p in road:
     c+=p
     if c>=tot/2:MR=round(r);break
 desc=f"Free map of Kabul's 22 districts and {NT:,} small cells with residents, density, growth since 2020 and road distance to the nearest public church, in Peshawar, Pakistan. Kabul has no public church. Sourced, with stated gaps."
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":"https://churchmaps.org/kabul/","url":"https://churchmaps.org/kabul/","name":"Map of Kabul districts and the nearest public churches","inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":"https://churchmaps.org/kabul/#dataset","name":"Kabul Data and the Nearest Churches","url":"https://churchmaps.org/kabul/","description":desc,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":"en","isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Kabul, Afghanistan"},"temporalCoverage":"2020/2026"}]}
 newhead=f'''<!doctype html>
@@ -31,8 +31,8 @@ newhead=f'''<!doctype html>
 <link rel="canonical" href="https://churchmaps.org/kabul/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Kabul and the nearest churches abroad: districts, residents and distance | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Kabul and the nearest churches abroad: districts, residents and distance | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Kabul districts and the nearest public churches">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="https://churchmaps.org/kabul/"><meta property="og:image" content="https://churchmaps.org/previews/kabul.png"><meta property="og:locale" content="en_GB">
@@ -42,7 +42,7 @@ newhead=f'''<!doctype html>
 k=head.index('application/ld+json');k=head.index('</script>',k)+len('</script>\n')
 head=newhead+head[k:]
 b=head.index('<body');style,u=head[:b],head[b:]
-u=re.sub(r'<noscript>.*?</noscript>',f'''<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Kabul Data and the Nearest Churches</h1><p>A free, open map of Kabul, the capital of Afghanistan, where there is no church building open to the public. It shows the city's 22 districts and {NT:,} small cells by estimated residents (WorldPop 2025, {D['wp']:,} people; the official NSIA estimate for Kabul city is {D['nsia']:,}), density, change since 2020 and road distance to the nearest public church, St John's Cathedral in Peshawar, Pakistan, about {MR} km away by road through the Torkham border crossing. It lists {NC} public churches in Pakistan, Uzbekistan and Tajikistan and never shows private gatherings.</p><p>The interactive map needs JavaScript.</p><p>Also: <a href="/tehran/">Tehran church map</a> · <a href="/karachi/">Karachi church map</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div></noscript>''',u,count=1,flags=re.S)
+u=re.sub(r'<noscript>.*?</noscript>',f'''<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Kabul Data and the Nearest Churches</h1><p>A free, open map of Kabul, the capital of Afghanistan, where there is no church building open to the public. It shows the city's 22 districts and {NT:,} small cells by estimated residents (WorldPop 2025, {D['wp']:,} people; the official NSIA estimate for Kabul city is {D['nsia']:,}), density, change since 2020 and road distance to the nearest public church, St John's Cathedral in Peshawar, Pakistan, about {MR} km away by road through the Torkham border crossing. It lists {NC} public churches in Pakistan, Uzbekistan and Tajikistan and never shows private gatherings.</p><p>The interactive map needs JavaScript.</p><p>Also: <a href="/tehran/">Tehran church map</a> · <a href="/karachi/">Karachi church map</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p></div></noscript>''',u,count=1,flags=re.S)
 u=rep(u,'Riyadh Data and <em>the Nearest Churches</em>','Kabul Data and <em>the Nearest Churches</em>')
 u=rep(u,'census-based, with stated gaps · 23 December 2026','grid-based, with stated gaps · 23 December 2026')
 u=re.sub(r'<div class="notice" role="note">.*?</div>','<div class="notice" role="note"><b>No public church in Kabul.</b> Afghanistan has no church building open to the public, so this map counts none in the city. It shows where Kabul\'s people live and how far they are from the <span id="ntot"></span> nearest public churches, in Pakistan, Uzbekistan and Tajikistan. Private gatherings are never shown.</div>',u,count=1,flags=re.S)

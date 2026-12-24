@@ -16,7 +16,7 @@ enlong=re.search(r'<meta property="og:description" content="([^"]+)">',H).group(
 H=H.replace(enlong,DESCL).replace(endesc,DESC)
 H=H.replace('<html lang="en">','<html lang="it">')
 H=H.replace('<link rel="canonical" href="https://churchmaps.org/milan/">','<link rel="canonical" href="https://churchmaps.org/milan/it/">')
-H=H.replace(f'<title>Milan church map: {NN} churches by neighbourhood | Church Maps</title>',f'<title>Mappa delle chiese di Milano: {NN} chiese per quartiere | Church Maps</title>')
+H=H.replace(f'<title>Milan church map: {NN} churches by neighbourhood | ChurchMaps</title>',f'<title>Mappa delle chiese di Milano: {NN} chiese per quartiere | ChurchMaps</title>')
 H=H.replace(f'content="Map of {NN} churches in Milan, by neighbourhood"',f'content="Mappa di {NN} chiese a Milano, per quartiere"')
 H=H.replace('<meta property="og:url" content="https://churchmaps.org/milan/">','<meta property="og:url" content="https://churchmaps.org/milan/it/">').replace('content="en_GB"','content="it_IT"')
 ld=json.loads(H[H.index('{"@context"'):H.rindex('</script>')])

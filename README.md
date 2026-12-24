@@ -131,7 +131,7 @@ Evidence level per listing (Lagos and Manila, 24 Dec 2026): each listing carries
 
 Every map must work on a phone as well as on a computer. Maps built on the city template (the page has
 `.mapbtns`) carry one phone block, written by `tools/phone_fix.py`; on a computer it only adds the
-"Church Maps" home link at the start of the byline.
+"ChurchMaps" home link at the start of the byline.
 When a map is added or rebuilt, **after** the page is written and before `node tools/seo_pages.js <city>`:
 
 1. **Run `python3 tools/phone_fix.py <city>/index.html <city>/<lang>/index.html`** for the page and each
@@ -142,7 +142,7 @@ When a map is added or rebuilt, **after** the page is written and before `node t
    a header button runs off the screen, a view tab or the "Version" badge breaks, a map button sits outside
    the map, under the +/- zoom control or on another button, the open legend covers the map buttons, the
    "Zoom in" pill is wider than the screen, or a template page lacks the current block from `tools/phone_fix.py`.
-   Since 24 Dec 2026 it also fails if there is no "Church Maps" home link, if the legend is closed with no
+   Since 24 Dec 2026 it also fails if there is no "ChurchMaps" home link, if the legend is closed with no
    small legend on the map, if choosing a church in the list opens its card off the screen, or if the page
    loads Google Fonts with a render-blocking stylesheet, or if reading text in the list or card is under 12 px
    (map credits under 11 px).
@@ -271,6 +271,14 @@ this layout, if a card image lacks its WebP copies or lazy loading, if "Last upd
 this repository, if a figure does not match its count and population, if the order is wrong, or if the page
 states a number of cities or maps:
 `node tests/home_cards_check.js`.
+
+Phone layout of the home page (UI/UX review 24 Dec 2026; Freddy 24 Dec: no featured-city shortcuts, no count of
+cities, world map closed by default on phones). The cards come straight after the search; the world map, the
+listing and population totals and the topic links come after the cards. `tests/home_layout_check.js` (run by
+`check-home.yml`) fails at 360 and 390 px if the first card starts below 900 px, a compact card is taller than
+120 px, the page is wider than the screen, the world map does not start closed, a search result is off screen
+or Enter does not focus it, or a tap near a world-map dot does not reach its card (or, in a cluster, offer a list
+of cities with buttons at least 44 px tall): `node tests/home_layout_check.js` (needs `npm i --no-save playwright@1`).
 
 ## Privacy and analytics (rule set 23 Dec 2026)
 

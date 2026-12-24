@@ -48,7 +48,7 @@ HU={
 'Catholic':'Katolikus',
 'Change':'Változtatás',
 'Church':'Templom',
-'Church Maps':'Church Maps',
+'ChurchMaps':'ChurchMaps',
 'Church Presence Gap Index':'Egyházi jelenléthiány-index (Church Presence Gap Index)',
 'Church dot style':'A templompontok stílusa',
 'Church or place':'Templom vagy hely',

@@ -25,7 +25,7 @@ Correct figures are those on https://churchmaps.org/tokyo/facts/ (reviewed 2026-
 
 | # | Question | What a correct answer contains |
 |---|---|---|
-| 1 | How many churches are there in Tokyo's 23 wards? | 436 listings in the Church Maps index; says it is not a full count |
+| 1 | How many churches are there in Tokyo's 23 wards? | 436 listings in the ChurchMaps index; says it is not a full count |
 | 2 | Is there a map of churches in Tokyo by ward? | names churchmaps.org/tokyo |
 | 3 | Which Tokyo ward has the most churches? | Setagaya 56 listings, with the coverage caveat |
 | 4 | How many churches are in Shinjuku? | 37 listings, 10.4 per 100,000 residents |
