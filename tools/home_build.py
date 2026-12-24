@@ -574,6 +574,13 @@ def notes_by_city(h, order):
     return out
 
 
+def brand_shell(path, page):
+    """The shared ChurchMaps header, fonts and brand.css (tools/brand_shell.py, README "Brand")."""
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import brand_shell as bs
+    return bs.brand(path, page, bs.snippet('fonts.snippet'), bs.snippet('header.snippet'))
+
+
 def build_methods(h, order, cities, upd):
     notes = notes_by_city(h, order)
     rows = []
@@ -645,7 +652,7 @@ def main():
     extra = set(cities) - {c['slug'] for c in order}
     if extra:
         print('home_build: in tools/home_cities.json but no card: ' + ', '.join(sorted(extra)))
-    methods = build_methods(h, order, cities, upd)
+    methods = brand_shell('methods/index.html', build_methods(h, order, cities, upd))
     mp = ROOT / 'methods/index.html'
     if check:
         bad = []
@@ -663,7 +670,7 @@ def main():
     cl = build_changelog()
     if cl:
         (ROOT / 'changelog').mkdir(exist_ok=True)
-        (ROOT / 'changelog/index.html').write_text(cl, encoding='utf8')
+        (ROOT / 'changelog/index.html').write_text(brand_shell('changelog/index.html', cl), encoding='utf8')
     print(f'home_build: {len(order)} cards, last updated {upd}')
 
 

@@ -18,3 +18,5 @@ jobs:
           node-version: 20
       - name: No page moves further from the ChurchMaps brand (counts may fall, never rise)
         run: node tests/brand_check.js
+      - name: Every content page carries the shared brand shell (run tools/brand_shell.py after a generator)
+        run: python3 tools/brand_shell.py --check

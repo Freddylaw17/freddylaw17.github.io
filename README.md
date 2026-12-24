@@ -221,6 +221,13 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
   not ending `| ChurchMaps`, yellow-red heat colours, "No church within", "Version" in the h1, no skip link. Each
   count may fall but never rise above `brand/baseline.json`. After a clean-up run `node tests/brand_check.js --update`
   to lock in the lower numbers; `--list <rule>` prints the pages behind a count. Target: 0 for every rule.
+- `tools/brand_shell.py` puts the shell on every content page (all pages except map apps, the home page, `ukevents/`
+  and `ukchinese/`): fonts + `brand.css` before `</head>`, `body.cm` (plus `cm-light` when the page CSS has no dark
+  theme), the header after `<body>`, `id="main"` for the skip link, and the old purple in the page CSS swapped for
+  Marine. It is idempotent. **Run `python3 tools/brand_shell.py` after any generator that writes content pages**
+  (`seo_pages.js`, `area_pages.js`, `research_cities.py`, `remove_churches.py`, a city's facts builder); CI runs it with
+  `--check`. `home_build.py` applies it to /methods/ and /changelog/ itself. City map apps keep their own look for now
+  (Freddy 24 Dec 2026: keep the yellow-red Gap Index colours and legend wording on the maps).
 
 The overview is calculated from city cards at build time. Never hard-code totals. Population is a mixed-year sum, not a unique headcount.
 
