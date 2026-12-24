@@ -2,7 +2,7 @@
 
 > Free, open, interactive maps of churches in world cities, each combined with census and community data and each with a plain-text key facts page, a full church list and downloadable data (listed below). Made for churches, mission agencies and researchers to plan with (供教會、宣教機構及研究者規劃之用). Made by Freddy Law. Check the licence and scope for each source. Citations, version history and area tables: https://churchmaps.org/research/
 
-Coverage grade, basis and sources for every city: https://churchmaps.org/methods/ . Who makes Church Maps and how it is checked: https://churchmaps.org/about/ . Change history: https://churchmaps.org/changelog/
+Coverage grade, basis and sources for every city: https://churchmaps.org/methods/ . Who makes Church Maps and how it is checked: https://churchmaps.org/about/ . How church leaders, church planters and mission agencies can use the maps, and what they cannot show: https://churchmaps.org/use/ . Change history: https://churchmaps.org/changelog/
 
 Key facts (December 2026):
 - London: 5,090 churches across 33 boroughs and 684 wards. Each church has denomination, location, Sunday attendance where the church has published it (224 churches; the map does not estimate attendance), and Charity Commission finances. Wards are coloured by the Church Presence Gap Index (0–100) and by Census 2011 and 2021, GLA population projections, transport and planned new homes.
