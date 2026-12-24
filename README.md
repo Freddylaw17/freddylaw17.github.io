@@ -244,6 +244,11 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
   not ending `| ChurchMaps`, yellow-red heat colours, "No church within", "Version" in the h1, no skip link. Each
   count may fall but never rise above `brand/baseline.json`. After a clean-up run `node tests/brand_check.js --update`
   to lock in the lower numbers; `--list <rule>` prints the pages behind a count. Target: 0 for every rule.
+- `tools/title_fix.py` gives every city map the title "<City> church map" (or the same in the page's language,
+  e.g. "Carte des églises de Paris") and moves the "Version 1.0" badge out of the title to the end of the byline,
+  beside the date (Freddy, 24 Dec 2026). Some builders in `build/<city>/` copy another city's page and replace its old
+  title by exact text, so the old title is kept in `data-was`: run `python3 tools/title_fix.py --undo` before such a
+  builder and `python3 tools/title_fix.py` after it. CI runs `--check`. A new language page needs its title in `LOCAL`.
 - `tools/brand_shell.py` puts the shell on every content page (all pages except map apps, the home page, `ukevents/`
   and `ukchinese/`): fonts + `brand.css` before `</head>`, `body.cm` (plus `cm-light` when the page CSS has no dark
   theme), the header after `<body>`, `id="main"` for the skip link, and the old purple in the page CSS swapped for
