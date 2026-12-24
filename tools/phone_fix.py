@@ -19,6 +19,11 @@ Fixes (phones only, max-width 860px; desktop is pixel-identical):
  9. A page with two or more language versions (Brussels) gets one globe button with a language menu.
 10. View tabs shrink their text (down to 11 px, language button to its code) until they fit, then wrap, whatever font the phone has.
 11. The notice's More/Less button is in the page language (any language missing from the list L falls back to English and fails tests/phone_check.js).
+12. Choosing a church or area in the list scrolls the map back into view, so the card that
+    opens on the map is seen (before, on phones the card opened 500+ px above the screen and
+    nothing seemed to happen; found in the UI/UX review of 24 Dec 2026).
+13. Every map shows a "Church Maps" link to the home page at the start of the byline (all
+    screen sizes; before, the only home link was in the no-JavaScript text).
 Usage: python3 phone_fix.py path/to/index.html [...]
 """
 import re, sys
@@ -118,6 +123,17 @@ JS = r"""<script id="phonefix-js">
      if(open)return; n.classList.add('pf-clamp'); b.textContent=T[0]; b.hidden=!(w.scrollHeight>w.clientHeight+2); };
    clamp(); setTimeout(clamp,800); mq.addEventListener('change',clamp); addEventListener('resize',clamp);
  }
+
+ // 13. visible link back to the home page
+ var by=document.querySelector('.topbar .byline');
+ if(by&&!by.querySelector('.pf-home')){var hm=document.createElement('a');hm.href='/';hm.className='pf-home';hm.textContent='Church Maps';hm.lang='en';by.insertBefore(document.createTextNode(' \u00b7 '),by.firstChild);by.insertBefore(hm,by.firstChild);}
+ // 12. list choice on a phone: bring the map (and its card) into view
+ var mapBox=document.querySelector('.main'), card=document.getElementById('card'), fromList=0;
+ document.addEventListener('click',function(e){var t=e.target&&e.target.closest&&e.target.closest('.side button, .side a, aside button');fromList=t?Date.now():0},true);
+ if(card&&mapBox)new MutationObserver(function(){
+   if(!mq.matches||!fromList||Date.now()-fromList>1500)return; fromList=0;
+   setTimeout(function(){var r=mapBox.getBoundingClientRect(); if(r.top<-4||r.bottom>innerHeight+4)mapBox.scrollIntoView({block:'start',behavior:'smooth'})},60);
+ }).observe(card,{childList:true,attributes:true,attributeFilter:['class','hidden','style']});
  // 3. legend above the map buttons
  var main=document.querySelector('.main'), lg=document.querySelector('.wlegend'), mb=document.querySelector('.mapbtns');
  function fit(){
