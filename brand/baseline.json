@@ -3,15 +3,15 @@
  "updated": "2026-12-24",
  "pages": 1832,
  "counts": {
-  "no_brand_shell": 1829,
-  "no_brand_fonts": 1829,
-  "old_purple": 1501,
+  "no_brand_shell": 229,
+  "no_brand_fonts": 229,
+  "old_purple": 228,
   "old_fonts": 171,
-  "name_two_words": 1721,
-  "title_not_brand_suffix": 1829,
+  "name_two_words": 0,
+  "title_not_brand_suffix": 141,
   "heat_colours": 119,
   "no_church_claim": 1021,
   "version_in_h1": 85,
-  "no_skip_link": 1827
+  "no_skip_link": 227
  }
 }

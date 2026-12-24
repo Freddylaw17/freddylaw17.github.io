@@ -23,18 +23,22 @@
  --bg:var(--cm-ink);--panel:#183451;--ink:var(--cm-paper);--muted:var(--cm-mist);--line:#2B4A6B;
  --accent:var(--cm-amber);--accent-ink:var(--cm-ink);--link:var(--cm-mist);--focus:var(--cm-amber);--hl:var(--cm-marine);--field:#6E8AA8;--logo:#fff}}
 
-/* page */
+/* Pages whose own CSS has no dark theme (white tables and panels): keep them light so text stays readable. */
+body.cm-light{--bg:var(--cm-paper);--panel:#fff;--ink:var(--cm-ink);--muted:var(--cm-slate);--line:#D5DCE3;--accent:var(--cm-marine);--accent-ink:#fff;--link:var(--cm-marine);--focus:var(--cm-ink);--hl:var(--cm-mist);--field:#6E8090;--logo:var(--cm-marine);color-scheme:light}
+
+/* page: rules below are written :where(.cm) so they weigh no more than the page's own element rules
+   (a page class such as .cta or a.b still wins); body.cm is kept heavier on purpose. */
 body.cm{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);-webkit-text-size-adjust:100%}
-.cm a{color:var(--link);text-underline-offset:3px}
-.cm :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.cm h1{font:400 56px/64px var(--display);letter-spacing:-.01em;margin:0 0 12px}
-.cm h2{font:700 28px/36px var(--body);margin:32px 0 12px}
-.cm h3{font:700 22px/28px var(--body);margin:24px 0 8px}
-.cm .lead{font-size:18px;line-height:29px;max-width:60ch}
-.cm table{font-variant-numeric:tabular-nums}
-.cm :lang(zh-Hant),.cm :lang(zh-HK),.cm :lang(zh-TW){font-family:"Noto Sans TC",var(--body);line-height:1.65}
-.cm :lang(zh-Hans),.cm :lang(zh-CN){font-family:"Noto Sans SC",var(--body);line-height:1.65}
-.cm :lang(ja){font-family:"Noto Sans JP",var(--body);line-height:1.65}
+:where(.cm) a{color:var(--link);text-underline-offset:3px}
+:where(.cm) :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+:where(.cm) h1{font:400 40px/48px var(--display);letter-spacing:-.005em;margin:.4em 0 12px} /* finding title (guide p.6); the home hero keeps 56/64 */
+:where(.cm) h2{font:700 28px/36px var(--body);margin:32px 0 12px}
+:where(.cm) h3{font:700 22px/28px var(--body);margin:24px 0 8px}
+:where(.cm) .lead{font-size:18px;line-height:29px;max-width:60ch}
+:where(.cm) table{font-variant-numeric:tabular-nums}
+:where(.cm) :lang(zh-Hant),:where(.cm) :lang(zh-HK),:where(.cm) :lang(zh-TW){font-family:"Noto Sans TC",var(--body);line-height:1.65}
+:where(.cm) :lang(zh-Hans),:where(.cm) :lang(zh-CN){font-family:"Noto Sans SC",var(--body);line-height:1.65}
+:where(.cm) :lang(ja){font-family:"Noto Sans JP",var(--body);line-height:1.65}
 
 /* skip link */
 .cm-skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--accent);color:var(--accent-ink)!important;padding:10px 14px;border-radius:var(--r);font-weight:700;text-decoration:none}
@@ -54,11 +58,11 @@ body.cm{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)
 .cm-menu div{position:absolute;right:0;top:52px;z-index:5;min-width:190px;display:flex;flex-direction:column;padding:8px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 24px rgba(16,38,63,.16)}
 
 /* controls (guide p.11): 6 px corners, 44 px targets */
-.cm .cm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 18px;box-sizing:border-box;border-radius:var(--r);border:0;background:var(--accent);color:var(--accent-ink);font:700 16px/22px var(--body);text-decoration:none;cursor:pointer}
-.cm .cm-btn.quiet{background:transparent;color:var(--link);box-shadow:inset 0 0 0 1px var(--line)}
+:where(.cm) .cm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 18px;box-sizing:border-box;border-radius:var(--r);border:0;background:var(--accent);color:var(--accent-ink);font:700 16px/22px var(--body);text-decoration:none;cursor:pointer}
+:where(.cm) .cm-btn.quiet{background:transparent;color:var(--link);box-shadow:inset 0 0 0 1px var(--line)}
 
 @media(max-width:767px){
  .cm-site .in{padding:8px 16px}.cm-site .lockup{height:24px}.cm-site nav{display:none}.cm-menu{display:block}
- .cm h1{font-size:36px;line-height:43px}.cm h2{font-size:24px;line-height:30px}.cm .lead{font-size:16px;line-height:24px}}
-@media(max-width:379px){.cm h1{font-size:32px;line-height:38px}}
-@media (prefers-reduced-motion:reduce){.cm *{transition:none!important;animation:none!important}}
+ :where(.cm) h1{font-size:30px;line-height:38px}:where(.cm) h2{font-size:24px;line-height:30px}:where(.cm) .lead{font-size:16px;line-height:24px}}
+@media(max-width:379px){:where(.cm) h1{font-size:28px;line-height:36px}}
+@media (prefers-reduced-motion:reduce){:where(.cm) *{transition:none!important;animation:none!important}}
