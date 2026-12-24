@@ -1,8 +1,44 @@
 {
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "source": "https://churchmaps.org/ukevents/",
  "licence": "CC BY 4.0",
  "events": [
+  {
+   "title": "CRNet National Conference",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "status": "Announced (secondary source)",
+   "who": "Leaders, workers or scholars (registration)",
+   "open": false,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Book on crnet.org.uk",
+   "category": "Leadership and ministry",
+   "tradition": "Cross-church",
+   "nation": "England",
+   "venue": "The Hayes Conference Centre, Swanwick",
+   "postcode": "",
+   "why": "Annual conference of the Christian Residential Network for people who run Christian conference, retreat and holiday centres.",
+   "organiser": "Christian Residential Network",
+   "charity": "",
+   "website": "https://crnet.org.uk",
+   "booking": "",
+   "source": "https://crnet.org.uk/conference/",
+   "link": "https://crnet.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 104,
+   "remark": "For staff of Christian conference and retreat centres; not a public event.",
+   "slug": "crnet-national-conference-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.06887,
+    "lon": -1.38917
+   }
+  },
   {
    "title": "World Watch List parliamentary launch",
    "start": "2027-01-13",
@@ -30,7 +66,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 81,
+   "rank": 85,
+   "remark": "",
    "slug": "world-watch-list-parliamentary-launch-2027",
    "place": {
     "kind": "one",
@@ -65,7 +102,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 18,
+   "rank": 20,
+   "remark": "",
    "slug": "week-of-prayer-for-christian-unity-2027",
    "place": {
     "kind": "many"
@@ -98,10 +136,47 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 88,
+   "rank": 94,
+   "remark": "",
    "slug": "limitless-leaders-2027",
    "place": {
     "kind": "tbc"
+   }
+  },
+  {
+   "title": "Journeys (FIEC weekend on Christian ministry)",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "status": "Confirmed by organiser",
+   "who": "Leaders, workers or scholars (registration)",
+   "open": false,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Book on fiec.org.uk",
+   "category": "Leadership and ministry",
+   "tradition": "Independent evangelical (FIEC)",
+   "nation": "England",
+   "venue": "Staverton Park, Daventry",
+   "postcode": "",
+   "why": "A weekend to help people consider and plan for a path into Christian ministry.",
+   "organiser": "The Fellowship of Independent Evangelical Churches",
+   "charity": "1168037",
+   "website": "https://www.fiec.org.uk",
+   "booking": "",
+   "source": "https://fiec.org.uk/events",
+   "link": "https://www.fiec.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 100,
+   "remark": "For people thinking about going into church ministry.",
+   "slug": "journeys-fiec-weekend-on-christian-ministry-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.24806,
+    "lon": -1.20121
    }
   },
   {
@@ -131,7 +206,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 67,
+   "rank": 71,
+   "remark": "",
    "slug": "boyle-lecture-2027",
    "place": {
     "kind": "one",
@@ -166,12 +242,49 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 53,
+   "rank": 56,
+   "remark": "",
    "slug": "general-synod-february-group-of-sessions-2027",
    "place": {
     "kind": "one",
     "lat": 51.49782,
     "lon": -0.12904
+   }
+  },
+  {
+   "title": "Planters (FIEC church planting conference)",
+   "start": "2027-02-09",
+   "end": "2027-02-10",
+   "status": "Confirmed by organiser",
+   "who": "Leaders, workers or scholars (registration)",
+   "open": false,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Book on fiec.org.uk",
+   "category": "Leadership and ministry",
+   "tradition": "Independent evangelical (FIEC)",
+   "nation": "England",
+   "venue": "Highgate House, Northamptonshire",
+   "postcode": "",
+   "why": "Conference on reaching Britain for Christ by planting healthy churches.",
+   "organiser": "The Fellowship of Independent Evangelical Churches",
+   "charity": "1168037",
+   "website": "https://www.fiec.org.uk",
+   "booking": "",
+   "source": "https://fiec.org.uk/events",
+   "link": "https://www.fiec.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 97,
+   "remark": "For church planters and leaders.",
+   "slug": "planters-fiec-church-planting-conference-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.33616,
+    "lon": -0.96023
    }
   },
   {
@@ -201,7 +314,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 23,
+   "rank": 25,
+   "remark": "",
    "slug": "ash-wednesday-2027",
    "place": {
     "kind": "many"
@@ -234,7 +348,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 48,
+   "rank": 51,
+   "remark": "",
    "slug": "racial-justice-sunday-2027",
    "place": {
     "kind": "many"
@@ -267,7 +382,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 34,
+   "rank": 37,
+   "remark": "",
    "slug": "cafod-family-fast-day-lent-2027",
    "place": {
     "kind": "many"
@@ -300,7 +416,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 17,
+   "rank": 19,
+   "remark": "",
    "slug": "world-day-of-prayer-2027",
    "place": {
     "kind": "many"
@@ -333,7 +450,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 28,
+   "rank": 30,
+   "remark": "",
    "slug": "flame-congress-2027",
    "place": {
     "kind": "one",
@@ -368,7 +486,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 15,
+   "rank": 16,
+   "remark": "",
    "slug": "mothering-sunday-2027",
    "place": {
     "kind": "many"
@@ -401,7 +520,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 68,
+   "rank": 72,
+   "remark": "",
    "slug": "commonwealth-day-service-2027",
    "place": {
     "kind": "one",
@@ -436,7 +556,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 78,
+   "rank": 82,
+   "remark": "",
    "slug": "affinity-theological-study-conference-2027",
    "place": {
     "kind": "tbc"
@@ -469,7 +590,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 70,
+   "rank": 74,
+   "remark": "",
    "slug": "uccf-forum-regional-2027",
    "place": {
     "kind": "many"
@@ -502,7 +624,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 22,
+   "rank": 24,
+   "remark": "",
    "slug": "st-patricks-day-pilgrimage-downpatrick-2027",
    "place": {
     "kind": "one",
@@ -537,7 +660,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 66,
+   "rank": 69,
+   "remark": "",
    "slug": "student-cross-walking-pilgrimage-2027",
    "place": {
     "kind": "many"
@@ -570,8 +694,43 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 64,
+   "rank": 67,
+   "remark": "",
    "slug": "northern-cross-pilgrimage-2027",
+   "place": {
+    "kind": "many"
+   }
+  },
+  {
+   "title": "Palm Sunday",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "status": "Fixed by calendar rule",
+   "who": "Anyone: at a local church",
+   "open": true,
+   "cost": "Free (local church)",
+   "free": true,
+   "first": "Yes",
+   "how": "Many churches begin outdoors with a procession and palm crosses, some with a donkey",
+   "category": "National observance",
+   "tradition": "Ecumenical",
+   "nation": "UK-wide",
+   "venue": "Churches across the UK",
+   "postcode": "",
+   "why": "Start of Holy Week, remembering Jesus entering Jerusalem; one of the most visible Sundays of the year.",
+   "organiser": "Churches Together in England (local groups)",
+   "charity": "1110782",
+   "website": "https://www.cte.org.uk",
+   "booking": "",
+   "source": "https://www.churchofengland.org/prayer-and-worship/worship-texts-and-resources/common-worship/churchs-year/calendar",
+   "link": "https://www.cte.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 17,
+   "remark": "",
+   "slug": "palm-sunday-2027",
    "place": {
     "kind": "many"
    }
@@ -603,7 +762,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 40,
+   "rank": 43,
+   "remark": "",
    "slug": "easter-on-iona-holy-week-retreat-2027",
    "place": {
     "kind": "one",
@@ -638,7 +798,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 56,
+   "rank": 59,
+   "remark": "",
    "slug": "royal-maundy-service-2027",
    "place": {
     "kind": "tbc"
@@ -672,6 +833,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 4,
+   "remark": "",
    "slug": "good-friday-walks-of-witness-2027",
    "place": {
     "kind": "many"
@@ -704,7 +866,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 20,
+   "rank": 22,
+   "remark": "",
    "slug": "the-passion-of-jesus-trafalgar-square-2027",
    "place": {
     "kind": "one",
@@ -740,6 +903,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 2,
+   "remark": "",
    "slug": "easter-day-services-2027",
    "place": {
     "kind": "many"
@@ -772,7 +936,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 79,
+   "rank": 83,
+   "remark": "",
    "slug": "society-for-the-study-of-theology-conference-2027",
    "place": {
     "kind": "tbc"
@@ -805,7 +970,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 71,
+   "rank": 75,
+   "remark": "",
    "slug": "rising-lights-2027",
    "place": {
     "kind": "one",
@@ -841,6 +1007,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 7,
+   "remark": "",
    "slug": "spring-harvest-minehead-week-2027",
    "place": {
     "kind": "one",
@@ -875,7 +1042,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 14,
+   "rank": 15,
+   "remark": "",
    "slug": "festival-of-life-london-spring-2027",
    "place": {
     "kind": "one",
@@ -910,12 +1078,49 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 16,
+   "rank": 18,
+   "remark": "",
    "slug": "spring-harvest-skegness-week-2027",
    "place": {
     "kind": "one",
     "lat": 53.18076,
     "lon": 0.35146
+   }
+  },
+  {
+   "title": "Banner of Truth UK Youth Conference",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "status": "Announced (secondary source)",
+   "who": "Anyone: book a place",
+   "open": true,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "Partly",
+   "how": "Book on conferences.banneroftruth.org",
+   "category": "Youth and students",
+   "tradition": "Reformed evangelical",
+   "nation": "England",
+   "venue": "Yarnfield Park, Staffordshire",
+   "postcode": "",
+   "why": "Weekend of Bible teaching for young adults at Yarnfield Park, the weekend before the Ministers' Conference.",
+   "organiser": "The Banner of Truth Trust",
+   "charity": "235652",
+   "website": "https://banneroftruth.org",
+   "booking": "",
+   "source": "https://conferences.banneroftruth.org/youth-conference",
+   "link": "https://banneroftruth.org",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 90,
+   "remark": "For ages 16 and over.",
+   "slug": "banner-of-truth-uk-youth-conference-2027",
+   "place": {
+    "kind": "one",
+    "lat": 52.89483,
+    "lon": -2.19759
    }
   },
   {
@@ -945,7 +1150,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 87,
+   "rank": 92,
+   "remark": "",
    "slug": "banner-of-truth-uk-ministers-conference-2027",
    "place": {
     "kind": "one",
@@ -980,7 +1186,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 86,
+   "rank": 91,
+   "remark": "",
    "slug": "vineyard-leaders-gathering-2027",
    "place": {
     "kind": "tbc"
@@ -1013,7 +1220,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 60,
+   "rank": 63,
+   "remark": "",
    "slug": "bible-by-the-beach-2027",
    "place": {
     "kind": "one",
@@ -1048,7 +1256,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 21,
+   "rank": 23,
+   "remark": "",
    "slug": "may-morning-2027",
    "place": {
     "kind": "one",
@@ -1083,7 +1292,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 30,
+   "rank": 33,
+   "remark": "",
    "slug": "alpha-leadership-conference-2027",
    "place": {
     "kind": "one",
@@ -1118,7 +1328,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 27,
+   "rank": 29,
+   "remark": "",
    "slug": "thy-kingdom-come-2027",
    "place": {
     "kind": "many"
@@ -1152,6 +1363,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 5,
+   "remark": "",
    "slug": "christian-aid-week-2027",
    "place": {
     "kind": "many"
@@ -1184,7 +1396,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 51,
+   "rank": 54,
+   "remark": "",
    "slug": "baptist-assembly-2027",
    "place": {
     "kind": "tbc"
@@ -1217,7 +1430,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 44,
+   "rank": 47,
+   "remark": "",
    "slug": "church-of-scotland-general-assembly-2027",
    "place": {
     "kind": "one",
@@ -1252,10 +1466,155 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 24,
+   "rank": 26,
+   "remark": "",
    "slug": "pentecost-sunday-2027",
    "place": {
     "kind": "many"
+   }
+  },
+  {
+   "title": "Thrive (FIEC retreat for women in ministry)",
+   "start": "2027-05-17",
+   "end": "2027-05-19",
+   "status": "Confirmed by organiser",
+   "who": "Leaders, workers or scholars (registration)",
+   "open": false,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Book on fiec.org.uk",
+   "category": "Retreat",
+   "tradition": "Independent evangelical (FIEC)",
+   "nation": "England",
+   "venue": "The Hayes Conference Centre, Swanwick",
+   "postcode": "",
+   "why": "FIEC's annual retreat for women in ministry, with Bible teaching, training and fellowship.",
+   "organiser": "The Fellowship of Independent Evangelical Churches",
+   "charity": "1168037",
+   "website": "https://www.fiec.org.uk",
+   "booking": "",
+   "source": "https://fiec.org.uk/events",
+   "link": "https://www.fiec.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 99,
+   "remark": "Only for women who serve in church ministry; not a public event.",
+   "slug": "thrive-fiec-retreat-for-women-in-ministry-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.06887,
+    "lon": -1.38917
+   }
+  },
+  {
+   "title": "FIEC Ministry Wives Retreat",
+   "start": "2027-05-19",
+   "end": "2027-05-21",
+   "status": "Confirmed by organiser",
+   "who": "Leaders, workers or scholars (registration)",
+   "open": false,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Book on fiec.org.uk",
+   "category": "Retreat",
+   "tradition": "Independent evangelical (FIEC)",
+   "nation": "England",
+   "venue": "The Hayes Conference Centre, Swanwick",
+   "postcode": "",
+   "why": "Rest and refreshment for women married to men serving in church ministry.",
+   "organiser": "The Fellowship of Independent Evangelical Churches",
+   "charity": "1168037",
+   "website": "https://www.fiec.org.uk",
+   "booking": "",
+   "source": "https://fiec.org.uk/events",
+   "link": "https://www.fiec.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 103,
+   "remark": "Only for wives of men in church ministry; not a public event.",
+   "slug": "fiec-ministry-wives-retreat-2027",
+   "place": {
+    "kind": "one",
+    "lat": 53.06887,
+    "lon": -1.38917
+   }
+  },
+  {
+   "title": "Free Church of Scotland General Assembly",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "status": "Estimate from past pattern",
+   "who": "Delegates only; public gallery or livestream",
+   "open": false,
+   "cost": "Free",
+   "free": true,
+   "first": "No",
+   "how": "Public gallery; sessions usually streamed",
+   "category": "Denominational assembly",
+   "tradition": "Presbyterian (Free Church of Scotland)",
+   "nation": "Scotland",
+   "venue": "Edinburgh",
+   "postcode": "",
+   "why": "Annual decision-making assembly of the Free Church of Scotland.",
+   "organiser": "Free Church of Scotland",
+   "charity": "",
+   "website": "https://freechurch.org",
+   "booking": "",
+   "source": "https://freechurch.org",
+   "link": "https://freechurch.org",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 93,
+   "remark": "2027 dates not yet published; the Assembly usually meets in Edinburgh in late May. Check before travelling.",
+   "slug": "free-church-of-scotland-general-assembly-2027",
+   "place": {
+    "kind": "area",
+    "lat": 55.95335,
+    "lon": -3.18837
+   }
+  },
+  {
+   "title": "UCAN National Conference (Reading)",
+   "start": "2027-05-26",
+   "end": "2027-05-26",
+   "status": "Confirmed by organiser",
+   "who": "Leaders, workers or scholars (registration)",
+   "open": false,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Tickets on churchadministrators.net from January",
+   "category": "Leadership and ministry",
+   "tradition": "Cross-church",
+   "nation": "England",
+   "venue": "Reading",
+   "postcode": "",
+   "why": "One-day national conference of the UK Church Administrators Network; theme 'Review, Refine, Reimagine'.",
+   "organiser": "UK Church Administrators Network (UCAN)",
+   "charity": "",
+   "website": "https://www.churchadministrators.net",
+   "booking": "",
+   "source": "https://www.churchadministrators.net/newsposts/2026/12/conference",
+   "link": "https://www.churchadministrators.net",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 101,
+   "remark": "For church administrators and operations staff. The same day runs again in Bradford on 16 June.",
+   "slug": "ucan-national-conference-reading-2027",
+   "place": {
+    "kind": "area",
+    "lat": 51.45642,
+    "lon": -0.97007
    }
   },
   {
@@ -1285,7 +1644,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 31,
+   "rank": 34,
+   "remark": "",
    "slug": "cliff-festival-2027",
    "place": {
     "kind": "one",
@@ -1320,7 +1680,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 33,
+   "rank": 36,
+   "remark": "",
    "slug": "walsingham-national-pilgrimage-2027",
    "place": {
     "kind": "one",
@@ -1355,7 +1716,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 55,
+   "rank": 58,
+   "remark": "",
    "slug": "presbyterian-church-in-ireland-general-assembly-2027",
    "place": {
     "kind": "one",
@@ -1390,12 +1752,83 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 83,
+   "rank": 87,
+   "remark": "",
    "slug": "national-prayer-breakfast-for-scotland-2027",
    "place": {
     "kind": "area",
     "lat": 55.95335,
     "lon": -3.18837
+   }
+  },
+  {
+   "title": "Scottish Episcopal Church General Synod",
+   "start": "2027-06-10",
+   "end": "2027-06-12",
+   "status": "Estimate from past pattern",
+   "who": "Delegates only; public gallery or livestream",
+   "open": false,
+   "cost": "Free",
+   "free": true,
+   "first": "No",
+   "how": "Members attend; sessions usually streamed",
+   "category": "Denominational assembly",
+   "tradition": "Scottish Episcopal Church (Anglican)",
+   "nation": "Scotland",
+   "venue": "Venue TBC (2026: Stirling)",
+   "postcode": "",
+   "why": "Annual synod of the Scottish Episcopal Church; met 5-7 June 2025 in Edinburgh and 11-13 June 2026 in Stirling.",
+   "organiser": "Scottish Episcopal Church",
+   "charity": "",
+   "website": "https://www.scotland.anglican.org",
+   "booking": "",
+   "source": "https://www.scotland.anglican.org/day-1-of-synod-vision-shared/",
+   "link": "https://www.scotland.anglican.org",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 95,
+   "remark": "2027 dates and venue not yet published; usually a Thursday to Saturday in June.",
+   "slug": "scottish-episcopal-church-general-synod-2027",
+   "place": {
+    "kind": "tbc"
+   }
+  },
+  {
+   "title": "UCAN National Conference (Bradford)",
+   "start": "2027-06-16",
+   "end": "2027-06-16",
+   "status": "Confirmed by organiser",
+   "who": "Leaders, workers or scholars (registration)",
+   "open": false,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Tickets on churchadministrators.net from January",
+   "category": "Leadership and ministry",
+   "tradition": "Cross-church",
+   "nation": "England",
+   "venue": "Bradford",
+   "postcode": "",
+   "why": "Northern run of the UK Church Administrators Network's one-day national conference.",
+   "organiser": "UK Church Administrators Network (UCAN)",
+   "charity": "",
+   "website": "https://www.churchadministrators.net",
+   "booking": "",
+   "source": "https://www.churchadministrators.net/newsposts/2026/12/conference",
+   "link": "https://www.churchadministrators.net",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 102,
+   "remark": "For church administrators and operations staff. The same day runs in Reading on 26 May.",
+   "slug": "ucan-national-conference-bradford-2027",
+   "place": {
+    "kind": "area",
+    "lat": 53.79442,
+    "lon": -1.75192
    }
   },
   {
@@ -1425,7 +1858,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 26,
+   "rank": 28,
+   "remark": "",
    "slug": "the-life-of-christ-at-wintershall-2027",
    "place": {
     "kind": "one",
@@ -1461,6 +1895,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 9,
+   "remark": "",
    "slug": "clonard-solemn-novena-2027",
    "place": {
     "kind": "one",
@@ -1495,7 +1930,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 25,
+   "rank": 27,
+   "remark": "",
    "slug": "alban-pilgrimage-2027",
    "place": {
     "kind": "one",
@@ -1530,7 +1966,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 41,
+   "rank": 44,
+   "remark": "",
    "slug": "holywell-national-pilgrimage-st-winefride-2027",
    "place": {
     "kind": "one",
@@ -1565,7 +2002,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 84,
+   "rank": 88,
+   "remark": "",
    "slug": "st-mellitus-college-open-evening-london-2027",
    "place": {
     "kind": "one",
@@ -1600,7 +2038,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 82,
+   "rank": 86,
+   "remark": "",
    "slug": "evangelical-ministry-assembly-ema-2027",
    "place": {
     "kind": "area",
@@ -1635,7 +2074,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 45,
+   "rank": 48,
+   "remark": "",
    "slug": "methodist-conference-2027",
    "place": {
     "kind": "one",
@@ -1670,7 +2110,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 49,
+   "rank": 52,
+   "remark": "",
    "slug": "summer-madness-2027",
    "place": {
     "kind": "one",
@@ -1705,7 +2146,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 61,
+   "rank": 64,
+   "remark": "",
    "slug": "glastonbury-pilgrimage-2027",
    "place": {
     "kind": "one",
@@ -1740,7 +2182,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 35,
+   "rank": 38,
+   "remark": "",
    "slug": "petertide-ordinations-2027",
    "place": {
     "kind": "many"
@@ -1773,7 +2216,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 77,
+   "rank": 81,
+   "remark": "",
    "slug": "national-parliamentary-prayer-breakfast-2027",
    "place": {
     "kind": "one",
@@ -1808,12 +2252,47 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 76,
+   "rank": 80,
+   "remark": "",
    "slug": "tyndale-fellowship-study-groups-2027",
    "place": {
     "kind": "one",
     "lat": 51.76082,
     "lon": -0.026
+   }
+  },
+  {
+   "title": "Salvation Army Together (ordination and commissioning)",
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "status": "Estimate from past pattern",
+   "who": "Mainly church groups; individuals welcome",
+   "open": false,
+   "cost": "Some free, some ticketed",
+   "free": false,
+   "first": "Partly",
+   "how": "Check salvationist.org.uk/together; also livestreamed",
+   "category": "Denominational assembly",
+   "tradition": "Salvation Army",
+   "nation": "UK (venue rotates)",
+   "venue": "Venue TBC (2026: ICC Birmingham)",
+   "postcode": "",
+   "why": "The Salvation Army's annual UK gathering, where new officers are ordained and commissioned; 2025 and 2026 were held at ICC Birmingham in July.",
+   "organiser": "The Salvation Army",
+   "charity": "214779",
+   "website": "https://www.salvationarmy.org.uk",
+   "booking": "",
+   "source": "https://www.salvationist.org.uk/together",
+   "link": "https://www.salvationarmy.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 70,
+   "remark": "2027 date and venue not yet announced; 2025 was 11-13 July and 2026 was 3-5 July.",
+   "slug": "salvation-army-together-ordination-and-commissioning-2027",
+   "place": {
+    "kind": "tbc"
    }
   },
   {
@@ -1843,7 +2322,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 85,
+   "rank": 89,
+   "remark": "",
    "slug": "urc-general-assembly-2027",
    "place": {
     "kind": "one",
@@ -1878,7 +2358,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 62,
+   "rank": 65,
+   "remark": "",
    "slug": "keswick-at-portstewart-2027",
    "place": {
     "kind": "one",
@@ -1913,7 +2394,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 54,
+   "rank": 57,
+   "remark": "",
    "slug": "general-synod-july-group-of-sessions-2027",
    "place": {
     "kind": "one",
@@ -1949,6 +2431,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 10,
+   "remark": "",
    "slug": "durham-miners-festival-service-2027",
    "place": {
     "kind": "one",
@@ -1983,7 +2466,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 65,
+   "rank": 68,
+   "remark": "",
    "slug": "padley-pilgrimage-2027",
    "place": {
     "kind": "one",
@@ -2018,7 +2502,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 39,
+   "rank": 42,
+   "remark": "",
    "slug": "southern-cathedrals-festival-2027",
    "place": {
     "kind": "one",
@@ -2054,6 +2539,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 1,
+   "remark": "",
    "slug": "keswick-convention-2027",
    "place": {
     "kind": "one",
@@ -2088,7 +2574,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 72,
+   "rank": 76,
+   "remark": "",
    "slug": "wildfires-2027",
    "place": {
     "kind": "one",
@@ -2123,7 +2610,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 32,
+   "rank": 35,
+   "remark": "",
    "slug": "three-choirs-festival-2027",
    "place": {
     "kind": "one",
@@ -2159,11 +2647,48 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 11,
+   "remark": "",
    "slug": "new-wine-festival-2027",
    "place": {
     "kind": "one",
     "lat": 51.15558,
     "lon": -2.52749
+   }
+  },
+  {
+   "title": "Unitarian Christian Alliance UK International Conference",
+   "start": "2027-07-29",
+   "end": "2027-07-31",
+   "status": "Announced (secondary source)",
+   "who": "Anyone: book a place",
+   "open": true,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "No",
+   "how": "Register via unitarianchristianalliance.org",
+   "category": "Theology and lectures",
+   "tradition": "Unitarian Christian (non-Trinitarian)",
+   "nation": "England",
+   "venue": "Denham Grove Hotel, Uxbridge",
+   "postcode": "",
+   "why": "International conference of Christians who hold a unitarian view of God, with academic papers.",
+   "organiser": "Unitarian Christian Alliance",
+   "charity": "",
+   "website": "https://www.unitarianchristianalliance.org",
+   "booking": "",
+   "source": "https://www.unitarianchristianalliance.org/uca-uk-international-conference-call-for-papers-deadline-25-february/",
+   "link": "https://www.unitarianchristianalliance.org",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 98,
+   "remark": "Unitarian Christians do not hold the doctrine of the Trinity, so most UK churches would not count this as a mainstream Christian event. Listed for completeness.",
+   "slug": "unitarian-christian-alliance-uk-international-conference-2027",
+   "place": {
+    "kind": "one",
+    "lat": 51.59756,
+    "lon": -0.50991
    }
   },
   {
@@ -2193,12 +2718,49 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 47,
+   "rank": 50,
+   "remark": "",
    "slug": "focus-htb-network-family-week-2027",
    "place": {
     "kind": "one",
     "lat": 53.09881,
     "lon": -0.76701
+   }
+  },
+  {
+   "title": "National Eisteddfod of Wales",
+   "start": "2027-07-31",
+   "end": "2027-08-07",
+   "status": "Announced (secondary source)",
+   "who": "Anyone: public event",
+   "open": true,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "Yes",
+   "how": "Buy a day ticket for the Maes (festival field) on eisteddfod.cymru",
+   "category": "Arts and music",
+   "tradition": "Welsh chapel tradition",
+   "nation": "Wales",
+   "venue": "Glantwymyn, near Machynlleth, Powys",
+   "postcode": "",
+   "why": "Wales's national festival of Welsh language and culture, held in a different area each year; 2027 is in the Machynlleth area of Powys.",
+   "organiser": "Eisteddfod Genedlaethol Cymru",
+   "charity": "",
+   "website": "https://eisteddfod.cymru",
+   "booking": "",
+   "source": "https://en.powys.gov.uk/article/20532/2027-Eisteddfod-to-be-held-in-Glantwymyn",
+   "link": "https://eisteddfod.cymru",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 13,
+   "remark": "A Welsh-language culture festival, not a church event. Listed because it traditionally includes a Sunday morning service and hymn singing (Cymanfa Ganu); check the 2027 programme.",
+   "slug": "national-eisteddfod-of-wales-2027",
+   "place": {
+    "kind": "area",
+    "lat": 52.62503,
+    "lon": -3.74012
    }
   },
   {
@@ -2228,7 +2790,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 63,
+   "rank": 66,
+   "remark": "",
    "slug": "limitless-festival-2027",
    "place": {
     "kind": "tbc"
@@ -2261,7 +2824,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 36,
+   "rank": 39,
+   "remark": "",
    "slug": "creation-fest-2027",
    "place": {
     "kind": "one",
@@ -2296,7 +2860,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 46,
+   "rank": 49,
+   "remark": "",
    "slug": "satellites-2027",
    "place": {
     "kind": "one",
@@ -2331,7 +2896,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 38,
+   "rank": 41,
+   "remark": "",
    "slug": "new-horizon-2027",
    "place": {
     "kind": "one",
@@ -2366,7 +2932,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 43,
+   "rank": 46,
+   "remark": "",
    "slug": "aberystwyth-conference-emw-2027",
    "place": {
     "kind": "one",
@@ -2401,7 +2968,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 50,
+   "rank": 53,
+   "remark": "",
    "slug": "youth-2000-summer-festival-2027",
    "place": {
     "kind": "tbc"
@@ -2434,7 +3002,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 73,
+   "rank": 77,
+   "remark": "",
    "slug": "davids-tent-2027",
    "place": {
     "kind": "one",
@@ -2469,7 +3038,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 59,
+   "rank": 62,
+   "remark": "",
    "slug": "season-of-creation-2027",
    "place": {
     "kind": "many"
@@ -2503,6 +3073,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 8,
+   "remark": "",
    "slug": "heritage-open-days-churches-and-cathedrals-open-2027",
    "place": {
     "kind": "many"
@@ -2535,7 +3106,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 19,
+   "rank": 21,
+   "remark": "",
    "slug": "ride-stride-for-historic-churches-2027",
    "place": {
     "kind": "many"
@@ -2568,7 +3140,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 58,
+   "rank": 61,
+   "remark": "",
    "slug": "premier-gospel-awards-2027",
    "place": {
     "kind": "area",
@@ -2603,7 +3176,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 13,
+   "rank": 14,
+   "remark": "",
    "slug": "festival-of-life-london-autumn-2027",
    "place": {
     "kind": "one",
@@ -2638,7 +3212,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 57,
+   "rank": 60,
+   "remark": "",
    "slug": "john-stott-london-lecture-2027",
    "place": {
     "kind": "area",
@@ -2673,7 +3248,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 75,
+   "rank": 79,
+   "remark": "",
    "slug": "prisons-week-2027",
    "place": {
     "kind": "many"
@@ -2706,12 +3282,49 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 42,
+   "rank": 45,
+   "remark": "",
    "slug": "church-resources-exhibition-cre-2027",
    "place": {
     "kind": "one",
     "lat": 51.37365,
     "lon": -0.35924
+   }
+  },
+  {
+   "title": "Unleashed men's conference",
+   "start": "2027-10-23",
+   "end": "2027-10-23",
+   "status": "Confirmed by organiser",
+   "who": "Anyone: book a place",
+   "open": true,
+   "cost": "Ticketed",
+   "free": false,
+   "first": "Partly",
+   "how": "Book through thenetchurch.co.uk",
+   "category": "Worship and prayer night",
+   "tradition": "Pentecostal / charismatic (The Net Church)",
+   "nation": "England",
+   "venue": "The Net Church, Dartford",
+   "postcode": "",
+   "why": "One-day conference for Christian men across the UK, hosted by The Net Church in Dartford.",
+   "organiser": "The Net Church",
+   "charity": "",
+   "website": "https://www.thenetchurch.co.uk",
+   "booking": "",
+   "source": "https://www.thenetchurch.co.uk/conferences/",
+   "link": "https://www.thenetchurch.co.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 96,
+   "remark": "For men.",
+   "slug": "unleashed-mens-conference-2027",
+   "place": {
+    "kind": "area",
+    "lat": 51.44431,
+    "lon": 0.21807
    }
   },
   {
@@ -2741,7 +3354,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 52,
+   "rank": 55,
+   "remark": "",
    "slug": "bible-sunday-2027",
    "place": {
     "kind": "many"
@@ -2774,7 +3388,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 69,
+   "rank": 73,
+   "remark": "",
    "slug": "fiec-leaders-conference-2027",
    "place": {
     "kind": "tbc"
@@ -2808,6 +3423,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 6,
+   "remark": "",
    "slug": "national-service-of-remembrance-2027",
    "place": {
     "kind": "one",
@@ -2842,12 +3458,47 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 80,
+   "rank": 84,
+   "remark": "",
    "slug": "national-youth-ministry-weekend-2027",
    "place": {
     "kind": "one",
     "lat": 52.44789,
     "lon": -1.71723
+   }
+  },
+  {
+   "title": "Advent Sunday",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "status": "Fixed by calendar rule",
+   "who": "Anyone: at a local church",
+   "open": true,
+   "cost": "Free (local church)",
+   "free": true,
+   "first": "Partly",
+   "how": "Advent carol services and Advent wreaths at local churches",
+   "category": "National observance",
+   "tradition": "Ecumenical",
+   "nation": "UK-wide",
+   "venue": "Churches across the UK",
+   "postcode": "",
+   "why": "First Sunday of Advent and the start of the church year; many cathedrals hold candlelit Advent carol services.",
+   "organiser": "Churches Together in England (local groups)",
+   "charity": "1110782",
+   "website": "https://www.cte.org.uk",
+   "booking": "",
+   "source": "https://www.churchofengland.org/prayer-and-worship/worship-texts-and-resources/common-worship/churchs-year/calendar",
+   "link": "https://www.cte.org.uk",
+   "access": "",
+   "under18": "",
+   "added": "ChurchMaps research",
+   "checked": "2026-12-24",
+   "rank": 32,
+   "remark": "",
+   "slug": "advent-sunday-2027",
+   "place": {
+    "kind": "many"
    }
   },
   {
@@ -2877,7 +3528,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 37,
+   "rank": 40,
+   "remark": "",
    "slug": "the-nativity-at-wintershall-2027",
    "place": {
     "kind": "one",
@@ -2912,7 +3564,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 74,
+   "rank": 78,
+   "remark": "",
    "slug": "together-at-christmas-carol-service-2027",
    "place": {
     "kind": "one",
@@ -2948,6 +3601,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 12,
+   "remark": "",
    "slug": "a-festival-of-nine-lessons-and-carols-2027",
    "place": {
     "kind": "one",
@@ -2983,6 +3637,7 @@
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
    "rank": 3,
+   "remark": "",
    "slug": "christmas-eve-midnight-services-2027",
    "place": {
     "kind": "many"
@@ -3015,7 +3670,8 @@
    "under18": "",
    "added": "ChurchMaps research",
    "checked": "2026-12-23",
-   "rank": 29,
+   "rank": 31,
+   "remark": "",
    "slug": "royal-christmas-day-service-2027",
    "place": {
     "kind": "one",
