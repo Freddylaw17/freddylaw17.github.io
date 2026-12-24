@@ -167,13 +167,13 @@ function writePublicFormula() {
     'Events!F2:F, Events!G2:G, Events!H2:H, Events!I2:I, REGEXREPLACE(Events!J2:J,"[,;]\\s*check\\)",")"), IF(Events!B2:B="","",""), Events!Q2:Q, ' +
     'REGEXREPLACE(Events!R2:R,"\\s*\\((CCNI|OSCR)[^)]*\\)",""), ' +
     'Events!S2:S, Events!U2:U, IF(Events!B2:B="","",""), Events!W2:W, IF(Events!B2:B="","",""), IF(Events!B2:B="","",""), ' +
-    'IF(Events!B2:B="","","ChurchMaps research"), IF(Events!B2:B="","","2026-12-23")}';
+    'IF(Events!B2:B="","","ChurchMaps research"), IF(Events!B2:B="","","2026-12-24"), Events!AC2:AC}'; // AC = Remarks
   var nation = 'IF(LEFT(' + c(Q.nation) + ',2)="UK","UK-wide",' + c(Q.nation) + ')';
   var su = '{' + [blank, c(Q.title), 'TEXT(' + c(Q.start) + ',"yyyy-mm-dd")',
     'TEXT(IF(' + c(Q.end) + '="",' + c(Q.start) + ',' + c(Q.end) + '),"yyyy-mm-dd")', k('Given by organiser'),
     c(Q.who), c(Q.cost), c(Q.first), c(Q.how), c(Q.category), c(Q.tradition), nation, c(Q.venue), c(Q.postcode),
     c(Q.why), c(Q.organiser), c(Q.charity), c(Q.website), c(Q.link), c(Q.link), c(Q.access), c(Q.under18),
-    k('Organiser'), 'TEXT(' + c('Checked on') + ',"yyyy-mm-dd")'].join(', ') + '}';
+    k('Organiser'), 'TEXT(' + c('Checked on') + ',"yyyy-mm-dd")', blank].join(', ') + '}';
   var ok = '(' + c('Status') + '="Approved")*(' + c(Q.action) + '="Add a new event")' +
     '*((' + c(Q.under18) + '="No")+(' + c(Q.safeguarding) + '="Yes")>0)';
   var f = '=LET(a, FILTER(' + ev + ', Events!B2:B<>""), IF(SUMPRODUCT(' + ok + ')=0, a, VSTACK(a, FILTER(' + su + ', ' + ok + '))))';

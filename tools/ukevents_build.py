@@ -62,6 +62,9 @@ HEADER = ["Rank", "Event", "Start", "End", "Date status", "Who can attend", "Cos
           "Nation", "Venue / place", "Postcode", "Why it matters", "Organiser", "Charity no.",
           "Organiser website", "Booking or info link", "Source", "Accessibility", "For under-18s",
           "Added by", "Last checked"]
+# Optional columns after the 24 above (older CSVs without them still build).
+# Remarks: a short public note when a listing is unusual, e.g. not a church event, or only for ministers (Freddy 24 Dec).
+OPTIONAL = ["Remarks"]
 
 CATEGORIES = ["Festival (all-age)", "Public witness and drama", "Pilgrimage", "Arts and music",
               "Worship and prayer night", "Prayer movement", "National observance", "Mission and justice appeal",
@@ -84,7 +87,7 @@ EMAIL = re.compile(r'[\w.+-]+@[\w-]+\.[\w.-]+')
 URL = re.compile(r'^https?://[^\s<>"\']+\.[^\s<>"\']+$')
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
           "October", "November", "December"]
-LIMITS = {"Event": 120, "Why it matters": 400, "How to join": 200, "Venue / place": 120, "Organiser": 140,
+LIMITS = {"Remarks": 300, "Event": 120, "Why it matters": 400, "How to join": 200, "Venue / place": 120, "Organiser": 140,
           "Who can attend": 80, "Cost": 40, "Tradition / denomination": 80, "Nation": 40, "Accessibility": 200,
           "Postcode": 10, "Charity no.": 12}
 
@@ -121,7 +124,7 @@ def nation_tags(text):
 
 def validate(row, today):
     """Return (event dict, None) or (None, reason)."""
-    r = {k: (row.get(k) or '').strip() for k in HEADER}
+    r = {k: (row.get(k) or '').strip() for k in HEADER + OPTIONAL}
     for k in r:   # research notes such as "(CCNI, check)" or "(rotation; check)" are never published
         r[k] = re.sub(r'\s*\((?:CCNI|OSCR)[^)]*\)', '', r[k])
         r[k] = re.sub(r'[,;]\s*check\)', ')', r[k])
@@ -178,9 +181,9 @@ def validate(row, today):
         'organiser': r['Organiser'], 'charity': r['Charity no.'], 'website': r['Organiser website'],
         'booking': r['Booking or info link'], 'source': r['Source'], 'link': link,
         'access': r['Accessibility'], 'under18': r['For under-18s'], 'added': r['Added by'] or 'ChurchMaps research',
-        'checked': r['Last checked'], 'rank': rank,
+        'checked': r['Last checked'], 'rank': rank, 'remark': r['Remarks'],
     }
-    ev['_row'] = [r[k] for k in HEADER]
+    ev['_row'] = [r[k] for k in HEADER + OPTIONAL]
     return ev, None
 
 
@@ -290,6 +293,7 @@ ol.evs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .logo.ini{display:inline-flex;align-items:center;justify-content:center;background:var(--chip);color:var(--accent);font-weight:700;font-size:13px;padding:0}
 .orghead{display:flex;align-items:center;gap:12px;margin:6px 0 0;font-weight:600}
 .ev .how{margin:6px 0 8px;font-size:15px}
+.note{background:#fff7e0;border-left:4px solid #b7791f;border-radius:6px;padding:6px 10px;margin:6px 0 10px;font-size:15px;color:var(--ink);max-width:75ch}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
 .chips li{background:var(--chip);border-radius:999px;padding:2px 10px;font-size:13px}
 .badge{display:inline-block;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:650;margin-top:6px}
@@ -376,7 +380,7 @@ def card(ev):
 <p class="org">{logo(ev)}<span><span class="vh">Organiser: </span>{E(ev['organiser'])}</span></p>
 <ul class="chips" aria-label="Key facts">{''.join(f'<li>{E(c)}</li>' for c in chips if c)}</ul>
 <p class="how"><strong>How to join:</strong> {E(ev['how'] or 'See the organiser’s page.')}</p>
-<div class="links"><a href="/ukevents/event/{ev['slug']}/">Details<span class="vh"> for {E(ev['title'])}</span></a><a href="{E(out)}" data-out="{E(ev['title'])}" rel="noopener" target="_blank">Organiser’s page<span class="vh"> for {E(ev['title'])} (opens in a new tab)</span> ↗</a></div>
+{f'<p class="note"><strong>Note:</strong> {E(ev["remark"])}</p>' if ev['remark'] else ''}<div class="links"><a href="/ukevents/event/{ev['slug']}/">Details<span class="vh"> for {E(ev['title'])}</span></a><a href="{E(out)}" data-out="{E(ev['title'])}" rel="noopener" target="_blank">Organiser’s page<span class="vh"> for {E(ev['title'])} (opens in a new tab)</span> ↗</a></div>
 </div></li>"""
 
 
@@ -567,6 +571,7 @@ def render_event(ev, cfg, built, n):
 <h1>{E(ev['title'])}</h1>
 <p class="orghead">{logo(ev, 48)}<span><span class="vh">Organiser: </span>{E(ev['organiser'])}</span></p>
 <p class="lead">{E(ev['why'])}</p>
+{f'<p class="note"><strong>Note:</strong> {E(ev["remark"])}</p>' if ev['remark'] else ''}
 <div class="actions"><a class="btn" href="{E(ev['link'])}" data-out="{E(ev['title'])}" rel="noopener" target="_blank">Book or find out more<span class="vh"> (opens the organiser’s page in a new tab)</span> ↗</a></div>
 <dl class="facts">{''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows)}</dl>
 {event_map(ev)}
@@ -668,14 +673,14 @@ def main():
     w.writerow(['Event', 'Start', 'End', 'Date status', 'Who can attend', 'Cost', 'Good first event for someone new',
                 'How to join', 'Type', 'Tradition', 'Nation', 'Venue', 'Postcode', 'Description', 'Organiser',
                 'Charity no.', 'Organiser website', 'Link', 'Date source', 'Access', 'Listed by', 'Last checked',
-                'Page on churchmaps.org'])
+                'Page on churchmaps.org', 'Remarks'])
     for e in events:
         w.writerow([e['title'], e['start'], e['end'], e['status'], e['who'], e['cost'], e['first'], e['how'], e['category'],
                     e['tradition'], e['nation'], e['venue'], e['postcode'], e['why'], e['organiser'], e['charity'],
-                    e['website'], e['link'], e['source'], e['access'], e['added'], e['checked'], SITE + 'event/' + e['slug'] + '/'])
+                    e['website'], e['link'], e['source'], e['access'], e['added'], e['checked'], SITE + 'event/' + e['slug'] + '/', e['remark']])
     write(os.path.join(OUT, 'data', 'events.csv'), buf.getvalue())
     # Build input kept in the repository: the accepted rows only, research notes removed (rejected rows never kept).
-    buf = io.StringIO(); w = csv.writer(buf, lineterminator='\n'); w.writerow(HEADER)
+    buf = io.StringIO(); w = csv.writer(buf, lineterminator='\n'); w.writerow(HEADER + OPTIONAL)
     for e in sorted(events, key=lambda e: (e['rank'] or 9999, e['start'])):
         w.writerow(e['_row'])
     write(os.path.join(OUT, 'data', 'source.csv'), buf.getvalue())

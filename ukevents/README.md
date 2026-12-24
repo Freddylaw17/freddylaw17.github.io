@@ -31,6 +31,9 @@ GitHub Action ukevents-sync.yml, every morning 05:20 UTC ◄──────�
   phone numbers or e-mail addresses in any public field. A failing row is left out and listed in
   `data/report.json`; the rest still publish. If the sheet suddenly has fewer than 70% of the last build's events,
   nothing is written.
+- Remarks (optional last column, sheet Events column AC): a short public note shown in a yellow "Note:" box on the
+  card and event page, for listings that are unusual (not a church event, only for ministers or staff, not
+  mainstream Trinitarian, dates not yet published). Freddy 24 Dec 2026: include such events, but say why.
 - schema.org `Event` markup is written only for confirmed, fixed or announced dates, never for estimates.
 - `tools/ukevents_form.gs` (Google Apps Script) creates the form, the Submissions tab with
   Status / Reviewer note / Checked on, the Public formula, a new-submission e-mail, and a monthly job that blanks
