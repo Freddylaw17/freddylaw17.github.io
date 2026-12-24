@@ -840,6 +840,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
  .notice .pf-more{border:0;background:none;color:#402a00;font:inherit;font-weight:700;text-decoration:underline;padding:6px 0 0;min-height:32px;cursor:pointer}
  .pf-mini{position:absolute;left:8px;z-index:999;max-width:min(230px,calc(100% - 70px));background:var(--panel,#fff);border:1px solid var(--line,#d0d0d8);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.15);padding:5px 8px 4px;font:inherit;font-size:12px;line-height:1.25;text-align:left;color:inherit;cursor:pointer}
  .pf-mini[hidden]{display:none}
+ .pf-mini .pf-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
  .pf-mini .pf-mt{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .pf-mini .pf-mr{display:flex;height:8px;border-radius:3px;overflow:hidden;margin:3px 0 2px}
  .pf-mini .pf-mr i{flex:1}
@@ -1297,7 +1298,7 @@ $('#uxlang').addEventListener('click',e=>{e.currentTarget.href=OTHER+location.ha
        var lo=ends[0]?ends[0].textContent:'', hi=ends[1]?ends[1].textContent:'';
        mini.innerHTML='<span class="pf-mt"></span><span class="pf-mr">'+cols+'</span><span class="pf-me"><span></span><span></span></span>';
        mini.querySelector('.pf-mt').textContent=h.textContent; var e2=mini.querySelectorAll('.pf-me span'); e2[0].textContent=lo; e2[1].textContent=hi;
-       mini.setAttribute('aria-label',h.textContent+'. '+bl.textContent.replace(/[\u25b4\u25be]/g,'').trim());
+       var sr=document.createElement('span'); sr.className='pf-sr'; sr.textContent='. '+bl.textContent.replace(/[\u25b4\u25be]/g,'').trim(); mini.appendChild(sr);
        var mbx=document.querySelector('.mapbtns'), M=mm.getBoundingClientRect(), B=mbx&&mbx.getBoundingClientRect();
        mini.style.bottom=(B&&B.height?Math.round(M.bottom-B.top+8):60)+'px';
      }
