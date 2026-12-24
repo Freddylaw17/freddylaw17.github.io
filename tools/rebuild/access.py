@@ -35,7 +35,7 @@ OVERTURE = f's3://overturemaps-us-west-2/release/{RELEASE}/theme=transportation/
 WORLDPOP = 'https://data.worldpop.org/GIS/Population/Global_2000_2020_Constrained/2020/{src}/{iso}/{iso_l}_ppp_2020_constrained.tif'
 ISO = {'accra': 'GHA', 'auckland': 'NZL', 'bogota': 'COL', 'buenos-aires': 'ARG', 'johannesburg': 'ZAF', 'lagos': 'NGA',
        'lima': 'PER', 'manila': 'PHL', 'nairobi': 'KEN', 'santiago': 'CHL', 'sao-paulo': 'BRA', 'sydney': 'AUS',
-       'toronto': 'CAN', 'vienna': 'AUT'}
+       'toronto': 'CAN', 'vienna': 'AUT', 'kinshasa': 'COD', 'dar-es-salaam': 'TZA', 'kampala': 'UGA'}
 LIM, SNAPCAP = 1200.0, 300.0
 CACHE = os.environ.get('REBUILD_CACHE', '/tmp/churchmaps-rebuild')
 

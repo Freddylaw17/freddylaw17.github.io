@@ -37,6 +37,11 @@ const DENY = new RegExp('\\b(' + [
   "baha'?i", 'bahá', 'confucian', 'tao', 'taoist', 'daoist', 'shinto', 'tenrikyo', 'soka gakkai', 'seicho',
   'messi[aâ]nica', 'yogoda', 'yoga', 'meditation cent', 'gym',
   'temple saints', 'brazil temple', 'colombia temple', 'templo de bogot',
+  // all-city screen, 24 Dec 2026 (tools/screen_listings.py and the 20-per-city sample)
+  'christ scien\\w*', 'grande loge', 'loge ma[cç]onn\\w*', 'massonica', 'messianca', 'xamanismo', 'shaman\\w*', 'reiyukai',
+  'dootoku', 'cabocla', 'solo sagrado', 'consci[eê]ncia suprema', 'sagrada flor de l[oó]tus', 'serpente sagrada', 'recanto sagrado',
+  'odontolog\\w*', 'dentista', 'lanchonete', 'restaurante', 'pet shop', 'veterin[aá]ria', 'imobili[aá]rios?', 'padaria', 'farm[aá]cia',
+  'mercado', 'estacionamento', 'grill', 'hostel', 'secretariado', 'pintura de imagens', 'pastoral da crian[cç]a',
 ].join('|') + ')\\b', 'i');
 
 // city|exact name -> why it stays (checked 24 Dec 2026 unless stated)
@@ -50,6 +55,8 @@ const ALLOW = {
   'johannesburg|Community Pentecostal Church in SOUTH Africa ( La 30e CPCO Afrique DU SUD': 'French "du Sud" = of the South',
   'paris|Église Adventiste du 7e jour Paris-Sud': 'Adventist church; Paris-Sud is a place',
   'paris|Église Protestante Chinois du Sud': 'Chinese Protestant church; "du Sud" = southern',
+  'sao-paulo|Igreja Sao Joao Batista e Estacionamento': 'Catholic church; the census entry also names its car park',
+  'sao-paulo|Igreja Evangelica Familia Restaurante': 'evangelical church ("Família Restaurada", restored family), census spelling',
 };
 
 // Known non-churches that cannot be taken off with tools/remove_churches.py
@@ -98,7 +105,10 @@ for (const k of Object.keys(ALLOW)) if (!used.has(k)) console.log('note: ALLOW e
 const BAD_HOSTS = fs.readFileSync(path.join(ROOT, 'tools', 'bad_websites.tsv'), 'utf8').split('\n')
   .filter(l => l.trim() && !l.startsWith('#')).map(l => l.split('\t')[0].trim().toLowerCase());
 const hostOf = u => u.replace(/^[a-z]+:\/\//i, '').split(/[\/?#:]/)[0].toLowerCase().replace(/^www\./, '');
-const isBad = u => { const h = hostOf(u); return BAD_HOSTS.some(b => h === b || h.endsWith('.' + b)) };
+// An email address typed into the website field ("name2030agmail.com", "church.gmail.com") is a
+// private contact, not a website: never publish one.
+const MAILHOST = /(?:g(?:oogle)?mail|yahoo|hotmail|outlook|icloud)(?:\.|com$)/;
+const isBad = u => { const h = hostOf(u); return MAILHOST.test(h) || BAD_HOSTS.some(b => h === b || h.endsWith('.' + b)) };
 const badLinks = [];
 let filesScanned = 0;
 const walk = dir => {

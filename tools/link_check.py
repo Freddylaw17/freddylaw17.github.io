@@ -67,7 +67,7 @@ def main():
     by = collections.OrderedDict()
     for r in rows:
         h = (urllib.parse.urlparse(r['url']).hostname or '').lower()
-        if not h: continue
+        if not h or re.search(r'(?:g(?:oogle)?mail|yahoo|hotmail|outlook|icloud)(?:\.|com$)', h): continue  # an email typed as a website: private, never checked or listed
         e = by.setdefault(h, dict(url=r['url'], n=0, cities=set())); e['n'] += 1; e['cities'].add(r['city'])
     hosts = list(by)[:a.limit] if a.limit else list(by)
     res = {}
