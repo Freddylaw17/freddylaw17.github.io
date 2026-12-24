@@ -160,6 +160,1033 @@
      "errsearch": "a search of the whole Manila list"
     }
    }
+  },
+  {
+   "date": "2026-12-24",
+   "file": "audits/2026-12-24-all-city-sample.csv",
+   "seeds": "20261226-<city>",
+   "method": "screen",
+   "cities": {
+    "auckland": {
+     "n": 20,
+     "a": 13,
+     "b": 6,
+     "c": 1,
+     "aci": [
+      43,
+      82
+     ],
+     "cci": [
+      1,
+      24
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing",
+     "errors": "not a congregation: the national office of the Baptist Churches of New Zealand",
+     "errsearch": "an automatic screen of every listing on every map for duplicates and non-congregations"
+    },
+    "luxembourg": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "nairobi": {
+     "n": 20,
+     "a": 1,
+     "b": 19,
+     "c": 0,
+     "aci": [
+      1,
+      24
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "frankfurt": {
+     "n": 20,
+     "a": 17,
+     "b": 3,
+     "c": 0,
+     "aci": [
+      64,
+      95
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "accra": {
+     "n": 20,
+     "a": 2,
+     "b": 17,
+     "c": 1,
+     "aci": [
+      3,
+      30
+     ],
+     "cci": [
+      1,
+      24
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing",
+     "errors": "not a church: a business listing (its website is a consultancy)",
+     "errsearch": "an automatic screen of every listing on every map for duplicates and non-congregations"
+    },
+    "kampala": {
+     "n": 20,
+     "a": 4,
+     "b": 16,
+     "c": 0,
+     "aci": [
+      8,
+      42
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "athens": {
+     "n": 20,
+     "a": 11,
+     "b": 9,
+     "c": 0,
+     "aci": [
+      34,
+      74
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "kinshasa": {
+     "n": 20,
+     "a": 10,
+     "b": 9,
+     "c": 1,
+     "aci": [
+      30,
+      70
+     ],
+     "cci": [
+      1,
+      24
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing",
+     "errors": "duplicate: the same church listed twice, 53 m apart",
+     "errsearch": "an automatic screen of every listing on every map for duplicates and non-congregations"
+    },
+    "sydney": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "seoul": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "brussels": {
+     "n": 20,
+     "a": 18,
+     "b": 2,
+     "c": 0,
+     "aci": [
+      70,
+      97
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "geneva": {
+     "n": 20,
+     "a": 16,
+     "b": 4,
+     "c": 0,
+     "aci": [
+      58,
+      92
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "nyc": {
+     "n": 20,
+     "a": 20,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      84,
+      100
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "santiago": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "lisbon": {
+     "n": 20,
+     "a": 6,
+     "b": 14,
+     "c": 0,
+     "aci": [
+      15,
+      52
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "johannesburg": {
+     "n": 20,
+     "a": 17,
+     "b": 3,
+     "c": 0,
+     "aci": [
+      64,
+      95
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "mexico-city": {
+     "n": 20,
+     "a": 20,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      84,
+      100
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "dublin": {
+     "n": 20,
+     "a": 20,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      84,
+      100
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "bucharest": {
+     "n": 20,
+     "a": 14,
+     "b": 6,
+     "c": 0,
+     "aci": [
+      48,
+      85
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "oslo": {
+     "n": 20,
+     "a": 17,
+     "b": 3,
+     "c": 0,
+     "aci": [
+      64,
+      95
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "madrid": {
+     "n": 20,
+     "a": 18,
+     "b": 2,
+     "c": 0,
+     "aci": [
+      70,
+      97
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "vienna": {
+     "n": 20,
+     "a": 13,
+     "b": 7,
+     "c": 0,
+     "aci": [
+      43,
+      82
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "lima": {
+     "n": 20,
+     "a": 18,
+     "b": 2,
+     "c": 0,
+     "aci": [
+      70,
+      97
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "bogota": {
+     "n": 20,
+     "a": 18,
+     "b": 1,
+     "c": 1,
+     "aci": [
+      70,
+      97
+     ],
+     "cci": [
+      1,
+      24
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing",
+     "errors": "not a congregation: an arts workshop on the archdiocese list",
+     "errsearch": "an automatic screen of every listing on every map for duplicates and non-congregations"
+    },
+    "budapest": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "milan": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "buenos-aires": {
+     "n": 20,
+     "a": 7,
+     "b": 12,
+     "c": 1,
+     "aci": [
+      18,
+      57
+     ],
+     "cci": [
+      1,
+      24
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing",
+     "errors": "not a separate church: the youth group of an Assemblies of God church",
+     "errsearch": "an automatic screen of every listing on every map for duplicates and non-congregations"
+    },
+    "copenhagen": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "dar-es-salaam": {
+     "n": 20,
+     "a": 2,
+     "b": 18,
+     "c": 0,
+     "aci": [
+      3,
+      30
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "taipei": {
+     "n": 20,
+     "a": 19,
+     "b": 0,
+     "c": 1,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      1,
+      24
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing",
+     "errors": "not a congregation: the registration record of a religious order (Missionaries of Charity)",
+     "errsearch": "an automatic screen of every listing on every map for duplicates and non-congregations"
+    },
+    "paris": {
+     "n": 20,
+     "a": 17,
+     "b": 3,
+     "c": 0,
+     "aci": [
+      64,
+      95
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "helsinki": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "prague": {
+     "n": 20,
+     "a": 15,
+     "b": 4,
+     "c": 1,
+     "aci": [
+      53,
+      89
+     ],
+     "cci": [
+      1,
+      24
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing",
+     "errors": "duplicate: the parish list and OpenStreetMap entries of one church were not merged",
+     "errsearch": "an automatic screen of every listing on every map for duplicates and non-congregations"
+    },
+    "kyiv": {
+     "n": 20,
+     "a": 14,
+     "b": 6,
+     "c": 0,
+     "aci": [
+      48,
+      85
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "amsterdam": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "caracas": {
+     "n": 20,
+     "a": 18,
+     "b": 2,
+     "c": 0,
+     "aci": [
+      70,
+      97
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "stockholm": {
+     "n": 20,
+     "a": 15,
+     "b": 5,
+     "c": 0,
+     "aci": [
+      53,
+      89
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "singapore": {
+     "n": 20,
+     "a": 20,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      84,
+      100
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "warsaw": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "havana": {
+     "n": 20,
+     "a": 13,
+     "b": 7,
+     "c": 0,
+     "aci": [
+      43,
+      82
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "jerusalem": {
+     "n": 20,
+     "a": 6,
+     "b": 14,
+     "c": 0,
+     "aci": [
+      15,
+      52
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "addis-ababa": {
+     "n": 20,
+     "a": 2,
+     "b": 18,
+     "c": 0,
+     "aci": [
+      3,
+      30
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "moscow": {
+     "n": 20,
+     "a": 15,
+     "b": 5,
+     "c": 0,
+     "aci": [
+      53,
+      89
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "phnom-penh": {
+     "n": 20,
+     "a": 18,
+     "b": 2,
+     "c": 0,
+     "aci": [
+      70,
+      97
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "bangkok": {
+     "n": 20,
+     "a": 20,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      84,
+      100
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "luanda": {
+     "n": 20,
+     "a": 5,
+     "b": 15,
+     "c": 0,
+     "aci": [
+      11,
+      47
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "almaty": {
+     "n": 20,
+     "a": 10,
+     "b": 10,
+     "c": 0,
+     "aci": [
+      30,
+      70
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "ho-chi-minh-city": {
+     "n": 20,
+     "a": 17,
+     "b": 3,
+     "c": 0,
+     "aci": [
+      64,
+      95
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "kuala-lumpur": {
+     "n": 20,
+     "a": 19,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      76,
+      99
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "cairo": {
+     "n": 20,
+     "a": 5,
+     "b": 15,
+     "c": 0,
+     "aci": [
+      11,
+      47
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "yangon": {
+     "n": 20,
+     "a": 10,
+     "b": 10,
+     "c": 0,
+     "aci": [
+      30,
+      70
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "niamey": {
+     "n": 20,
+     "a": 20,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      84,
+      100
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "istanbul": {
+     "n": 20,
+     "a": 0,
+     "b": 20,
+     "c": 0,
+     "aci": [
+      0,
+      16
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "mumbai": {
+     "n": 20,
+     "a": 17,
+     "b": 3,
+     "c": 0,
+     "aci": [
+      64,
+      95
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "baghdad": {
+     "n": 20,
+     "a": 3,
+     "b": 17,
+     "c": 0,
+     "aci": [
+      5,
+      36
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "doha": {
+     "n": 15,
+     "a": 15,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      80,
+      100
+     ],
+     "cci": [
+      0,
+      20
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "karachi": {
+     "n": 20,
+     "a": 5,
+     "b": 15,
+     "c": 0,
+     "aci": [
+      11,
+      47
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "dhaka": {
+     "n": 20,
+     "a": 10,
+     "b": 10,
+     "c": 0,
+     "aci": [
+      30,
+      70
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "dubai": {
+     "n": 13,
+     "a": 12,
+     "b": 1,
+     "c": 0,
+     "aci": [
+      67,
+      99
+     ],
+     "cci": [
+      0,
+      23
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "tunis": {
+     "n": 8,
+     "a": 8,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      68,
+      100
+     ],
+     "cci": [
+      0,
+      32
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "casablanca": {
+     "n": 10,
+     "a": 10,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      72,
+      100
+     ],
+     "cci": [
+      0,
+      28
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "khartoum": {
+     "n": 20,
+     "a": 10,
+     "b": 10,
+     "c": 0,
+     "aci": [
+      30,
+      70
+     ],
+     "cci": [
+      0,
+      16
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "tehran": {
+     "n": 17,
+     "a": 9,
+     "b": 8,
+     "c": 0,
+     "aci": [
+      31,
+      74
+     ],
+     "cci": [
+      0,
+      18
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "algiers": {
+     "n": 4,
+     "a": 4,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      51,
+      100
+     ],
+     "cci": [
+      0,
+      49
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "kabul": {
+     "n": 5,
+     "a": 5,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      57,
+      100
+     ],
+     "cci": [
+      0,
+      43
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "riyadh": {
+     "n": 6,
+     "a": 6,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      61,
+      100
+     ],
+     "cci": [
+      0,
+      39
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    },
+    "sanaa": {
+     "n": 11,
+     "a": 11,
+     "b": 0,
+     "c": 0,
+     "aci": [
+      74,
+      100
+     ],
+     "cci": [
+      0,
+      26
+     ],
+     "nocoverage": "this check confirms listings against one other source; it does not estimate how many churches are missing"
+    }
+   }
   }
  ]
 }
