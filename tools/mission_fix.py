@@ -16,6 +16,10 @@ Adds, in the page language:
  2. On every area card: about how many residents there have no church on this map within a
     15-minute walk, and the area's rank among all areas by that number (1 = most people).
     The Church Presence Gap Index ranks rates; this ranks people, so large areas are not hidden.
+ 4. Under the summary, "Use this map": a printable prayer sheet (the summary, the 10 areas with most
+    people beyond a walk and, where the map has them, the 10 most stable high-gap areas, one line of
+    prayer and the source), a link to the map's key facts and data, and the map's own correction form.
+    Maps that show only public church buildings get the data link only (no prayer sheet, no form).
  3. Area names in the church search: typing 3+ letters of an area's name shows up to 5
     matching areas under the search box; choosing one opens its card and zooms to it.
 
@@ -24,7 +28,7 @@ page's data. Pages without the openNta template or without `beyond` are skipped.
 Check: node tests/mission_check.js
 Usage: python3 tools/mission_fix.py path/to/index.html [...]
 """
-import json, os, re, sys
+import html, json, os, re, sys, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -182,6 +186,37 @@ T = {
   areas='地區', mil='萬'),
 }
 
+# "Use this map" row and prayer sheet (added 24 Dec 2026, phase 2-3 of the review)
+U = {
+ 'en': dict(use='Use this map:', pray='Prayer sheet', data='Data and key facts', fix='Report a missing church', title='Praying for {city}', far='Areas where most people live far from a church', gap='Areas with the largest church presence gap', abt='about {n} people', pr='Pray for the people of these areas, for the churches nearest to them, and for those planning new work among them.', note='Figures from churchmaps.org, a sourced directory, not a census. Many congregations are not listed.', print='Print', close='Close'),
+ 'fr': dict(use='Utiliser cette carte :', pray='Fiche de prière', data='Données et chiffres clés', fix='Signaler une église manquante', title='Prier pour {city}', far='Secteurs où le plus de gens vivent loin d’une église', gap='Secteurs où l’écart de présence d’Église est le plus grand', abt='environ {n} personnes', pr='Priez pour les habitants de ces secteurs, pour les églises les plus proches et pour ceux qui préparent une œuvre nouvelle parmi eux.', note='Chiffres de churchmaps.org, un répertoire sourcé, pas un recensement. Beaucoup d’assemblées ne sont pas répertoriées.', print='Imprimer', close='Fermer'),
+ 'es': dict(use='Usar este mapa:', pray='Hoja de oración', data='Datos y cifras clave', fix='Avisar de una iglesia que falta', title='Orar por {city}', far='Zonas donde más personas viven lejos de una iglesia', gap='Zonas con la mayor brecha de presencia de iglesias', abt='unas {n} personas', pr='Oren por la gente de estas zonas, por las iglesias más cercanas y por quienes preparan una obra nueva entre ellos.', note='Cifras de churchmaps.org, un directorio con fuentes, no un censo. Muchas congregaciones no figuran.', print='Imprimir', close='Cerrar'),
+ 'pt': dict(use='Usar este mapa:', pray='Folha de oração', data='Dados e números principais', fix='Indicar uma igreja em falta', title='Orar por {city}', far='Áreas onde mais pessoas vivem longe de uma igreja', gap='Áreas com a maior lacuna de presença de igrejas', abt='cerca de {n} pessoas', pr='Orem pelas pessoas destas áreas, pelas igrejas mais próximas e por quem prepara um novo trabalho entre elas.', note='Números de churchmaps.org, um diretório com fontes, não um censo. Muitas congregações não estão listadas.', print='Imprimir', close='Fechar'),
+ 'it': dict(use='Usa questa mappa:', pray='Scheda di preghiera', data='Dati e cifre chiave', fix='Segnala una chiesa mancante', title='Pregare per {city}', far='Zone dove più persone vivono lontano da una chiesa', gap='Zone con il maggiore divario di presenza di chiese', abt='circa {n} persone', pr='Pregate per gli abitanti di queste zone, per le chiese più vicine e per chi prepara una nuova opera fra loro.', note='Cifre da churchmaps.org, un elenco con fonti, non un censimento. Molte comunità non sono elencate.', print='Stampa', close='Chiudi'),
+ 'nl': dict(use='Gebruik deze kaart:', pray='Gebedsblad', data='Gegevens en kerncijfers', fix='Ontbrekende kerk melden', title='Bidden voor {city}', far='Gebieden waar de meeste mensen ver van een kerk wonen', gap='Gebieden met de grootste kloof in kerkelijke aanwezigheid', abt='ongeveer {n} mensen', pr='Bid voor de mensen in deze gebieden, voor de kerken die het dichtst bij hen staan en voor wie nieuw werk onder hen voorbereidt.', note='Cijfers van churchmaps.org, een lijst met bronnen, geen telling. Veel gemeenten staan er niet op.', print='Afdrukken', close='Sluiten'),
+ 'de': dict(use='Diese Karte nutzen:', pray='Gebetsblatt', data='Daten und Kennzahlen', fix='Fehlende Kirche melden', title='Gebet für {city}', far='Gebiete, in denen die meisten Menschen weit von einer Kirche entfernt wohnen', gap='Gebiete mit der größten Lücke an kirchlicher Präsenz', abt='etwa {n} Menschen', pr='Beten Sie für die Menschen in diesen Gebieten, für die nächstgelegenen Kirchen und für alle, die dort neue Arbeit vorbereiten.', note='Zahlen von churchmaps.org, ein Verzeichnis mit Quellen, keine Zählung. Viele Gemeinden sind nicht erfasst.', print='Drucken', close='Schließen'),
+ 'sw': dict(use='Tumia ramani hii:', pray='Karatasi ya maombi', data='Data na takwimu kuu', fix='Ripoti kanisa lililokosekana', title='Kuombea {city}', far='Maeneo ambako watu wengi zaidi wanaishi mbali na kanisa', gap='Maeneo yenye pengo kubwa zaidi la uwepo wa kanisa', abt='takriban watu {n}', pr='Ombea watu wa maeneo haya, makanisa yaliyo karibu nao, na wale wanaopanga kazi mpya miongoni mwao.', note='Takwimu kutoka churchmaps.org, orodha yenye vyanzo, si sensa. Makusanyiko mengi hayajaorodheshwa.', print='Chapisha', close='Funga'),
+ 'ar': dict(use='استخدم هذه الخريطة:', pray='ورقة صلاة', data='البيانات والأرقام الرئيسية', fix='أبلغ عن كنيسة غير مدرجة', title='الصلاة من أجل {city}', far='المناطق التي يعيش فيها أكبر عدد من الناس بعيدًا عن كنيسة', gap='المناطق ذات الفجوة الأكبر في حضور الكنيسة', abt='نحو {n} شخص', pr='صلّوا من أجل سكان هذه المناطق، ومن أجل الكنائس الأقرب إليهم، ومن أجل من يخططون لخدمة جديدة بينهم.', note='الأرقام من churchmaps.org، وهو دليل موثق المصادر وليس تعدادًا. كثير من الجماعات غير مدرجة.', print='طباعة', close='إغلاق'),
+ 'he': dict(use='שימוש במפה:', pray='דף תפילה', data='נתונים ועובדות עיקריות', fix='דיווח על כנסייה חסרה', title='תפילה למען {city}', far='אזורים שבהם הכי הרבה אנשים גרים רחוק מכנסייה', gap='אזורים עם הפער הגדול ביותר בנוכחות כנסייה', abt='כ־{n} אנשים', pr='התפללו למען תושבי האזורים האלה, למען הכנסיות הקרובות אליהם ולמען מי שמתכננים פעילות חדשה ביניהם.', note='הנתונים מ־churchmaps.org, מדריך עם מקורות ולא מפקד. קהילות רבות אינן ברשימה.', print='הדפסה', close='סגירה'),
+ 'am': dict(use='ይህን ካርታ ይጠቀሙ፦', pray='የጸሎት ገጽ', data='መረጃ እና ዋና ቁጥሮች', fix='ያልተዘረዘረ ቤተ ክርስቲያን ያሳውቁ', title='ለ{city} መጸለይ', far='ብዙ ሰዎች ከቤተ ክርስቲያን ርቀው የሚኖሩባቸው አካባቢዎች', gap='ትልቁ የቤተ ክርስቲያን መገኘት ክፍተት ያለባቸው አካባቢዎች', abt='ወደ {n} ሰዎች', pr='ለእነዚህ አካባቢዎች ሰዎች፣ ለአቅራቢያቸው ላሉ አብያተ ክርስቲያናት እና በመካከላቸው አዲስ ሥራ ለሚያቅዱ ጸልዩ።', note='ቁጥሮቹ ከchurchmaps.org ናቸው፤ ምንጭ ያለው ዝርዝር እንጂ ቆጠራ አይደለም። ብዙ ጉባኤዎች አልተዘረዘሩም።', print='አትም', close='ዝጋ'),
+ 'th': dict(use='ใช้แผนที่นี้:', pray='แผ่นอธิษฐาน', data='ข้อมูลและตัวเลขสำคัญ', fix='แจ้งคริสตจักรที่ขาดไป', title='อธิษฐานเพื่อ{city}', far='พื้นที่ที่มีคนอยู่ไกลจากคริสตจักรมากที่สุด', gap='พื้นที่ที่มีช่องว่างการมีอยู่ของคริสตจักรมากที่สุด', abt='ประมาณ {n} คน', pr='อธิษฐานเผื่อผู้คนในพื้นที่เหล่านี้ คริสตจักรที่อยู่ใกล้พวกเขา และผู้ที่กำลังวางแผนงานใหม่ในหมู่พวกเขา', note='ตัวเลขจาก churchmaps.org ซึ่งเป็นรายชื่อที่มีแหล่งอ้างอิง ไม่ใช่การสำรวจสำมะโน คริสตจักรจำนวนมากยังไม่อยู่ในรายการ', print='พิมพ์', close='ปิด'),
+ 'zh-Hant': dict(use='使用本地圖：', pray='禱告單', data='數據及要點', fix='通報遺漏的教會', title='為{city}禱告', far='最多居民遠離教會的地區', gap='教會存在差距最大的地區', abt='約 {n} 人', pr='為這些地區的居民、鄰近的教會，以及預備在他們當中展開新工作的人禱告。', note='數字來自 churchmaps.org，是有來源的名錄而非普查，許多教會未被收錄。', print='列印', close='關閉'),
+ 'ru': dict(use='Как использовать карту:', pray='Молитвенный листок', data='Данные и ключевые цифры', fix='Сообщить о пропущенной церкви', title='Молитва о городе {city}', far='Районы, где больше всего людей живут далеко от церкви', gap='Районы с наибольшим разрывом в присутствии церкви', abt='около {n} человек', pr='Молитесь о жителях этих районов, о ближайших к ним церквях и о тех, кто готовит среди них новое служение.', note='Цифры с churchmaps.org — справочник с источниками, а не перепись. Многие общины не учтены.', print='Печать', close='Закрыть'),
+ 'uk': dict(use='Як користуватися мапою:', pray='Молитовний листок', data='Дані та ключові цифри', fix='Повідомити про пропущену церкву', title='Молитва за місто {city}', far='Райони, де найбільше людей живуть далеко від церкви', gap='Райони з найбільшим розривом у присутності церкви', abt='близько {n} осіб', pr='Моліться за мешканців цих районів, за найближчі до них церкви і за тих, хто готує серед них нове служіння.', note='Цифри з churchmaps.org — довідник із джерелами, а не перепис. Багато громад не внесено.', print='Друк', close='Закрити'),
+ 'el': dict(use='Χρήση του χάρτη:', pray='Φύλλο προσευχής', data='Δεδομένα και βασικά στοιχεία', fix='Αναφορά εκκλησίας που λείπει', title='Προσευχή για {city}', far='Περιοχές όπου οι περισσότεροι ζουν μακριά από εκκλησία', gap='Περιοχές με το μεγαλύτερο κενό εκκλησιαστικής παρουσίας', abt='περίπου {n} άνθρωποι', pr='Προσευχηθείτε για τους κατοίκους αυτών των περιοχών, για τις πιο κοντινές εκκλησίες και για όσους ετοιμάζουν νέο έργο ανάμεσά τους.', note='Στοιχεία από το churchmaps.org, κατάλογος με πηγές, όχι απογραφή. Πολλές κοινότητες δεν είναι καταγεγραμμένες.', print='Εκτύπωση', close='Κλείσιμο'),
+ 'ro': dict(use='Folosește harta:', pray='Foaie de rugăciune', data='Date și cifre-cheie', fix='Semnalează o biserică lipsă', title='Rugăciune pentru {city}', far='Zone unde cei mai mulți oameni locuiesc departe de o biserică', gap='Zone cu cel mai mare decalaj de prezență a bisericii', abt='aproximativ {n} oameni', pr='Rugați-vă pentru oamenii din aceste zone, pentru bisericile cele mai apropiate și pentru cei care pregătesc o lucrare nouă printre ei.', note='Cifre de pe churchmaps.org, un registru cu surse, nu un recensământ. Multe comunități nu sunt listate.', print='Tipărește', close='Închide'),
+ 'hu': dict(use='A térkép használata:', pray='Imalap', data='Adatok és fő számok', fix='Hiányzó templom jelzése', title='Imádság ezért a városért: {city}', far='Területek, ahol a legtöbben laknak messze a templomtól', gap='Területek, ahol a legnagyobb a gyülekezeti jelenlét hiánya', abt='mintegy {n} ember', pr='Imádkozzatok e területek lakóiért, a hozzájuk legközelebbi gyülekezetekért, és azokért, akik új szolgálatot készítenek elő köztük.', note='Az adatok a churchmaps.org oldalról származnak: forrásokkal ellátott jegyzék, nem népszámlálás. Sok gyülekezet nem szerepel.', print='Nyomtatás', close='Bezárás'),
+ 'da': dict(use='Brug kortet:', pray='Bedeark', data='Data og nøgletal', fix='Meld en manglende kirke', title='Bøn for {city}', far='Områder hvor flest bor langt fra en kirke', gap='Områder med det største hul i kirkens tilstedeværelse', abt='omkring {n} mennesker', pr='Bed for menneskene i disse områder, for kirkerne nærmest dem og for dem, der forbereder nyt arbejde blandt dem.', note='Tal fra churchmaps.org, en kildebaseret oversigt, ikke en optælling. Mange menigheder er ikke med.', print='Udskriv', close='Luk'),
+ 'nb': dict(use='Bruk kartet:', pray='Bønneark', data='Data og nøkkeltall', fix='Meld fra om en kirke som mangler', title='Bønn for {city}', far='Områder der flest bor langt fra en kirke', gap='Områder med størst gap i kirkelig tilstedeværelse', abt='rundt {n} mennesker', pr='Be for menneskene i disse områdene, for kirkene nærmest dem og for dem som forbereder nytt arbeid blant dem.', note='Tall fra churchmaps.org, en kildebasert oversikt, ikke en telling. Mange menigheter er ikke med.', print='Skriv ut', close='Lukk'),
+ 'sv': dict(use='Använd kartan:', pray='Böneblad', data='Data och nyckeltal', fix='Anmäl en kyrka som saknas', title='Bön för {city}', far='Områden där flest bor långt från en kyrka', gap='Områden med störst lucka i kyrklig närvaro', abt='omkring {n} människor', pr='Be för människorna i dessa områden, för kyrkorna närmast dem och för dem som förbereder nytt arbete bland dem.', note='Siffror från churchmaps.org, en förteckning med källor, inte en räkning. Många församlingar saknas.', print='Skriv ut', close='Stäng'),
+ 'fi': dict(use='Käytä karttaa:', pray='Rukouslehti', data='Tiedot ja tunnusluvut', fix='Ilmoita puuttuvasta kirkosta', title='Rukous: {city}', far='Alueet, joilla eniten ihmisiä asuu kaukana kirkosta', gap='Alueet, joilla kirkon läsnäolon vaje on suurin', abt='noin {n} ihmistä', pr='Rukoilkaa näiden alueiden asukkaiden, heitä lähimpien seurakuntien ja heidän keskuuteensa uutta työtä valmistelevien puolesta.', note='Luvut churchmaps.org-sivustolta: lähteistetty luettelo, ei laskenta. Monia seurakuntia puuttuu.', print='Tulosta', close='Sulje'),
+ 'cs': dict(use='Jak mapu použít:', pray='Modlitební list', data='Data a klíčová čísla', fix='Nahlásit chybějící kostel', title='Modlitba za město {city}', far='Oblasti, kde nejvíce lidí bydlí daleko od kostela', gap='Oblasti s největší mezerou v přítomnosti církve', abt='asi {n} lidí', pr='Modlete se za obyvatele těchto oblastí, za nejbližší sbory a za ty, kdo mezi nimi připravují novou práci.', note='Čísla z churchmaps.org, seznam se zdroji, ne sčítání. Mnoho sborů chybí.', print='Tisk', close='Zavřít'),
+ 'pl': dict(use='Jak korzystać z mapy:', pray='Karta modlitwy', data='Dane i kluczowe liczby', fix='Zgłoś brakujący kościół', title='Modlitwa za {city}', far='Obszary, gdzie najwięcej ludzi mieszka daleko od kościoła', gap='Obszary z największą luką w obecności Kościoła', abt='około {n} osób', pr='Módlcie się za mieszkańców tych obszarów, za najbliższe im kościoły i za tych, którzy przygotowują wśród nich nową pracę.', note='Liczby z churchmaps.org, wykaz ze źródłami, a nie spis. Wielu wspólnot brakuje.', print='Drukuj', close='Zamknij'),
+ 'id': dict(use='Gunakan peta ini:', pray='Lembar doa', data='Data dan angka utama', fix='Laporkan gereja yang belum tercatat', title='Berdoa untuk {city}', far='Wilayah tempat paling banyak orang tinggal jauh dari gereja', gap='Wilayah dengan kesenjangan kehadiran gereja terbesar', abt='sekitar {n} orang', pr='Doakan warga di wilayah-wilayah ini, gereja-gereja terdekat, dan mereka yang merencanakan pelayanan baru di tengah mereka.', note='Angka dari churchmaps.org, daftar bersumber, bukan sensus. Banyak jemaat belum tercatat.', print='Cetak', close='Tutup'),
+}
+for _k, _v in U.items():
+    T[_k].update(_v)
+
 CSS = """<style id="missionfix">
 .mf-sum{margin:0;padding:8px 18px;font-size:14px;line-height:1.4;font-weight:600;background:var(--panel,#fff);border-bottom:1px solid var(--line,#e2e2ea)}
 .mf-line{margin:6px 0 10px;font-size:14px;line-height:1.4}
@@ -189,6 +224,18 @@ CSS = """<style id="missionfix">
 .mf-areas{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 2px;font-size:13px}
 .mf-areas[hidden]{display:none}
 .mf-areas b{font-weight:700}
+
+.mf-use{display:block;margin-top:3px;font-weight:500;font-size:13px}
+.mf-use a,.mf-use button{color:var(--accent,#2a2a8a);font:inherit;font-weight:600;background:none;border:0;padding:4px 0;min-height:28px;cursor:pointer;text-decoration:underline}
+.mf-use i{font-style:normal;color:var(--muted,#666);padding:0 6px}
+#mf-sheet{max-width:min(720px,94vw);max-height:90vh;border:1px solid var(--line,#ccc);border-radius:14px;padding:22px 26px;font-size:15px;line-height:1.45;color:#17192a;background:#fff}
+#mf-sheet::backdrop{background:rgba(20,20,40,.45)}
+#mf-sheet h2{margin:0 0 8px;font-size:22px}#mf-sheet h3{margin:16px 0 6px;font-size:16px}
+#mf-sheet ol{margin:0;padding-left:22px}#mf-sheet li{margin:2px 0}
+#mf-sheet .mf-pr{font-weight:600;margin-top:16px}#mf-sheet .mf-note{font-size:12px;color:#555}
+#mf-sheet .mf-btns{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+#mf-sheet .mf-btns button{border:1px solid #bbb;background:#fff;border-radius:10px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer;min-height:40px}
+@media print{body.mf-printing>*:not(#mf-sheet){display:none!important}body.mf-printing #mf-sheet{position:static;display:block;border:0;max-width:none;max-height:none;padding:0}#mf-sheet .mf-btns{display:none}}
 @media (max-width:860px){.mf-sum{font-size:13px;font-weight:500;padding:6px 12px;line-height:1.35}}
 .mf-areas button{border:1px solid var(--line,#ccc);background:var(--panel,#fff);border-radius:999px;padding:6px 10px;min-height:32px;font:inherit;cursor:pointer;color:var(--accent,#2a2a8a)}
 </style>"""
@@ -196,7 +243,7 @@ CSS = """<style id="missionfix">
 JS = r"""<script id="missionfix-js">
 (function(){
  if(typeof D==='undefined'||!D.nta||!D.nta.features||typeof openNta!=='function')return;
- var T=__T__,PUB=__PUB__,lang=document.documentElement.lang||'en',t=T[lang]||T[lang.split('-')[0]]||T.en;
+ var T=__T__,PUB=__PUB__,CITY=__CITY__,FACTS=__FACTS__,FORM=__FORM__,lang=document.documentElement.lang||'en',t=T[lang]||T[lang.split('-')[0]]||T.en;
  var nf=new Intl.NumberFormat(lang),pf=new Intl.NumberFormat(lang,{style:'percent',maximumFractionDigits:0});
  function rnd(x){return x>=100000?Math.round(x/1000)*1000:x>=1000?Math.round(x/100)*100:Math.round(x/10)*10}
  function big(x){if(t.mil==='萬')return x>=1e5?nf.format(Math.round(x/1e4))+'萬':nf.format(rnd(x));return x>=1e6?new Intl.NumberFormat(lang,{maximumFractionDigits:2}).format(x/1e6)+'\u00a0'+t.mil:nf.format(rnd(x))}
@@ -213,6 +260,33 @@ JS = r"""<script id="missionfix-js">
  var no=document.querySelector('.notice');
  if(no&&!document.querySelector('.mf-sum')){var s=document.createElement('p');s.className='mf-sum';
   s.textContent=f(PUB?t.sumpub:t.sum,{pop:big(pop),n:big(bey),p:pct(bey/pop)});no.parentNode.insertBefore(s,no)}
+ // 4. "Use this map": prayer sheet, data, correction (no prayer sheet or correction link on public-buildings maps)
+ var sumEl=document.querySelector('.mf-sum');
+ if(sumEl&&!sumEl.querySelector('.mf-use')){var ur=document.createElement('span');ur.className='mf-use';ur.appendChild(document.createTextNode(t.use+' '));
+  var parts=[];
+  if(!PUB){var pb=document.createElement('button');pb.type='button';pb.textContent=t.pray;pb.onclick=sheet;parts.push(pb)}
+  if(FACTS){var fa=document.createElement('a');fa.href=FACTS;fa.textContent=t.data;parts.push(fa)}
+  if(!PUB&&FORM){var fo=document.createElement('a');fo.href=FORM;fo.target='_blank';fo.rel='noopener';fo.textContent=t.fix;parts.push(fo)}
+  parts.forEach(function(e,i){if(i){var d=document.createElement('i');d.textContent='·';d.setAttribute('aria-hidden','true');ur.appendChild(d)}ur.appendChild(e)});
+  if(parts.length)sumEl.appendChild(ur)}
+ function sheet(){var dg=document.getElementById('mf-sheet');if(dg)dg.remove();
+  dg=document.createElement('dialog');dg.id='mf-sheet';dg.setAttribute('aria-labelledby','mf-sh');
+  var add=function(tag,txt,cls){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;dg.appendChild(e);return e};
+  add('h2',f(t.title,{city:CITY})).id='mf-sh';
+  add('p',f(t.sum,{pop:big(pop),n:big(bey),p:pct(bey/pop)}));
+  add('h3',t.far);var ol=add('ol');
+  R.slice(0,10).forEach(function(p){var li=document.createElement('li');li.textContent=p.n+(p.b?' ('+p.b+')':'')+': '+f(t.abt,{n:nf.format(rnd(p.__mfb))});ol.appendChild(li)});
+  var G=A.filter(function(p){return p.cc==='l'&&p.gr}).sort(function(a,b){return a.gr[0]-b.gr[0]}).slice(0,10);
+  if(G.length){add('h3',t.gap);var og=add('ol');G.forEach(function(p){var li=document.createElement('li');li.textContent=p.n+(p.b?' ('+p.b+')':'');og.appendChild(li)})}
+  add('p',t.pr,'mf-pr');
+  var dt=(document.querySelector('meta[name="date"],meta[property="article:modified_time"]')||{}).content||'';
+  add('p',t.note+' '+location.origin+location.pathname+(dt?' · '+dt.slice(0,10):''),'mf-note');
+  var bx=add('div',null,'mf-btns'),b1=document.createElement('button'),b2=document.createElement('button');
+  b1.type=b2.type='button';b1.textContent=t.print;b2.textContent=t.close;bx.appendChild(b1);bx.appendChild(b2);
+  b1.onclick=function(){document.body.classList.add('mf-printing');window.print();setTimeout(function(){document.body.classList.remove('mf-printing')},500)};
+  b2.onclick=function(){dg.close()};dg.addEventListener('close',function(){document.body.classList.remove('mf-printing');dg.remove()});
+  document.body.appendChild(dg);if(dg.showModal)dg.showModal();else dg.setAttribute('open','');
+  try{if(typeof gtag==='function')gtag('event','prayer_sheet',{})}catch(e){}}
  // 2. area card line
  var o=openNta;openNta=function(n,l){var r=o.apply(this,arguments);try{
   if(n&&n.__mfr){var c=document.getElementById('card'),h=c&&c.querySelector('h2');
@@ -247,6 +321,17 @@ def coverage(path):
         return None
 
 
+def city_name(path):
+    """English city name from the home-page card (data-name), else the page title before ':'."""
+    slug = os.path.relpath(os.path.abspath(path), ROOT).split(os.sep)[0]
+    home = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    m = re.search(r'href="/%s/" id="c-%s" data-name="([^"]+)"' % (re.escape(slug), re.escape(slug)), home)
+    if m:
+        return html.unescape(m.group(1))
+    t = re.search(r'<title>([^<:|]+)', open(path, encoding='utf-8').read())
+    return t.group(1).strip() if t else slug
+
+
 def fix(path):
     s = open(path, encoding='utf-8').read()
     m = re.search(r"\bbeyond\s*:\s*\[\s*[\"']([^\"']*)", s)
@@ -254,7 +339,14 @@ def fix(path):
         print('skip (no walking-access template):', path); return False
     s = re.sub(r'<style id="missionfix">.*?</style>\s*', '', s, flags=re.S)
     s = re.sub(r'<script id="missionfix-js">.*?</script>\s*', '', s, flags=re.S)
-    js = JS.replace('__T__', json.dumps(T, ensure_ascii=False)).replace('__PUB__', 'true' if coverage(path) == 'public' else 'false')
+    rel = os.path.relpath(os.path.dirname(os.path.abspath(path)), ROOT).replace(os.sep, '/')
+    facts = '/' + rel + '/facts/' if os.path.exists(os.path.join(ROOT, rel, 'facts', 'index.html')) else ''
+    fm = re.search(r"(https://docs\.google\.com/forms/d/e/[\w-]+/viewform\?usp=pp_url&entry\.\d+=)'\+encodeURIComponent\('([^']*)'\)", s)
+    form = fm.group(1) + urllib.parse.quote(fm.group(2)) if fm else ''
+    js = (JS.replace('__T__', json.dumps(T, ensure_ascii=False))
+            .replace('__PUB__', 'true' if coverage(path) == 'public' else 'false')
+            .replace('__CITY__', json.dumps(city_name(path), ensure_ascii=False))
+            .replace('__FACTS__', json.dumps(facts)).replace('__FORM__', json.dumps(form)))
     s = s.replace('</head>', CSS + '\n</head>', 1)
     i = s.rfind('</body>')
     s = s[:i] + js + '\n' + s[i:]

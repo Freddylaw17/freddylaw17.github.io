@@ -9,6 +9,10 @@ What it does (rules in README "Home page cards"):
 - cards stay ordered by churches per 10,000 residents, highest first (Freddy confirmed 23 Dec 2026);
 - every card gets its coverage grade and country from tools/home_cities.json and an id for the
   world map; its <picture> markup is kept exactly as tools/home_webp.py wrote it;
+- under the order line, one sentence on what churches per 10,000 does and does not measure, and a short
+  box on three kinds of gap (data, access, gospel); the world map can colour its dots by list coverage
+  (the default) or by churches per 10,000, with public-buildings-only cities kept grey in both because
+  their figures count only public buildings (added 24 Dec 2026 for mission readers; card order unchanged);
 - a search box and a coverage filter at the top, above the world map and the cards (shown only with JavaScript; moved up 24 Dec 2026 so it is on the first phone screen),
   and a Compact list button (the default on phones, choice kept in localStorage) that hides the pictures and descriptions;
 - the world overview map is drawn from tools/world_land.json (Natural Earth, public domain) and the
@@ -37,6 +41,25 @@ COVERAGE = [
      'By law or for safety, only public, recognised church buildings are shown and counted; house churches and private gatherings never are. These maps load no analytics.'),
 ]
 COV_LABEL = {k: v for k, v, _ in COVERAGE}
+RATE_BINS = [(1, 'Under 1'), (2, '1 to 2'), (4, '2 to 4'), (None, '4 or more')]   # churches per 10,000
+
+
+def rate_bin(v):
+    for i, (hi, _) in enumerate(RATE_BINS):
+        if hi is None or v < hi:
+            return i
+
+
+PER10K_NOTE = ('<p class="permean">Churches per 10,000 counts the churches on each city’s list, so it rises and falls with how '
+               'complete that list is. It is not a measure of spiritual need.</p>')
+GAPS = '''  <details class="gaps" id="gaps">
+    <summary>Three kinds of gap these maps can and cannot show</summary>
+    <ul>
+      <li><strong>Data gap.</strong> Churches that exist but are not yet on any public list. The coverage grade on each card shows how large it may be, and every map has a form to add a missing church.</li>
+      <li><strong>Access gap.</strong> Residents who live far from any listed church. Each city map shows this area by area, with the number of people and not only the share.</li>
+      <li><strong>Gospel gap.</strong> People with little or no contact with Christians. These maps do not measure it, and on public-buildings-only maps nothing about Christians is ever estimated. For people groups, see <a href="https://joshuaproject.net/" rel="noopener">Joshua Project</a>.</li>
+    </ul>
+  </details>'''
 ODBL = 'https://opendatacommons.org/licenses/odbl/1-0/'
 CORRECTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform'
 FAVICON = ('<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48">'
@@ -97,19 +120,26 @@ def world_map(cards, cities):
         x, y = (m['lon'] + 180) / 360 * W, (LAT0 - m['lat']) / 360 * W
         name = html.unescape(c['name'])
         place = name if m['country'] in name else f"{name}, {m['country']}"
-        lab = html.escape(f"{place}: {COV_LABEL[m['coverage']].lower()}")
-        dots.append(f'<a href="#c-{c["slug"]}" aria-label="{lab}" data-city="{c["slug"]}"><circle class="d-{m["coverage"]}" cx="{x:.1f}" cy="{y:.1f}" r="5"><title>{lab}</title></circle></a>')
+        lab = html.escape(f"{place}: {COV_LABEL[m['coverage']].lower()}, {c['value']:g} churches per 10,000")
+        b = 'p' if m['coverage'] == 'public' else rate_bin(c['value'])
+        dots.append(f'<a href="#c-{c["slug"]}" aria-label="{lab}" data-city="{c["slug"]}"><circle class="d-{m["coverage"]} b-{b}" cx="{x:.1f}" cy="{y:.1f}" r="5"><title>{lab}</title></circle></a>')
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"><path fill="#8a86a3" fill-opacity=".28" d="{land["d"]}"/></svg>\n')
     lf = ROOT / 'previews/world-land.svg'
     if not lf.exists() or lf.read_text(encoding='utf8') != svg:
         lf.write_text(svg, encoding='utf8')
     legend = ''.join(f'<li><span class="k cov-{k}"></span>{l}</li>' for k, l, _ in COVERAGE)
-    return (f'''  <figure class="world">
-    <svg viewBox="0 0 {W} {H}" role="group" aria-label="World map of the cities with a church map, coloured by how complete each list is">
+    rlegend = (''.join(f'<li><span class="k kb-{i}"></span>{l}</li>' for i, (_, l) in enumerate(RATE_BINS)) +
+               '<li><span class="k cov-public"></span>Public buildings only (not comparable)</li>')
+    return (f'''  <figure class="world" id="world">
+    <fieldset class="wmode" id="wmode" hidden><legend>Colour the dots by</legend>
+      <label><input type="radio" name="wm" value="cov" checked> List coverage</label>
+      <label><input type="radio" name="wm" value="rate"> Churches per 10,000</label>
+    </fieldset>
+    <svg viewBox="0 0 {W} {H}" role="group" aria-label="World map of the cities with a church map, coloured by how complete each list is or by churches per 10,000">
       <image href="/previews/world-land.svg" width="{W}" height="{H}"/>
       {''.join(dots)}
     </svg>
-    <figcaption><ul class="legend">{legend}</ul><span>Select a dot to jump to its card. Land outline: Natural Earth.</span></figcaption>
+    <figcaption><ul class="legend lg-cov">{legend}</ul><ul class="legend lg-rate" hidden><li class="lt">Churches per 10,000:</li>{rlegend}</ul><span>Select a dot to jump to its card. Land outline: Natural Earth.</span></figcaption>
   </figure>''')
 
 
@@ -148,6 +178,10 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
  else if(a.closest('.world')){const el=$('c-'+a.dataset.city);send('world_map_click',{city:a.dataset.city});
   if(el&&el.hidden){q.value='';cov.value='';apply(1)}
   if(el){e.preventDefault();el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true});history.replaceState(null,'',location.pathname+location.search+'#'+el.id)}}});
+const wf=$('world'),wm=$('wmode');
+if(wf&&wm){const lc=wf.querySelector('.lg-cov'),lr=wf.querySelector('.lg-rate');
+ const setm=m=>{wf.classList.toggle('byrate',m==='rate');lc.hidden=m==='rate';lr.hidden=m!=='rate'};
+ wm.addEventListener('change',e=>{setm(e.target.value);send('home_worldmode',{mode:e.target.value})});wm.hidden=false}
 $('tools').hidden=false;apply(0);
 }catch(e){}})();
 </script>'''
@@ -167,6 +201,24 @@ CSS = '''
 .d-partial,.k.cov-partial,.cov-partial::before{fill:#c27c0e;background:#c27c0e}
 .d-low,.k.cov-low,.cov-low::before{fill:#c0392b;background:#c0392b}
 .d-public,.k.cov-public,.cov-public::before{fill:#6b6787;background:#6b6787}
+.world.byrate .b-0,.kb-0{fill:#d8d2f2;background:#d8d2f2}
+.world.byrate .b-1,.kb-1{fill:#a297db;background:#a297db}
+.world.byrate .b-2,.kb-2{fill:#6a5bb8;background:#6a5bb8}
+.world.byrate .b-3,.kb-3{fill:#33247f;background:#33247f}
+.world.byrate .b-p{fill:#9a97ab}
+.world.byrate circle{stroke:#33247f;stroke-width:1}
+.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #33247f}
+.legend .lt{font-weight:600}
+.legend[hidden],.wmode[hidden]{display:none}
+.wmode{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;border:0;margin:0 0 6px;padding:0;font-size:14px}
+.wmode legend{float:left;font-weight:600;color:var(--muted);margin-right:6px;padding:0}
+.wmode label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}
+.wmode input{width:18px;height:18px;margin:0;accent-color:var(--accent)}
+.permean{font-size:14px;color:var(--muted);margin:-4px 0 14px}
+.gaps{margin:10px 0 18px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-size:15px}
+.gaps summary{font-weight:700;cursor:pointer;min-height:28px}
+.gaps ul{margin:8px 0 2px;padding-left:20px}
+.gaps li{margin:4px 0}
 .tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:14px 0 16px}
 .tools[hidden],.none[hidden],.card[hidden]{display:none}
 .tools label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted)}
@@ -250,7 +302,7 @@ def build_home(h, cities):
         fail('a city has two cards')
     order = sorted(cards, key=lambda c: (-c['value'], html.unescape(c['name']).casefold()))
     summary = re.search(r'<div class="summary">[\s\S]*?</div>', h[a:b]).group(0)
-    block = (s0 + '\n' + TOOLS + '\n' + world_map(cards, cities) + '\n  ' + summary + '\n  <div class="grid">\n' +
+    block = (s0 + '\n' + TOOLS + '\n' + world_map(cards, cities) + '\n' + GAPS + '\n  ' + summary + '\n  ' + PER10K_NOTE + '\n  <div class="grid">\n' +
              '\n'.join(card_html(c, cities[c['slug']]) for c in order) + '\n  </div>\n  ' + s1)
     h = h[:a] + block + h[b:]
 

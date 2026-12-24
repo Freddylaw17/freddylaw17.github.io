@@ -174,13 +174,23 @@ walk carry one block written by `tools/mission_fix.py`:
 2. on every area card, about how many residents there are beyond a 15-minute walk and the area's rank by
    that number (1 = most people), beside the Gap Index, which ranks rates;
 3. area names in the church search: 3+ letters show up to 5 matching areas; choosing one opens its card.
+4. under the summary, a "Use this map" row: a printable prayer sheet made from the page's own data (the
+   summary, the 10 areas with most people beyond a walk, the 10 most stable high-gap areas where the map has
+   them, one neutral line of prayer and the source), a link to the map's key facts page, and the map's own
+   correction form. Maps with coverage `public` get the key facts link only: no prayer sheet, no form.
+
+`tools/area_pages.js` also adds a "By number of people" table (top 20 areas by residents beyond a
+15-minute walk) to each `<city>/areas/` index. The home page (`tools/home_build.py`) has one sentence on
+what churches per 10,000 does not measure, a "Three kinds of gap" box (data, access, gospel; the gospel gap is
+not measured and never estimated on public-buildings maps) and a world-map switch between list coverage
+(default) and churches per 10,000; public-buildings cities stay grey in both. Card order is unchanged.
 
 Figures are summed from the page's own area data; nothing about numbers of Christians or private gatherings
 is added. When a map is added or rebuilt, after `tools/phone_fix.py` and `tools/perf_fix.py`, **run
 `python3 tools/mission_fix.py <city>/index.html <city>/<lang>/index.html`** (safe to re-run; pages without the
 template or a 15-minute `beyond` measure are skipped), then **`node tests/mission_check.js <city>`**. The check
 compares the summary with an independent sum of the area data and with the page's own access figure, checks
-the public-buildings wording, the rank-1 area card and the area search, and fails on any JavaScript error.
+the public-buildings wording, the rank-1 area card, the area search and the prayer sheet, and fails on any JavaScript error.
 `.github/workflows/check-mission.yml` runs it on every pull request.
 
 ## Home page cards (rule set 22 Dec 2026)
