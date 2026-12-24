@@ -845,6 +845,9 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
  .pf-mini .pf-mr{display:flex;height:8px;border-radius:3px;overflow:hidden;margin:3px 0 2px}
  .pf-mini .pf-mr i{flex:1}
  .pf-mini .pf-me{display:flex;justify-content:space-between;gap:8px;font-size:12px}
+ /* 15. no reading text under 12 px on a phone (list source line, card tag, nearby churches, small print, version badge, map credits) */
+ #list .rowb .r,#card .tag,#card button small,#card dd small,.title .pv{font-size:12px!important}
+ .leaflet-control-attribution{font-size:11px!important;line-height:1.35}
 }
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>

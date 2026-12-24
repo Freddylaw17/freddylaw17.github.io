@@ -68,6 +68,9 @@ async function check(b,base,pg,[w,h]){
       const mo=document.querySelector('.notice .pf-more'),lg=(document.documentElement.lang||'en').slice(0,2).toLowerCase();
       if(lg!=='en'&&vis(mo)&&/^(More|Less)$/.test(mo.textContent.trim()))o.push('notice "'+mo.textContent.trim()+'" button not in the page language ('+lg+'): add it to L in tools/phone_fix.py');
       const zh=document.getElementById('zoomhint');if(vis(zh)){const q=zh.getBoundingClientRect();if(q.left<-1||q.right>W+1)o.push('zoom hint wider than the screen')}
+      // 15. reading text at least 12 px (view tabs may shrink to 11 px to fit, item 10; map credits 11 px; icon-only buttons are 0 px)
+      if(document.getElementById('phonefix'))for(const e of document.querySelectorAll('#list .rowb *,#card *,.title .pv,.leaflet-control-attribution')){if(!vis(e)||![...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim()))continue;
+        const f=parseFloat(getComputedStyle(e).fontSize),min=e.closest('.leaflet-control-attribution')?11:12;if(f>0&&f<min-0.01){o.push('text under '+min+' px ('+f+' px): '+nm(e));break}}
       const main=document.querySelector('.main'),mb=[...document.querySelectorAll('.mapbtns .pill,.mapbtns button')].filter(vis);
       const template=!!document.querySelector('.mapbtns');
       if(template&&(!document.getElementById('phonefix')||!document.getElementById('phonefix-js')))o.push('phone fix block missing (run phone_fix.py)');
