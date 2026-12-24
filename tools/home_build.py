@@ -111,7 +111,7 @@ INSIGHTS = """  <section id="insights" aria-labelledby="insight-title">
     </div>
     <h2>Explore by topic</h2>
     <nav class="topics" aria-label="Research topics"><a href="/toronto/">Faith and population in Toronto</a><a href="/seoul/">Walking access in Seoul</a><a href="/johannesburg/">Home languages in Johannesburg</a><a href="/dublin/">Church traditions in Dublin</a><a href="/london/">Planning for new homes in London</a></nav>
-    <p>Use the map to plan a visit, then ask local churches what the public records miss. <a href="/research/">Download and cite the data</a> or <a href="/methods/">read the methods</a>.</p>
+    <p>Use the map to plan a visit, then ask local churches what the public records miss. <a href="/use/">How to use these maps</a> in a church, a church plant or a mission agency, <a href="/research/">download and cite the data</a> or <a href="/methods/">read the methods</a>.</p>
   </section>"""
 
 
@@ -540,7 +540,7 @@ def build_home(h, cities):
     h = re.sub(r'\n?<!-- brand:fonts -->[\s\S]*?<!-- /brand:fonts -->', '', h)
     h = h.replace('</title>', '</title>\n' + FONTS, 1)
     h = re.sub(r'<footer>[\s\S]*?</footer>',
-               f'<footer>Made by <a href="https://linktr.ee/freddylaw" rel="noopener">Freddy Law</a> · <a href="/about/">About</a> · '
+               f'<footer>Made by <a href="https://linktr.ee/freddylaw" rel="noopener">Freddy Law</a> · <a href="/about/">About</a> · <a href="/use/">How to use</a> · '
                f'<a href="/privacy/">Privacy</a> · <a href="{CORRECTION}" rel="noopener">Report a correction</a></footer>', h)
     h = re.sub(r'\n/\* home_build:css \*/[\s\S]*?/\* home_build:end \*/\n', '', h)
     h = h.replace('</style>', CSS + '</style>', 1)

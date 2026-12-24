@@ -28,8 +28,9 @@ COV = {'broad': 'Broad coverage', 'partial': 'Partial coverage', 'low': 'Low cov
 CSS = ('.every{width:100%;border-collapse:collapse;font-size:.95rem}'
        '.every th,.every td{text-align:left;vertical-align:top;padding:8px 6px;border-top:1px solid var(--line)}'
        '.every td a{display:inline-block;padding:4px 0;margin-right:10px}'
-       '.every .cov{color:var(--muted);white-space:nowrap}'
-       '@media (max-width:640px){.every thead{display:none}.every tr{display:block;padding:8px 0;border-top:1px solid var(--line)}'
+       '.every .cov{color:var(--muted)}'
+       '.every a{overflow-wrap:anywhere}'
+       '@media (max-width:640px){.every,.every tbody{display:block;width:100%}.every thead{display:none}.every tr{display:block;padding:8px 0;border-top:1px solid var(--line)}'
        '.every th,.every td{display:block;border:0;padding:2px 0}}')
 
 
