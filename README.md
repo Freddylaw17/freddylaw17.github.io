@@ -88,6 +88,29 @@ areas nearby, and one `<city>/areas/` index per city; plus the `area_pages` bloc
 (in the same workflow) fails if a page is missing, left over, thin (under 150 words), stale against its map,
 or breaks the title, description, canonical, markup or privacy rules.
 
+## City figures, data catalogue and Insights (rule set 24 Dec 2026)
+
+The home-page cards are the one reference for each city's headline figures. **`python3 tools/data_catalog.py`**
+reads them (with `tools/home_cities.json`, each map's `Dataset` markup, and `tools/external_datasets.json`
+for London and Hong Kong, whose maps live in their own repositories) and writes:
+
+- `data/cities.json` and `data/cities.csv`: one row per city with listings, residents and their source,
+  the card rate and its basis, `listings_per_10k` (listings ÷ residents × 10,000, the same sum for every
+  city), coverage grade, the walking figure from the key facts page, dataset version, DOI where one
+  exists and a ready-made citation;
+- `data/catalog.json` and a `DataCatalog` block in the `<head>` of `/research/`;
+- `/compare/` (every city side by side, grouped by coverage; public-buildings-only maps are listed and
+  never ranked) and `/insights/` with its articles, each with a "how to quote" box, `Article` markup and
+  the author's `Person` id (`https://churchmaps.org/about/#freddy-law`);
+- the `data_catalog` blocks of `sitemap.xml` and `llms.txt` ("Start here: quoting ChurchMaps figures").
+
+Run it, then `python3 tools/brand_shell.py`, after any change to a home card, a removal or a rebuild.
+`.github/workflows/check-data.yml` runs `tools/data_catalog.py --check` and **`tests/consistency_check.py`**
+on every pull request: the second fails when a count in `llms.txt`, a key facts page or `/compare/`
+differs from the card (21 `llms.txt` entries had drifted after removals before this check existed).
+An Insights article may use only figures from `data/cities.json` or a named file in a map's own data;
+London's four counts are written in `LONDON` in the script and checked against the London card.
+
 ## Rebuilding the figures (rule set 24 Dec 2026)
 
 Every map's own build scripts are kept under `build/<city>/` (copied 24 Dec 2026 from the working folders the maps were built in). They show exactly how each figure was made, but they read raw downloads (street networks, population grids, census tables) that were not kept, so they do not run on their own. `build/README.md` says what each one needs.

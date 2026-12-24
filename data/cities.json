@@ -1,0 +1,3773 @@
+{
+ "about": "Headline figures for every ChurchMaps city, read from the home-page cards. listings = entries on the city list (church buildings on public-buildings-only maps). card_rate = the rate on the home card, card_basis_count / residents x 10,000, and card_basis says what was counted. listings_per_10k = listings / residents x 10,000, the same sum for every city. comparable = false for maps that show only public, recognised church buildings: do not rank them with the others. walk_no_church_pct = share of residents with no listed church within a 15-minute walk, from the key facts page; the walking method differs between cities (see each key facts page). A listing is a sourced entry, not a census count: few listings means \"not collected\", never \"no church\".",
+ "as_of": "2026-12-24",
+ "licence": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "creator": "Freddy Law",
+ "how_to_cite": "Freddy Law, ChurchMaps city figures (2026). https://churchmaps.org/data/cities.json",
+ "cities": [
+  {
+   "slug": "accra",
+   "name": "Accra",
+   "country": "Ghana",
+   "coverage": "partial",
+   "listings": 3035,
+   "unit": "listings",
+   "residents": 5866145,
+   "residents_source": "2021 Census grown to 2025",
+   "card_rate": 5.17,
+   "card_basis_count": 3035,
+   "card_basis": "Based on all 3,035 churches with a public source, 291 without a map pin; many congregations meeting in schools and rented halls are not yet on the open maps",
+   "region": "africa",
+   "listings_per_10k": 5.17,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 20.5,
+   "map_url": "https://churchmaps.org/accra/",
+   "facts_url": "https://churchmaps.org/accra/facts/",
+   "churches_url": "https://churchmaps.org/accra/churches/",
+   "dataset": {
+    "name": "Accra Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Greater Accra Region, Ghana",
+    "temporal": "2021/2026",
+    "downloads": [
+     {
+      "name": "accra_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/accra/data/accra_areas.csv"
+     },
+     {
+      "name": "accra_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/accra/data/accra_churches.csv"
+     },
+     {
+      "name": "accra_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/accra/data/accra_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Accra Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/accra/"
+  },
+  {
+   "slug": "addis-ababa",
+   "name": "Addis Ababa",
+   "country": "Ethiopia",
+   "coverage": "low",
+   "listings": 373,
+   "unit": "listings",
+   "residents": 4499412,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.83,
+   "card_basis_count": 373,
+   "card_basis": "Based on all 373 churches with a public source; most parishes and congregations not yet listed",
+   "region": "africa",
+   "listings_per_10k": 0.83,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 13.0,
+   "map_url": "https://churchmaps.org/addis-ababa/",
+   "facts_url": "https://churchmaps.org/addis-ababa/facts/",
+   "churches_url": "https://churchmaps.org/addis-ababa/churches/",
+   "dataset": {
+    "name": "Addis Ababa Churches and Addis Ababa Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Addis Ababa, Ethiopia",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "addis_ababa_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/addis-ababa/data/addis_ababa_churches.csv"
+     },
+     {
+      "name": "addis_ababa_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/addis-ababa/data/addis_ababa_churches.geojson"
+     },
+     {
+      "name": "addis_ababa_woredas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/addis-ababa/data/addis_ababa_woredas.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Addis Ababa Churches and Addis Ababa Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/addis-ababa/"
+  },
+  {
+   "slug": "algiers",
+   "name": "Algiers",
+   "country": "Algeria",
+   "coverage": "public",
+   "listings": 4,
+   "unit": "church buildings",
+   "residents": 4116248,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.0097,
+   "card_basis_count": 4,
+   "card_basis": "Based on 4 officially open church buildings, each checked by hand",
+   "region": "mena",
+   "listings_per_10k": 0.01,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/algiers/",
+   "facts_url": "https://churchmaps.org/algiers/facts/",
+   "churches_url": "https://churchmaps.org/algiers/churches/",
+   "dataset": {
+    "name": "Algiers Churches and Algiers Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Wilaya of Algiers, Algeria",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "algiers_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/algiers/data/algiers_churches.csv"
+     },
+     {
+      "name": "algiers_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/algiers/data/algiers_churches.geojson"
+     },
+     {
+      "name": "algiers_communes.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/algiers/data/algiers_communes.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Algiers Churches and Algiers Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/algiers/"
+  },
+  {
+   "slug": "almaty",
+   "name": "Almaty",
+   "country": "Kazakhstan",
+   "coverage": "public",
+   "listings": 92,
+   "unit": "listings",
+   "residents": 2348103,
+   "residents_source": "1 January 2026 estimate",
+   "card_rate": 0.39,
+   "card_basis_count": 92,
+   "card_basis": "Based on 92 registered churches with a public building; congregations meeting at flat or office addresses not shown",
+   "region": "asia",
+   "listings_per_10k": 0.39,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/almaty/",
+   "facts_url": "https://churchmaps.org/almaty/facts/",
+   "churches_url": "https://churchmaps.org/almaty/churches/",
+   "dataset": {
+    "name": "Almaty Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Алматы / Almaty",
+    "temporal": "2009/2026",
+    "downloads": [
+     {
+      "name": "almaty_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/almaty/data/almaty_areas.csv"
+     },
+     {
+      "name": "almaty_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/almaty/data/almaty_churches.csv"
+     },
+     {
+      "name": "almaty_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/almaty/data/almaty_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Almaty Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/almaty/"
+  },
+  {
+   "slug": "amsterdam",
+   "name": "Amsterdam",
+   "country": "Netherlands",
+   "coverage": "broad",
+   "listings": 142,
+   "unit": "listings",
+   "residents": 931290,
+   "residents_source": "1 January 2024 (CBS)",
+   "card_rate": 1.52,
+   "card_basis_count": 142,
+   "card_basis": "Based on 142 churches with a public source",
+   "region": "europe",
+   "listings_per_10k": 1.52,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 13.0,
+   "map_url": "https://churchmaps.org/amsterdam/",
+   "facts_url": "https://churchmaps.org/amsterdam/facts/",
+   "churches_url": "https://churchmaps.org/amsterdam/churches/",
+   "dataset": {
+    "name": "Amsterdam Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Municipality of Amsterdam (including Weesp), the Netherlands",
+    "temporal": "2019/2026",
+    "downloads": [
+     {
+      "name": "amsterdam_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/amsterdam/data/amsterdam_churches.csv"
+     },
+     {
+      "name": "amsterdam_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/amsterdam/data/amsterdam_churches.geojson"
+     },
+     {
+      "name": "amsterdam_districts.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/amsterdam/data/amsterdam_districts.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Amsterdam Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/amsterdam/"
+  },
+  {
+   "slug": "athens",
+   "name": "Athens",
+   "country": "Greece",
+   "coverage": "partial",
+   "listings": 1625,
+   "unit": "listings",
+   "residents": 3744050,
+   "residents_source": "Census 2021 (mainland Attica)",
+   "card_rate": 4.34,
+   "card_basis_count": 1625,
+   "card_basis": "Based on 1,625 churches with a public source; cemetery, institutional and small country chapels left out, many evangelical and migrant churches in rented halls not yet listed",
+   "region": "europe",
+   "listings_per_10k": 4.34,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 3.7,
+   "map_url": "https://churchmaps.org/athens/",
+   "facts_url": "https://churchmaps.org/athens/facts/",
+   "churches_url": "https://churchmaps.org/athens/churches/",
+   "dataset": {
+    "name": "Athens Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Αθήνα και Αττική / Athens and Attica, Greece",
+    "temporal": "2011/2021",
+    "downloads": [
+     {
+      "name": "athens_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/athens/data/athens_areas.csv"
+     },
+     {
+      "name": "athens_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/athens/data/athens_churches.csv"
+     },
+     {
+      "name": "athens_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/athens/data/athens_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Athens Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/athens/"
+  },
+  {
+   "slug": "auckland",
+   "name": "Auckland",
+   "country": "New Zealand",
+   "coverage": "broad",
+   "listings": 1484,
+   "unit": "listings",
+   "residents": 1656414,
+   "residents_source": "Stats NZ 2023 Census (Auckland Region)",
+   "card_rate": 8.96,
+   "card_basis_count": 1484,
+   "card_basis": "Based on 1,484 churches with a public source in the Auckland Region; 351 known only from the Charities Register are placed at the centre of their area",
+   "region": "oceania",
+   "listings_per_10k": 8.96,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 17.0,
+   "map_url": "https://churchmaps.org/auckland/",
+   "facts_url": "https://churchmaps.org/auckland/facts/",
+   "churches_url": "https://churchmaps.org/auckland/churches/",
+   "dataset": {
+    "name": "Auckland Churches and Auckland Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Auckland Region, New Zealand",
+    "temporal": "2018/2026",
+    "downloads": [
+     {
+      "name": "auckland_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/auckland/data/auckland_churches.csv"
+     },
+     {
+      "name": "auckland_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/auckland/data/auckland_churches.geojson"
+     },
+     {
+      "name": "auckland_statistical_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/auckland/data/auckland_statistical_areas.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Auckland Churches and Auckland Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/auckland/"
+  },
+  {
+   "slug": "baghdad",
+   "name": "Baghdad",
+   "country": "Iraq",
+   "coverage": "public",
+   "listings": 58,
+   "unit": "listings",
+   "residents": 7245597,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.08,
+   "card_basis_count": 58,
+   "card_basis": "Based on 58 public church buildings of recognised churches, each checked by hand; some churches not yet listed",
+   "region": "mena",
+   "listings_per_10k": 0.08,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/baghdad/",
+   "facts_url": "https://churchmaps.org/baghdad/facts/",
+   "churches_url": "https://churchmaps.org/baghdad/churches/",
+   "dataset": {
+    "name": "Baghdad Churches and Baghdad Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "City of Baghdad, Iraq",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "baghdad_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/baghdad/data/baghdad_areas.csv"
+     },
+     {
+      "name": "baghdad_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/baghdad/data/baghdad_churches.csv"
+     },
+     {
+      "name": "baghdad_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/baghdad/data/baghdad_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Baghdad Churches and Baghdad Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/baghdad/"
+  },
+  {
+   "slug": "bangkok",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "coverage": "partial",
+   "listings": 536,
+   "unit": "listings",
+   "residents": 8890112,
+   "residents_source": "2025 Census",
+   "card_rate": 0.6,
+   "card_basis_count": 536,
+   "card_basis": "Based on all 536 listings; many small churches not yet listed",
+   "region": "asia",
+   "listings_per_10k": 0.6,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 56.0,
+   "map_url": "https://churchmaps.org/bangkok/",
+   "facts_url": "https://churchmaps.org/bangkok/facts/",
+   "churches_url": "https://churchmaps.org/bangkok/churches/",
+   "dataset": {
+    "name": "Bangkok Churches and Bangkok Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Bangkok (Bangkok Metropolitan Administration), Thailand",
+    "temporal": "2015/2030",
+    "downloads": [
+     {
+      "name": "bangkok_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/bangkok/data/bangkok_churches.csv"
+     },
+     {
+      "name": "bangkok_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/bangkok/data/bangkok_churches.geojson"
+     },
+     {
+      "name": "bangkok_subdistricts.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/bangkok/data/bangkok_subdistricts.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Bangkok Churches and Bangkok Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/bangkok/"
+  },
+  {
+   "slug": "bogota",
+   "name": "Bogotá",
+   "country": "Colombia",
+   "coverage": "partial",
+   "listings": 1638,
+   "unit": "listings",
+   "residents": 7149480,
+   "residents_source": "DANE, 2018 census",
+   "card_rate": 2.29,
+   "card_basis_count": 1638,
+   "card_basis": "Based on 1,638 churches with a public source in the 20 localidades of Bogotá; 999 of them from online listings only",
+   "region": "americas",
+   "listings_per_10k": 2.29,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 0.4,
+   "map_url": "https://churchmaps.org/bogota/",
+   "facts_url": "https://churchmaps.org/bogota/facts/",
+   "churches_url": "https://churchmaps.org/bogota/churches/",
+   "dataset": {
+    "name": "Bogotá Churches and Bogotá Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Bogotá, Capital District (Bogotá D.C.), 20 localidades",
+    "temporal": "2018/2026",
+    "downloads": [
+     {
+      "name": "bogota_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/bogota/data/bogota_churches.csv"
+     },
+     {
+      "name": "bogota_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/bogota/data/bogota_churches.geojson"
+     },
+     {
+      "name": "bogota_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/bogota/data/bogota_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Bogotá Churches and Bogotá Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/bogota/"
+  },
+  {
+   "slug": "brussels",
+   "name": "Brussels",
+   "country": "Belgium",
+   "coverage": "broad",
+   "listings": 415,
+   "unit": "listings",
+   "residents": 1255834,
+   "residents_source": "1 January 2026 (Statbel)",
+   "card_rate": 3.3,
+   "card_basis_count": 415,
+   "card_basis": "Based on 415 churches with a public source",
+   "region": "europe",
+   "listings_per_10k": 3.3,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 1.8,
+   "map_url": "https://churchmaps.org/brussels/",
+   "facts_url": "https://churchmaps.org/brussels/facts/",
+   "churches_url": "https://churchmaps.org/brussels/churches/",
+   "dataset": {
+    "name": "Brussels Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Brussels-Capital Region, Belgium",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "brussels_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/brussels/data/brussels_churches.csv"
+     },
+     {
+      "name": "brussels_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/brussels/data/brussels_churches.geojson"
+     },
+     {
+      "name": "brussels_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/brussels/data/brussels_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Brussels Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/brussels/"
+  },
+  {
+   "slug": "bucharest",
+   "name": "Bucharest",
+   "country": "Romania",
+   "coverage": "partial",
+   "listings": 602,
+   "unit": "listings",
+   "residents": 2313519,
+   "residents_source": "1 January 2025 (Bucharest and Ilfov County)",
+   "card_rate": 2.6,
+   "card_basis_count": 602,
+   "card_basis": "Based on 602 churches with a public source; hospital and cemetery chapels left out, many Baptist and Pentecostal halls not yet listed",
+   "region": "europe",
+   "listings_per_10k": 2.6,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 13.9,
+   "map_url": "https://churchmaps.org/bucharest/",
+   "facts_url": "https://churchmaps.org/bucharest/facts/",
+   "churches_url": "https://churchmaps.org/bucharest/churches/",
+   "dataset": {
+    "name": "Bucharest Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "București și județul Ilfov / Bucharest and Ilfov County, Romania",
+    "temporal": "2011/2025",
+    "downloads": [
+     {
+      "name": "bucharest_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/bucharest/data/bucharest_areas.csv"
+     },
+     {
+      "name": "bucharest_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/bucharest/data/bucharest_churches.csv"
+     },
+     {
+      "name": "bucharest_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/bucharest/data/bucharest_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Bucharest Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/bucharest/"
+  },
+  {
+   "slug": "budapest",
+   "name": "Budapest",
+   "country": "Hungary",
+   "coverage": "partial",
+   "listings": 384,
+   "unit": "listings",
+   "residents": 1675777,
+   "residents_source": "KSH estimate, 1 January 2026",
+   "card_rate": 2.29,
+   "card_basis_count": 384,
+   "card_basis": "Based on 384 churches with a public source in the City of Budapest; hospital and school chapels left out, many Baptist, Pentecostal and free church halls not yet listed",
+   "region": "europe",
+   "listings_per_10k": 2.29,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 12.1,
+   "map_url": "https://churchmaps.org/budapest/",
+   "facts_url": "https://churchmaps.org/budapest/facts/",
+   "churches_url": "https://churchmaps.org/budapest/churches/",
+   "dataset": {
+    "name": "Budapest Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Budapest, Hungary",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "budapest_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/budapest/data/budapest_areas.csv"
+     },
+     {
+      "name": "budapest_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/budapest/data/budapest_churches.csv"
+     },
+     {
+      "name": "budapest_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/budapest/data/budapest_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Budapest Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/budapest/"
+  },
+  {
+   "slug": "buenos-aires",
+   "name": "Buenos Aires",
+   "country": "Argentina",
+   "coverage": "broad",
+   "listings": 2998,
+   "unit": "listings",
+   "residents": 13971005,
+   "residents_source": "INDEC Census 2022",
+   "card_rate": 2.15,
+   "card_basis_count": 2998,
+   "card_basis": "Based on 2,998 churches with a public source in the City of Buenos Aires and the 24 surrounding partidos",
+   "region": "americas",
+   "listings_per_10k": 2.15,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 6.5,
+   "map_url": "https://churchmaps.org/buenos-aires/",
+   "facts_url": "https://churchmaps.org/buenos-aires/facts/",
+   "churches_url": "https://churchmaps.org/buenos-aires/churches/",
+   "dataset": {
+    "name": "Buenos Aires Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Greater Buenos Aires (Ciudad Autónoma de Buenos Aires and 24 partidos), Argentina",
+    "temporal": "2010/2026",
+    "downloads": [
+     {
+      "name": "buenos_aires_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/buenos-aires/data/buenos_aires_churches.csv"
+     },
+     {
+      "name": "buenos_aires_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/buenos-aires/data/buenos_aires_churches.geojson"
+     },
+     {
+      "name": "buenos_aires_tracts.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/buenos-aires/data/buenos_aires_tracts.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Buenos Aires Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/buenos-aires/"
+  },
+  {
+   "slug": "cairo",
+   "name": "Cairo",
+   "country": "Egypt",
+   "coverage": "public",
+   "listings": 424,
+   "unit": "listings",
+   "residents": 20243306,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.21,
+   "card_basis_count": 424,
+   "card_basis": "Based on all 424 churches with a public source; most Coptic Orthodox and Protestant churches not yet listed",
+   "region": "mena",
+   "listings_per_10k": 0.21,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/cairo/",
+   "facts_url": "https://churchmaps.org/cairo/facts/",
+   "churches_url": "https://churchmaps.org/cairo/churches/",
+   "dataset": {
+    "name": "Cairo Churches and Cairo Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Greater Cairo, Egypt",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "cairo_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/cairo/data/cairo_churches.csv"
+     },
+     {
+      "name": "cairo_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/cairo/data/cairo_churches.geojson"
+     },
+     {
+      "name": "cairo_shiakhas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/cairo/data/cairo_shiakhas.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Cairo Churches and Cairo Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/cairo/"
+  },
+  {
+   "slug": "caracas",
+   "name": "Caracas",
+   "country": "Venezuela",
+   "coverage": "partial",
+   "listings": 361,
+   "unit": "listings",
+   "residents": 2466025,
+   "residents_source": "2026 model on 2011 census parish shares",
+   "card_rate": 1.46,
+   "card_basis_count": 361,
+   "card_basis": "Based on 361 churches with a public source in the 5 municipalities of Caracas; 173 of them from online listings only. Residents are a dated model: no census since 2011",
+   "region": "americas",
+   "listings_per_10k": 1.46,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 18.3,
+   "map_url": "https://churchmaps.org/caracas/",
+   "facts_url": "https://churchmaps.org/caracas/facts/",
+   "churches_url": "https://churchmaps.org/caracas/churches/",
+   "dataset": {
+    "name": "Caracas Churches and Caracas Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Caracas (5 municipalities, 32 parishes), Venezuela",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "caracas_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/caracas/data/caracas_areas.csv"
+     },
+     {
+      "name": "caracas_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/caracas/data/caracas_churches.csv"
+     },
+     {
+      "name": "caracas_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/caracas/data/caracas_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Caracas Churches and Caracas Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/caracas/"
+  },
+  {
+   "slug": "casablanca",
+   "name": "Casablanca",
+   "country": "Morocco",
+   "coverage": "public",
+   "listings": 10,
+   "unit": "church buildings",
+   "residents": 4750204,
+   "residents_source": "2024 census",
+   "card_rate": 0.021,
+   "card_basis_count": 10,
+   "card_basis": "Based on 10 officially recognised church buildings, each checked by hand",
+   "region": "mena",
+   "listings_per_10k": 0.02,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/casablanca/",
+   "facts_url": "https://churchmaps.org/casablanca/facts/",
+   "churches_url": "https://churchmaps.org/casablanca/churches/",
+   "dataset": {
+    "name": "Casablanca Churches and Casablanca Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Greater Casablanca (Casablanca, Mohammédia, Nouaceur, Médiouna), Morocco",
+    "temporal": "2014/2026",
+    "downloads": [
+     {
+      "name": "casablanca_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/casablanca/data/casablanca_areas.csv"
+     },
+     {
+      "name": "casablanca_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/casablanca/data/casablanca_churches.csv"
+     },
+     {
+      "name": "casablanca_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/casablanca/data/casablanca_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Casablanca Churches and Casablanca Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/casablanca/"
+  },
+  {
+   "slug": "copenhagen",
+   "name": "Copenhagen",
+   "country": "Denmark",
+   "coverage": "broad",
+   "listings": 301,
+   "unit": "listings",
+   "residents": 1426232,
+   "residents_source": "Statistics Denmark, 1 October 2026",
+   "card_rate": 2.11,
+   "card_basis_count": 301,
+   "card_basis": "Based on 301 churches with a public source in Copenhagen, Frederiksberg and the 15 suburban municipalities",
+   "region": "europe",
+   "listings_per_10k": 2.11,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 19.6,
+   "map_url": "https://churchmaps.org/copenhagen/",
+   "facts_url": "https://churchmaps.org/copenhagen/facts/",
+   "churches_url": "https://churchmaps.org/copenhagen/churches/",
+   "dataset": {
+    "name": "Copenhagen Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "København / Copenhagen",
+    "temporal": "2016/2026",
+    "downloads": [
+     {
+      "name": "copenhagen_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/copenhagen/data/copenhagen_areas.csv"
+     },
+     {
+      "name": "copenhagen_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/copenhagen/data/copenhagen_churches.csv"
+     },
+     {
+      "name": "copenhagen_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/copenhagen/data/copenhagen_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Copenhagen Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/copenhagen/"
+  },
+  {
+   "slug": "dar-es-salaam",
+   "name": "Dar es Salaam",
+   "country": "Tanzania",
+   "coverage": "partial",
+   "listings": 1090,
+   "unit": "listings",
+   "residents": 5383728,
+   "residents_source": "Tanzania Population and Housing Census 2022",
+   "card_rate": 2.02,
+   "card_basis_count": 1090,
+   "card_basis": "Based on all 1,090 churches with a public source, 31 without a map pin; Temeke and Kigamboni are thinly mapped",
+   "region": "africa",
+   "listings_per_10k": 2.02,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 39.5,
+   "map_url": "https://churchmaps.org/dar-es-salaam/",
+   "facts_url": "https://churchmaps.org/dar-es-salaam/facts/",
+   "churches_url": "https://churchmaps.org/dar-es-salaam/churches/",
+   "dataset": {
+    "name": "Dar es Salaam Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Dar es Salaam Region, Tanzania",
+    "temporal": "2022/2026",
+    "downloads": [
+     {
+      "name": "dar_es_salaam_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dar-es-salaam/data/dar_es_salaam_churches.csv"
+     },
+     {
+      "name": "dar_es_salaam_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/dar-es-salaam/data/dar_es_salaam_churches.geojson"
+     },
+     {
+      "name": "dar_es_salaam_wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dar-es-salaam/data/dar_es_salaam_wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Dar es Salaam Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/dar-es-salaam/"
+  },
+  {
+   "slug": "dhaka",
+   "name": "Dhaka",
+   "country": "Bangladesh",
+   "coverage": "public",
+   "listings": 33,
+   "unit": "listings",
+   "residents": 10295786,
+   "residents_source": "2022 Census",
+   "card_rate": 0.032,
+   "card_basis_count": 33,
+   "card_basis": "Based on 33 public church buildings, each checked by hand; most of the city's congregations not yet listed",
+   "region": "asia",
+   "listings_per_10k": 0.03,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/dhaka/",
+   "facts_url": "https://churchmaps.org/dhaka/facts/",
+   "churches_url": "https://churchmaps.org/dhaka/churches/",
+   "dataset": {
+    "name": "Dhaka Churches and Dhaka Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Dhaka, Bangladesh",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "dhaka_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dhaka/data/dhaka_areas.csv"
+     },
+     {
+      "name": "dhaka_census2022_christians_by_ward.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dhaka/data/dhaka_census2022_christians_by_ward.csv"
+     },
+     {
+      "name": "dhaka_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dhaka/data/dhaka_churches.csv"
+     },
+     {
+      "name": "dhaka_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/dhaka/data/dhaka_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Dhaka Churches and Dhaka Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/dhaka/"
+  },
+  {
+   "slug": "doha",
+   "name": "Doha",
+   "country": "Qatar",
+   "coverage": "public",
+   "listings": 12,
+   "unit": "church buildings",
+   "residents": 2846118,
+   "residents_source": "2020 census (all of Qatar)",
+   "card_rate": 0.042,
+   "card_basis_count": 12,
+   "card_basis": "Based on 12 church buildings on Qatar's one church site",
+   "region": "mena",
+   "listings_per_10k": 0.04,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/doha/",
+   "facts_url": "https://churchmaps.org/doha/facts/",
+   "churches_url": "https://churchmaps.org/doha/churches/",
+   "dataset": {
+    "name": "Doha Churches and Qatar Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Doha and the State of Qatar",
+    "temporal": "2010/2026",
+    "downloads": [
+     {
+      "name": "doha_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/doha/data/doha_churches.csv"
+     },
+     {
+      "name": "doha_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/doha/data/doha_churches.geojson"
+     },
+     {
+      "name": "qatar_zones.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/doha/data/qatar_zones.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Doha Churches and Qatar Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/doha/"
+  },
+  {
+   "slug": "dubai",
+   "name": "Dubai",
+   "country": "United Arab Emirates",
+   "coverage": "public",
+   "listings": 11,
+   "unit": "church buildings",
+   "residents": 3654991,
+   "residents_source": "end of 2023",
+   "card_rate": 0.03,
+   "card_basis_count": 11,
+   "card_basis": "Based on 11 church buildings on two licensed sites",
+   "region": "mena",
+   "listings_per_10k": 0.03,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/dubai/",
+   "facts_url": "https://churchmaps.org/dubai/facts/",
+   "churches_url": "https://churchmaps.org/dubai/churches/",
+   "dataset": {
+    "name": "Dubai Churches and Dubai Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Dubai, United Arab Emirates",
+    "temporal": "2010/2026",
+    "downloads": [
+     {
+      "name": "dubai_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dubai/data/dubai_churches.csv"
+     },
+     {
+      "name": "dubai_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/dubai/data/dubai_churches.geojson"
+     },
+     {
+      "name": "dubai_communities.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dubai/data/dubai_communities.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Dubai Churches and Dubai Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/dubai/"
+  },
+  {
+   "slug": "dublin",
+   "name": "Dublin",
+   "country": "Ireland",
+   "coverage": "partial",
+   "listings": 388,
+   "unit": "listings",
+   "residents": 1458154,
+   "residents_source": "Census 2022",
+   "card_rate": 2.66,
+   "card_basis_count": 388,
+   "card_basis": "Based on 388 churches with a public source in County Dublin; many newer migrant churches not yet listed",
+   "region": "europe",
+   "listings_per_10k": 2.66,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 21.0,
+   "map_url": "https://churchmaps.org/dublin/",
+   "facts_url": "https://churchmaps.org/dublin/facts/",
+   "churches_url": "https://churchmaps.org/dublin/churches/",
+   "dataset": {
+    "name": "Dublin Churches and Dublin Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "County Dublin, Ireland",
+    "temporal": "2016/2026",
+    "downloads": [
+     {
+      "name": "dublin_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dublin/data/dublin_churches.csv"
+     },
+     {
+      "name": "dublin_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/dublin/data/dublin_churches.geojson"
+     },
+     {
+      "name": "dublin_electoral_divisions.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/dublin/data/dublin_electoral_divisions.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Dublin Churches and Dublin Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/dublin/"
+  },
+  {
+   "slug": "frankfurt",
+   "name": "Frankfurt Rhine-Main",
+   "country": "Germany",
+   "coverage": "broad",
+   "listings": 3111,
+   "unit": "listings",
+   "residents": 5746346,
+   "residents_source": "2022 Census",
+   "card_rate": 5.41,
+   "card_basis_count": 3111,
+   "card_basis": "Based on 3,111 churches and chapels with a public source, village chapels included",
+   "region": "europe",
+   "listings_per_10k": 5.41,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 9.0,
+   "map_url": "https://churchmaps.org/frankfurt/",
+   "facts_url": "https://churchmaps.org/frankfurt/facts/",
+   "churches_url": "https://churchmaps.org/frankfurt/churches/",
+   "dataset": {
+    "name": "Frankfurt Rhine-Main Churches and Regional Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Metropolregion FrankfurtRheinMain",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "frankfurt_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/frankfurt/data/frankfurt_areas.csv"
+     },
+     {
+      "name": "frankfurt_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/frankfurt/data/frankfurt_churches.csv"
+     },
+     {
+      "name": "frankfurt_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/frankfurt/data/frankfurt_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Frankfurt Rhine-Main Churches and Regional Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/frankfurt/"
+  },
+  {
+   "slug": "geneva",
+   "name": "Grand Genève",
+   "country": "Switzerland and France",
+   "coverage": "broad",
+   "listings": 350,
+   "unit": "listings",
+   "residents": 1088643,
+   "residents_source": "2025 (Swiss side) and 2022 (French side)",
+   "card_rate": 3.22,
+   "card_basis_count": 350,
+   "card_basis": "Based on 350 churches with a public source",
+   "region": "europe",
+   "listings_per_10k": 3.22,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 28.9,
+   "map_url": "https://churchmaps.org/geneva/",
+   "facts_url": "https://churchmaps.org/geneva/facts/",
+   "churches_url": "https://churchmaps.org/geneva/churches/",
+   "dataset": {
+    "name": "Grand Genève Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Grand Genève: canton of Geneva, district of Nyon (Vaud), Pays de Gex, Genevois, Annemasse, Chablais (France)",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "grand_geneve_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/geneva/data/grand_geneve_areas.csv"
+     },
+     {
+      "name": "grand_geneve_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/geneva/data/grand_geneve_churches.csv"
+     },
+     {
+      "name": "grand_geneve_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/geneva/data/grand_geneve_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Grand Genève Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/geneva/"
+  },
+  {
+   "slug": "havana",
+   "name": "Havana",
+   "country": "Cuba",
+   "coverage": "public",
+   "listings": 182,
+   "unit": "listings",
+   "residents": 1814207,
+   "residents_source": "ONEI effective population, end of 2023",
+   "card_rate": 1.0,
+   "card_basis_count": 182,
+   "card_basis": "Based on 182 public church buildings of the Catholic Church and of denominations recognised in Cuba, in the 15 municipalities of Havana; house churches are not shown. No census since 2012",
+   "region": "americas",
+   "listings_per_10k": 1.0,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/havana/",
+   "facts_url": "https://churchmaps.org/havana/facts/",
+   "churches_url": "https://churchmaps.org/havana/churches/",
+   "dataset": {
+    "name": "Havana Churches and Havana Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Havana (La Habana province, 15 municipalities), Cuba",
+    "temporal": "2022/2026",
+    "downloads": [
+     {
+      "name": "havana_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/havana/data/havana_areas.csv"
+     },
+     {
+      "name": "havana_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/havana/data/havana_churches.csv"
+     },
+     {
+      "name": "havana_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/havana/data/havana_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Havana Churches and Havana Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/havana/"
+  },
+  {
+   "slug": "helsinki",
+   "name": "Helsinki",
+   "country": "Finland",
+   "coverage": "partial",
+   "listings": 116,
+   "unit": "listings",
+   "residents": 680521,
+   "residents_source": "31 December 2025",
+   "card_rate": 1.7,
+   "card_basis_count": 116,
+   "card_basis": "Based on 116 churches with a public source; residents with a known sub-district (city total 694,392); cemetery and institutional chapels left out, some free churches in rented halls not yet listed",
+   "region": "europe",
+   "listings_per_10k": 1.7,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 21.2,
+   "map_url": "https://churchmaps.org/helsinki/",
+   "facts_url": "https://churchmaps.org/helsinki/facts/",
+   "churches_url": "https://churchmaps.org/helsinki/churches/",
+   "dataset": {
+    "name": "Helsinki Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Helsinki",
+    "temporal": "2015/2035",
+    "downloads": [
+     {
+      "name": "helsinki_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/helsinki/data/helsinki_areas.csv"
+     },
+     {
+      "name": "helsinki_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/helsinki/data/helsinki_churches.csv"
+     },
+     {
+      "name": "helsinki_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/helsinki/data/helsinki_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Helsinki Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/helsinki/"
+  },
+  {
+   "slug": "hk",
+   "name": "Hong Kong",
+   "country": "China (Hong Kong SAR)",
+   "coverage": "broad",
+   "listings": 1555,
+   "unit": "listings",
+   "residents": 7411945,
+   "residents_source": "2021 Census",
+   "card_rate": 2.1,
+   "card_basis_count": 1555,
+   "card_basis": "Based on all 1,555 listings, 99 without a map pin",
+   "region": "asia",
+   "listings_per_10k": 2.1,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/hk/",
+   "facts_url": "https://churchmaps.org/hk/facts/",
+   "churches_url": null,
+   "dataset": {
+    "name": "Hong Kong 1500 Churches and Community Data",
+    "version": "1.0.1",
+    "dateModified": "2026-12-09",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": "10.5281/zenodo.25258060",
+    "spatial": "Hong Kong",
+    "temporal": "2021/2026",
+    "downloads": [
+     {
+      "name": "Churches (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/hk/exports/churches.csv"
+     },
+     {
+      "name": "Churches (GeoJSON)",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/hk/exports/churches.geojson"
+     },
+     {
+      "name": "Area indicators (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/hk/exports/units.csv"
+     }
+    ],
+    "source_code": "https://github.com/Freddylaw17/hk"
+   },
+   "citation": "Freddy Law, Hong Kong 1500 Churches and Community Data, version 1.0.1 (2026). ChurchMaps. https://doi.org/10.5281/zenodo.25258060"
+  },
+  {
+   "slug": "ho-chi-minh-city",
+   "name": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "coverage": "public",
+   "listings": 476,
+   "unit": "listings",
+   "residents": 14002598,
+   "residents_source": "official total, 2024",
+   "card_rate": 0.34,
+   "card_basis_count": 476,
+   "card_basis": "Based on 476 churches with a public source: Catholic parishes and churches of recognised Protestant bodies",
+   "region": "asia",
+   "listings_per_10k": 0.34,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/ho-chi-minh-city/",
+   "facts_url": "https://churchmaps.org/ho-chi-minh-city/facts/",
+   "churches_url": "https://churchmaps.org/ho-chi-minh-city/churches/",
+   "dataset": {
+    "name": "Ho Chi Minh City Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Ho Chi Minh City (since 1 July 2025), Vietnam",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "ho_chi_minh_city_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/ho-chi-minh-city/data/ho_chi_minh_city_churches.csv"
+     },
+     {
+      "name": "ho_chi_minh_city_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/ho-chi-minh-city/data/ho_chi_minh_city_churches.geojson"
+     },
+     {
+      "name": "ho_chi_minh_city_wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/ho-chi-minh-city/data/ho_chi_minh_city_wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Ho Chi Minh City Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/ho-chi-minh-city/"
+  },
+  {
+   "slug": "istanbul",
+   "name": "Istanbul",
+   "country": "Türkiye",
+   "coverage": "public",
+   "listings": 175,
+   "unit": "listings",
+   "residents": 15907951,
+   "residents_source": "end of 2022",
+   "card_rate": 0.11,
+   "card_basis_count": 175,
+   "card_basis": "Based on 175 historic and recognised churches with a public source",
+   "region": "europe",
+   "listings_per_10k": 0.11,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/istanbul/",
+   "facts_url": "https://churchmaps.org/istanbul/facts/",
+   "churches_url": "https://churchmaps.org/istanbul/churches/",
+   "dataset": {
+    "name": "Istanbul Churches and Istanbul Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Istanbul, Türkiye",
+    "temporal": "2013/2026",
+    "downloads": [
+     {
+      "name": "istanbul_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/istanbul/data/istanbul_churches.csv"
+     },
+     {
+      "name": "istanbul_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/istanbul/data/istanbul_churches.geojson"
+     },
+     {
+      "name": "istanbul_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/istanbul/data/istanbul_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Istanbul Churches and Istanbul Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/istanbul/"
+  },
+  {
+   "slug": "jakarta",
+   "name": "Jakarta",
+   "country": "Indonesia",
+   "coverage": "broad",
+   "listings": 1706,
+   "unit": "listings",
+   "residents": 10881514,
+   "residents_source": "population register 2025",
+   "card_rate": 1.57,
+   "card_basis_count": 1706,
+   "card_basis": "Based on all 1,706 listings in DKI Jakarta; 469 placed at a kelurahan centre and 18 without a map pin",
+   "region": "asia",
+   "listings_per_10k": 1.57,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/jakarta/",
+   "facts_url": "https://churchmaps.org/jakarta/facts/",
+   "churches_url": "https://churchmaps.org/jakarta/churches/",
+   "dataset": {
+    "name": "Jakarta Churches and Jakarta Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "DKI Jakarta, Indonesia",
+    "temporal": "2019/2026",
+    "downloads": [
+     {
+      "name": "jakarta_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/jakarta/data/jakarta_churches.csv"
+     },
+     {
+      "name": "jakarta_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/jakarta/data/jakarta_churches.geojson"
+     },
+     {
+      "name": "jakarta_kelurahan.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/jakarta/data/jakarta_kelurahan.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Jakarta Churches and Jakarta Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/jakarta/"
+  },
+  {
+   "slug": "jerusalem",
+   "name": "Jerusalem",
+   "country": "Jerusalem",
+   "coverage": "partial",
+   "listings": 92,
+   "unit": "listings",
+   "residents": 1005940,
+   "residents_source": "2022 Census",
+   "card_rate": 0.91,
+   "card_basis_count": 92,
+   "card_basis": "Based on 92 churches with a public source, each checked by hand; many small congregations not yet listed",
+   "region": "mena",
+   "listings_per_10k": 0.91,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 68.0,
+   "map_url": "https://churchmaps.org/jerusalem/",
+   "facts_url": "https://churchmaps.org/jerusalem/facts/",
+   "churches_url": "https://churchmaps.org/jerusalem/churches/",
+   "dataset": {
+    "name": "Jerusalem Churches and Jerusalem Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Jerusalem (municipal area used by Israel's 2022 census)",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "jerusalem_census_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/jerusalem/data/jerusalem_census_areas.csv"
+     },
+     {
+      "name": "jerusalem_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/jerusalem/data/jerusalem_churches.csv"
+     },
+     {
+      "name": "jerusalem_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/jerusalem/data/jerusalem_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Jerusalem Churches and Jerusalem Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/jerusalem/"
+  },
+  {
+   "slug": "johannesburg",
+   "name": "Johannesburg",
+   "country": "South Africa",
+   "coverage": "partial",
+   "listings": 1330,
+   "unit": "listings",
+   "residents": 4803262,
+   "residents_source": "Census 2022",
+   "card_rate": 2.77,
+   "card_basis_count": 1330,
+   "card_basis": "Based on 1,330 churches with a public source in the City of Johannesburg, most from business listings; many Zionist, Apostolic and small Pentecostal churches not yet listed",
+   "region": "africa",
+   "listings_per_10k": 2.77,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 25.0,
+   "map_url": "https://churchmaps.org/johannesburg/",
+   "facts_url": "https://churchmaps.org/johannesburg/facts/",
+   "churches_url": "https://churchmaps.org/johannesburg/churches/",
+   "dataset": {
+    "name": "Johannesburg Churches and Johannesburg Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "City of Johannesburg, Gauteng, South Africa",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "johannesburg_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/johannesburg/data/johannesburg_churches.csv"
+     },
+     {
+      "name": "johannesburg_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/johannesburg/data/johannesburg_churches.geojson"
+     },
+     {
+      "name": "johannesburg_wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/johannesburg/data/johannesburg_wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Johannesburg Churches and Johannesburg Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/johannesburg/"
+  },
+  {
+   "slug": "kabul",
+   "name": "Kabul",
+   "country": "Afghanistan",
+   "coverage": "public",
+   "listings": 0,
+   "unit": "public church buildings",
+   "residents": 5972788,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.0,
+   "card_basis_count": 0,
+   "card_basis": "Based on 0 public church buildings; Afghanistan has none open to the public",
+   "region": "asia",
+   "listings_per_10k": 0.0,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/kabul/",
+   "facts_url": "https://churchmaps.org/kabul/facts/",
+   "churches_url": "https://churchmaps.org/kabul/churches/",
+   "dataset": {
+    "name": "Kabul Data and the Nearest Churches",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Kabul, Afghanistan",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "kabul_cells.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kabul/data/kabul_cells.csv"
+     },
+     {
+      "name": "kabul_districts.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kabul/data/kabul_districts.csv"
+     },
+     {
+      "name": "kabul_nearest_churches_abroad.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kabul/data/kabul_nearest_churches_abroad.csv"
+     },
+     {
+      "name": "kabul_nearest_churches_abroad.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/kabul/data/kabul_nearest_churches_abroad.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Kabul Data and the Nearest Churches, version 1.0 (2026). ChurchMaps. https://churchmaps.org/kabul/"
+  },
+  {
+   "slug": "kampala",
+   "name": "Kampala",
+   "country": "Uganda",
+   "coverage": "partial",
+   "listings": 891,
+   "unit": "listings",
+   "residents": 1797722,
+   "residents_source": "Uganda Census 2024",
+   "card_rate": 4.96,
+   "card_basis_count": 891,
+   "card_basis": "Based on all 891 churches with a public source, 103 without a map pin; many parish and born-again churches are not yet on the open maps",
+   "region": "africa",
+   "listings_per_10k": 4.96,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 5.7,
+   "map_url": "https://churchmaps.org/kampala/",
+   "facts_url": "https://churchmaps.org/kampala/facts/",
+   "churches_url": "https://churchmaps.org/kampala/churches/",
+   "dataset": {
+    "name": "Kampala Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Kampala Capital City, Uganda",
+    "temporal": "2024/2026",
+    "downloads": [
+     {
+      "name": "kampala_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kampala/data/kampala_churches.csv"
+     },
+     {
+      "name": "kampala_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/kampala/data/kampala_churches.geojson"
+     },
+     {
+      "name": "kampala_parishes.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kampala/data/kampala_parishes.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Kampala Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/kampala/"
+  },
+  {
+   "slug": "karachi",
+   "name": "Karachi",
+   "country": "Pakistan",
+   "coverage": "public",
+   "listings": 76,
+   "unit": "listings",
+   "residents": 19100098,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.04,
+   "card_basis_count": 76,
+   "card_basis": "Based on 76 public church buildings, each checked by hand; most of the city's churches not yet listed",
+   "region": "asia",
+   "listings_per_10k": 0.04,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/karachi/",
+   "facts_url": "https://churchmaps.org/karachi/facts/",
+   "churches_url": "https://churchmaps.org/karachi/churches/",
+   "dataset": {
+    "name": "Karachi Churches and Karachi Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Karachi Division, Pakistan",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "karachi_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/karachi/data/karachi_churches.csv"
+     },
+     {
+      "name": "karachi_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/karachi/data/karachi_churches.geojson"
+     },
+     {
+      "name": "karachi_union_councils.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/karachi/data/karachi_union_councils.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Karachi Churches and Karachi Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/karachi/"
+  },
+  {
+   "slug": "khartoum",
+   "name": "Khartoum",
+   "country": "Sudan",
+   "coverage": "public",
+   "listings": 21,
+   "unit": "listings",
+   "residents": 10359461,
+   "residents_source": "WorldPop 2025 pre-war model",
+   "card_rate": 0.02,
+   "card_basis_count": 21,
+   "card_basis": "Based on 21 public church buildings, each checked by hand; many damaged or closed in the war since 2023, and most not yet listed",
+   "region": "mena",
+   "listings_per_10k": 0.02,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/khartoum/",
+   "facts_url": "https://churchmaps.org/khartoum/facts/",
+   "churches_url": "https://churchmaps.org/khartoum/churches/",
+   "dataset": {
+    "name": "Khartoum Churches and Khartoum Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Khartoum State, Sudan",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "khartoum_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/khartoum/data/khartoum_areas.csv"
+     },
+     {
+      "name": "khartoum_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/khartoum/data/khartoum_churches.csv"
+     },
+     {
+      "name": "khartoum_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/khartoum/data/khartoum_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Khartoum Churches and Khartoum Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/khartoum/"
+  },
+  {
+   "slug": "kinshasa",
+   "name": "Kinshasa",
+   "country": "DR Congo",
+   "coverage": "partial",
+   "listings": 3701,
+   "unit": "listings",
+   "residents": 9531376,
+   "residents_source": "WorldPop estimate 2025 (no census since 1984)",
+   "card_rate": 3.88,
+   "card_basis_count": 3701,
+   "card_basis": "Based on all 3,701 churches with a public source, 85 without a map pin; UN estimates of about 17 million residents would halve the figure",
+   "region": "africa",
+   "listings_per_10k": 3.88,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 14.4,
+   "map_url": "https://churchmaps.org/kinshasa/",
+   "facts_url": "https://churchmaps.org/kinshasa/facts/",
+   "churches_url": "https://churchmaps.org/kinshasa/churches/",
+   "dataset": {
+    "name": "Kinshasa Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Kinshasa, Democratic Republic of the Congo",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "kinshasa_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kinshasa/data/kinshasa_churches.csv"
+     },
+     {
+      "name": "kinshasa_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/kinshasa/data/kinshasa_churches.geojson"
+     },
+     {
+      "name": "kinshasa_health_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kinshasa/data/kinshasa_health_areas.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Kinshasa Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/kinshasa/"
+  },
+  {
+   "slug": "kuala-lumpur",
+   "name": "Kuala Lumpur",
+   "country": "Malaysia",
+   "coverage": "partial",
+   "listings": 280,
+   "unit": "listings",
+   "residents": 8229949,
+   "residents_source": "2020 Census",
+   "card_rate": 0.34,
+   "card_basis_count": 280,
+   "card_basis": "Based on 280 churches with a public source; many shop-office churches not yet listed",
+   "region": "asia",
+   "listings_per_10k": 0.34,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 77.0,
+   "map_url": "https://churchmaps.org/kuala-lumpur/",
+   "facts_url": "https://churchmaps.org/kuala-lumpur/facts/",
+   "churches_url": "https://churchmaps.org/kuala-lumpur/churches/",
+   "dataset": {
+    "name": "Kuala Lumpur Churches and Klang Valley Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Greater Kuala Lumpur (Kuala Lumpur, Putrajaya, and Petaling, Klang, Gombak, Hulu Langat and Sepang districts of Selangor), Malaysia",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "kuala_lumpur_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kuala-lumpur/data/kuala_lumpur_churches.csv"
+     },
+     {
+      "name": "kuala_lumpur_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/kuala-lumpur/data/kuala_lumpur_churches.geojson"
+     },
+     {
+      "name": "kuala_lumpur_constituencies.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kuala-lumpur/data/kuala_lumpur_constituencies.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Kuala Lumpur Churches and Klang Valley Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/kuala-lumpur/"
+  },
+  {
+   "slug": "kyiv",
+   "name": "Kyiv",
+   "country": "Ukraine",
+   "coverage": "partial",
+   "listings": 486,
+   "unit": "listings",
+   "residents": 2952301,
+   "residents_source": "State Statistics Service of Ukraine estimate, 1 January 2022",
+   "card_rate": 1.65,
+   "card_basis_count": 486,
+   "card_basis": "Based on 486 churches with a public source; the state register counts about 880 Christian communities, so many evangelical churches in rented halls are not yet listed. Residents are the last official pre-war estimate",
+   "region": "europe",
+   "listings_per_10k": 1.65,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 17.9,
+   "map_url": "https://churchmaps.org/kyiv/",
+   "facts_url": "https://churchmaps.org/kyiv/facts/",
+   "churches_url": "https://churchmaps.org/kyiv/churches/",
+   "dataset": {
+    "name": "Kyiv Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Київ / Kyiv, Ukraine",
+    "temporal": "2015/2025",
+    "downloads": [
+     {
+      "name": "kyiv_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kyiv/data/kyiv_areas.csv"
+     },
+     {
+      "name": "kyiv_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/kyiv/data/kyiv_churches.csv"
+     },
+     {
+      "name": "kyiv_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/kyiv/data/kyiv_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Kyiv Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/kyiv/"
+  },
+  {
+   "slug": "lagos",
+   "name": "Lagos",
+   "country": "Nigeria",
+   "coverage": "partial",
+   "listings": 6319,
+   "unit": "listings",
+   "residents": 12976450,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 4.87,
+   "card_basis_count": 6319,
+   "card_basis": "Based on all 6,319 listings from a parish list, a field survey and open maps; many churches not yet listed",
+   "region": "africa",
+   "listings_per_10k": 4.87,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 11.0,
+   "map_url": "https://churchmaps.org/lagos/",
+   "facts_url": "https://churchmaps.org/lagos/facts/",
+   "churches_url": "https://churchmaps.org/lagos/churches/",
+   "dataset": {
+    "name": "Lagos Churches and Lagos Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Lagos State, Nigeria",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "lagos_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/lagos/data/lagos_churches.csv"
+     },
+     {
+      "name": "lagos_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/lagos/data/lagos_churches.geojson"
+     },
+     {
+      "name": "lagos_wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/lagos/data/lagos_wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Lagos Churches and Lagos Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/lagos/"
+  },
+  {
+   "slug": "lima",
+   "name": "Lima",
+   "country": "Peru",
+   "coverage": "partial",
+   "listings": 2586,
+   "unit": "listings",
+   "residents": 11235987,
+   "residents_source": "INEI, 2025 census",
+   "card_rate": 2.3,
+   "card_basis_count": 2586,
+   "card_basis": "Based on 2,586 churches with a public source in Lima Metropolitana and Callao; 1,664 of them from online listings only",
+   "region": "americas",
+   "listings_per_10k": 2.3,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 7.5,
+   "map_url": "https://churchmaps.org/lima/",
+   "facts_url": "https://churchmaps.org/lima/facts/",
+   "churches_url": "https://churchmaps.org/lima/churches/",
+   "dataset": {
+    "name": "Lima Churches and Lima Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Lima Metropolitana (Province of Lima, 43 districts) and the Constitutional Province of Callao (7 districts), Peru",
+    "temporal": "2017/2026",
+    "downloads": [
+     {
+      "name": "lima_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/lima/data/lima_areas.csv"
+     },
+     {
+      "name": "lima_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/lima/data/lima_churches.csv"
+     },
+     {
+      "name": "lima_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/lima/data/lima_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Lima Churches and Lima Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/lima/"
+  },
+  {
+   "slug": "lisbon",
+   "name": "Lisbon",
+   "country": "Portugal",
+   "coverage": "partial",
+   "listings": 822,
+   "unit": "listings",
+   "residents": 2870208,
+   "residents_source": "Statistics Portugal census, 2021",
+   "card_rate": 2.86,
+   "card_basis_count": 822,
+   "card_basis": "Based on 822 churches with a public source in the 18 municipalities; Catholic chapels and unsigned meeting rooms are not listed",
+   "region": "europe",
+   "listings_per_10k": 2.86,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 17.8,
+   "map_url": "https://churchmaps.org/lisbon/",
+   "facts_url": "https://churchmaps.org/lisbon/facts/",
+   "churches_url": "https://churchmaps.org/lisbon/churches/",
+   "dataset": {
+    "name": "Lisbon Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Lisbon Metropolitan Area (Área Metropolitana de Lisboa), Portugal",
+    "temporal": "2021/2026",
+    "downloads": [
+     {
+      "name": "lisbon_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/lisbon/data/lisbon_churches.csv"
+     },
+     {
+      "name": "lisbon_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/lisbon/data/lisbon_churches.geojson"
+     },
+     {
+      "name": "lisbon_parishes.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/lisbon/data/lisbon_parishes.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Lisbon Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/lisbon/"
+  },
+  {
+   "slug": "london",
+   "name": "London",
+   "country": "United Kingdom",
+   "coverage": "broad",
+   "listings": 5090,
+   "unit": "listings",
+   "residents": 8799689,
+   "residents_source": "2021 Census",
+   "card_rate": 3.79,
+   "card_basis_count": 3335,
+   "card_basis": "Based on 3,335 churches with confirmed venues",
+   "region": "europe",
+   "listings_per_10k": 5.78,
+   "same_basis": false,
+   "comparable": true,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/london/",
+   "facts_url": "https://churchmaps.org/london/facts/",
+   "churches_url": null,
+   "dataset": {
+    "name": "5000 London Churches and London Data",
+    "version": "1.0.1",
+    "dateModified": "2026-12-10",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": "10.5281/zenodo.25258058",
+    "spatial": "Greater London, United Kingdom",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "Churches (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/london/data/churches.csv"
+     },
+     {
+      "name": "Church points (GeoJSON)",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/london/data/churches_points.geojson"
+     },
+     {
+      "name": "Ward indicators (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/london/data/wards.csv"
+     },
+     {
+      "name": "Ward boundaries (GeoJSON)",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/london/data/ward_boundaries.geojson"
+     }
+    ],
+    "source_code": "https://github.com/Freddylaw17/london"
+   },
+   "citation": "Freddy Law, 5000 London Churches and London Data, version 1.0.1 (2026). ChurchMaps. https://doi.org/10.5281/zenodo.25258058"
+  },
+  {
+   "slug": "luanda",
+   "name": "Luanda",
+   "country": "Angola",
+   "coverage": "low",
+   "listings": 488,
+   "unit": "listings",
+   "residents": 8665510,
+   "residents_source": "INE Angola 2024 Census",
+   "card_rate": 0.56,
+   "card_basis_count": 488,
+   "card_basis": "Based on all 488 churches with a public source, 29 without a map pin; most churches in Luanda are not yet on any public list",
+   "region": "africa",
+   "listings_per_10k": 0.56,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 48.9,
+   "map_url": "https://churchmaps.org/luanda/",
+   "facts_url": "https://churchmaps.org/luanda/facts/",
+   "churches_url": "https://churchmaps.org/luanda/churches/",
+   "dataset": {
+    "name": "Luanda Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Luanda Province, Angola",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "luanda_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/luanda/data/luanda_areas.csv"
+     },
+     {
+      "name": "luanda_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/luanda/data/luanda_churches.csv"
+     },
+     {
+      "name": "luanda_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/luanda/data/luanda_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Luanda Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/luanda/"
+  },
+  {
+   "slug": "luxembourg",
+   "name": "Luxembourg",
+   "country": "Luxembourg",
+   "coverage": "broad",
+   "listings": 428,
+   "unit": "listings",
+   "residents": 690959,
+   "residents_source": "STATEC, 1 Jan 2026",
+   "card_rate": 6.19,
+   "card_basis_count": 428,
+   "card_basis": "Based on 428 churches with a public source; wayside chapels left out",
+   "region": "europe",
+   "listings_per_10k": 6.19,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 13.2,
+   "map_url": "https://churchmaps.org/luxembourg/",
+   "facts_url": "https://churchmaps.org/luxembourg/facts/",
+   "churches_url": "https://churchmaps.org/luxembourg/churches/",
+   "dataset": {
+    "name": "Luxembourg Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Grand Duchy of Luxembourg",
+    "temporal": "2016/2026",
+    "downloads": [
+     {
+      "name": "luxembourg_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/luxembourg/data/luxembourg_areas.csv"
+     },
+     {
+      "name": "luxembourg_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/luxembourg/data/luxembourg_churches.csv"
+     },
+     {
+      "name": "luxembourg_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/luxembourg/data/luxembourg_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Luxembourg Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/luxembourg/"
+  },
+  {
+   "slug": "madrid",
+   "name": "Madrid",
+   "country": "Spain",
+   "coverage": "broad",
+   "listings": 858,
+   "unit": "listings",
+   "residents": 3497277,
+   "residents_source": "municipal register, 1 January 2026",
+   "card_rate": 2.45,
+   "card_basis_count": 858,
+   "card_basis": "Based on all 858 listings in the city of Madrid; 79 placed at a neighbourhood centre and 15 without a map pin",
+   "region": "europe",
+   "listings_per_10k": 2.45,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 2.1,
+   "map_url": "https://churchmaps.org/madrid/",
+   "facts_url": "https://churchmaps.org/madrid/facts/",
+   "churches_url": "https://churchmaps.org/madrid/churches/",
+   "dataset": {
+    "name": "Madrid Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Municipality of Madrid, Spain",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "madrid_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/madrid/data/madrid_churches.csv"
+     },
+     {
+      "name": "madrid_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/madrid/data/madrid_churches.geojson"
+     },
+     {
+      "name": "madrid_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/madrid/data/madrid_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Madrid Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/madrid/"
+  },
+  {
+   "slug": "manila",
+   "name": "Manila",
+   "country": "Philippines",
+   "coverage": "broad",
+   "listings": 3669,
+   "unit": "listings",
+   "residents": 13484462,
+   "residents_source": "2020 Census",
+   "card_rate": 2.72,
+   "card_basis_count": 3669,
+   "card_basis": "Based on 3,669 churches with a public source: Catholic parishes and other churches; barangay chapels not counted",
+   "region": "asia",
+   "listings_per_10k": 2.72,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 4.0,
+   "map_url": "https://churchmaps.org/manila/",
+   "facts_url": "https://churchmaps.org/manila/facts/",
+   "churches_url": "https://churchmaps.org/manila/churches/",
+   "dataset": {
+    "name": "Manila Churches and Metro Manila Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Metro Manila (National Capital Region), Philippines",
+    "temporal": "2015/2026",
+    "downloads": [
+     {
+      "name": "manila_barangays.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/manila/data/manila_barangays.csv"
+     },
+     {
+      "name": "manila_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/manila/data/manila_churches.csv"
+     },
+     {
+      "name": "manila_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/manila/data/manila_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Manila Churches and Metro Manila Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/manila/"
+  },
+  {
+   "slug": "mexico-city",
+   "name": "Mexico City",
+   "country": "Mexico",
+   "coverage": "partial",
+   "listings": 2519,
+   "unit": "listings",
+   "residents": 9209944,
+   "residents_source": "INEGI census, 2020",
+   "card_rate": 2.74,
+   "card_basis_count": 2519,
+   "card_basis": "Based on 2,519 churches and chapels with a public source in the 16 alcaldías; homes and unsigned meeting places are not listed",
+   "region": "americas",
+   "listings_per_10k": 2.74,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 1.4,
+   "map_url": "https://churchmaps.org/mexico-city/",
+   "facts_url": "https://churchmaps.org/mexico-city/facts/",
+   "churches_url": "https://churchmaps.org/mexico-city/churches/",
+   "dataset": {
+    "name": "Mexico City Churches and Mexico City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Mexico City (Ciudad de México), 16 alcaldías",
+    "temporal": "2010/2026",
+    "downloads": [
+     {
+      "name": "mexico_city_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/mexico-city/data/mexico_city_churches.csv"
+     },
+     {
+      "name": "mexico_city_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/mexico-city/data/mexico_city_churches.geojson"
+     },
+     {
+      "name": "mexico_city_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/mexico-city/data/mexico_city_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Mexico City Churches and Mexico City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/mexico-city/"
+  },
+  {
+   "slug": "milan",
+   "name": "Milan",
+   "country": "Italy",
+   "coverage": "broad",
+   "listings": 314,
+   "unit": "listings",
+   "residents": 1399079,
+   "residents_source": "City of Milan register, 2025",
+   "card_rate": 2.24,
+   "card_basis_count": 314,
+   "card_basis": "Based on 314 churches with a public source in the City of Milan",
+   "region": "europe",
+   "listings_per_10k": 2.24,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 2.0,
+   "map_url": "https://churchmaps.org/milan/",
+   "facts_url": "https://churchmaps.org/milan/facts/",
+   "churches_url": "https://churchmaps.org/milan/churches/",
+   "dataset": {
+    "name": "Milan Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Comune di Milano, Italy",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "milan_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/milan/data/milan_churches.csv"
+     },
+     {
+      "name": "milan_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/milan/data/milan_churches.geojson"
+     },
+     {
+      "name": "milan_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/milan/data/milan_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Milan Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/milan/"
+  },
+  {
+   "slug": "moscow",
+   "name": "Moscow",
+   "country": "Russia",
+   "coverage": "partial",
+   "listings": 855,
+   "unit": "listings",
+   "residents": 13274285,
+   "residents_source": "1 January 2025",
+   "card_rate": 0.64,
+   "card_basis_count": 855,
+   "card_basis": "Based on 855 churches with a public source; many Protestant halls not yet listed",
+   "region": "europe",
+   "listings_per_10k": 0.64,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 28.9,
+   "map_url": "https://churchmaps.org/moscow/",
+   "facts_url": "https://churchmaps.org/moscow/facts/",
+   "churches_url": "https://churchmaps.org/moscow/churches/",
+   "dataset": {
+    "name": "Moscow Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Москва / Moscow",
+    "temporal": "2010/2025",
+    "downloads": [
+     {
+      "name": "moscow_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/moscow/data/moscow_areas.csv"
+     },
+     {
+      "name": "moscow_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/moscow/data/moscow_churches.csv"
+     },
+     {
+      "name": "moscow_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/moscow/data/moscow_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Moscow Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/moscow/"
+  },
+  {
+   "slug": "mumbai",
+   "name": "Mumbai",
+   "country": "India",
+   "coverage": "low",
+   "listings": 126,
+   "unit": "listings",
+   "residents": 12442373,
+   "residents_source": "2011 Census",
+   "card_rate": 0.1,
+   "card_basis_count": 126,
+   "card_basis": "Based on all 126 listings; most Protestant churches not yet listed",
+   "region": "asia",
+   "listings_per_10k": 0.1,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 51.0,
+   "map_url": "https://churchmaps.org/mumbai/",
+   "facts_url": "https://churchmaps.org/mumbai/facts/",
+   "churches_url": "https://churchmaps.org/mumbai/churches/",
+   "dataset": {
+    "name": "Mumbai Churches and Mumbai Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Greater Mumbai (Brihanmumbai Municipal Corporation), Maharashtra, India",
+    "temporal": "2011/2026",
+    "downloads": [
+     {
+      "name": "mumbai_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/mumbai/data/mumbai_churches.csv"
+     },
+     {
+      "name": "mumbai_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/mumbai/data/mumbai_churches.geojson"
+     },
+     {
+      "name": "mumbai_wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/mumbai/data/mumbai_wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Mumbai Churches and Mumbai Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/mumbai/"
+  },
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "country": "Kenya",
+   "coverage": "partial",
+   "listings": 2400,
+   "unit": "listings",
+   "residents": 4397073,
+   "residents_source": "Kenya Population and Housing Census 2019",
+   "card_rate": 5.46,
+   "card_basis_count": 2400,
+   "card_basis": "Based on all 2,400 churches with a public source, 114 without a map pin; many small churches in rented rooms are not listed",
+   "region": "africa",
+   "listings_per_10k": 5.46,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 5.6,
+   "map_url": "https://churchmaps.org/nairobi/",
+   "facts_url": "https://churchmaps.org/nairobi/facts/",
+   "churches_url": "https://churchmaps.org/nairobi/churches/",
+   "dataset": {
+    "name": "Nairobi Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Nairobi City County, Kenya",
+    "temporal": "2019/2026",
+    "downloads": [
+     {
+      "name": "nairobi_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/nairobi/data/nairobi_churches.csv"
+     },
+     {
+      "name": "nairobi_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/nairobi/data/nairobi_churches.geojson"
+     },
+     {
+      "name": "nairobi_wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/nairobi/data/nairobi_wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Nairobi Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/nairobi/"
+  },
+  {
+   "slug": "niamey",
+   "name": "Niamey",
+   "country": "Niger",
+   "coverage": "low",
+   "listings": 23,
+   "unit": "listings",
+   "residents": 1581430,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.15,
+   "card_basis_count": 23,
+   "card_basis": "Based on 23 publicly listed churches, each checked by hand; many more meet in the city",
+   "region": "africa",
+   "listings_per_10k": 0.15,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 72.0,
+   "map_url": "https://churchmaps.org/niamey/",
+   "facts_url": "https://churchmaps.org/niamey/facts/",
+   "churches_url": "https://churchmaps.org/niamey/churches/",
+   "dataset": {
+    "name": "Niamey Churches and Niamey Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Niamey Capital District, Niger",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "niamey_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/niamey/data/niamey_areas.csv"
+     },
+     {
+      "name": "niamey_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/niamey/data/niamey_churches.csv"
+     },
+     {
+      "name": "niamey_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/niamey/data/niamey_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Niamey Churches and Niamey Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/niamey/"
+  },
+  {
+   "slug": "nyc",
+   "name": "New York City",
+   "country": "United States",
+   "coverage": "broad",
+   "listings": 2644,
+   "unit": "listings",
+   "residents": 8804190,
+   "residents_source": "2020 Census",
+   "card_rate": 3.0,
+   "card_basis_count": 2644,
+   "card_basis": "Based on all 2,644 listings, 176 without a map pin",
+   "region": "americas",
+   "listings_per_10k": 3.0,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/nyc/",
+   "facts_url": "https://churchmaps.org/nyc/facts/",
+   "churches_url": null,
+   "dataset": {
+    "name": "New York Churches and New York Data",
+    "version": "1.4",
+    "dateModified": "2026-12-16",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "New York City, New York, United States",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "Churches (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/nyc/data/nyc_churches.csv"
+     },
+     {
+      "name": "Churches (GeoJSON)",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/nyc/data/nyc_churches.geojson"
+     },
+     {
+      "name": "Neighbourhoods (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/nyc/data/nyc_neighbourhoods.csv"
+     },
+     {
+      "name": "Christian schools and seminaries (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/nyc/data/nyc_christian_schools.csv"
+     },
+     {
+      "name": "New housing sites (CSV)",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/nyc/data/nyc_new_housing_sites.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, New York Churches and New York Data, version 1.4 (2026). ChurchMaps. https://churchmaps.org/nyc/"
+  },
+  {
+   "slug": "oslo",
+   "name": "Oslo",
+   "country": "Norway",
+   "coverage": "partial",
+   "listings": 184,
+   "unit": "listings",
+   "residents": 726544,
+   "residents_source": "1 January 2026 (Oslo kommune)",
+   "card_rate": 2.53,
+   "card_basis_count": 184,
+   "card_basis": "Based on 184 churches with a public source; cemetery and institutional chapels left out, some migrant churches in rented rooms and Catholic Mass centres not yet listed",
+   "region": "europe",
+   "listings_per_10k": 2.53,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 18.3,
+   "map_url": "https://churchmaps.org/oslo/",
+   "facts_url": "https://churchmaps.org/oslo/facts/",
+   "churches_url": "https://churchmaps.org/oslo/churches/",
+   "dataset": {
+    "name": "Oslo Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Oslo, Norway",
+    "temporal": "2016/2036",
+    "downloads": [
+     {
+      "name": "oslo_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/oslo/data/oslo_areas.csv"
+     },
+     {
+      "name": "oslo_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/oslo/data/oslo_churches.csv"
+     },
+     {
+      "name": "oslo_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/oslo/data/oslo_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Oslo Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/oslo/"
+  },
+  {
+   "slug": "paris",
+   "name": "Paris",
+   "country": "France",
+   "coverage": "broad",
+   "listings": 1182,
+   "unit": "listings",
+   "residents": 6862396,
+   "residents_source": "2022 Census",
+   "card_rate": 1.72,
+   "card_basis_count": 1182,
+   "card_basis": "Based on all 1,182 listings in Paris and the inner ring; 53 placed at a neighbourhood centre",
+   "region": "europe",
+   "listings_per_10k": 1.72,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 1.7,
+   "map_url": "https://churchmaps.org/paris/",
+   "facts_url": "https://churchmaps.org/paris/facts/",
+   "churches_url": "https://churchmaps.org/paris/churches/",
+   "dataset": {
+    "name": "Paris Churches and Paris Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne",
+    "temporal": "2016/2026",
+    "downloads": [
+     {
+      "name": "paris_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/paris/data/paris_churches.csv"
+     },
+     {
+      "name": "paris_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/paris/data/paris_churches.geojson"
+     },
+     {
+      "name": "paris_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/paris/data/paris_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Paris Churches and Paris Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/paris/"
+  },
+  {
+   "slug": "phnom-penh",
+   "name": "Phnom Penh",
+   "country": "Cambodia",
+   "coverage": "partial",
+   "listings": 157,
+   "unit": "listings",
+   "residents": 2543729,
+   "residents_source": "2024 projection",
+   "card_rate": 0.62,
+   "card_basis_count": 157,
+   "card_basis": "Based on 157 churches with a public listing, checked by hand; many small Khmer churches not yet listed",
+   "region": "asia",
+   "listings_per_10k": 0.62,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 44.0,
+   "map_url": "https://churchmaps.org/phnom-penh/",
+   "facts_url": "https://churchmaps.org/phnom-penh/facts/",
+   "churches_url": "https://churchmaps.org/phnom-penh/churches/",
+   "dataset": {
+    "name": "Phnom Penh Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Phnom Penh, Cambodia",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "phnom_penh_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/phnom-penh/data/phnom_penh_churches.csv"
+     },
+     {
+      "name": "phnom_penh_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/phnom-penh/data/phnom_penh_churches.geojson"
+     },
+     {
+      "name": "phnom_penh_sangkats.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/phnom-penh/data/phnom_penh_sangkats.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Phnom Penh Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/phnom-penh/"
+  },
+  {
+   "slug": "prague",
+   "name": "Prague",
+   "country": "Czechia",
+   "coverage": "partial",
+   "listings": 236,
+   "unit": "listings",
+   "residents": 1397880,
+   "residents_source": "31 December 2024",
+   "card_rate": 1.69,
+   "card_basis_count": 236,
+   "card_basis": "Based on 236 churches with a public source; Catholic churches only where the Archdiocese lists regular services, some free churches in rented halls not yet listed",
+   "region": "europe",
+   "listings_per_10k": 1.69,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 24.4,
+   "map_url": "https://churchmaps.org/prague/",
+   "facts_url": "https://churchmaps.org/prague/facts/",
+   "churches_url": "https://churchmaps.org/prague/churches/",
+   "dataset": {
+    "name": "Prague Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Praha / Prague",
+    "temporal": "2011/2024",
+    "downloads": [
+     {
+      "name": "prague_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/prague/data/prague_areas.csv"
+     },
+     {
+      "name": "prague_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/prague/data/prague_churches.csv"
+     },
+     {
+      "name": "prague_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/prague/data/prague_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Prague Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/prague/"
+  },
+  {
+   "slug": "riyadh",
+   "name": "Riyadh",
+   "country": "Saudi Arabia",
+   "coverage": "public",
+   "listings": 0,
+   "unit": "public church buildings",
+   "residents": 6924566,
+   "residents_source": "2022 Census",
+   "card_rate": 0.0,
+   "card_basis_count": 0,
+   "card_basis": "Based on 0 public church buildings; Saudi Arabia has none",
+   "region": "mena",
+   "listings_per_10k": 0.0,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/riyadh/",
+   "facts_url": "https://churchmaps.org/riyadh/facts/",
+   "churches_url": "https://churchmaps.org/riyadh/churches/",
+   "dataset": {
+    "name": "Riyadh Data and the Nearest Churches",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Riyadh, Saudi Arabia",
+    "temporal": "2022/2026",
+    "downloads": [
+     {
+      "name": "riyadh_districts.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/riyadh/data/riyadh_districts.csv"
+     },
+     {
+      "name": "riyadh_nearest_churches_abroad.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/riyadh/data/riyadh_nearest_churches_abroad.csv"
+     },
+     {
+      "name": "riyadh_nearest_churches_abroad.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/riyadh/data/riyadh_nearest_churches_abroad.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Riyadh Data and the Nearest Churches, version 1.0 (2026). ChurchMaps. https://churchmaps.org/riyadh/"
+  },
+  {
+   "slug": "sanaa",
+   "name": "Sana’a",
+   "country": "Yemen",
+   "coverage": "public",
+   "listings": 0,
+   "unit": "public church buildings",
+   "residents": 3849871,
+   "residents_source": "2025 estimate",
+   "card_rate": 0.0,
+   "card_basis_count": 0,
+   "card_basis": "Based on 0 church buildings open for public worship in the city",
+   "region": "mena",
+   "listings_per_10k": 0.0,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/sanaa/",
+   "facts_url": "https://churchmaps.org/sanaa/facts/",
+   "churches_url": "https://churchmaps.org/sanaa/churches/",
+   "dataset": {
+    "name": "Sana'a Data and the Nearest Churches",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Sana'a, Yemen",
+    "temporal": "2025/2026",
+    "downloads": [
+     {
+      "name": "sanaa_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/sanaa/data/sanaa_areas.csv"
+     },
+     {
+      "name": "sanaa_nearest_churches_abroad.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/sanaa/data/sanaa_nearest_churches_abroad.csv"
+     },
+     {
+      "name": "sanaa_nearest_churches_abroad.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/sanaa/data/sanaa_nearest_churches_abroad.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Sana'a Data and the Nearest Churches, version 1.0 (2026). ChurchMaps. https://churchmaps.org/sanaa/"
+  },
+  {
+   "slug": "santiago",
+   "name": "Santiago",
+   "country": "Chile",
+   "coverage": "partial",
+   "listings": 1832,
+   "unit": "listings",
+   "residents": 6255650,
+   "residents_source": "INE, 2024 census",
+   "card_rate": 2.93,
+   "card_basis_count": 1832,
+   "card_basis": "Based on 1,832 churches with a public source in Gran Santiago; 1,072 of them from online listings only",
+   "region": "americas",
+   "listings_per_10k": 2.93,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 3.2,
+   "map_url": "https://churchmaps.org/santiago/",
+   "facts_url": "https://churchmaps.org/santiago/facts/",
+   "churches_url": "https://churchmaps.org/santiago/churches/",
+   "dataset": {
+    "name": "Santiago Churches and Santiago Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Gran Santiago (Santiago de Chile urban area, INE 2024), 39 comunas",
+    "temporal": "2024/2026",
+    "downloads": [
+     {
+      "name": "santiago_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/santiago/data/santiago_churches.csv"
+     },
+     {
+      "name": "santiago_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/santiago/data/santiago_churches.geojson"
+     },
+     {
+      "name": "santiago_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/santiago/data/santiago_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Santiago Churches and Santiago Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/santiago/"
+  },
+  {
+   "slug": "sao-paulo",
+   "name": "São Paulo",
+   "country": "Brazil",
+   "coverage": "broad",
+   "listings": 21284,
+   "unit": "listings",
+   "residents": 11451999,
+   "residents_source": "2022 Census",
+   "card_rate": 18.59,
+   "card_basis_count": 21284,
+   "card_basis": "Based on 21,284 churches in the 2022 census address list or on open maps, small halls included",
+   "region": "americas",
+   "listings_per_10k": 18.59,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 0.2,
+   "map_url": "https://churchmaps.org/sao-paulo/",
+   "facts_url": "https://churchmaps.org/sao-paulo/facts/",
+   "churches_url": "https://churchmaps.org/sao-paulo/churches/",
+   "dataset": {
+    "name": "São Paulo Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "City (município) of São Paulo, Brazil",
+    "temporal": "2010/2026",
+    "downloads": [
+     {
+      "name": "sao_paulo_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/sao-paulo/data/sao_paulo_churches.csv"
+     },
+     {
+      "name": "sao_paulo_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/sao-paulo/data/sao_paulo_churches.geojson"
+     },
+     {
+      "name": "sao_paulo_districts.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/sao-paulo/data/sao_paulo_districts.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, São Paulo Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/sao-paulo/"
+  },
+  {
+   "slug": "seoul",
+   "name": "Seoul",
+   "country": "South Korea",
+   "coverage": "partial",
+   "listings": 3295,
+   "unit": "listings",
+   "residents": 9550519,
+   "residents_source": "Sep 2026 register",
+   "card_rate": 3.45,
+   "card_basis_count": 3295,
+   "card_basis": "Based on 3,295 listings from a partial directory",
+   "region": "asia",
+   "listings_per_10k": 3.45,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 1.1,
+   "map_url": "https://churchmaps.org/seoul/",
+   "facts_url": "https://churchmaps.org/seoul/facts/",
+   "churches_url": "https://churchmaps.org/seoul/churches/",
+   "dataset": {
+    "name": "Seoul Churches and Seoul Data",
+    "version": "1.0",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Seoul",
+    "temporal": "2021/2026",
+    "downloads": [
+     {
+      "name": "seoul_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/seoul/data/seoul_churches.csv"
+     },
+     {
+      "name": "seoul_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/seoul/data/seoul_churches.geojson"
+     },
+     {
+      "name": "seoul_dongs.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/seoul/data/seoul_dongs.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Seoul Churches and Seoul Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/seoul/"
+  },
+  {
+   "slug": "shenzhen",
+   "name": "Shenzhen",
+   "country": "China",
+   "coverage": "public",
+   "listings": 56,
+   "unit": "public church buildings",
+   "residents": 17494398,
+   "residents_source": "2020 Census",
+   "card_rate": 0.032,
+   "card_basis_count": 56,
+   "card_basis": "Based on 56 public church buildings, not meeting points",
+   "region": "asia",
+   "listings_per_10k": 0.03,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/shenzhen/",
+   "facts_url": "https://churchmaps.org/shenzhen/facts/",
+   "churches_url": null,
+   "dataset": {
+    "name": "Shenzhen public church buildings and subdistrict indicators",
+    "version": null,
+    "dateModified": "2026-12-11",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": null,
+    "temporal": null,
+    "downloads": [
+     {
+      "name": "churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/shenzhen/exports/churches.csv"
+     },
+     {
+      "name": "churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/shenzhen/exports/churches.geojson"
+     },
+     {
+      "name": "units.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/shenzhen/exports/units.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Shenzhen public church buildings and subdistrict indicators (2026). ChurchMaps. https://churchmaps.org/shenzhen/"
+  },
+  {
+   "slug": "singapore",
+   "name": "Singapore",
+   "country": "Singapore",
+   "coverage": "broad",
+   "listings": 587,
+   "unit": "listings",
+   "residents": 4204560,
+   "residents_source": "June 2025",
+   "card_rate": 1.4,
+   "card_basis_count": 587,
+   "card_basis": "Based on all 587 listings, 15 without a map pin",
+   "region": "asia",
+   "listings_per_10k": 1.4,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 21.0,
+   "map_url": "https://churchmaps.org/singapore/",
+   "facts_url": "https://churchmaps.org/singapore/facts/",
+   "churches_url": "https://churchmaps.org/singapore/churches/",
+   "dataset": {
+    "name": "Singapore Churches and Singapore Data",
+    "version": "1.1",
+    "dateModified": "2026-12-22",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Singapore",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "singapore_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/singapore/data/singapore_churches.csv"
+     },
+     {
+      "name": "singapore_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/singapore/data/singapore_churches.geojson"
+     },
+     {
+      "name": "singapore_denomination_evidence.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/singapore/data/singapore_denomination_evidence.csv"
+     },
+     {
+      "name": "singapore_subzones.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/singapore/data/singapore_subzones.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Singapore Churches and Singapore Data, version 1.1 (2026). ChurchMaps. https://churchmaps.org/singapore/"
+  },
+  {
+   "slug": "stockholm",
+   "name": "Stockholm",
+   "country": "Sweden",
+   "coverage": "partial",
+   "listings": 142,
+   "unit": "listings",
+   "residents": 999248,
+   "residents_source": "31 December 2025",
+   "card_rate": 1.42,
+   "card_basis_count": 142,
+   "card_basis": "Based on 142 churches with a public source; cemetery and institutional chapels left out, some free churches in rented rooms not yet listed",
+   "region": "europe",
+   "listings_per_10k": 1.42,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 17.5,
+   "map_url": "https://churchmaps.org/stockholm/",
+   "facts_url": "https://churchmaps.org/stockholm/facts/",
+   "churches_url": "https://churchmaps.org/stockholm/churches/",
+   "dataset": {
+    "name": "Stockholm Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Stockholm",
+    "temporal": "2015/2025",
+    "downloads": [
+     {
+      "name": "stockholm_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/stockholm/data/stockholm_areas.csv"
+     },
+     {
+      "name": "stockholm_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/stockholm/data/stockholm_churches.csv"
+     },
+     {
+      "name": "stockholm_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/stockholm/data/stockholm_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Stockholm Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/stockholm/"
+  },
+  {
+   "slug": "sydney",
+   "name": "Sydney",
+   "country": "Australia",
+   "coverage": "broad",
+   "listings": 1962,
+   "unit": "listings",
+   "residents": 5638830,
+   "residents_source": "June 2025",
+   "card_rate": 3.48,
+   "card_basis_count": 1962,
+   "card_basis": "Based on all 1,962 listings; 468 placed at their suburb centre",
+   "region": "oceania",
+   "listings_per_10k": 3.48,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 30.0,
+   "map_url": "https://churchmaps.org/sydney/",
+   "facts_url": "https://churchmaps.org/sydney/facts/",
+   "churches_url": "https://churchmaps.org/sydney/churches/",
+   "dataset": {
+    "name": "Sydney Churches and Sydney Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Greater Sydney, New South Wales, Australia",
+    "temporal": "2021/2026",
+    "downloads": [
+     {
+      "name": "sydney_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/sydney/data/sydney_churches.csv"
+     },
+     {
+      "name": "sydney_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/sydney/data/sydney_churches.geojson"
+     },
+     {
+      "name": "sydney_local_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/sydney/data/sydney_local_areas.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Sydney Churches and Sydney Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/sydney/"
+  },
+  {
+   "slug": "taipei",
+   "name": "Taipei",
+   "country": "Taiwan",
+   "coverage": "broad",
+   "listings": 1219,
+   "unit": "listings",
+   "residents": 6449758,
+   "residents_source": "Household register, Nov 2026",
+   "card_rate": 1.89,
+   "card_basis_count": 1219,
+   "card_basis": "Based on 1,219 churches with a public source in Taipei City and New Taipei City; Local Church halls left out",
+   "region": "asia",
+   "listings_per_10k": 1.89,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 6.2,
+   "map_url": "https://churchmaps.org/taipei/",
+   "facts_url": "https://churchmaps.org/taipei/facts/",
+   "churches_url": "https://churchmaps.org/taipei/churches/",
+   "dataset": {
+    "name": "Taipei Churches and Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Taipei City and New Taipei City, Taiwan",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "taipei_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/taipei/data/taipei_churches.csv"
+     },
+     {
+      "name": "taipei_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/taipei/data/taipei_churches.geojson"
+     },
+     {
+      "name": "taipei_villages.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/taipei/data/taipei_villages.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Taipei Churches and Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/taipei/"
+  },
+  {
+   "slug": "tehran",
+   "name": "Tehran",
+   "country": "Iran",
+   "coverage": "public",
+   "listings": 17,
+   "unit": "listings",
+   "residents": 9693823,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.018,
+   "card_basis_count": 17,
+   "card_basis": "Based on 17 publicly documented church buildings of recognised churches, each checked by hand",
+   "region": "mena",
+   "listings_per_10k": 0.02,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/tehran/",
+   "facts_url": "https://churchmaps.org/tehran/facts/",
+   "churches_url": "https://churchmaps.org/tehran/churches/",
+   "dataset": {
+    "name": "Tehran Churches and Tehran Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "City of Tehran, Iran",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "tehran_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/tehran/data/tehran_areas.csv"
+     },
+     {
+      "name": "tehran_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/tehran/data/tehran_churches.csv"
+     },
+     {
+      "name": "tehran_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/tehran/data/tehran_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Tehran Churches and Tehran Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/tehran/"
+  },
+  {
+   "slug": "tokyo",
+   "name": "Tokyo",
+   "country": "Japan",
+   "coverage": "partial",
+   "listings": 436,
+   "unit": "listings",
+   "residents": 9796723,
+   "residents_source": "Jan 2026 register",
+   "card_rate": 0.45,
+   "card_basis_count": 436,
+   "card_basis": "Based on 436 listings from a partial directory",
+   "region": "asia",
+   "listings_per_10k": 0.45,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/tokyo/",
+   "facts_url": "https://churchmaps.org/tokyo/facts/",
+   "churches_url": null,
+   "dataset": {
+    "name": "ChurchMaps Tokyo: church listings and ward statistics",
+    "version": null,
+    "dateModified": "2026-12-15",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Tokyo 23 special wards, Japan",
+    "temporal": null,
+    "downloads": [
+     {
+      "name": "tokyo.json",
+      "format": "application/json",
+      "url": "https://churchmaps.org/tokyo/tokyo.json"
+     },
+     {
+      "name": "churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/tokyo/exports/churches.csv"
+     },
+     {
+      "name": "churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/tokyo/exports/churches.geojson"
+     },
+     {
+      "name": "services.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/tokyo/exports/services.csv"
+     },
+     {
+      "name": "wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/tokyo/exports/wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, ChurchMaps Tokyo: church listings and ward statistics (2026). ChurchMaps. https://churchmaps.org/tokyo/"
+  },
+  {
+   "slug": "toronto",
+   "name": "Toronto",
+   "country": "Canada",
+   "coverage": "broad",
+   "listings": 1744,
+   "unit": "listings",
+   "residents": 2794356,
+   "residents_source": "2021 Census",
+   "card_rate": 6.24,
+   "card_basis_count": 1744,
+   "card_basis": "Based on 1,744 registered or mapped churches; 110 without a map pin",
+   "region": "americas",
+   "listings_per_10k": 6.24,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 10.0,
+   "map_url": "https://churchmaps.org/toronto/",
+   "facts_url": "https://churchmaps.org/toronto/facts/",
+   "churches_url": "https://churchmaps.org/toronto/churches/",
+   "dataset": {
+    "name": "Toronto Churches and Toronto Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "City of Toronto, Ontario, Canada",
+    "temporal": "2021/2026",
+    "downloads": [
+     {
+      "name": "toronto_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/toronto/data/toronto_churches.csv"
+     },
+     {
+      "name": "toronto_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/toronto/data/toronto_churches.geojson"
+     },
+     {
+      "name": "toronto_neighbourhoods.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/toronto/data/toronto_neighbourhoods.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Toronto Churches and Toronto Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/toronto/"
+  },
+  {
+   "slug": "tunis",
+   "name": "Tunis",
+   "country": "Tunisia",
+   "coverage": "public",
+   "listings": 8,
+   "unit": "church buildings",
+   "residents": 2995866,
+   "residents_source": "WorldPop 2025 estimate",
+   "card_rate": 0.027,
+   "card_basis_count": 8,
+   "card_basis": "Based on 8 officially open church buildings, each checked by hand",
+   "region": "mena",
+   "listings_per_10k": 0.03,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/tunis/",
+   "facts_url": "https://churchmaps.org/tunis/facts/",
+   "churches_url": "https://churchmaps.org/tunis/churches/",
+   "dataset": {
+    "name": "Tunis Churches and Tunis Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Grand Tunis (governorates of Tunis, Ariana, Ben Arous and La Manouba), Tunisia",
+    "temporal": "2020/2026",
+    "downloads": [
+     {
+      "name": "tunis_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/tunis/data/tunis_areas.csv"
+     },
+     {
+      "name": "tunis_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/tunis/data/tunis_churches.csv"
+     },
+     {
+      "name": "tunis_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/tunis/data/tunis_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Tunis Churches and Tunis Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/tunis/"
+  },
+  {
+   "slug": "vienna",
+   "name": "Vienna",
+   "country": "Austria",
+   "coverage": "broad",
+   "listings": 471,
+   "unit": "listings",
+   "residents": 2040914,
+   "residents_source": "Stadt Wien, 1 Jan 2026",
+   "card_rate": 2.31,
+   "card_basis_count": 471,
+   "card_basis": "Based on 471 churches and chapels with a public source",
+   "region": "europe",
+   "listings_per_10k": 2.31,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 4.6,
+   "map_url": "https://churchmaps.org/vienna/",
+   "facts_url": "https://churchmaps.org/vienna/facts/",
+   "churches_url": "https://churchmaps.org/vienna/churches/",
+   "dataset": {
+    "name": "Vienna Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-24",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Wien / Vienna",
+    "temporal": "2016/2036",
+    "downloads": [
+     {
+      "name": "vienna_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/vienna/data/vienna_areas.csv"
+     },
+     {
+      "name": "vienna_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/vienna/data/vienna_churches.csv"
+     },
+     {
+      "name": "vienna_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/vienna/data/vienna_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Vienna Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/vienna/"
+  },
+  {
+   "slug": "warsaw",
+   "name": "Warsaw",
+   "country": "Poland",
+   "coverage": "partial",
+   "listings": 224,
+   "unit": "listings",
+   "residents": 1866729,
+   "residents_source": "31 December 2025",
+   "card_rate": 1.2,
+   "card_basis_count": 224,
+   "card_basis": "Based on 224 churches with a public source; chapels left out, many Protestant halls not yet listed",
+   "region": "europe",
+   "listings_per_10k": 1.2,
+   "same_basis": true,
+   "comparable": true,
+   "walk_no_church_pct": 18.7,
+   "map_url": "https://churchmaps.org/warsaw/",
+   "facts_url": "https://churchmaps.org/warsaw/facts/",
+   "churches_url": "https://churchmaps.org/warsaw/churches/",
+   "dataset": {
+    "name": "Warsaw Churches and City Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Warszawa / Warsaw",
+    "temporal": "2011/2025",
+    "downloads": [
+     {
+      "name": "warsaw_areas.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/warsaw/data/warsaw_areas.csv"
+     },
+     {
+      "name": "warsaw_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/warsaw/data/warsaw_churches.csv"
+     },
+     {
+      "name": "warsaw_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/warsaw/data/warsaw_churches.geojson"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Warsaw Churches and City Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/warsaw/"
+  },
+  {
+   "slug": "yangon",
+   "name": "Yangon",
+   "country": "Myanmar",
+   "coverage": "public",
+   "listings": 124,
+   "unit": "listings",
+   "residents": 6403809,
+   "residents_source": "2023 projection from the 2014 census",
+   "card_rate": 0.19,
+   "card_basis_count": 124,
+   "card_basis": "Based on 124 churches of established denominations, each checked by hand; most of the city's churches not yet listed",
+   "region": "asia",
+   "listings_per_10k": 0.19,
+   "same_basis": true,
+   "comparable": false,
+   "walk_no_church_pct": null,
+   "map_url": "https://churchmaps.org/yangon/",
+   "facts_url": "https://churchmaps.org/yangon/facts/",
+   "churches_url": "https://churchmaps.org/yangon/churches/",
+   "dataset": {
+    "name": "Yangon Churches and Yangon Data",
+    "version": "1.0",
+    "dateModified": "2026-12-23",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "doi": null,
+    "spatial": "Yangon City (33 townships), Myanmar",
+    "temporal": "2014/2026",
+    "downloads": [
+     {
+      "name": "yangon_churches.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/yangon/data/yangon_churches.csv"
+     },
+     {
+      "name": "yangon_churches.geojson",
+      "format": "application/geo+json",
+      "url": "https://churchmaps.org/yangon/data/yangon_churches.geojson"
+     },
+     {
+      "name": "yangon_wards.csv",
+      "format": "text/csv",
+      "url": "https://churchmaps.org/yangon/data/yangon_wards.csv"
+     }
+    ],
+    "source_code": null
+   },
+   "citation": "Freddy Law, Yangon Churches and Yangon Data, version 1.0 (2026). ChurchMaps. https://churchmaps.org/yangon/"
+  }
+ ]
+}

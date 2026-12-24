@@ -1,0 +1,36 @@
+{
+ "_about": "Datasets for maps served from their own repositories (Freddylaw17/london, Freddylaw17/hk). tools/data_catalog.py cannot read those pages in this repository, so their catalogue entries live here. Copy from the map's own Dataset JSON-LD when it changes. doi only where Zenodo has minted one.",
+ "london": {
+  "name": "5000 London Churches and London Data",
+  "version": "1.0.1",
+  "dateModified": "2026-12-10",
+  "doi": "10.5281/zenodo.25258058",
+  "spatial": "Greater London, United Kingdom",
+  "temporal": "2011/2026",
+  "source_code": "https://github.com/Freddylaw17/london",
+  "facts": "https://churchmaps.org/london/facts/",
+  "churches": null,
+  "downloads": [
+   ["Churches (CSV)", "text/csv", "https://churchmaps.org/london/data/churches.csv"],
+   ["Church points (GeoJSON)", "application/geo+json", "https://churchmaps.org/london/data/churches_points.geojson"],
+   ["Ward indicators (CSV)", "text/csv", "https://churchmaps.org/london/data/wards.csv"],
+   ["Ward boundaries (GeoJSON)", "application/geo+json", "https://churchmaps.org/london/data/ward_boundaries.geojson"]
+  ]
+ },
+ "hk": {
+  "name": "Hong Kong 1500 Churches and Community Data",
+  "version": "1.0.1",
+  "dateModified": "2026-12-09",
+  "doi": "10.5281/zenodo.25258060",
+  "spatial": "Hong Kong",
+  "temporal": "2021/2026",
+  "source_code": "https://github.com/Freddylaw17/hk",
+  "facts": "https://churchmaps.org/hk/facts/",
+  "churches": null,
+  "downloads": [
+   ["Churches (CSV)", "text/csv", "https://churchmaps.org/hk/exports/churches.csv"],
+   ["Churches (GeoJSON)", "application/geo+json", "https://churchmaps.org/hk/exports/churches.geojson"],
+   ["Area indicators (CSV)", "text/csv", "https://churchmaps.org/hk/exports/units.csv"]
+  ]
+ }
+}
