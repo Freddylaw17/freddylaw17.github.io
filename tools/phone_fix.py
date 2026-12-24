@@ -27,6 +27,8 @@ Fixes (phones only, max-width 860px; desktop is pixel-identical):
 14. While the full legend is closed on a phone, a small legend (measure name, colour bar,
     Lowest/Highest) stays on the map, so the area colours are never unexplained. Tapping it
     opens the full legend. It copies the page's own legend, so it is always in the page language.
+15. Reading text is at least 12 px on a phone (list source line, card tag, nearby churches,
+    small print, version badge); map credits 11 px (they were 9 px).
 Usage: python3 phone_fix.py path/to/index.html [...]
 """
 import re, sys
@@ -71,6 +73,9 @@ CSS = r"""<style id="phonefix">
  .pf-mini .pf-mr{display:flex;height:8px;border-radius:3px;overflow:hidden;margin:3px 0 2px}
  .pf-mini .pf-mr i{flex:1}
  .pf-mini .pf-me{display:flex;justify-content:space-between;gap:8px;font-size:12px}
+ /* 15. no reading text under 12 px on a phone (list source line, card tag, nearby churches, small print, version badge, map credits) */
+ #list .rowb .r,#card .tag,#card button small,#card dd small,.title .pv{font-size:12px!important}
+ .leaflet-control-attribution{font-size:11px!important;line-height:1.35}
 }
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>"""
