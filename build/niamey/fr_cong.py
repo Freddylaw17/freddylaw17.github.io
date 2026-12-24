@@ -1,0 +1,31 @@
+# French church data for /niamey/fr/: family names, traditions and notes (names use the French name from churches.py).
+FAMFR={'Catholic':'Catholique','Baptist':'Baptiste','Evangelical (EERN)':'Évangélique (EERN)','Pentecostal':'Pentecôtiste','Seventh-day Adventist':'Adventiste du septième jour','Evangelical (network not confirmed)':'Évangélique (réseau non confirmé)'}
+TFR={'Catholic: Archdiocese of Niamey (cathedral)':'Catholique : archidiocèse de Niamey (cathédrale)','Catholic: Archdiocese of Niamey (parish)':'Catholique : archidiocèse de Niamey (paroisse)',
+ 'Catholic: Archdiocese of Niamey (parish community)':'Catholique : archidiocèse de Niamey (communauté paroissiale)','Evangelical: EERN':'Évangélique : EERN','Baptist':'Baptiste',
+ 'Pentecostal: Assemblies of God of Niger':'Pentecôtiste : Assemblées de Dieu du Niger','Seventh-day Adventist':'Adventiste du septième jour','Pentecostal: Deeper Life Bible Church':'Pentecôtiste : Deeper Life Bible Church (Vie Profonde)',
+ 'Pentecostal: Redeemed Christian Church of God':'Pentecôtiste : Redeemed Christian Church of God','Evangelical: network not confirmed':'Évangélique : réseau non confirmé'}
+NFR={
+'NIA01':'Cathédrale de l’archidiocèse de Niamey, près du Plateau et du centre-ville ; construite au début des années 1960.',
+'NIA02':'Église paroissiale du quartier Garbado, à l’est du centre. Nommée sur le site de l’archidiocèse.',
+'NIA03':'Paroisse de Bobiel, au nord-ouest de la ville ; la communauté a commencé autour d’une chapelle et d’un centre de santé et a une messe le dimanche (site de l’archidiocèse).',
+'NIA04':'Église paroissiale de Yantala, au nord-ouest du centre. Nommée sur le site de l’archidiocèse.',
+'NIA05':'Paroisse de la rive droite du Niger, à Harobanda (Niamey V). Placée d’après la carte de GCatholic.',
+'NIA06':'Paroisse de Banifandou, au nord du centre. Placée d’après la carte de GCatholic.',
+'NIA07':'Paroisse du quartier Aéroport, fondée en 2005 (20e anniversaire en 2025, site de l’archidiocèse). Le bâtiment n’est pas sur les cartes ouvertes : le point est le milieu du quartier, précis à environ 1 km.',
+'NIA08':'Jeune paroisse de Saga, au sud-est de la ville (site de l’archidiocèse). Le bâtiment n’est pas sur les cartes ouvertes : le point est le milieu de Saga, précis à environ 1 km.',
+'NIA09':'Communauté catholique du Village de la Francophonie, au nord, fondée en 2013 (site de l’archidiocèse). Le bâtiment n’est pas sur les cartes ouvertes : le point est le milieu du quartier, précis à environ 1 km.',
+'NIA10':'Église de l’EERN, la plus grande Église protestante du Niger, à Boukoki. L’église EERN de Boukoki 2 a été endommagée lors des émeutes de janvier 2015 puis reconstruite.',
+'NIA11':'Lieu de culte baptiste au centre-ville, tel que nommé sur OpenStreetMap.',
+'NIA12':'Église baptiste de la rive droite (Niamey V), telle que nommée sur OpenStreetMap.',
+'NIA13':'Église baptiste de Goudel, à l’ouest du centre, telle que nommée sur OpenStreetMap.',
+'NIA14':'Église des Assemblées de Dieu du Niger dans le quartier Kombo, telle que nommée sur OpenStreetMap.',
+'NIA15':'Église adventiste près du centre, telle que nommée sur OpenStreetMap.',
+'NIA16':'« Vie Profonde » est le nom français de la Deeper Life Bible Church, Église de sainteté pentecôtiste fondée au Nigeria. Telle que nommée sur OpenStreetMap.',
+'NIA17':'Nom français de la Redeemed Christian Church of God, Église pentecôtiste fondée au Nigeria. Telle que nommée sur OpenStreetMap.',
+'NIA18':'Lieu de culte au nord du centre, tel que nommé sur OpenStreetMap. Sa famille d’églises n’a pas pu être confirmée.',
+'NIA19':'Église évangélique de Saga, telle que nommée sur OpenStreetMap. Sa famille d’églises n’a pas pu être confirmée.',
+'NIA20':'Église de la rive droite (Niamey V), telle que nommée sur OpenStreetMap. Sa famille d’églises n’a pas pu être confirmée.',
+'NIA21':'Église de l’ouest de la ville, telle que nommée sur OpenStreetMap (le nom est en zarma). Sa famille d’églises n’a pas pu être confirmée.',
+'NIA22':'Église de la rive droite (Niamey V), telle que nommée sur OpenStreetMap. Sa famille d’églises n’a pas pu être confirmée.',
+'NIA23':'Lieu de culte évangélique au nord-ouest, tel que nommé sur OpenStreetMap. Sa famille d’églises n’a pas pu être confirmée.',
+}

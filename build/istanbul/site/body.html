@@ -1,0 +1,76 @@
+<body>
+<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>⟦Istanbul Churches and Istanbul Data‖İstanbul Kiliseleri ve İstanbul Verileri⟧</h1><p>⟦A free, open map of __N__ churches in Istanbul with a public source: Greek, Russian, Bulgarian and Romanian Orthodox, Armenian, Syriac and Coptic, Catholic, Anglican and Protestant. Colours show Istanbul’s 963 neighbourhoods by residents, growth and distance to the nearest church.‖İstanbul’da kamuya açık bir kaynağı olan __N__ kilisenin ücretsiz, açık haritası: Rum, Rus, Bulgar ve Romen Ortodoks; Ermeni, Süryani ve Kıpti; Katolik, Anglikan ve Protestan. Renkler İstanbul’un 963 mahallesini nüfusa, büyümeye ve en yakın kiliseye uzaklığa göre gösterir.⟧</p><p>⟦It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.‖Boşlukları belirtilmiş, kaynaklı bir rehberdir; sayım değildir. Etkileşimli harita JavaScript gerektirir.⟧</p><p><a href="/london/">⟦London church map‖Londra kilise haritası⟧</a> · <a href="/">Church Maps</a> · ⟦Made by Freddy Law.‖Hazırlayan: Freddy Law.⟧</p></div></noscript>
+<div class="shell" id="shell">
+<header class="topbar">
+  <div class="brand"><h1 class="title">⟦Istanbul Churches and <em>Istanbul Data</em>‖İstanbul Kiliseleri ve <em>İstanbul Verileri</em>⟧ <span class="pv">⟦Version‖Sürüm⟧ 1.0</span></h1>
+  <div class="byline">⟦Made by‖Hazırlayan⟧ <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · ⟦a sourced directory with stated gaps · 22 December 2026‖boşlukları belirtilmiş kaynaklı bir rehber · 22 Aralık 2026⟧</div></div>
+  <div class="uxhdr">
+    <nav class="views" aria-label="⟦View‖Görünüm⟧">
+      <button data-v="map" aria-pressed="true">⟦Map‖Harita⟧</button><button data-v="find" aria-pressed="false">⟦Findings‖Bulgular⟧</button>
+      <button data-v="table" aria-pressed="false">⟦Compare<span class="lg"> table</span>‖Tablo⟧</button><button data-v="about" aria-pressed="false">⟦Method<span class="lg"> and sources</span>‖Yöntem<span class="lg"> ve kaynaklar</span>⟧</button>
+    </nav>
+    ⟦<a class="uxcopy" href="tr/" lang="tr" hreflang="tr" title="Türkçe’ye geç" aria-label="Türkçe’ye geç" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash" style="text-decoration:none">🌐 Türkçe</a>‖<a class="uxcopy" href="../" lang="en" hreflang="en" title="Switch to English" aria-label="Switch to English" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash" style="text-decoration:none">🌐 English</a>⟧ <button type="button" class="uxcopy" id="uxcopy">⟦Copy link‖Bağlantıyı kopyala⟧</button>
+  </div>
+</header>
+<div class="notice" role="note">⟦<b>A sourced directory, not a census.</b> <span id="ntot"></span> churches with a public source are shown. Most stand in the old city, Pera, the Bosphorus villages, Kadıköy and the Islands; <span id="nd"></span> of Istanbul’s 39 districts have none on this map. Turkey’s population register records no religion, so no figures on Christians are shown.‖<b>Kaynaklı bir rehber, sayım değil.</b> Kamuya açık bir kaynağı olan <span id="ntot"></span> kilise gösteriliyor. Çoğu tarihî yarımadada, Pera’da, Boğaz köylerinde, Kadıköy’de ve Adalar’da; İstanbul’un 39 ilçesinden <span id="nd"></span> tanesinde bu haritada kilise yok. Nüfus kayıtları dini kaydetmediği için Hristiyanlarla ilgili veri gösterilmez.⟧</div>
+
+<div class="app" id="app">
+  <aside class="side" id="side">
+    <div class="uxtabs" role="group" aria-label="⟦Side panel‖Yan panel⟧"><button class="uxtab" data-p="c" aria-pressed="true">⟦Churches‖Kiliseler⟧</button><button class="uxtab" data-p="w" aria-pressed="false">⟦Areas‖Alanlar⟧</button><button class="uxtab" data-p="x" aria-pressed="false">⟦Layers‖Katmanlar⟧</button></div>
+
+    <div class="pane" id="pane-c">
+      <div class="pad">
+        <h2 id="abouthead"></h2>
+        <div class="fgrid" style="grid-template-columns:1fr 1fr"><div><label class="lbl" for="fd">⟦Family‖Aile⟧</label><select id="fd"></select></div><div><label class="lbl" for="ft">⟦Kind‖Tür⟧</label><select id="ft"><option value="">⟦Any‖Tümü⟧</option><option value="d">⟦Church building‖Kilise binası⟧</option><option value="s">⟦Congregation in rented or shared premises‖Kiralık ya da paylaşılan mekânda cemaat⟧</option></select></div></div>
+        <div class="fgrid">
+          <div><label class="lbl" for="fb">⟦District‖İlçe⟧</label><select id="fb"></select></div>
+          <div><label class="lbl" for="fl">⟦Tradition‖Gelenek⟧</label><select id="fl"></select></div>
+          <div><label class="lbl" for="fp">⟦Placed‖Konum⟧</label><select id="fp"><option value="">⟦Any‖Tümü⟧</option><option value="osm">⟦At the church building‖Kilise binasında⟧</option><option value="listed">⟦At the directory’s map point‖Rehberin harita noktasında⟧</option><option value="approx">⟦Approximate (neighbourhood middle)‖Yaklaşık (mahalle ortası)⟧</option><option value="none">⟦Not placed‖Yerleştirilmedi⟧</option></select></div>
+        </div>
+      </div>
+      <div class="findbox"><input class="search" id="q" type="search" autocomplete="off" placeholder="⟦Church, tradition or place‖Kilise, gelenek ya da yer⟧" aria-label="⟦Find a church‖Kilise bul⟧"></div>
+      <div class="listhead"><span class="count" id="count" role="status" aria-live="polite"></span>
+        <button class="xbtn" id="xcopy" title="⟦Copy the churches in this list to paste into a spreadsheet‖Bu listedeki kiliseleri tabloya yapıştırmak için kopyalayın⟧">⟦Copy list‖Listeyi kopyala⟧</button><button class="xbtn" id="xcsv" title="⟦Download the churches in this list as a CSV file‖Bu listedeki kiliseleri CSV dosyası olarak indirin⟧">CSV</button>
+        <select id="sort" aria-label="⟦Sort list‖Listeyi sırala⟧"><option value="n">⟦Sort: name‖Sırala: ad⟧</option><option value="b">⟦Sort: district‖Sırala: ilçe⟧</option><option value="nt">⟦Sort: neighbourhood‖Sırala: mahalle⟧</option><option value="g">⟦Sort: family‖Sırala: aile⟧</option></select>
+        <span class="listkey">⟦On each row: the church, its tradition and neighbourhood, and whether it is a church building or a congregation meeting in rented or shared premises. There is no ranking: attendance and accounts are not published.‖Her satırda: kilise, geleneği ve mahallesi; kilise binası mı yoksa kiralık ya da paylaşılan mekânda toplanan bir cemaat mi olduğu. Sıralama yoktur: katılım ve mali bilgiler yayımlanmaz.⟧</span></div>
+      <div class="list" id="list" role="list"></div>
+    </div>
+
+    <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
+      <h2>⟦Istanbul data: colour the neighbourhoods‖İstanbul verileri: mahalleleri renklendirin⟧</h2>
+      <div class="fld"><label class="lbl" for="wm">⟦Colour the neighbourhoods by‖Mahalleleri şuna göre renklendir⟧</label><select id="wm"></select><div class="hint" id="wmnote"></div></div>
+      <div class="fld"><label class="lbl" for="wm2">⟦Compare with a second measure (optional)‖İkinci bir ölçüyle karşılaştır (isteğe bağlı)⟧</label><select id="wm2"></select><div class="hint">⟦Outlines the neighbourhoods in the highest quarter on both measures, and shows how closely the two go together.‖Her iki ölçüde de en yüksek çeyrekteki mahalleleri çerçeveler ve ikisinin ne kadar birlikte hareket ettiğini gösterir.⟧</div></div>
+      <div class="fld"><label class="lbl" for="wsch">⟦Colour scale‖Renk ölçeği⟧</label><select id="wsch"><option value="cb">⟦Colour-blind friendly: dark red (highest) to pale yellow‖Renk körlüğüne uygun: koyu kırmızı (en yüksek) ile açık sarı⟧</option><option value="mono">⟦One colour, light to dark‖Tek renk, açıktan koyuya⟧</option></select></div>
+      <div class="fld"><label class="lbl" for="wunit">⟦Show figures for‖Değerleri göster⟧</label><select id="wunit"><option value="nta">⟦Neighbourhoods (mahalle)‖Mahalleler⟧</option><option value="bor">⟦39 districts (residents-weighted)‖39 ilçe (nüfusa göre ağırlıklı)⟧</option></select></div>
+      <div class="fld"><label class="lbl" for="wpts">⟦Church points‖Kilise noktaları⟧</label><select id="wpts"><option value="auto">⟦Automatic: shown when zoomed in‖Otomatik: yakınlaşınca gösterilir⟧</option><option value="all">⟦Always show‖Her zaman göster⟧</option><option value="none">⟦Hide church points‖Kilise noktalarını gizle⟧</option></select></div>
+      <div class="fld"><label class="lbl" for="wdot">⟦Church dot style‖Kilise noktası biçimi⟧</label><select id="wdot"><option value="auto">⟦Automatic: small dark dots when areas are coloured‖Otomatik: alanlar renkliyken küçük koyu noktalar⟧</option><option value="colour">⟦Coloured by family‖Aileye göre renkli⟧</option><option value="dark">⟦Small dark dots‖Küçük koyu noktalar⟧</option></select></div>
+      <label class="chk"><input type="checkbox" id="wcc"> <span>⟦Outline the <span id="ncc"></span> neighbourhoods that stay in the top fifth of the distance gap under every variant tried‖Denenen her varyantta uzaklık açığının en üst beşte birinde kalan <span id="ncc"></span> mahalleyi çerçevele⟧</span></label><div class="hint">⟦Point at a neighbourhood to see its name. Tap it for its numbers. Turkey publishes no small-area figures on religion or income, so the London Church Presence Gap Index cannot be built here. The distance gap has two parts with equal weight: residents, and distance to the nearest church.‖Adını görmek için bir mahallenin üzerine gelin; verileri için dokunun. Türkiye küçük alanlar için din ya da gelir verisi yayımlamadığından Londra’daki Kilise Varlığı Açığı Endeksi burada kurulamaz. Uzaklık açığının eşit ağırlıklı iki bileşeni vardır: nüfus ve en yakın kiliseye uzaklık.⟧ <a href="#" data-go="about">⟦How the data is built‖Veriler nasıl oluşturuldu⟧</a></div>
+    </div></div>
+
+    <div class="pane" id="pane-x" hidden><div class="pad" style="overflow:auto">
+      <h2>⟦Map layers‖Harita katmanları⟧</h2>
+      <div class="fld"><label class="lbl" for="xbase">⟦Base map‖Altlık harita⟧</label><select id="xbase"><option value="plain">⟦Plain‖Sade⟧</option><option value="sat">⟦Satellite photo‖Uydu görüntüsü⟧</option></select><div class="hint">⟦Satellite: Esri World Imagery (Maxar, Earthstar Geographics). Neighbourhood colours turn half see-through.‖Uydu: Esri World Imagery (Maxar, Earthstar Geographics). Mahalle renkleri yarı saydam olur.⟧</div></div>
+      <label class="chk"><input type="checkbox" id="xbor" checked> ⟦District outlines‖İlçe sınırları⟧</label>
+      <label class="chk"><input type="checkbox" id="xlab" checked> ⟦District names (when zoomed in)‖İlçe adları (yakınlaşınca)⟧</label>
+      <label class="chk"><input type="checkbox" id="xnp"> ⟦Fade neighbourhoods with few or no residents‖Nüfusu olmayan ya da az olan mahalleleri soluklaştır⟧</label>
+      <h2 style="margin-top:16px">⟦Transport‖Ulaşım⟧</h2>
+      <label class="chk"><input type="checkbox" id="xsub"> ⟦Metro, tram, funicular and Marmaray lines‖Metro, tramvay, füniküler ve Marmaray hatları⟧</label>
+      <div class="fld"><label class="lbl" for="xst">⟦Stations and piers‖İstasyonlar ve iskeleler⟧</label><select id="xst"><option value="none">⟦Hide‖Gizle⟧</option><option value="all"></option><option value="ada"></option><option value="fer"></option></select></div>
+      <div class="hint">⟦Point at a station or pier for its name. Lines and stops: OpenStreetMap. Many churches on the Bosphorus and the Islands are easiest to reach by ferry.‖Adını görmek için bir istasyonun ya da iskelenin üzerine gelin. Hatlar ve duraklar: OpenStreetMap. Boğaz’daki ve Adalar’daki birçok kiliseye en kolay vapurla ulaşılır.⟧</div>
+    </div></div>
+  </aside>
+
+  <main class="main" id="mainmap">
+    <div id="map" aria-label="⟦Map of Istanbul neighbourhoods and churches‖İstanbul mahalleleri ve kiliseleri haritası⟧"></div>
+    <div class="zoomhint" id="zoomhint" hidden>⟦Zoom in to see church points‖Kilise noktalarını görmek için yakınlaşın⟧ <button id="shownow">⟦Show them now‖Şimdi göster⟧</button></div>
+    <button type="button" class="sidetog" id="sidetog" aria-expanded="true">⟦◀ Hide panel‖◀ Paneli gizle⟧</button>
+    <div class="wlegend" id="wlegend"></div>
+    <div class="mapbtns"><button class="pill" id="blegend">⟦Hide legend ▾‖Lejantı gizle ▾⟧</button><button class="pill" id="bpts"></button><button class="pill" id="bexp" title="⟦Download the map as it is shown now, as a PNG image. The satellite photo is not included.‖Haritayı şu anki haliyle PNG olarak indirin. Uydu görüntüsü dahil değildir.⟧">⟦Export image‖Görüntü indir⟧</button></div>
+    <div class="card" id="card" hidden tabindex="-1" role="region" aria-label="⟦Details of the selected church or neighbourhood‖Seçilen kilise ya da mahallenin ayrıntıları⟧"></div>
+  </main>
+</div>
+
+<section class="view" id="view-find" hidden><div class="view-in" id="findIn"></div></section>
+<section class="view" id="view-table" hidden><div class="view-in" style="max-width:1200px"><div class="tbar"><b id="tcount"></b><button class="xbtn" id="tcsv">CSV</button><span class="hint" style="margin:0">⟦Search and filters from the map apply here too. Tap a column heading to sort, or a row to open the church.‖Haritadaki arama ve filtreler burada da geçerlidir. Sıralamak için sütun başlığına, kiliseyi açmak için satıra dokunun.⟧</span></div><div class="tscroll"><table id="tbl"></table></div></div></section>
+<section class="view" id="view-about" hidden><div class="view-in" id="aboutIn"></div></section>
+</div>

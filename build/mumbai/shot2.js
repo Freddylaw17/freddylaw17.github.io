@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1400,height:900}});
+const errs=[];p.on('pageerror',e=>errs.push('PAGEERR '+e.message));p.on('console',m=>{if(m.type()=='error')errs.push(m.text())});
+await p.goto('http://localhost:8765/mumbai/#c=p-stpaul',{waitUntil:'networkidle'});await p.waitForTimeout(1500);
+console.log('CARD',(await p.$eval('#card',e=>e.innerText)).slice(0,1500));await p.screenshot({path:'/tmp/mum/s_card.png'});
+await p.goto('http://localhost:8765/mumbai/#m=slum&ly=sa',{waitUntil:'networkidle'});await p.waitForTimeout(1500);
+await p.evaluate(()=>{const n=NT.find(x=>x.id=='39');});
+const box=await p.$eval('#map',e=>{const r=e.getBoundingClientRect();return [r.x,r.y,r.width,r.height]});
+await p.mouse.click(box[0]+box[2]*0.62,box[1]+box[3]*0.55);await p.waitForTimeout(900);
+console.log('AREA',(await p.$eval('#card',e=>e.innerText)).slice(0,1500));await p.screenshot({path:'/tmp/mum/s_area.png'});
+await p.click('button[data-v="table"]');await p.waitForTimeout(400);
+await p.click('button[data-v="about"]');await p.waitForTimeout(400);await p.screenshot({path:'/tmp/mum/s_about.png'});
+console.log('ERRS',errs);await b.close()})();

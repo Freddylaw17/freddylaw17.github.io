@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path');
+const ROOT='/home/user/site';
+const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(ROOT,p);if(!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':p.endsWith('.html')?'text/html; charset=utf-8':p.endsWith('.js')?'text/javascript':'application/octet-stream'});fs.createReadStream(f).pipe(r)});
+srv.listen(8765,async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1366,height:860}});const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()=='error')errs.push('console '+m.text())});
+ await p.goto('http://localhost:8765/'+(process.argv[2]||'bangkok/'),{waitUntil:'load'});await p.waitForTimeout(3000);
+ console.log('load errs',errs);await p.screenshot({path:'/tmp/bkk/shot1.png'});
+ await p.evaluate(()=>{const s=document.querySelector('#wm');s.value='gap';s.dispatchEvent(new Event('change',{bubbles:true}))});await p.waitForTimeout(800);await p.screenshot({path:'/tmp/bkk/shot2.png'});
+ await p.evaluate(()=>openCong(D.cong.find(c=>c.dn),true));await p.waitForTimeout(800);await p.screenshot({path:'/tmp/bkk/shot3.png'});
+ const t=await p.evaluate(()=>{const b=[...document.querySelectorAll('[data-go="find"],[data-go="findings"]')];return b.length});
+ console.log('errs',errs);await b.close();srv.close()});

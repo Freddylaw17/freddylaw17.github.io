@@ -88,6 +88,29 @@ areas nearby, and one `<city>/areas/` index per city; plus the `area_pages` bloc
 (in the same workflow) fails if a page is missing, left over, thin (under 150 words), stale against its map,
 or breaks the title, description, canonical, markup or privacy rules.
 
+## Rebuilding the figures (rule set 24 Dec 2026)
+
+Every map's own build scripts are kept under `build/<city>/` (copied 24 Dec 2026 from the working folders the maps were built in). They show exactly how each figure was made, but they read raw downloads (street networks, population grids, census tables) that were not kept, so they do not run on their own. `build/README.md` says what each one needs.
+
+`tools/rebuild/` rebuilds the walking-access measure and the Gap Index from open, pinned inputs that anyone can fetch again:
+
+- `python3 tools/rebuild/access.py <city> --ref <git version>`: residents per church within a 15-minute walk (1,200 m, two-step floating catchment, as in the original builds) on the Overture Maps street and path network (release in the script) with WorldPop 2020 residents scaled to each area's population, once with the current church list and once with the list at `--ref`.
+- `python3 tools/rebuild/compare.py <city> <access.json>`: rebuild-consistency check against the live figures (rank agreement of residents per church and of the share beyond a walk).
+- `python3 tools/rebuild/apply.py <city> <access.json>`: carries the effect of changed listings into the page: residents per church × (rebuilt now ÷ rebuilt before), share beyond a walk + (now − before); areas no changed church can reach keep their figures exactly. Then the Gap Index is recomputed with the same 1,000 seeded weightings (score, rank, rank range, stable top-fifth mark); edits every language page that carries its own data.
+- `python3 tools/rebuild/gap.py <city>`: rebuilds the Gap Index from the page's own figures and compares it with the published one.
+
+After `apply.py`, run `node tools/seo_pages.js <city>`, `node tools/area_pages.js <city>` and `python3 tools/home_build.py`. The robustness tables in each map's method notes (other walk limits, other need measures) are from the original builds and are not recomputed.
+
+First use (24 Dec 2026), the 14 maps that lost listings in the accuracy check: rank agreement of rebuilt with published residents per church was 0.91 (Lima) to 0.999 (São Paulo), 0.96 median; the Gap Index rebuilt from the page matched the published scores, ranks and stable areas exactly in Manila, Lagos and Toronto. The result in `audits/2026-12-24-rebuild.json`.
+
+## Accessibility (rule set 24 Dec 2026)
+
+`tests/a11y_check.js` (every pull request, `.github/workflows/check-a11y.yml`) opens every map on the home page and each language version at laptop and phone size and fails on any WCAG 2.0/2.1/2.2 A or AA violation found by axe-core. `tools/a11y_fix.py` holds the fixes for what it found on 24 Dec 2026 (church list roles on all template maps, Seoul language link names, Shenzhen tab contrast, legend target size and map label focus). When a map is added or rebuilt, run `python3 tools/a11y_fix.py <city>/index.html <city>/<lang>/index.html`, then `node tests/a11y_check.js <city>`.
+
+## Link check (rule set 24 Dec 2026)
+
+`tools/link_check.py` visits one address per church website on every map and sorts the hosts into ok, error, unreachable and suspect (casino, betting, adult or domain-for-sale pages, or redirects to a parking host). `.github/workflows/link-check.yml` runs it on the 1st of each month and commits the report to `audits/links/YYYY-MM.csv`. Nothing on the maps changes on its own: each suspect host is looked at, real ones go into `tools/bad_websites.tsv` with what the page showed, and `python3 tools/clear_websites.py` takes the links off; aim to clear new lapsed domains within 7 days of the report.
+
 ## Accuracy checks (rule set 24 Dec 2026)
 
 Every map lists Christian congregations only, from sources it names. Three tools keep it that way:

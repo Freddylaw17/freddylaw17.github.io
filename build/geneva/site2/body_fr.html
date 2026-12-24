@@ -1,0 +1,80 @@
+<body>
+<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Églises et données du Grand Genève</h1><p>Une carte libre et gratuite de 350 églises ayant une source publique dans le Grand Genève, l’agglomération transfrontalière : le canton de Genève, le district de Nyon (Vaud) et le Genevois français dans l’Ain et la Haute-Savoie. 124 sont listées dans un annuaire ou un registre d’églises (Église catholique romaine à Genève, Réseau évangélique suisse, Sirene de l’INSEE, sites des églises) et 226 viennent d’OpenStreetMap seulement, dans 224 communes et secteurs de la Ville de Genève. Les couleurs montrent les habitants, le besoin, la croissance, l’accès à pied aux églises et un indice d’écart de présence d’églises.</p><p>C’est un répertoire sourcé aux lacunes déclarées, pas un recensement. La carte interactive nécessite JavaScript. <a href="/geneva/" hreflang="en" lang="en">English version</a></p><p>Voir aussi : <a href="/london/">carte des églises de Londres</a> · <a href="/">accueil Church Maps</a>. Réalisé par Freddy Law.</p></div></noscript>
+<div class="shell" id="shell">
+<header class="topbar">
+  <div class="brand"><h1 class="title">Églises et <em>données du Grand Genève</em> <span class="pv">Version 1.0</span></h1>
+  <div class="byline">Réalisé par <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · Genève, Nyon et Genevois français · un répertoire sourcé aux lacunes déclarées · 22 décembre 2026</div></div>
+  <div class="uxhdr">
+    <nav class="views" aria-label="Affichage">
+      <button data-v="map" aria-pressed="true">Carte</button><button data-v="find" aria-pressed="false">Constats</button>
+      <button data-v="table" aria-pressed="false">Tableau<span class="lg"> comparatif</span></button><button data-v="about" aria-pressed="false">Méthode<span class="lg"> et sources</span></button>
+    </nav>
+    <a class="uxcopy langsw" id="langsw" href="/geneva/" hreflang="en" lang="en" title="English version (same view)">English</a><button type="button" class="uxcopy" id="uxcopy">Copier le lien</button>
+  </div>
+</header>
+<div class="notice" role="note"><b>Un répertoire sourcé, pas un recensement.</b> <span id="ntot"></span> églises sont affichées : <span id="nd"></span> listées dans un annuaire ou un registre d’églises et <span id="ns"></span> issues d’OpenStreetMap seulement. Beaucoup d’églises se réunissent dans des salles louées, des boutiques ou des bureaux sous un autre nom. Peu de points dans une zone signifie « non recensé », pas « aucune église ». Ni la Suisse ni la France ne publient la religion par commune : aucun chiffre religieux n’est affiché.</div>
+
+<div class="app" id="app">
+  <aside class="side" id="side">
+    <div class="uxtabs" role="group" aria-label="Panneau latéral"><button class="uxtab" data-p="c" aria-pressed="true">Églises</button><button class="uxtab" data-p="w" aria-pressed="false">Zones</button><button class="uxtab" data-p="x" aria-pressed="false">Couches</button></div>
+
+    <div class="pane" id="pane-c">
+      <div class="pad">
+        <h2 id="abouthead"></h2>
+        <div class="fgrid" style="grid-template-columns:1fr 1fr"><div><label class="lbl" for="fd">Famille</label><select id="fd"></select></div><div><label class="lbl" for="ft">Source</label><select id="ft"><option value="">Toutes</option><option value="d">Annuaire ou registre</option><option value="s">OpenStreetMap seulement</option></select></div></div>
+        <div class="fgrid">
+          <div><label class="lbl" for="fb">Regroupement</label><select id="fb"></select></div>
+          <div><label class="lbl" for="fl">Langue ou communauté</label><select id="fl"></select></div>
+          <div><label class="lbl" for="fp">Position</label><select id="fp"><option value="">Toutes</option><option value="building">Au bâtiment de l’église</option><option value="address">À l’adresse de l’annuaire ou du registre</option><option value="area">Centre de la commune (pas d’adresse publique)</option></select></div>
+        </div>
+      </div>
+      <div class="findbox"><input class="search" id="q" type="search" autocomplete="off" placeholder="Église ou lieu" aria-label="Trouver une église"></div>
+      <div class="listhead"><span class="count" id="count" role="status" aria-live="polite"></span>
+        <button class="xbtn" id="xcopy" title="Copier les églises de cette liste pour les coller dans un tableur">Copier la liste</button><button class="xbtn" id="xcsv" title="Télécharger les églises de cette liste en fichier CSV">CSV</button>
+        <select id="sort" aria-label="Trier la liste"><option value="n">Tri : nom</option><option value="b">Tri : regroupement</option><option value="nt">Tri : commune ou secteur</option><option value="g">Tri : famille</option></select>
+        <span class="listkey">Sur chaque ligne : l’église, sa famille et sa commune, et sa source (un annuaire ou registre, ou OpenStreetMap seulement). Il n’y a pas de classement : fréquentation et comptes ne sont pas publiés.</span></div>
+      <div class="list" id="list" role="list"></div>
+    </div>
+
+    <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
+      <h2>Données du Grand Genève : colorer les zones</h2>
+      <div class="fld"><label class="lbl" for="wm">Colorer les 224 communes et secteurs selon</label><select id="wm"></select><div class="hint" id="wmnote"></div></div>
+      <div class="fld"><label class="lbl" for="wm2">Comparer avec une seconde mesure (facultatif)</label><select id="wm2"></select><div class="hint">Entoure les zones dans le quart le plus élevé pour les deux mesures, et montre à quel point elles vont ensemble.</div></div>
+      <div class="fld"><label class="lbl" for="wsch">Échelle de couleurs</label><select id="wsch"><option value="cb">Adaptée au daltonisme : rouge foncé (plus haut) à jaune pâle</option><option value="mono">Une couleur, du clair au foncé</option></select></div>
+      <div class="fld"><label class="lbl" for="wunit">Afficher les chiffres par</label><select id="wunit"><option value="nta">224 communes et secteurs de la Ville de Genève</option><option value="bor">11 regroupements : Ville de Genève, autres communes genevoises, district de Nyon et 8 intercommunalités françaises (pondérés par les habitants)</option></select></div>
+      <div class="fld"><label class="lbl" for="wpts">Points des églises</label><select id="wpts"><option value="auto">Automatique : affichés en zoom rapproché</option><option value="all">Toujours afficher</option><option value="none">Masquer les points des églises</option></select></div>
+      <div class="fld"><label class="lbl" for="wdot">Style des points</label><select id="wdot"><option value="auto">Automatique : petits points foncés quand les zones sont colorées</option><option value="colour">Couleur selon la famille</option><option value="dark">Petits points foncés</option></select></div>
+      <label class="chk"><input type="checkbox" id="wcc"> <span>Entourer les <span id="ncc"></span> zones qui restent dans le premier cinquième de l’indice d’écart sous presque toutes les pondérations</span></label><div class="hint">Survolez une zone pour voir son nom. Touchez-la pour ses chiffres. L’indice d’écart de présence d’églises suit la carte de Londres avec trois composantes de même poids (besoin, habitants par église à 15 minutes à pied, croissance) ; aucun des deux pays ne publie la religion par commune, la composante londonienne « non chrétiens » est donc omise. <a href="#" data-go="about">Comment les données sont construites</a></div>
+    </div></div>
+
+    <div class="pane" id="pane-x" hidden><div class="pad" style="overflow:auto">
+      <h2>Couches de la carte</h2>
+      <div class="fld"><label class="lbl" for="xbase">Fond de carte</label><select id="xbase"><option value="plain">Simple</option><option value="sat">Photo satellite</option></select><div class="hint">Satellite : Esri World Imagery (Maxar, Earthstar Geographics). Les couleurs des zones deviennent semi-transparentes.</div></div>
+      <label class="chk"><input type="checkbox" id="xbor" checked> Limites des regroupements</label>
+      <label class="chk"><input type="checkbox" id="xlab" checked> Noms des regroupements (en zoom rapproché)</label>
+      <label class="chk"><input type="checkbox" id="xnp"> Estomper les zones peu ou pas habitées</label>
+      <h2 style="margin-top:16px">Transports</h2>
+      <label class="chk"><input type="checkbox" id="xsub"> Lignes de train (Léman Express et autres) et de tram</label>
+      <div class="fld"><label class="lbl" for="xst">Gares et stations</label><select id="xst"><option value="none">Masquer</option><option value="all">Toutes</option><option value="ada">Gares de train seulement</option></select></div>
+      <div hidden><div class="fld"><label class="lbl" for="xnh">Nouvelles gares</label><select id="xnh"><option value="">Masquer</option><option value="b">Nouvelles gares, travaux en cours</option></select></div>
+      </div><div hidden><select id="xsc"><option value="">-</option><option value="c">-</option><option value="k">-</option><option value="m">-</option><option value="e">-</option><option value="p">-</option><option value="y">-</option></select></div>
+      <div class="hint">Survolez une gare pour son nom. Lignes et gares : © contributeurs OpenStreetMap.</div>
+    </div></div>
+  </aside>
+
+  <main class="main" id="mainmap">
+    <div id="map" aria-label="Carte des zones et des églises du Grand Genève"></div>
+    <div class="zoomhint" id="zoomhint" hidden>Zoomez pour voir les églises <button id="shownow">Les afficher maintenant</button></div>
+    <button type="button" class="sidetog" id="sidetog" aria-expanded="true">◀ Masquer le panneau</button>
+    <div class="wlegend" id="wlegend"></div>
+    <div class="mapbtns"><button class="pill" id="blegend">Masquer la légende ▾</button><button class="pill" id="bpts"></button><button class="pill" id="bexp" title="Télécharger la carte telle qu’affichée, en image PNG. La photo satellite n’est pas incluse.">Exporter l’image</button></div>
+    <div class="card" id="card" hidden tabindex="-1" role="region" aria-label="Détails de l’église ou de la zone choisie"></div>
+  </main>
+</div>
+
+<section class="view" id="view-find" hidden><div class="view-in" id="findIn"></div></section>
+<section class="view" id="view-table" hidden><div class="view-in" style="max-width:1200px"><div class="tbar"><b id="tcount"></b><button class="xbtn" id="tcsv">CSV</button><span class="hint" style="margin:0">La recherche et les filtres de la carte s’appliquent ici aussi. Touchez un en-tête de colonne pour trier, ou une ligne pour ouvrir l’église.</span></div><div class="tscroll"><table id="tbl"></table></div></div></section>
+<section class="view" id="view-about" hidden><div class="view-in" id="aboutIn"></div></section>
+</div>
+
+

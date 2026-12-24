@@ -879,7 +879,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="複製清單中的教會，貼到試算表">複製清單</button><button class="xbtn" id="xcsv" title="下載清單中的教會（CSV 檔）">CSV</button>
         <select id="sort" aria-label="排序"><option value="n">排序：名稱</option><option value="b">排序：行政區</option><option value="nt">排序：里</option><option value="g">排序：宗派</option></select>
         <span class="listkey">每一列：教會、宗派、所在的里，以及來源（名錄或登記，或僅 OpenStreetMap）。不作排名：聚會人數和財務並未公開。</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1059,7 +1059,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString(LOC)+' / '+D.cong.length.toLocaleString(LOC):'全部 '+D.cong.length.toLocaleString(LOC))+' 間教會';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'未定位')+(c.b?', '+esc(c.b):'')+'</span></span><span class="r">'+(c.ti=='d'?'名錄':'OpenStreetMap')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='顯示 '+Math.min(60,rows.length-S.limit)+' 間';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

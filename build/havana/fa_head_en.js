@@ -1,0 +1,11 @@
+function findings(){const off=c=>c.ti=='a'||c.ti=='g'||c.ti=='s';const nd=D.cong.filter(c=>c.ti=='a'||c.ti=='g').length,nv=D.cong.filter(c=>c.ti=='v').length;const lg={};D.cong.forEach(c=>c.L.forEach(l=>lg[l]=(lg[l]||0)+1));const LG=Object.entries(lg).sort((a,b)=>b[1]-a[1]).slice(0,12);
+  const fam={};D.cong.forEach(c=>{fam[c.fm]=fam[c.fm]||[0,0,DEN[c.g][1]];fam[c.fm][off(c)?0:1]++});const FM=Object.entries(fam).sort((a,b)=>b[1][0]+b[1][1]-a[1][0]-a[1][1]);
+  const R=NT.filter(n=>n.res),tp=NT.reduce((s,n)=>s+(n.m.pop[0]||0),0),out=R.reduce((s,n)=>s+(n.m.beyond[0]||0)*n.m.pop[0]/100,0);
+  const byPA={};NT.forEach(n=>{const p=byPA[n.b]=byPA[n.b]||[0,0,0];p[0]+=n.m.pop[0]||0;p[1]+=(n.res&&n.m.beyond[0]||0)*(n.m.pop[0]||0)/100});D.cong.forEach(c=>{if(byPA[c.b])byPA[c.b][2]++});
+  const PA=Object.entries(byPA).filter(([k,v])=>v[0]>=10000).sort((a,b)=>b[1][2]/b[1][0]-a[1][2]/a[1][0]);
+  const G=NT.filter(n=>n.gr).sort((a,b)=>a.gr[0]-b.gr[0]),top=G.slice(0,20),rob=G.filter(n=>n.cc=='l');const rc={};rob.forEach(n=>rc[n.b]=(rc[n.b]||0)+1);const RC=Object.entries(rc).sort((a,b)=>b[1]-a[1]);
+  const dep={};G.slice(0,D.gap.k).forEach(n=>dep[n.b]=(dep[n.b]||0)+1);const DP=Object.entries(dep).sort((a,b)=>b[1]-a[1]);
+  const K=D.gap.k,nonC=D.cong.filter(c=>c.g!='C'),named=nonC.filter(c=>c.dn&&!/not stated|not identified|not confirmed/.test(c.dn)).length;
+  const hv=(a,b)=>{const r=Math.PI/180,x=(b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),y=(b[0]-a[0])*r;return 6371000*Math.hypot(x,y)};
+  const SN=LY.st.map(s=>[s,D.cong.filter(c=>c.la!=null&&hv([s[0],s[1]],[c.la,c.lo])<=500).length]),s0=SN.filter(x=>!x[1]);
+  const trow=(k,v)=>'<tr><td>'+esc(k)+'</td><td class="num">'+v[0].toFixed(2)+'</td><td class="num">'+v[1]+' of '+K+'</td></tr>';

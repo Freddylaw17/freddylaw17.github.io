@@ -1,0 +1,66 @@
+# Santiago text for the page builder (English, Spanish).
+DNES={"Archdiocese of Santiago":"Arquidiócesis de Santiago","Diocese of San Bernardo":"Diócesis de San Bernardo","Diocese of Melipilla":"Diócesis de Melipilla",
+"Military Ordinariate of Chile (Obispado Castrense)":"Obispado Castrense de Chile","Antiochian Orthodox Church (Archdiocese of Santiago and All Chile)":"Iglesia Ortodoxa de Antioquía (Arquidiócesis de Santiago y todo Chile)",
+"Russian Orthodox Church":"Iglesia Ortodoxa Rusa","Greek Orthodox Church":"Iglesia Ortodoxa Griega","Orthodox Church":"Iglesia ortodoxa","Maronite Catholic Church":"Iglesia católica maronita","Melkite Greek Catholic Church":"Iglesia greco-católica melquita","Ukrainian Greek Catholic Church":"Iglesia greco-católica ucraniana",
+"National Presbyterian Church of Chile":"Iglesia Presbiteriana Nacional","Reformed Presbyterian Church":"Iglesia Presbiteriana Reformada","Presbyterian Church of Chile (IPCH)":"Iglesia Presbiteriana de Chile (IPCH)","Presbyterian church (synod not stated)":"Iglesia presbiteriana (sínodo no indicado)",
+"Lutheran Church in Chile (ILCH)":"Iglesia Luterana en Chile (ILCH)","Evangelical Lutheran Church in Chile (IELCH)":"Iglesia Evangélica Luterana en Chile (IELCH)","Lutheran Church":"Iglesia luterana","Reformed Baptist":"Bautista reformada","Reformed church":"Iglesia reformada","Reformed evangelical (Gracia)":"Evangélica reformada (Gracia)",
+"Anglican Church of Chile":"Iglesia Anglicana de Chile","United Methodist Pentecostal Church (IUMP)":"Iglesia Unida Metodista Pentecostal (IUMP)","Methodist Pentecostal Church of Chile (IMP)":"Iglesia Metodista Pentecostal de Chile (IMP)","Free Methodist Church":"Iglesia Metodista Libre","Methodist Church of Chile":"Iglesia Metodista de Chile",
+"Iglesia Wesleyana Nacional (Pentecostal)":"Iglesia Wesleyana Nacional (pentecostal)","Wesleyan Church":"Iglesia Wesleyana","Church of the Nazarene":"Iglesia del Nazareno","Salvation Army":"Ejército de Salvación","Evangelical Army of Chile (Ejército Evangélico de Chile)":"Ejército Evangélico de Chile","Mennonite church":"Iglesia menonita",
+"Union of Baptist Churches of Chile (UBACH)":"Unión de Iglesias Bautistas de Chile (UBACH)","Baptist Evangelical Convention of Chile":"Convención Evangélica Bautista de Chile","Independent Baptist":"Bautista independiente","Baptist (convention not stated)":"Bautista (convención no indicada)","Seventh-day Adventist Church":"Iglesia Adventista del Séptimo Día",
+"Assemblies of God of Chile":"Asambleas de Dios de Chile","Evangelical Pentecostal Church (IEP)":"Iglesia Evangélica Pentecostal (IEP)","Misión Iglesia Pentecostal":"Misión Iglesia Pentecostal","Pentecostal Church of Chile":"Iglesia Pentecostal de Chile","National Pentecostal Church":"Iglesia Pentecostal Nacional","Missionary Evangelical Pentecostal Church":"Iglesia Evangélica Pentecostal Misionera",
+"Pentecostal Church of God":"Iglesia de Dios Pentecostal","Church of God of Prophecy":"Iglesia de Dios de la Profecía","Church of God (Cleveland) in Chile":"Iglesia de Dios (Cleveland) en Chile","Foursquare Church (Iglesia Cuadrangular)":"Iglesia Cuadrangular","International Charismatic Mission (MCI)":"Misión Carismática Internacional (MCI)","Movimiento Misionero Mundial":"Movimiento Misionero Mundial",
+"Vineyard":"Vineyard (La Viña)","Hillsong Church":"Iglesia Hillsong","Iglesia Universal de Cristo":"Iglesia Universal de Cristo","Iglesia Cristo tu Única Esperanza":"Iglesia Cristo tu Única Esperanza","Iglesia Evangélica Voz en el Desierto":"Iglesia Evangélica Voz en el Desierto","Iglesia del Señor":"Iglesia del Señor","Misión Apostólica Universal":"Misión Apostólica Universal",
+"Christian Congregation (Congregação Cristã)":"Congregación Cristiana (Congregação Cristã)","God is Love Pentecostal Church (Deus é Amor)":"Iglesia Pentecostal Dios es Amor","Pentecostal (network not identified)":"Pentecostal (red no identificada)","Christian and Missionary Alliance":"Alianza Cristiana y Misionera","Brethren":"Hermanos (Asambleas de Hermanos)",
+"Churches of Christ":"Iglesias de Cristo","Evangelical Free Church of Chile":"Iglesia Evangélica Libre de Chile","International English-language church":"Iglesia internacional de habla inglesa"}
+TRES={"Catholic":"Católica","Orthodox and Eastern":"Ortodoxa y oriental","Protestant and evangelical":"Protestante y evangélica"}
+
+MEAS_EN=r"""const MEAS={none:['No colour (plain map)'],
+ gap:['Church Presence Gap Index (0–100)','','Three parts, each ranked 0–100 across the '+D.gap.n.toLocaleString(LOC)+' census zones with 1,000 or more residents, then averaged: fewer years of schooling, residents aged 15+ with no religion, and residents per church within a 15-minute walk. Higher = a larger gap. Tap a zone for its rank range','Church Presence Gap Index'],
+ ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment: about 1,200 m on foot, taken as 927 m in a straight line (street-network detour 1.294, measured on OpenStreetMap). Residents placed on their census blocks. Above 50,000 means few residents can reach any church','Churches and access'],
+ beyond:['Residents with no church within a 15-minute walk, %','%','About 1,200 m on foot (927 m in a straight line), from census blocks to churches on this map','Churches and access'],
+ ch:['Churches on this map per 10,000 residents','','Churches placed in the zone, 2024 census residents. Read it with the walk measures: zones are small','Churches and access'],
+ pop:['Residents (2024 census)','','INE, Censo de Población y Vivienda 2024 (people counted), by census zone','People'],
+ dens:['Residents per hectare',' per ha','INE, Census 2024 residents over the area of the census zone','People'],
+ u18:['Aged under 18','%','INE, Census 2024','People'],o60:['Aged 60 or over','%','INE, Census 2024','People'],
+ imm:['Born abroad (international immigrants)','%','INE, Census 2024: residents who are international immigrants','People'],
+ norel:['Aged 15+ with no religion or belief (estimate)','%','INE, Census 2024: residents who state no religion or belief, over the estimated residents aged 15 or over (the question is asked from 15). A part of the Gap Index','Religion'],
+ yrs:['Average years of schooling, adults 18+','','INE, Census 2024. Fewer years = a larger need: the first part of the Gap Index (ranked low to high)','Need'],
+ lowed:['Adults whose highest schooling is primary or none','%','INE, Census 2024, residents with a recorded level of schooling (ISCED)','Need'],
+ univ:['Adults with tertiary education','%','INE, Census 2024: technical, university or postgraduate degree completed','Need'],
+ crowd:['Overcrowded homes','%','INE, Census 2024: occupied homes counted as overcrowded (hacinadas)','Need'],
+ noint:['Homes without internet','%','INE, Census 2024, occupied homes','Need'],
+ apt:['Homes that are flats (departamentos)','%','INE, Census 2024: dwellings counted','Housing']};
+"""
+MEAS_ES=r"""const MEAS={none:['Sin color (mapa simple)'],
+ gap:['Índice de brecha de presencia de iglesias (0–100)','','Tres partes, cada una clasificada de 0 a 100 entre las '+D.gap.n.toLocaleString(LOC)+' zonas censales con 1.000 habitantes o más, y luego promediadas: menos años de escolaridad, personas de 15 años o más sin religión, y habitantes por iglesia a 15 minutos a pie. Más alto = brecha mayor. Toque una zona para ver su rango de posiciones','Índice de brecha de presencia de iglesias'],
+ ppc:['Habitantes por iglesia a 15 minutos a pie','','Área de captación flotante en dos pasos: unos 1.200 m a pie, tomados como 927 m en línea recta (rodeo de la red de calles 1,294, medido en OpenStreetMap). Habitantes ubicados en sus manzanas censales. Más de 50.000 significa que pocos habitantes llegan a alguna iglesia','Iglesias y acceso'],
+ beyond:['Habitantes sin iglesia a 15 minutos a pie, %','%','Unos 1.200 m a pie (927 m en línea recta), de las manzanas a las iglesias de este mapa','Iglesias y acceso'],
+ ch:['Iglesias de este mapa por cada 10.000 habitantes','','Iglesias ubicadas en la zona, habitantes del Censo 2024. Léalo junto con las medidas a pie: las zonas son pequeñas','Iglesias y acceso'],
+ pop:['Habitantes (Censo 2024)','','INE, Censo de Población y Vivienda 2024 (personas censadas), por zona censal','Población'],
+ dens:['Habitantes por hectárea',' por ha','INE, habitantes del Censo 2024 sobre la superficie de la zona censal','Población'],
+ u18:['Menores de 18 años','%','INE, Censo 2024','Población'],o60:['De 60 años o más','%','INE, Censo 2024','Población'],
+ imm:['Nacidos en el extranjero (inmigrantes internacionales)','%','INE, Censo 2024: habitantes que son inmigrantes internacionales','Población'],
+ norel:['De 15 años o más sin religión ni credo (estimación)','%','INE, Censo 2024: personas que declaran no tener religión ni credo, sobre los habitantes de 15 años o más estimados (la pregunta se hace desde los 15). Una parte del índice de brecha','Religión'],
+ yrs:['Años de escolaridad promedio, mayores de 18','','INE, Censo 2024. Menos años = mayor necesidad: primera parte del índice de brecha (de menor a mayor)','Necesidad'],
+ lowed:['Adultos con primaria o sin estudios como máximo nivel','%','INE, Censo 2024, personas con nivel educativo registrado (CINE)','Necesidad'],
+ univ:['Adultos con educación terciaria','%','INE, Censo 2024: título técnico, universitario o de posgrado','Necesidad'],
+ crowd:['Viviendas hacinadas','%','INE, Censo 2024: viviendas ocupadas con hacinamiento','Necesidad'],
+ noint:['Viviendas sin internet','%','INE, Censo 2024, viviendas ocupadas','Necesidad'],
+ apt:['Viviendas tipo departamento','%','INE, Censo 2024: viviendas censadas','Vivienda']};
+"""
+PCT="const PCT=new Set(['beyond','u18','o60','imm','norel','lowed','univ','crowd','noint','apt']),SURVEY=new Set();"
+
+DS_EN="const DS={a:'a Catholic parish directory (Archdiocese of Santiago or GCatholic)',n:'the church’s name',t:'territory: the diocese of the nearest listed parish',w:'the church’s own website',o:'OpenStreetMap tag'},SRN={A:'Archdiocese directory',G:'GCatholic',O:'OpenStreetMap',V:'online listing'};"
+DS_ES="const DS={a:'un directorio de parroquias católicas (Arquidiócesis de Santiago o GCatholic)',n:'el nombre de la iglesia',t:'territorio: la diócesis de la parroquia registrada más cercana',w:'el sitio web de la iglesia',o:'etiqueta de OpenStreetMap'},SRN={A:'directorio de la Arquidiócesis',G:'GCatholic',O:'OpenStreetMap',V:'listado en línea'};"
+
+PLACED_EN="const PLACED={building:'at the church building, as mapped on OpenStreetMap.',point:'at the map point given in the GCatholic list of churches of its diocese.',listing:'at the point given by an online business listing (Overture Maps). The listing’s address is not shown, because it is not checked.',none:'not placed on the map.'};const TIS={a:'Catholic directory',s:'OpenStreetMap',v:'Listing'},TIL={a:'Catholic parish directory (Archdiocese of Santiago or GCatholic)',s:'OpenStreetMap only',v:'online listing only (Overture Maps)'};"
+PLACED_ES="const PLACED={building:'en el edificio de la iglesia, tal como está en OpenStreetMap.',point:'en el punto que da la lista de iglesias de su diócesis en GCatholic.',listing:'en el punto de un listado comercial en línea (Overture Maps). La dirección del listado no se muestra, porque no está verificada.',none:'no ubicada en el mapa.'};const TIS={a:'Directorio católico',s:'OpenStreetMap',v:'Listado'},TIL={a:'Directorio de parroquias católicas (Arquidiócesis de Santiago o GCatholic)',s:'Solo OpenStreetMap',v:'Solo listado en línea (Overture Maps)'};"
+PLN_EN="const PLN={building:'church building',point:'GCatholic map point',listing:'online listing point',none:'not placed'},TITLE='Santiago Churches and Santiago Data';"
+PLN_ES="const PLN={building:'edificio de la iglesia',point:'punto de GCatholic',listing:'punto de listado en línea',none:'no ubicada'},TITLE='Iglesias de Santiago y datos de la ciudad';"
+
+ATTR_EN="map.attributionControl.addAttribution('Data: INE (Censo 2024, CC BY-SA 4.0), Archdiocese of Santiago, GCatholic, Overture Maps (CDLA Permissive 2.0), © OpenStreetMap contributors (ODbL)');"
+ATTR_ES="map.attributionControl.addAttribution('Datos: INE (Censo 2024, CC BY-SA 4.0), Arquidiócesis de Santiago, GCatholic, Overture Maps (CDLA Permissive 2.0), © colaboradores de OpenStreetMap (ODbL)');"
+
+# Card evidence sentence (inside openCong): replace the evidence ternary
+EVID_EN="(c.ti=='a'?(c.sr.includes('A')?'listed as a parish in the parish directory of the Archdiocese of Santiago (December 2026)':'listed by GCatholic as a church of its diocese (December 2026)'):c.ti=='s'?'mapped on OpenStreetMap as a Christian place of worship':'found only in an online business listing (Overture Maps, December 2026), filtered by its confidence score and church name. It may have moved or closed')"
+EVID_ES="(c.ti=='a'?(c.sr.includes('A')?'figura como parroquia en el directorio de parroquias de la Arquidiócesis de Santiago (diciembre de 2026)':'figura en GCatholic como iglesia de su diócesis (diciembre de 2026)'):c.ti=='s'?'marcada en OpenStreetMap como lugar de culto cristiano':'solo aparece en un listado comercial en línea (Overture Maps, diciembre de 2026), filtrado por su nivel de confianza y su nombre de iglesia. Puede haberse mudado o cerrado')"

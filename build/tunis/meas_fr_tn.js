@@ -1,0 +1,10 @@
+const MEAS={none:['Pas de couleur (carte simple)'],
+ gap:['Écart de distance (0–100) : habitants loin d’une église','','Deux parties, chacune classée de 0 à 100 parmi les zones habitées, puis moyennées : les habitants et la distance par la route à l’église la plus proche. Plus haut = plus de personnes vivant loin. Touchez une zone pour voir l’étendue de son rang','Églises et accès'],
+ road:['Distance par la route à l’église la plus proche, km','km','De chaque carreau de population de 100 m à l’église la plus proche de cette carte, par le réseau routier OpenStreetMap (sens uniques respectés), moyenne pondérée par les habitants de la zone','Églises et accès'],
+ chg20:['Habitants à plus de 3 km par la route d’une église, %','%','Part des habitants de la zone (carreaux WorldPop de 100 m) dont la distance par la route à l’église la plus proche dépasse 3 km','Églises et accès'],
+ line:['Distance à vol d’oiseau à l’église la plus proche, km','km','À vol d’oiseau, depuis chaque carreau de population de 100 m, moyenne pondérée par les habitants de la zone','Églises et accès'],
+ metro:['Distance à la station de métro léger ou à la gare la plus proche, km','km','En ligne droite depuis chaque carreau de population de 100 m jusqu’à la station de métro léger de Tunis, de la SNCFT ou du TGM la plus proche (OpenStreetMap), moyenne pondérée par les habitants de la zone','Églises et accès'],
+ pop:['Habitants, 2025 (estimation)','','Estimations WorldPop 2025 sur carreaux de 100 m (R2025A), additionnées par zone. Le recensement 2024 n’est pas publié par imada','Population'],
+ dens:['Habitants par km²','','Habitants WorldPop 2025 divisés par la superficie, terres agricoles, collines et aéroport compris','Population'],
+ chg15:['Croissance de la population 2020–2025, %','%','Évolution des estimations WorldPop, 2020 à 2025','Population'],
+ men:['Indice de richesse relative (plus haut = plus aisé)','','Indice de richesse relative de Meta (carreaux de 2,4 km, CC BY-NC 4.0), moyenne pondérée par les habitants de la zone, par rapport au reste de la Tunisie','Logement et besoins']};

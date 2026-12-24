@@ -44,7 +44,7 @@ def no_track_dirs():
 def pages():
     for p in sorted(ROOT.rglob('*.html')):
         rel = p.relative_to(ROOT)
-        if rel.parts[0] in ('node_modules', '.git') or rel.parts[0].startswith('.'):
+        if rel.parts[0] in ('node_modules', '.git', 'build') or rel.parts[0].startswith('.'):
             continue
         yield p, rel
 

@@ -214,7 +214,7 @@ button.legend-row[aria-pressed=true]{outline:2px solid var(--ink);outline-offset
  #chcard{width:min(340px,calc(100% - 76px))}
 }
 @media (min-width:821px) and (max-width:1000px){#chcard{width:min(300px,calc(100% - 230px))}}
-</style></head><body>
+</style><style id="a11y-fix">nav button small{opacity:1}.legend-row{min-height:24px}details>summary{min-height:24px}</style></head><body>
 
 <a class="skip" href="#cq">Skip to church search 跳至教堂搜索</a>
 <header>
@@ -326,7 +326,7 @@ function init(){
  map=L.map('map',{renderer:L.canvas({tolerance:matchMedia('(hover:none)').matches?9:3}),preferCanvas:true,zoomSnap:.25,attributionControl:true}).setView([22.62,114.1],10);
  const LIMB=L.latLngBounds([22.24,113.72],[22.88,114.66]);const lim=()=>{map.setMinZoom(map.getBoundsZoom(LIMB,false))};lim();map.fitBounds(LIMB);map.setMaxBounds(LIMB.pad(0.15));map.options.maxBoundsViscosity=1;map.on('resize',lim);
  map.attributionControl.setPrefix('').addAttribution('© OpenStreetMap contributors');
- [['Hong Kong 香港',22.40,114.13],['Dongguan 东莞',22.86,113.86],['Huizhou 惠州',22.85,114.55],['Shenzhen Bay 深圳湾',22.47,113.96],['Daya Bay 大亚湾',22.58,114.62]].forEach(([t,a,b])=>L.marker([a,b],{interactive:false,icon:L.divIcon({className:'lbl',html:t,iconSize:null})}).addTo(map));
+ [['Hong Kong 香港',22.40,114.13],['Dongguan 东莞',22.86,113.86],['Huizhou 惠州',22.85,114.55],['Shenzhen Bay 深圳湾',22.47,113.96],['Daya Bay 大亚湾',22.58,114.62]].forEach(([t,a,b])=>L.marker([a,b],{interactive:false,keyboard:false,icon:L.divIcon({className:'lbl',html:t,iconSize:null})}).addTo(map));
  L.control.scale({imperial:false,position:'bottomleft'}).addTo(map);
  hkBg(); distLabels(); drawPolys(); drawPoints(); legend(); kpis(); card(null); table(); research(); method(); zhLang(); enhance();
  m.onchange=()=>{HL=null;if(colOff()){const o=$('#metric2');if(o&&o.value){o.value='';const p=$('#p-metric2');if(p)p.value=''}}style();legend()}; $('#yr').oninput=applyYear; $('#level').onchange=()=>{HL=null;drawPolys();legend()};
@@ -365,7 +365,7 @@ function hover(s){const m=metric();const v=s[m.k];
  `<br>Expected Christians 预期基督徒 ~${fmt(s.ex)}${s.ch?` · ${fmt(s.epc)} per church 每堂`:''}`+
  `<br>Beyond 1 km walk 步行超过 1 公里 ${fmt(s.b1,1)}% · avg ${fmt(s.mw,1)} km · Aged 60+ 长者 ${fmt(s.p60,1)}%`+
  `<br>Hukou elsewhere 人户分离 ${fmt(s.hk,1)}% · ${fmt(s.house,1)} m²/household 每户`}
-function distLabels(){G.features.filter(f=>f.properties.level==='district').forEach(f=>{const s=D.streets.find(x=>x.lv==='district'&&x.n===f.properties.name_zh);if(!s)return;const c=L.geoJSON(f).getBounds().getCenter();const pt=f.properties.lab||[c.lat,c.lng];(window.DLBL=window.DLBL||[]).push(L.marker(pt,{interactive:false,zIndexOffset:-500,icon:L.divIcon({className:'dlbl',html:s.de.replace(' District','').replace(' New',' ')+'<br>'+s.n,iconSize:null})}).addTo(map))})}
+function distLabels(){G.features.filter(f=>f.properties.level==='district').forEach(f=>{const s=D.streets.find(x=>x.lv==='district'&&x.n===f.properties.name_zh);if(!s)return;const c=L.geoJSON(f).getBounds().getCenter();const pt=f.properties.lab||[c.lat,c.lng];(window.DLBL=window.DLBL||[]).push(L.marker(pt,{interactive:false,keyboard:false,zIndexOffset:-500,icon:L.divIcon({className:'dlbl',html:s.de.replace(' District','').replace(' New',' ')+'<br>'+s.n,iconSize:null})}).addTo(map))})}
 function style(){
  const m=metric(),lv=$('#level').value,vals=rows(lv).map(s=>s[m.k]),br=breaks(vals);window._br=br;
  const BF=bivFn(m,lv);

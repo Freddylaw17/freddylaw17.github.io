@@ -878,7 +878,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Salin gereja dalam daftar ini untuk ditempel ke spreadsheet">Salin daftar</button><button class="xbtn" id="xcsv" title="Unduh gereja dalam daftar ini sebagai berkas CSV">CSV</button>
         <select id="sort" aria-label="Urutkan daftar"><option value="n">Urut: nama</option><option value="b">Urut: kecamatan</option><option value="nt">Urut: kelurahan</option><option value="g">Urut: kelompok</option></select>
         <span class="listkey">Di setiap baris: gereja, sinode atau jaringannya, kelurahannya, dan buktinya (daftar Pemprov DKI, atau hanya OpenStreetMap). Tidak ada peringkat: jumlah jemaat tidak dipublikasikan.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1077,7 +1077,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString()+' of '+D.cong.length.toLocaleString():'All '+D.cong.length.toLocaleString())+' gereja tampil';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'tidak ditempatkan')+(c.b?', '+esc(c.b):'')+'</span></span><span class="r">'+(c.ti=='d'?"daftar pemda":'OpenStreetMap')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Tampilkan '+Math.min(60,rows.length-S.limit)+' lagi';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}
