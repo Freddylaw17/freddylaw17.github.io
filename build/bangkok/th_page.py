@@ -52,7 +52,7 @@ H = s[:hi]
 endesc = re.search(r'<meta name="description" content="([^"]+)">', H).group(1)
 H = H.replace('<html lang="en">', '<html lang="th">').replace(endesc, DESC)
 H = rep_in(H, '<link rel="canonical" href="https://churchmaps.org/bangkok/">', '<link rel="canonical" href="https://churchmaps.org/bangkok/th/">')
-H = rep_in(H, '<title>Bangkok church map: 536 churches by subdistrict | Church Maps</title>', '<title>แผนที่คริสตจักรกรุงเทพฯ: 536 แห่ง แยกตามแขวง | Church Maps</title>')
+H = rep_in(H, '<title>Bangkok church map: 536 churches by subdistrict | ChurchMaps</title>', '<title>แผนที่คริสตจักรกรุงเทพฯ: 536 แห่ง แยกตามแขวง | ChurchMaps</title>')
 H = rep_in(H, 'content="Map of 536 Bangkok churches, by subdistrict"', 'content="' + TITLE_OG + '"')
 H = rep_in(H, '<meta property="og:url" content="https://churchmaps.org/bangkok/">', '<meta property="og:url" content="https://churchmaps.org/bangkok/th/">')
 H = rep_in(H, 'content="en_GB"', 'content="th_TH"')

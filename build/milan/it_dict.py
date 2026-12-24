@@ -1,7 +1,7 @@
 # Italian strings for /milan/it/ : English text segment -> Italian
 IT={
 "It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. ":"È un elenco con fonti e lacune dichiarate, non un censimento. La mappa interattiva richiede JavaScript. ",
-"Also: ":"Vedi anche: ","London church map":"Mappa delle chiese di Londra","Church Maps home":"Home di Church Maps",
+"Also: ":"Vedi anche: ","London church map":"Mappa delle chiese di Londra","ChurchMaps home":"Home di ChurchMaps",
 ". Made by Freddy Law.":". A cura di Freddy Law.","and Data":"e dati di Milano","Made by ":"A cura di ","Version 1.0":"Versione 1.0",
 "View":"Vista","Map":"Mappa","Findings":"Risultati","Compare":"Tabella"," table":" di confronto","Method":"Metodo"," and sources":" e fonti",
 "Copy link":"Copia link","A sourced directory, not a census.":"Un elenco con fonti, non un censimento."," churches are shown: ":" chiese sulla mappa: ",

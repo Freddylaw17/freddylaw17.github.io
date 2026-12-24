@@ -73,7 +73,7 @@ def build(lang):
     DESC=t(f'Free map of {N:,} Christian churches in Oslo, for churches, mission groups and researchers planning where to serve. All 15 districts and {NA} sub-districts with 2026 residents, growth, low income, walking access to churches and a Church Presence Gap Index.',
            f'Gratis kart over {fN(N)} kristne kirker i Oslo for kirker, misjonsorganisasjoner og forskere som planlegger hvor de skal tjene. Alle 15 bydeler og {NA} delbydeler med innbyggere i 2026, vekst, lavinntekt, gangavstand til kirker og en indeks for manglende kirkenærvær.')
     DS=t('Oslo Churches and City Data','Kirker og bydata for Oslo')
-    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
         {"@type":"WebPage","@id":"https://churchmaps.org"+me,"url":"https://churchmaps.org"+me,"name":TITLE,"inLanguage":'nb' if ru else 'en',"dateModified":ISO,"isPartOf":{"@id":"https://churchmaps.org/#site"}},
         {"@type":"Dataset","@id":"https://churchmaps.org"+me+"#dataset","name":DS,"url":"https://churchmaps.org"+me,"description":DESC,"version":VERSION,"dateModified":ISO,"datePublished":ISO,"inLanguage":'nb' if ru else 'en',"isAccessibleForFree":True,
          "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Oslo, Norway"},"temporalCoverage":"2016/2036",
@@ -82,7 +82,7 @@ def build(lang):
     head=('<meta name="description" content="'+DESC[:157].rsplit(' ',1)[0]+'…">\n<link rel="canonical" href="https://churchmaps.org'+me+'">\n'
       '<link rel="alternate" hreflang="nb" href="https://churchmaps.org/oslo/no/">\n<link rel="alternate" hreflang="en" href="https://churchmaps.org/oslo/">\n<link rel="alternate" hreflang="x-default" href="https://churchmaps.org/oslo/">\n')
     i=src.index('<meta name="description"');j=src.index('<link rel="preconnect"');src=src[:i]+head+src[j:]
-    src=re.sub(r'<title>.*?</title>','<title>'+TITLE+' | Church Maps</title>',src,1)
+    src=re.sub(r'<title>.*?</title>','<title>'+TITLE+' | ChurchMaps</title>',src,1)
     src=re.sub(r'<meta property="og:title" content="[^"]*">','<meta property="og:title" content="'+TITLE+'">',src,1)
     src=re.sub(r'<meta property="og:description" content="[^"]*">','<meta property="og:description" content="'+DESC+'">',src,1)
     src=re.sub(r'<meta property="og:url" content="[^"]*"><meta property="og:image" content="[^"]*">','<meta property="og:url" content="https://churchmaps.org'+me+'"><meta property="og:image" content="https://churchmaps.org/previews/oslo.png">',src,1)
@@ -96,7 +96,7 @@ def build(lang):
       t(f'A free, open map of {N:,} Christian churches in Oslo, Norway: all 15 districts (bydeler), Sentrum and Marka, and {NA} sub-districts (delbydeler), {P2} residents on 1 January 2026. Area colours show residents, density, change since 2016, the projection to 2036, low income, children and older people, walking access to churches and a three-part Church Presence Gap Index.',
         f'Et gratis, åpent kart over {fN(N)} kristne kirker i Oslo: alle 15 bydeler, Sentrum og Marka og {NA} delbydeler, {fN(int(POP))} innbyggere 1. januar 2026. Fargene viser innbyggere, tetthet, endring siden 2016, framskriving til 2036, lavinntekt, barn og eldre, gangavstand til kirker og en tredelt indeks for manglende kirkenærvær.')+
       '</p><p>'+t('It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.','Det er en kildebasert oversikt med oppgitte hull, ikke en telling. Det interaktive kartet krever JavaScript.')+
-      '</p><p>'+t('Also: <a href="/oslo/no/">Norsk versjon</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.','Se også: <a href="/oslo/">English version</a> · <a href="/london/">kirkekart for London</a> · <a href="/">Church Maps</a>. Laget av Freddy Law.')+'</p></div></noscript>\n'
+      '</p><p>'+t('Also: <a href="/oslo/no/">Norsk versjon</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.','Se også: <a href="/oslo/">English version</a> · <a href="/london/">kirkekart for London</a> · <a href="/">ChurchMaps</a>. Laget av Freddy Law.')+'</p></div></noscript>\n'
       '<div class="shell" id="shell">\n<header class="topbar">\n  <div class="brand"><h1 class="title">'+t('Oslo Churches and <em>City Data</em>','Kirker og <em>bydata</em> for Oslo')+' <span class="pv">'+t('Version','Versjon')+' '+VERSION+'</span></h1>\n'
       '  <div class="byline">'+t('Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · a sourced directory with stated gaps · '+DATE+' · <a href="/oslo/no/" hreflang="nb" lang="nb">Norsk</a>',
         'Laget av <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · kildebasert oversikt med oppgitte hull · '+DATE_NB+' · <a href="/oslo/" hreflang="en" lang="en">English</a>')+'</div></div>\n'

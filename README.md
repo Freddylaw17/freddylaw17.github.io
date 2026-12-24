@@ -131,7 +131,7 @@ Evidence level per listing (Lagos and Manila, 24 Dec 2026): each listing carries
 
 Every map must work on a phone as well as on a computer. Maps built on the city template (the page has
 `.mapbtns`) carry one phone block, written by `tools/phone_fix.py`; on a computer it only adds the
-"Church Maps" home link at the start of the byline.
+"ChurchMaps" home link at the start of the byline.
 When a map is added or rebuilt, **after** the page is written and before `node tools/seo_pages.js <city>`:
 
 1. **Run `python3 tools/phone_fix.py <city>/index.html <city>/<lang>/index.html`** for the page and each
@@ -142,7 +142,7 @@ When a map is added or rebuilt, **after** the page is written and before `node t
    a header button runs off the screen, a view tab or the "Version" badge breaks, a map button sits outside
    the map, under the +/- zoom control or on another button, the open legend covers the map buttons, the
    "Zoom in" pill is wider than the screen, or a template page lacks the current block from `tools/phone_fix.py`.
-   Since 24 Dec 2026 it also fails if there is no "Church Maps" home link, if the legend is closed with no
+   Since 24 Dec 2026 it also fails if there is no "ChurchMaps" home link, if the legend is closed with no
    small legend on the map, if choosing a church in the list opens its card off the screen, or if the page
    loads Google Fonts with a render-blocking stylesheet, or if reading text in the list or card is under 12 px
    (map credits under 11 px).

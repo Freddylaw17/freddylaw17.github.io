@@ -22,7 +22,7 @@ s=s[:i]+'''desc=f"Free map of {N:,} churches in Ho Chi Minh City with a public s
 s=s.replace('https://churchmaps.org/manila/','https://churchmaps.org/ho-chi-minh-city/')
 s=s.replace('https://churchmaps.org/previews/manila.png','https://churchmaps.org/previews/ho-chi-minh-city.png')
 R('<meta property="og:locale" content="en_PH">','<meta property="og:locale" content="en_US">')
-R('<title>Manila church map: {N:,} churches in Metro Manila | Church Maps</title>','<title>Ho Chi Minh City church map: {N:,} churches, by ward | Church Maps</title>')
+R('<title>Manila church map: {N:,} churches in Metro Manila | ChurchMaps</title>','<title>Ho Chi Minh City church map: {N:,} churches, by ward | ChurchMaps</title>')
 R('<meta property="og:title" content="Map of {N:,} churches in Metro Manila, by barangay">','<meta property="og:title" content="Map of {N:,} churches in Ho Chi Minh City, by ward and commune">')
 R('"name":f"Map of {N:,} churches in Metro Manila, by barangay"','"name":f"Map of {N:,} churches in Ho Chi Minh City, by ward and commune"')
 R('"name":"Manila Churches and Metro Manila Data"','"name":"Ho Chi Minh City Churches and City Data"')

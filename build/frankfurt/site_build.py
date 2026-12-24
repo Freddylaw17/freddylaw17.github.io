@@ -71,7 +71,7 @@ def build(lang):
         t(f'A free, open map of {N:,} Christian churches and chapels across the FrankfurtRheinMain metropolitan region: 8 cities and 18 districts in Hesse, Rhineland-Palatinate and Bavaria, {POP/1e6:.2f} million residents in {NA} municipalities and city districts. Area colours show residents, church membership from the 2022 census, age, households, housing, growth, walking access to churches and a Church Presence Gap Index.',
           f'Eine freie, offene Karte mit {NDE} christlichen Kirchen und Kapellen in der Metropolregion FrankfurtRheinMain: 8 kreisfreie Städte und 18 Landkreise in Hessen, Rheinland-Pfalz und Bayern, {PDE} Millionen Einwohner in {NA} Gemeinden und Stadtteilen. Die Flächenfarben zeigen Einwohner, Kirchenmitgliedschaft laut Zensus 2022, Alter, Haushalte, Wohnen, Wachstum, die Erreichbarkeit von Kirchen zu Fuß und einen Church Presence Gap Index.')+
         '</p><p>'+t('It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.','Es ist ein belegtes Verzeichnis mit benannten Lücken, keine Vollerhebung. Die interaktive Karte braucht JavaScript.')+
-        '</p><p>'+t('Also: <a href="/frankfurt/de/">Deutsche Fassung</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.','Auch: <a href="/frankfurt/">English version</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps</a>. Erstellt von Freddy Law.')+'</p></div></noscript>')
+        '</p><p>'+t('Also: <a href="/frankfurt/de/">Deutsche Fassung</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.','Auch: <a href="/frankfurt/">English version</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps</a>. Erstellt von Freddy Law.')+'</p></div></noscript>')
     body=re.sub(r'<h1 class="title">Singapore Churches and <em>Singapore Data</em>\s*<span class="pv">Version 1.1</span>',
         '<h1 class="title">'+t('Frankfurt Rhine-Main Churches and <em>Regional Data</em>','Kirchen und <em>Daten</em> in FrankfurtRheinMain')+' <span class="pv">Version '+VERSION+'</span>',body)
     rb('Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · a sourced directory with stated gaps · 22 December 2026',
@@ -216,11 +216,11 @@ def build(lang):
             if n==0: print('generic not found:',en[:60])
             app=app.replace(en,dd);body=body.replace(en,dd)
     # head
-    title=t(f'Frankfurt Rhine-Main church map: {N:,} churches by municipality and city district | Church Maps',f'Kirchenkarte FrankfurtRheinMain: {NDE} Kirchen nach Gemeinde und Stadtteil | Church Maps')
+    title=t(f'Frankfurt Rhine-Main church map: {N:,} churches by municipality and city district | ChurchMaps',f'Kirchenkarte FrankfurtRheinMain: {NDE} Kirchen nach Gemeinde und Stadtteil | ChurchMaps')
     desc=t(f'Free map of {N:,} Christian churches and chapels in the FrankfurtRheinMain metropolitan region, for churches, mission groups and researchers planning where to serve. {NA} municipalities and city districts with 2022 census residents, church membership, age, households, housing, growth, walking access and a Church Presence Gap Index. A sourced directory with stated gaps.',
            f'Freie Karte von {NDE} christlichen Kirchen und Kapellen in der Metropolregion FrankfurtRheinMain, für Gemeinden, Werke und Forschende, die planen, wo sie dienen. {NA} Gemeinden und Stadtteile mit Einwohnern, Kirchenmitgliedschaft, Alter, Haushalten, Wohnen, Wachstum und Erreichbarkeit zu Fuß aus dem Zensus 2022 sowie einem Church Presence Gap Index. Ein belegtes Verzeichnis mit benannten Lücken.')
     url='https://churchmaps.org/frankfurt/'+('de/' if de else '')
-    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
         {"@type":"WebPage","@id":url,"url":url,"name":title.split(' | ')[0],"inLanguage":lang,"dateModified":ISO,"isPartOf":{"@id":"https://churchmaps.org/#site"}},
         {"@type":"Dataset","@id":url+"#dataset","name":t('Frankfurt Rhine-Main Churches and Regional Data','Kirchen und Daten in FrankfurtRheinMain'),"url":url,"description":desc,"version":VERSION,"dateModified":ISO,"datePublished":ISO,"inLanguage":lang,"isAccessibleForFree":True,
          "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Metropolregion FrankfurtRheinMain"},"temporalCoverage":"2011/2026"}]}
@@ -237,7 +237,7 @@ def build(lang):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
 <title>{title}</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{title.split(' | ')[0]}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="https://churchmaps.org/previews/frankfurt.png"><meta property="og:locale" content="{'de_DE' if de else 'en_GB'}">

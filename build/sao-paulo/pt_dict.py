@@ -6,7 +6,7 @@ PT={
 'Versão em português':'English version',
 'Also: ':'Veja também: ',
 'London church map':'Mapa das igrejas de Londres',
-'Church Maps home':'Página inicial do Church Maps',
+'ChurchMaps home':'Página inicial do ChurchMaps',
 '. Made by Freddy Law.':'. Feito por Freddy Law.',
 'São Paulo Churches ':'Igrejas de São Paulo ',
 'and Data':'e dados',

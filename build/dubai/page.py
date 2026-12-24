@@ -7,7 +7,7 @@ N=len(D['cong']);NB=sum(1 for c in D['cong'] if c['ti']=='d');NH=N-NB
 NCOMM=len(D['nta']['features']);NRES=sum(1 for f in D['nta']['features'] if f['properties']['res']);NSEC=len(D['boro'])
 style=open('/tmp/dx/site/style.html').read();leaflet=open('/tmp/dx/site/leaflet.html').read();app=open('/tmp/dx/site/app.js').read()
 desc=f"Free map of the {N} churches and congregations in Dubai with a public source, on the two licensed church sites at Oud Metha and Jebel Ali, with Dubai's {NRES} residential communities coloured by residents, growth, men per 100 women and road distance to the nearest church. A sourced directory with stated gaps."
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":"https://churchmaps.org/dubai/","url":"https://churchmaps.org/dubai/","name":"Map of Dubai churches and Dubai communities","inLanguage":"en","dateModified":"2026-12-22","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":"https://churchmaps.org/dubai/#dataset","name":"Dubai Churches and Dubai Data","url":"https://churchmaps.org/dubai/","description":desc,"version":"1.0","dateModified":"2026-12-22","datePublished":"2026-12-22","inLanguage":"en","isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Dubai, United Arab Emirates"},"temporalCoverage":"2010/2026"}]}
 head=f'''<!doctype html>
@@ -19,8 +19,8 @@ head=f'''<!doctype html>
 <link rel="canonical" href="https://churchmaps.org/dubai/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Dubai church map: churches at Oud Metha and Jebel Ali, by community | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Dubai church map: churches at Oud Metha and Jebel Ali, by community | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of Dubai churches and Dubai communities">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="https://churchmaps.org/dubai/"><meta property="og:image" content="https://churchmaps.org/previews/dubai.png"><meta property="og:locale" content="en_AE">

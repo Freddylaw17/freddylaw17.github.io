@@ -8,7 +8,7 @@ app=open('/tmp/rx/app.js').read()
 NT=len(D['nta']['features']);NRES=sum(1 for f in D['nta']['features'] if f['properties']['res'])
 NC=len(D['cong'])
 desc=f"Free map of Riyadh's {NT} districts with residents, density, Metro access and road distance to the nearest public church. Saudi Arabia has no public church building; the nearest are in Bahrain, Qatar and Kuwait. Census-based, sourced, with stated gaps."
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":"https://churchmaps.org/riyadh/","url":"https://churchmaps.org/riyadh/","name":"Map of Riyadh districts and the nearest public churches","inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":"https://churchmaps.org/riyadh/#dataset","name":"Riyadh Data and the Nearest Churches","url":"https://churchmaps.org/riyadh/","description":desc,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":"en","isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Riyadh, Saudi Arabia"},"temporalCoverage":"2022/2026"}]}
 head=f'''<!doctype html>
@@ -20,8 +20,8 @@ head=f'''<!doctype html>
 <link rel="canonical" href="https://churchmaps.org/riyadh/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Riyadh and the nearest churches abroad: districts, residents and distance | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Riyadh and the nearest churches abroad: districts, residents and distance | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Riyadh districts and the nearest public churches">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="https://churchmaps.org/riyadh/"><meta property="og:image" content="https://churchmaps.org/previews/riyadh.png"><meta property="og:locale" content="en_GB">
@@ -31,7 +31,7 @@ head=f'''<!doctype html>
 def rep(s,a,b):
     assert s.count(a)==1,(s.count(a),a[:90]);return s.replace(a,b)
 u=ui
-u=re.sub(r'<noscript>.*?</noscript>',f'''<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Riyadh Data and the Nearest Churches</h1><p>A free, open map of Riyadh, the capital of Saudi Arabia, where there is no public church building. It shows the city's {NT} districts by estimated residents (2022 census total of 6,924,566, shared out by a population grid), density, Riyadh Metro access and road distance to the nearest public church, Sacred Heart Church in Manama, Bahrain, about 400 to 515 km away by road over the King Fahd Causeway. It lists {NC} public churches in Bahrain, Qatar and Kuwait and never shows private gatherings.</p><p>The interactive map needs JavaScript.</p><p>Also: <a href="/dubai/">Dubai church map</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div></noscript>''',u,flags=re.S)
+u=re.sub(r'<noscript>.*?</noscript>',f'''<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Riyadh Data and the Nearest Churches</h1><p>A free, open map of Riyadh, the capital of Saudi Arabia, where there is no public church building. It shows the city's {NT} districts by estimated residents (2022 census total of 6,924,566, shared out by a population grid), density, Riyadh Metro access and road distance to the nearest public church, Sacred Heart Church in Manama, Bahrain, about 400 to 515 km away by road over the King Fahd Causeway. It lists {NC} public churches in Bahrain, Qatar and Kuwait and never shows private gatherings.</p><p>The interactive map needs JavaScript.</p><p>Also: <a href="/dubai/">Dubai church map</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p></div></noscript>''',u,flags=re.S)
 u=rep(u,'Dubai Churches and <em>Dubai Data</em>','Riyadh Data and <em>the Nearest Churches</em>')
 u=rep(u,'a sourced directory with stated gaps · 22 December 2026','census-based, with stated gaps · 23 December 2026')
 u=re.sub(r'<div class="notice" role="note">.*?</div>','<div class="notice" role="note"><b>No public church in Riyadh.</b> Saudi Arabia has no church building, so this map counts none in the city. It shows where Riyadh\'s people live and how far they are from the <span id="ntot"></span> nearest public churches, in Bahrain, Qatar and Kuwait. Private gatherings are never shown.</div>',u,count=1,flags=re.S)

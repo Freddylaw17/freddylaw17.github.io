@@ -1,6 +1,6 @@
 ES={
 'It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. ':'Es un directorio con fuentes y lagunas declaradas, no un censo. El mapa interactivo necesita JavaScript. ',
-'Also: ':'También: ','London church map':'Mapa de iglesias de Londres','Church Maps home':'Inicio de Church Maps','. Made by Freddy Law.':'. Hecho por Freddy Law.',
+'Also: ':'También: ','London church map':'Mapa de iglesias de Londres','ChurchMaps home':'Inicio de ChurchMaps','. Made by Freddy Law.':'. Hecho por Freddy Law.',
 'and Data':'y datos de Madrid','Made by ':'Hecho por ','Version 1.0':'Versión 1.0','View':'Vista','Map':'Mapa','Findings':'Hallazgos','Compare':'Tabla',' table':' comparativa','Method':'Método',' and sources':' y fuentes',
 'Copy link':'Copiar enlace','A sourced directory, not a census.':'Un directorio con fuentes, no un censo.',' churches are shown: ':' iglesias en el mapa: ',
 'not collected':'no recogidas','no church':'no hay iglesia','Side panel':'Panel lateral','Churches':'Iglesias','Areas':'Zonas','Layers':'Capas','Family':'Familia','Evidence':'Fuente','Any':'Todas',

@@ -1,7 +1,7 @@
 # English -> Kiswahili, whole text pieces of the Nairobi English page.
 SW={
 "It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. ":"Ni orodha yenye vyanzo na mapengo yaliyoelezwa, si sensa. Ramani shirikishi inahitaji JavaScript. ",
-"Also: ":"Pia: ","London church map":"Ramani ya makanisa ya London","Church Maps home":"Ukurasa wa mwanzo wa Church Maps",". Made by Freddy Law.":". Imetengenezwa na Freddy Law.",
+"Also: ":"Pia: ","London church map":"Ramani ya makanisa ya London","ChurchMaps home":"Ukurasa wa mwanzo wa ChurchMaps",". Made by Freddy Law.":". Imetengenezwa na Freddy Law.",
 "and Data":"na Takwimu","Made by ":"Imetengenezwa na ","Version 1.0":"Toleo 1.0","View":"Mwonekano","Map":"Ramani","Findings":"Matokeo","Compare":"Jedwali"," table":" la kulinganisha","Method":"Mbinu"," and sources":" na vyanzo",
 "Copy link":"Nakili kiungo","A sourced directory, not a census.":"Orodha yenye vyanzo, si sensa."," churches are shown: ":" ni idadi ya makanisa yanayoonyeshwa: ","not collected":"hayajakusanywa","no church":"hakuna kanisa",
 "Side panel":"Paneli ya pembeni","Churches":"Makanisa","Areas":"Maeneo","Layers":"Tabaka","Family":"Familia","Evidence":"Chanzo","Any":"Yoyote","Open maps only":"Ramani huria tu",

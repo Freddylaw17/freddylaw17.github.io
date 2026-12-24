@@ -26,7 +26,7 @@ AR={
 ' Jerusalem churches with a source':' كنيسة في القدس لها مصدر',
 }
 HE={
-'Also: ':'ראו גם: ','London church map':'מפת הכנסיות של לונדון','Church Maps home':'דף הבית של Church Maps','Version 1.0':'גרסה 1.0','Made by ':'הוכן על ידי ',
+'Also: ':'ראו גם: ','London church map':'מפת הכנסיות של לונדון','ChurchMaps home':'דף הבית של ChurchMaps','Version 1.0':'גרסה 1.0','Made by ':'הוכן על ידי ',
 ' · a sourced directory with stated gaps · 23 December 2026':' · מדריך עם מקורות ופערים מוצהרים · 23 בדצמבר 2026','View':'תצוגה','Map':'מפה','Findings':'ממצאים','Compare':'השוואה',' and sources':' ומקורות','Method':'שיטה','Copy link':'העתקת קישור',
 'A sourced directory, not a census.':'מדריך עם מקורות, לא מפקד.',' from OpenStreetMap and ':' מ-OpenStreetMap ו-',' from Overture Maps open places':' מנתוני המקומות הפתוחים של Overture Maps','Side panel':'חלונית צד','Churches':'כנסיות','Areas':'אזורים','Layers':'שכבות',
 'Family':'משפחה','Evidence':'מקור','Any':'הכול','Overture Maps places':'מקומות Overture Maps','Network':'רשת','Placed':'מיקום','At the church building (OpenStreetMap)':'בבניין הכנסייה (OpenStreetMap)','At the point in the open places data':'בנקודה שבנתוני המקומות הפתוחים',

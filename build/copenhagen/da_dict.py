@@ -12,7 +12,7 @@ DA={
 'Area colours come from public data and are not affected by your filters.':'Sognefarverne kommer fra offentlige data og påvirkes ikke af dine filtre.','Area colours still count all ':'Sognefarverne tæller stadig alle ',
 'Areas':'Sogne','Parishes':'Sogne','At the church building (OpenStreetMap)':'Ved kirkebygningen (OpenStreetMap)','At the listed address':'På den oplyste adresse',
 'Automatic: shown when zoomed in':'Automatisk: vises ved zoom','Automatic: small dark dots when areas are coloured':'Automatisk: små mørke prikker, når sognene er farvet',
-'Base map':'Baggrundskort','Catholic':'Katolsk','Change':'Skift','Church':'Kirke','Church Maps':'Church Maps','Church Presence Gap Index':'Indeks for huller i kirkens tilstedeværelse',
+'Base map':'Baggrundskort','Catholic':'Katolsk','Change':'Skift','Church':'Kirke','ChurchMaps':'ChurchMaps','Church Presence Gap Index':'Indeks for huller i kirkens tilstedeværelse',
 'Church dot style':'Kirkeprikker','Church or place':'Kirke eller sted','Church points':'Kirkepunkter','Churches':'Kirker','Churches shown, by family':'Viste kirker efter kirkefamilie',
 'Click a colour to highlight areas; click again to clear. ':'Klik på en farve for at fremhæve sogne; klik igen for at fjerne. ','Colour scale':'Farveskala',
 'Colour-blind friendly: dark red (highest) to pale yellow':'Farveblindvenlig: mørkerød (højest) til lysegul','Coloured by denomination':'Farvet efter kirkesamfund',

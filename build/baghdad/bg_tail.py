@@ -8,15 +8,15 @@ head=f'''<!doctype html>
 <link rel="canonical" href="https://churchmaps.org/baghdad/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Baghdad church map: {N} churches by mahalla | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Baghdad church map: {N} churches by mahalla | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of {N} Baghdad churches, by mahalla">
 <meta property="og:description" content="DESC">
 <meta property="og:url" content="https://churchmaps.org/baghdad/"><meta property="og:image" content="https://churchmaps.org/previews/baghdad.png"><meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">LD</script>
 '''
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":"https://churchmaps.org/baghdad/","url":"https://churchmaps.org/baghdad/","name":f"Map of {N} Baghdad churches, by mahalla","inLanguage":"en","dateModified":ISO,"isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/baghdad/#dataset","name":"Baghdad Churches and Baghdad Data","url":"https://churchmaps.org/baghdad/","description":desc,"version":VER,"dateModified":ISO,"datePublished":ISO,"inLanguage":"en","isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"City of Baghdad, Iraq"},"temporalCoverage":"2020/2026"}]}
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":"https://churchmaps.org/baghdad/","url":"https://churchmaps.org/baghdad/","name":f"Map of {N} Baghdad churches, by mahalla","inLanguage":"en","dateModified":ISO,"isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/baghdad/#dataset","name":"Baghdad Churches and Baghdad Data","url":"https://churchmaps.org/baghdad/","description":desc,"version":VER,"dateModified":ISO,"datePublished":ISO,"inLanguage":"en","isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"City of Baghdad, Iraq"},"temporalCoverage":"2020/2026"}]}
 head=head.replace('DESC',desc).replace('LD',json.dumps(ld))
 page=head+style+body+'\n'+leaflet+'\n<script>\nconst D='+json.dumps(D,separators=(',',':'),ensure_ascii=False)+';\n'+a+'\n</script>\n<script src="../vendor/track.js" data-map="Baghdad"></script>\n</body>\n</html>\n'
 os.makedirs(R+'baghdad/data',exist_ok=True)

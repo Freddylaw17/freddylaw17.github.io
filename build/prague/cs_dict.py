@@ -10,7 +10,7 @@ PL={' (areas only)':' (jen území)',' (rank correlation ':' (pořadová korelac
 'Always show':'Vždy zobrazit','Anglican':'Anglikáni','Any':'Libovolné','Area colours':'Barvy území','Area colours come from public data and are not affected by your filters.':'Barvy území vycházejí z veřejných dat a filtry je neovlivní.',
 'Area colours still count all ':'Barvy území stále počítají všech ','Areas':'Území','At the church building (OpenStreetMap)':'U budovy kostela (OpenStreetMap)','At the listed address':'Na adrese ze seznamu',
 'Automatic: shown when zoomed in':'Automaticky: při přiblížení','Automatic: small dark dots when areas are coloured':'Automaticky: malé tmavé body, když jsou území obarvena','Base map':'Podkladová mapa',
-'Catholic':'Katolíci','Change':'Změna','Church':'Kostel','Church Maps':'Church Maps','Church Presence Gap Index':'Index mezer v přítomnosti církve','Church dot style':'Styl bodů kostelů',
+'Catholic':'Katolíci','Change':'Změna','Church':'Kostel','ChurchMaps':'ChurchMaps','Church Presence Gap Index':'Index mezer v přítomnosti církve','Church dot style':'Styl bodů kostelů',
 'Church or place':'Kostel nebo místo','Church points':'Body kostelů','Churches':'Kostely','Churches shown, by family':'Zobrazené kostely podle církví',
 'Click a colour to highlight areas; click again to clear. ':'Klepnutím na barvu zvýrazníte území; dalším klepnutím zrušíte. ','Colour scale':'Barevná škála',
 'Colour-blind friendly: dark red (highest) to pale yellow':'Vhodné pro barvoslepé: od tmavě červené (nejvíce) po světle žlutou','Coloured by denomination':'Barva podle církve',

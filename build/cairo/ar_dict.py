@@ -2,7 +2,7 @@
 AR={
 'Cairo Churches and Cairo Data':'كنائس القاهرة وبيانات القاهرة',
 'It is a sourced directory with large stated gaps, not a census: many congregations are not listed. The interactive map needs JavaScript.':'هذا دليل موثّق المصادر وفيه نواقص كبيرة معلنة، وليس تعداداً: كنائس كثيرة غير مدرجة بعد. تحتاج الخريطة التفاعلية إلى JavaScript.',
-'Also: ':'انظر أيضاً: ','London church map':'خريطة كنائس لندن','Istanbul church map':'خريطة كنائس إسطنبول','Church Maps home':'الصفحة الرئيسية لـ Church Maps',
+'Also: ':'انظر أيضاً: ','London church map':'خريطة كنائس لندن','Istanbul church map':'خريطة كنائس إسطنبول','ChurchMaps home':'الصفحة الرئيسية لـ ChurchMaps',
 'Cairo Churches and ':'كنائس القاهرة و','Cairo Data':'بيانات القاهرة','Version 1.0':'الإصدار 1.0','Made by ':'إعداد ',' · a sourced directory with stated gaps · 23 December 2026':' · دليل موثّق المصادر بنواقص معلنة · 23 ديسمبر 2026',
 'View':'العرض','Map':'الخريطة','Findings':'النتائج','Compare':'مقارنة',' and sources':' والمصادر','Method':'المنهج','Copy link':'نسخ الرابط',
 'A sourced directory, not a census.':'دليل موثّق المصادر، وليس تعداداً.',' churches are shown: ':' كنيسة معروضة: ',' from OpenStreetMap and ':' من OpenStreetMap و',' from Overture Maps open places':' من بيانات Overture Maps المفتوحة',

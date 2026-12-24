@@ -48,7 +48,7 @@ UK={
 'Catholic':'Католицька',
 'Change':'Зміна',
 'Church':'Церква',
-'Church Maps':'Church Maps',
+'ChurchMaps':'ChurchMaps',
 'Church Presence Gap Index':'Індекс прогалин церковної присутності',
 'Church dot style':'Вигляд точок',
 'Church or place':'Церква або місце',

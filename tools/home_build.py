@@ -546,8 +546,8 @@ def build_home(h, cities):
     h = h.replace('</style>', CSS + '</style>', 1)
     parts = [{'@type': 'WebPage', 'name': page_title(c['slug']) or f"{html.unescape(c['name'])} church map", 'url': f'{SITE}/{c["slug"]}/'} for c in order]
     ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h).group(1))
-    h = h.replace('Church Maps: Where do churches meet?', 'ChurchMaps: Where do churches meet?')
-    title = 'Church Maps by City | ChurchMaps'
+    h = h.replace('ChurchMaps: Where do churches meet?', 'ChurchMaps: Where do churches meet?')
+    title = 'ChurchMaps by City | ChurchMaps'
     desc = 'Explore church maps by city. Find public church listings, compare neighbourhoods using census data and check the sources behind each map.'
     h = re.sub(r'<title>[^<]*</title>', '<title>' + title + '</title>', h, count=1)
     for key, value in [('name="description"', desc), ('property="og:title"', title), ('property="og:description"', desc)]:

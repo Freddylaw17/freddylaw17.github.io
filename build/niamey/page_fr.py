@@ -32,7 +32,7 @@ desc=f"Carte libre de {N} églises citées publiquement à Niamey, catholiques e
 endesc=re.search(r'<meta name="description" content="([^"]+)">',H).group(1);enog=re.search(r'<meta property="og:description" content="([^"]+)">',H).group(1)
 H=H.replace('<html lang="en">','<html lang="fr">').replace(f'<meta name="description" content="{endesc}">',f'<meta name="description" content="{desc}">').replace(f'<meta property="og:description" content="{enog}">',f'<meta property="og:description" content="{desc}">')
 H=H.replace('<link rel="canonical" href="https://churchmaps.org/niamey/">','<link rel="canonical" href="https://churchmaps.org/niamey/fr/">')
-H=re.sub(r'<title>[^<]*</title>',f'<title>Carte des églises de Niamey : églises et {NZ} quartiers et villages | Church Maps</title>',H)
+H=re.sub(r'<title>[^<]*</title>',f'<title>Carte des églises de Niamey : églises et {NZ} quartiers et villages | ChurchMaps</title>',H)
 H=re.sub(r'<meta property="og:title" content="[^"]*">','<meta property="og:title" content="Carte des églises et des quartiers de Niamey">',H)
 H=H.replace('<meta property="og:url" content="https://churchmaps.org/niamey/">','<meta property="og:url" content="https://churchmaps.org/niamey/fr/">').replace('<meta property="og:locale" content="en_GB">','<meta property="og:locale" content="fr_FR">')
 ld=json.loads(H[H.index('{"@context"'):H.rindex('</script>')]);g=ld['@graph']

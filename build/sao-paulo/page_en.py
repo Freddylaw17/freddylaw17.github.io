@@ -21,7 +21,7 @@ DESC=f"Free map of {fmtn(N)} churches in São Paulo, Brazil, by district, from t
 H=f'Map of {fmtn(N)} churches in São Paulo, by district'
 LDDESC=f"Free map of {fmtn(N)} mainstream Christian churches in the city of São Paulo, Brazil, for churches, parishes, mission groups and researchers planning where to serve. {fmtn(NC)} are recorded as religious establishments in the IBGE Census 2022 address list (CNEFE), {NO} come from OpenStreetMap and {fmtn(NV)} from Overture Maps, across all {NU} districts, with residents, income, favela residents, growth, walking access and a Church Presence Gap Index. A sourced directory with stated gaps."
 U='https://churchmaps.org/sao-paulo/'
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":U,"url":U,"name":H,"inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":U+"#dataset","name":"São Paulo Churches and Data","url":U,"description":LDDESC,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":"en","isAccessibleForFree":True,
   "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},
@@ -39,8 +39,8 @@ HEAD=f'''<head>
 <link rel="alternate" hreflang="en" href="{U}"><link rel="alternate" hreflang="pt" href="{U}pt/"><link rel="alternate" hreflang="x-default" href="{U}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>São Paulo church map: {fmtn(N)} churches by district | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>São Paulo church map: {fmtn(N)} churches by district | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{H}">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="{U}"><meta property="og:image" content="https://churchmaps.org/previews/sao-paulo.png"><meta property="og:locale" content="en_GB">
@@ -49,7 +49,7 @@ HEAD=f'''<head>
 '''
 src=src[:i]+HEAD+src[j:]
 # ---- body
-cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>São Paulo Churches and Data</h1><p>A free, open map of {fmtn(N)} mainstream Christian churches in the city (município) of São Paulo, Brazil. {fmtn(NC)} are recorded as religious establishments in the IBGE Census 2022 address list (CNEFE), {NO} come from OpenStreetMap and {fmtn(NV)} from Overture Maps, across all {NU} districts in {NB} subprefectures. Area colours show residents, income, residents in favelas, growth since 2010, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census of believers. The interactive map needs JavaScript. <a href="/sao-paulo/pt/" hreflang="pt" lang="pt">Versão em português</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div>')
+cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>São Paulo Churches and Data</h1><p>A free, open map of {fmtn(N)} mainstream Christian churches in the city (município) of São Paulo, Brazil. {fmtn(NC)} are recorded as religious establishments in the IBGE Census 2022 address list (CNEFE), {NO} come from OpenStreetMap and {fmtn(NV)} from Overture Maps, across all {NU} districts in {NB} subprefectures. Area colours show residents, income, residents in favelas, growth since 2010, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census of believers. The interactive map needs JavaScript. <a href="/sao-paulo/pt/" hreflang="pt" lang="pt">Versão em português</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p></div>')
 rep('Amsterdam Churches <em>and Data</em>','São Paulo Churches <em>and Data</em>')
 rep(' · Amsterdam and Weesp · a sourced directory with stated gaps · 22 December 2026',' · city of São Paulo · a sourced directory with stated gaps · 23 December 2026')
 rep('<a class="uxcopy langsw" id="langsw" href="/amsterdam/nl/" hreflang="nl" lang="nl" title="Nederlandse versie (same view)">Nederlands</a>','<a class="uxcopy langsw" id="langsw" href="/sao-paulo/pt/" hreflang="pt" lang="pt" title="Versão em português (same view)">Português</a>')

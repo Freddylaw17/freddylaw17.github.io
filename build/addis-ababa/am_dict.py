@@ -2,7 +2,7 @@
 AM = {
 'Addis Ababa Churches and Addis Ababa Data':'የአዲስ አበባ አብያተ ክርስቲያናት እና የአዲስ አበባ መረጃ',
 'It is a sourced directory with large stated gaps, not a census: many congregations are not listed. The interactive map needs JavaScript.':'ይህ ምንጩ የተጠቀሰ ዝርዝር እንጂ ቆጠራ አይደለም፤ ብዙ ጉባኤዎች ገና አልተዘረዘሩም። በይነተገናኙ ካርታ JavaScript ያስፈልገዋል።',
-'Also: ':'እንዲሁም፦ ','London church map':'የለንደን አብያተ ክርስቲያናት ካርታ','Lagos church map':'የሌጎስ አብያተ ክርስቲያናት ካርታ','Church Maps home':'የChurch Maps መነሻ ገጽ',
+'Also: ':'እንዲሁም፦ ','London church map':'የለንደን አብያተ ክርስቲያናት ካርታ','Lagos church map':'የሌጎስ አብያተ ክርስቲያናት ካርታ','ChurchMaps home':'የChurchMaps መነሻ ገጽ',
 'Addis Ababa Churches and ':'የአዲስ አበባ አብያተ ክርስቲያናት እና ','Addis Ababa Data':'የአዲስ አበባ መረጃ','Version 1.0':'ስሪት 1.0','Made by ':'ያዘጋጀው፦ ',
 ' · a sourced directory with stated gaps · 23 December 2026':' · ክፍተቶቹ የተገለጹ፣ ምንጩ የተጠቀሰ ዝርዝር · ታኅሣሥ 14 ቀን 2019 ዓ.ም. (23 December 2026)',
 'View':'ዕይታ','Map':'ካርታ','Findings':'ግኝቶች','Compare':'ማነጻጸሪያ',' and sources':' እና ምንጮች','Method':'ዘዴ','Copy link':'ሊንኩን ቅዳ',

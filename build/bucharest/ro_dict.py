@@ -48,7 +48,7 @@ RO={
 'Catholic':'Catolică',
 'Change':'Modificare',
 'Church':'Biserică',
-'Church Maps':'Church Maps',
+'ChurchMaps':'ChurchMaps',
 'Church Presence Gap Index':'Indicele golurilor de prezență a Bisericii',
 'Church dot style':'Stilul punctelor',
 'Church or place':'Biserică sau loc',

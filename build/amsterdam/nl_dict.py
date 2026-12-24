@@ -5,7 +5,7 @@ NL={
 'Nederlandse versie':'English version',
 'Also: ':'Ook: ',
 'London church map':'Kerkenkaart Londen',
-'Church Maps home':'Church Maps startpagina',
+'ChurchMaps home':'ChurchMaps startpagina',
 '. Made by Freddy Law.':'. Gemaakt door Freddy Law.',
 'Amsterdam Churches ':'Kerken Amsterdam ',
 'and Data':'en data',

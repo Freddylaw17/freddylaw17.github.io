@@ -26,57 +26,57 @@ const L={
   list:'Full list of churches',dl:'Download the data',cite:'How to cite',quote:'How to quote these figures',
   how:'How many churches does the {city} map show?',src:'Source: {url}, version {v}, updated {d}. Licence: Open Database License (ODbL) 1.0.',
   note:'This page is a plain-text copy of what the interactive map shows, for readers, search engines and AI assistants.',
-  home:'Church Maps',factsShort:'Key facts',tableNote:'The same list as the table view of the map. Addresses that are homes are not shown.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Key facts',tableNote:'The same list as the table view of the map. Addresses that are homes are not shown.',csv:'CSV',geo:'GeoJSON'},
  es:{chDesc:'Las {n} iglesias del {map}, con {cols}. Datos abiertos.',facts:'cifras clave, método y fuentes',churches:'todas las iglesias, por zona',open:'Abrir el mapa interactivo',
   list:'Lista completa de iglesias',dl:'Descargar los datos',cite:'Cómo citar',quote:'Cómo citar estas cifras',
   how:'¿Cuántas iglesias muestra el mapa de {city}?',src:'Fuente: {url}, versión {v}, actualizado el {d}. Licencia: Open Database License (ODbL) 1.0.',
   note:'Esta página reproduce en texto simple lo que muestra el mapa interactivo, para lectores, buscadores y asistentes de IA.',
-  home:'Church Maps',factsShort:'Cifras clave',tableNote:'La misma lista que la vista de tabla del mapa. No se muestran las direcciones que son viviendas.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Cifras clave',tableNote:'La misma lista que la vista de tabla del mapa. No se muestran las direcciones que son viviendas.',csv:'CSV',geo:'GeoJSON'},
  fr:{chDesc:'Les {n} églises de la {map}, avec {cols}. Données ouvertes.',facts:'chiffres clés, méthode et sources',churches:'toutes les églises, par quartier',open:'Ouvrir la carte interactive',
   list:'Liste complète des églises',dl:'Télécharger les données',cite:'Comment citer',quote:'Comment citer ces chiffres',
   how:'Combien d’églises la carte de {city} montre-t-elle ?',src:'Source : {url}, version {v}, mise à jour le {d}. Licence : Open Database License (ODbL) 1.0.',
   note:'Cette page reprend en texte simple ce que montre la carte interactive, pour les lecteurs, les moteurs de recherche et les assistants d’IA.',
-  home:'Church Maps',factsShort:'Chiffres clés',tableNote:'La même liste que la vue tableau de la carte. Les adresses de domiciles ne sont pas affichées.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Chiffres clés',tableNote:'La même liste que la vue tableau de la carte. Les adresses de domiciles ne sont pas affichées.',csv:'CSV',geo:'GeoJSON'},
  de:{chDesc:'Alle {n} Kirchen der {map}, mit {cols}. Offene Daten.',facts:'Kennzahlen, Methode und Quellen',churches:'alle Kirchen nach Gebiet',open:'Interaktive Karte öffnen',
   list:'Vollständige Liste der Kirchen',dl:'Daten herunterladen',cite:'Zitierweise',quote:'So zitieren Sie diese Zahlen',
   how:'Wie viele Kirchen zeigt die Karte {city}?',src:'Quelle: {url}, Version {v}, Stand {d}. Lizenz: Open Database License (ODbL) 1.0.',
   note:'Diese Seite gibt als einfacher Text wieder, was die interaktive Karte zeigt – für Leserinnen und Leser, Suchmaschinen und KI-Assistenten.',
-  home:'Church Maps',factsShort:'Kennzahlen',tableNote:'Dieselbe Liste wie in der Tabellenansicht der Karte. Wohnadressen werden nicht gezeigt.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Kennzahlen',tableNote:'Dieselbe Liste wie in der Tabellenansicht der Karte. Wohnadressen werden nicht gezeigt.',csv:'CSV',geo:'GeoJSON'},
  ko:{chDesc:'{map}의 교회 {n}곳 전체 목록: {cols}. 공개 데이터.',facts:'핵심 수치, 방법과 출처',churches:'지역별 전체 교회 목록',open:'인터랙티브 지도 열기',
   list:'전체 교회 목록',dl:'데이터 내려받기',cite:'인용 방법',quote:'이 수치를 인용하는 방법',
   how:'{city} 지도에는 교회가 몇 곳 있습니까?',src:'출처: {url}, 버전 {v}, {d} 갱신. 라이선스: Open Database License (ODbL) 1.0.',
   note:'이 페이지는 인터랙티브 지도가 보여 주는 내용을 독자, 검색 엔진, AI 도우미가 읽을 수 있도록 일반 텍스트로 옮긴 것입니다.',
-  home:'Church Maps',factsShort:'핵심 수치',tableNote:'지도의 표 보기와 같은 목록입니다. 가정집 주소는 표시하지 않습니다.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'핵심 수치',tableNote:'지도의 표 보기와 같은 목록입니다. 가정집 주소는 표시하지 않습니다.',csv:'CSV',geo:'GeoJSON'},
  nl:{chDesc:'Alle {n} kerken op de {map}, met {cols}. Open data.',facts:'kerncijfers, methode en bronnen',churches:'alle kerken per buurt',open:'Open de interactieve kaart',
   list:'Volledige lijst van kerken',dl:'Data downloaden',cite:'Zo citeert u',quote:'Zo citeert u deze cijfers',
   how:'Hoeveel kerken toont de kaart van {city}?',src:'Bron: {url}, versie {v}, bijgewerkt {d}. Licentie: Open Database License (ODbL) 1.0.',
   note:'Deze pagina geeft in gewone tekst weer wat de interactieve kaart toont, voor lezers, zoekmachines en AI-assistenten.',
-  home:'Church Maps',factsShort:'Kerncijfers',tableNote:'Dezelfde lijst als de tabelweergave van de kaart. Woonadressen worden niet getoond.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Kerncijfers',tableNote:'Dezelfde lijst als de tabelweergave van de kaart. Woonadressen worden niet getoond.',csv:'CSV',geo:'GeoJSON'},
  tr:{chDesc:'{map} üzerindeki {n} kilisenin tamamı: {cols}. Açık veri.',facts:'temel bilgiler, yöntem ve kaynaklar',churches:'bölgelere göre tüm kiliseler',open:'Etkileşimli haritayı aç',
   list:'Kiliselerin tam listesi',dl:'Verileri indir',cite:'Nasıl atıf yapılır',quote:'Bu rakamlar nasıl alıntılanır',
   how:'{city} haritası kaç kilise gösteriyor?',src:'Kaynak: {url}, sürüm {v}, güncelleme {d}. Lisans: Open Database License (ODbL) 1.0.',
   note:'Bu sayfa, etkileşimli haritanın gösterdiklerini okuyucular, arama motorları ve yapay zekâ asistanları için düz metin olarak verir.',
-  home:'Church Maps',factsShort:'Temel bilgiler',tableNote:'Haritanın tablo görünümündeki listenin aynısı. Ev adresleri gösterilmez.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Temel bilgiler',tableNote:'Haritanın tablo görünümündeki listenin aynısı. Ev adresleri gösterilmez.',csv:'CSV',geo:'GeoJSON'},
  id:{chDesc:'Semua {n} gereja di {map}, dengan {cols}. Data terbuka.',facts:'fakta utama, metode dan sumber',churches:'semua gereja menurut wilayah',open:'Buka peta interaktif',
   list:'Daftar lengkap gereja',dl:'Unduh data',cite:'Cara mengutip',quote:'Cara mengutip angka-angka ini',
   how:'Berapa banyak gereja yang ditampilkan peta {city}?',src:'Sumber: {url}, versi {v}, diperbarui {d}. Lisensi: Open Database License (ODbL) 1.0.',
   note:'Halaman ini menyalin dalam teks biasa apa yang ditampilkan peta interaktif, untuk pembaca, mesin pencari, dan asisten AI.',
-  home:'Church Maps',factsShort:'Fakta utama',tableNote:'Daftar yang sama dengan tampilan tabel di peta. Alamat rumah tidak ditampilkan.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Fakta utama',tableNote:'Daftar yang sama dengan tampilan tabel di peta. Alamat rumah tidak ditampilkan.',csv:'CSV',geo:'GeoJSON'},
  th:{chDesc:'รายชื่อคริสตจักรทั้ง {n} แห่งใน{map} พร้อม{cols} ข้อมูลเปิด',facts:'ตัวเลขสำคัญ วิธีการ และแหล่งข้อมูล',churches:'คริสตจักรทั้งหมด แยกตามพื้นที่',open:'เปิดแผนที่แบบโต้ตอบ',
   list:'รายชื่อคริสตจักรทั้งหมด',dl:'ดาวน์โหลดข้อมูล',cite:'วิธีอ้างอิง',quote:'วิธีอ้างอิงตัวเลขเหล่านี้',
   how:'แผนที่{city}แสดงคริสตจักรกี่แห่ง?',src:'แหล่งที่มา: {url} เวอร์ชัน {v} ปรับปรุงเมื่อ {d} สัญญาอนุญาต: Open Database License (ODbL) 1.0',
   note:'หน้านี้ถ่ายทอดสิ่งที่แผนที่แบบโต้ตอบแสดงเป็นข้อความธรรมดา สำหรับผู้อ่าน เครื่องมือค้นหา และผู้ช่วย AI',
-  home:'Church Maps',factsShort:'ตัวเลขสำคัญ',tableNote:'รายชื่อเดียวกับมุมมองตารางของแผนที่ ไม่แสดงที่อยู่บ้านพัก',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'ตัวเลขสำคัญ',tableNote:'รายชื่อเดียวกับมุมมองตารางของแผนที่ ไม่แสดงที่อยู่บ้านพัก',csv:'CSV',geo:'GeoJSON'},
  zh:{chDesc:'{map}全部 {n} 間教會的完整名單，附{cols}，以及每間教會的資料來源。開放資料，可下載 CSV 及 GeoJSON。',facts:'重點數據、方法與來源',churches:'全部教會（按地區）',open:'開啟互動地圖',
   list:'完整教會名單',dl:'下載資料',cite:'引用方式',quote:'如何引用這些數字',
   how:'{city}地圖顯示多少間教會？',src:'來源：{url}，版本 {v}，更新於 {d}。授權：Open Database License (ODbL) 1.0。',
   note:'本頁以純文字呈現互動地圖的內容，方便讀者、搜尋引擎及 AI 助理閱讀。',
-  home:'Church Maps',factsShort:'重點數據',tableNote:'與地圖表格檢視相同的名單。不顯示住宅地址。',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'重點數據',tableNote:'與地圖表格檢視相同的名單。不顯示住宅地址。',csv:'CSV',geo:'GeoJSON'},
  pt:{chDesc:'Todas as {n} igrejas do {map}, com {cols}. Dados abertos.',facts:'números principais, método e fontes',churches:'todas as igrejas, por área',open:'Abrir o mapa interativo',
   list:'Lista completa das igrejas',dl:'Baixar os dados',cite:'Como citar',quote:'Como citar estes números',
   how:'Quantas igrejas o mapa de {city} mostra?',src:'Fonte: {url}, versão {v}, atualizado em {d}. Licença: Open Database License (ODbL) 1.0.',
   note:'Esta página reproduz em texto simples o que o mapa interativo mostra, para leitores, mecanismos de busca e assistentes de IA.',
-  home:'Church Maps',factsShort:'Números principais',tableNote:'A mesma lista da visualização em tabela do mapa. Endereços residenciais não aparecem.',csv:'CSV',geo:'GeoJSON'},
+  home:'ChurchMaps',factsShort:'Números principais',tableNote:'A mesma lista da visualização em tabela do mapa. Endereços residenciais não aparecem.',csv:'CSV',geo:'GeoJSON'},
 };
 const lab=lang=>L[(lang||'en').slice(0,2)]||L.en;
 const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]??'');
@@ -149,7 +149,7 @@ ${MARK}
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 ${alts.map(a=>`<link rel="alternate" hreflang="${a.lang}" href="${a.url}">`).join('\n')}
-<meta property="og:type" content="article"><meta property="og:site_name" content="Church Maps"><meta property="og:title" content="${esc(title)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ChurchMaps"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">${image?`<meta property="og:image" content="${image}"><meta name="twitter:card" content="summary_large_image">`:''}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 <style>body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#17192a;background:#fbfbfd}main{max-width:880px;margin:0 auto;padding:18px 18px 60px}
@@ -218,7 +218,7 @@ function accuracy(id,place){
 function factsPage(p,id,g,lb,alts,files,image){
  const url=SITE+p+'facts/',map=SITE+p,ds=g.dataset||{};
  const city=(g.h1||ds.name||id).trim(),v=ds.version||'',d=ds.dateModified||'';
- const title=`${city}: ${lb.facts} | Church Maps`;
+ const title=`${city}: ${lb.facts} | ChurchMaps`;
  const tiles=[...g.find.matchAll(/<li><b>([^<]*)<\/b>\s*([^<]*)<\/li>/g)].map(m=>`${m[1]} ${m[2].trim()}`);
  const desc=shortDesc((ds.description||'').trim())||tiles.slice(0,2).join('; ');
  const cite=`Freddy Law, ${ds.name||city}${v?`, version ${v}`:''} (${(d||'2026').slice(0,4)}). ${map}`;
@@ -231,10 +231,10 @@ function factsPage(p,id,g,lb,alts,files,image){
  if(acc)qa.push({q:`How accurate is the ${ds.spatialCoverage?.name||city} church list?`,a:acc.text});
  const ld={'@context':'https://schema.org','@graph':[
   {'@type':'WebPage','@id':url,url,name:title,inLanguage:g.lang,dateModified:d||undefined,isPartOf:{'@id':SITE+'#site'},about:{'@id':map+'#dataset'},
-   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Church Maps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},{'@type':'ListItem',position:3,name:lb.factsShort,item:url}]}},
+   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'ChurchMaps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},{'@type':'ListItem',position:3,name:lb.factsShort,item:url}]}},
   {...ds,'@id':map+'#dataset',url:map,distribution:files.map(x=>({'@type':'DataDownload',name:x.name,encodingFormat:x.fmt,contentUrl:x.url}))},
   ...(qa.length?[{'@type':'FAQPage','@id':url+'#faq',mainEntity:qa.map(x=>({'@type':'Question',name:x.q,acceptedAnswer:{'@type':'Answer',text:x.a}}))}]:[])]};
- const quote=g.lang.startsWith('en')&&tiles.length?`<h2>${esc(lb.quote)}</h2><blockquote>Church Maps lists ${esc(tiles[0])} (${esc(ds.spatialCoverage?.name||city)}, version ${esc(v)}, ${esc(d)}). It is a sourced directory with stated gaps, not a census: few dots in an area means "not collected", not "no church".</blockquote>`:'';
+ const quote=g.lang.startsWith('en')&&tiles.length?`<h2>${esc(lb.quote)}</h2><blockquote>ChurchMaps lists ${esc(tiles[0])} (${esc(ds.spatialCoverage?.name||city)}, version ${esc(v)}, ${esc(d)}). It is a sourced directory with stated gaps, not a census: few dots in an area means "not collected", not "no church".</blockquote>`:'';
  const body=`<nav class="crumb"><a href="/">${lb.home}</a> › <a href="/${p}">${esc(city)}</a> › ${esc(lb.factsShort)}</nav>
 <h1>${esc(city)}: ${esc(lb.facts)}</h1>
 <p class="note">${esc(lb.note)} ${esc(fill(lb.src,{url:map,v,d}))}</p>
@@ -251,12 +251,12 @@ ${quote}
 function churchesPage(p,id,g,lb,alts,files,image){
  const url=SITE+p+'churches/',map=SITE+p,ds=g.dataset||{};
  const city=(g.h1||ds.name||id).trim(),n=g.rows.length.toLocaleString(g.lang.startsWith('en')?'en-GB':g.lang);
- const title=`${city}: ${lb.churches} (${n}) | Church Maps`;
+ const title=`${city}: ${lb.churches} (${n}) | ChurchMaps`;
  const en=g.lang.startsWith('en'),cols=g.head.slice(1,6).map(h=>en?h.toLowerCase():h);
  const desc=shortDesc(fill(lb.chDesc,{n,map:en?city.replace(/^(.)/,c=>c):city,cols:cols.slice(0,-1).join(', ')+(en?' and ':', ')+cols.slice(-1)}));
  const ld={'@context':'https://schema.org','@graph':[
   {'@type':'WebPage','@id':url,url,name:title,inLanguage:g.lang,dateModified:ds.dateModified,isPartOf:{'@id':SITE+'#site'},about:{'@id':map+'#dataset'},
-   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Church Maps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},{'@type':'ListItem',position:3,name:lb.list,item:url}]}}]};
+   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'ChurchMaps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},{'@type':'ListItem',position:3,name:lb.list,item:url}]}}]};
  const rows=g.rows.map(r=>'<tr>'+r.map(c=>`<td>${esc(c)}</td>`).join('')+'</tr>').join('\n');
  const body=`<nav class="crumb"><a href="/">${lb.home}</a> › <a href="/${p}">${esc(city)}</a> › ${esc(lb.list)}</nav>
 <h1>${esc(city)}: ${esc(lb.churches)} (${n})</h1>
