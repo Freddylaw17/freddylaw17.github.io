@@ -38,9 +38,13 @@ def host_of(url):
     return h[4:] if h.startswith('www.') else h
 
 
+# An email address typed into the website field ("name2030agmail.com") is a private contact: clear it too.
+MAILHOST = re.compile(r'(?:g(?:oogle)?mail|yahoo|hotmail|outlook|icloud)(?:\.|com$)')
+
+
 def is_bad(url, hosts):
     h = host_of(url)
-    return h in hosts or any(h.endswith('.' + b) for b in hosts)
+    return bool(MAILHOST.search(h)) or h in hosts or any(h.endswith('.' + b) for b in hosts)
 
 
 def d_span(t):
