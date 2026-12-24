@@ -142,7 +142,8 @@ When a map is added or rebuilt, **after** the page is written and before `node t
    "Zoom in" pill is wider than the screen, or a template page lacks the current block from `tools/phone_fix.py`.
    Since 24 Dec 2026 it also fails if there is no "Church Maps" home link, if the legend is closed with no
    small legend on the map, if choosing a church in the list opens its card off the screen, or if the page
-   loads Google Fonts with a render-blocking stylesheet.
+   loads Google Fonts with a render-blocking stylesheet, or if reading text in the list or card is under 12 px
+   (map credits under 11 px).
 3. **Run `python3 tools/perf_fix.py <city>/index.html <city>/<lang>/index.html`** (also on its facts,
    churches and area pages). It loads the web fonts without blocking the first paint: on a slow phone this
    took the first paint of Paris and Lagos from about 5.5 s to about 1.2 s (Lighthouse mobile, median of 5).
@@ -153,6 +154,11 @@ clear of the zoom control; the open legend sits above the map buttons and scroll
 zoom control; the yellow notice shows three lines with More / Less; the "Zoom in" pill wraps; choosing a
 church or area in the list scrolls the map (and its card) back into view; while the full legend is closed a
 small legend (measure, colour bar, Lowest / Highest) stays on the map and opens the full one when tapped.
+Reading text in the list and card is at least 12 px; map credits 11 px.
+
+**Big maps keep their data in `<city>/d.js`**, not inline in `index.html`. A 3 MB inline `const D=` held
+the first paint of Lagos back to 3.8 s on a slow phone; with `lagos/d.js` it is 1.3 s (Lighthouse mobile,
+median of 5, 24 Dec 2026). The tools in `tools/` and `tools/rebuild/` read `d.js` when it exists.
 
 `.github/workflows/check-phone.yml` runs `tests/phone_check.js` on every pull request.
 

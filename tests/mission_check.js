@@ -32,7 +32,7 @@ function independent(html){const m=html.match(/const D=(\{[\s\S]*?\});\s*\n/);if
  const acc=D.acc&&(D.acc['1200']||D.acc[1200]);return {pop,bey,acc:acc&&acc.beyond!=null?acc.beyond:null}}
 
 (async()=>{const srv=await serve(),base='http://127.0.0.1:'+srv.address().port;const b=await chromium.launch();
- for(const [city,rel] of pages){const html=fs.readFileSync(path.join(ROOT,rel,'index.html'),'utf8');
+ for(const [city,rel] of pages){const dj=path.join(ROOT,rel,'d.js'),html=fs.readFileSync(path.join(ROOT,rel,'index.html'),'utf8')+(fs.existsSync(dj)?'\n'+fs.readFileSync(dj,'utf8'):'');  // maps with their data in d.js are checked too
   const p=await b.newPage({viewport:{width:1366,height:860}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
   await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
   await p.goto(base+'/'+rel+'/',{waitUntil:'load'});await p.waitForTimeout(1500);
