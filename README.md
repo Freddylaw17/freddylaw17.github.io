@@ -101,7 +101,8 @@ Hand-checked samples go in `tools/accuracy_audits.json` with their verdict file 
 ## Phone layout (rule set 23 Dec 2026)
 
 Every map must work on a phone as well as on a computer. Maps built on the city template (the page has
-`.mapbtns`) carry one phone block, written by `tools/phone_fix.py`; it changes nothing on a computer.
+`.mapbtns`) carry one phone block, written by `tools/phone_fix.py`; on a computer it only adds the
+"Church Maps" home link at the start of the byline.
 When a map is added or rebuilt, **after** the page is written and before `node tools/seo_pages.js <city>`:
 
 1. **Run `python3 tools/phone_fix.py <city>/index.html <city>/<lang>/index.html`** for the page and each
@@ -112,11 +113,19 @@ When a map is added or rebuilt, **after** the page is written and before `node t
    a header button runs off the screen, a view tab or the "Version" badge breaks, a map button sits outside
    the map, under the +/- zoom control or on another button, the open legend covers the map buttons, the
    "Zoom in" pill is wider than the screen, or a template page lacks the current block from `tools/phone_fix.py`.
+   Since 24 Dec 2026 it also fails if there is no "Church Maps" home link, if the legend is closed with no
+   small legend on the map, if choosing a church in the list opens its card off the screen, or if the page
+   loads Google Fonts with a render-blocking stylesheet.
+3. **Run `python3 tools/perf_fix.py <city>/index.html <city>/<lang>/index.html`** (also on its facts,
+   churches and area pages). It loads the web fonts without blocking the first paint: on a slow phone this
+   took the first paint of Paris and Lagos from about 5.5 s to about 1.2 s (Lighthouse mobile, median of 5).
 
 What the block does on phones: language link and "Copy link" become small icon buttons (one globe button
 with a menu when there are two or more language versions), so the view tabs fit one row; map buttons keep
 clear of the zoom control; the open legend sits above the map buttons and scrolls; the card sits above the
-zoom control; the yellow notice shows three lines with More / Less; the "Zoom in" pill wraps.
+zoom control; the yellow notice shows three lines with More / Less; the "Zoom in" pill wraps; choosing a
+church or area in the list scrolls the map (and its card) back into view; while the full legend is closed a
+small legend (measure, colour bar, Lowest / Highest) stays on the map and opens the full one when tapped.
 
 `.github/workflows/check-phone.yml` runs `tests/phone_check.js` on every pull request.
 

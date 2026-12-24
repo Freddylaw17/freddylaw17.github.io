@@ -9,7 +9,7 @@ What it does (rules in README "Home page cards"):
 - cards stay ordered by churches per 10,000 residents, highest first (Freddy confirmed 23 Dec 2026);
 - every card gets its coverage grade and country from tools/home_cities.json and an id for the
   world map; its <picture> markup is kept exactly as tools/home_webp.py wrote it;
-- a search box and a coverage filter above the cards (shown only with JavaScript);
+- a search box and a coverage filter at the top, above the world map and the cards (shown only with JavaScript; moved up 24 Dec 2026 so it is on the first phone screen);
 - the world overview map is drawn from tools/world_land.json (Natural Earth, public domain) and the
   lat/lon in tools/home_cities.json;
 - "Last updated" is the newest dateModified of the card maps that live in this repository;
@@ -160,7 +160,7 @@ CSS = '''
 .d-partial,.k.cov-partial,.cov-partial::before{fill:#c27c0e;background:#c27c0e}
 .d-low,.k.cov-low,.cov-low::before{fill:#c0392b;background:#c0392b}
 .d-public,.k.cov-public,.cov-public::before{fill:#6b6787;background:#6b6787}
-.tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:4px 0 16px}
+.tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:14px 0 16px}
 .tools[hidden],.none[hidden],.card[hidden]{display:none}
 .tools label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted)}
 .tools .find{flex:1 1 240px}
@@ -233,7 +233,7 @@ def build_home(h, cities):
         fail('a city has two cards')
     order = sorted(cards, key=lambda c: (-c['value'], html.unescape(c['name']).casefold()))
     summary = re.search(r'<div class="summary">[\s\S]*?</div>', h[a:b]).group(0)
-    block = (s0 + '\n' + world_map(cards, cities) + '\n  ' + summary + '\n' + TOOLS + '\n  <div class="grid">\n' +
+    block = (s0 + '\n' + TOOLS + '\n' + world_map(cards, cities) + '\n  ' + summary + '\n  <div class="grid">\n' +
              '\n'.join(card_html(c, cities[c['slug']]) for c in order) + '\n  </div>\n  ' + s1)
     h = h[:a] + block + h[b:]
 
