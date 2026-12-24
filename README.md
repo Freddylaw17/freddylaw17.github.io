@@ -166,7 +166,8 @@ To add a city: paste its card (any place) between `<!-- cards:start -->` and `<!
 to `tools/home_cities.json`, then run `python3 tools/home_webp.py <city>`, `python3 tools/home_build.py`
 and `python3 tools/analytics.py`. `check-home.yml` runs `home_build.py --check`;
 `check-home-speed.yml` runs `tests/home_lighthouse.js` (Lighthouse mobile and desktop: performance
-at least 0.90, accessibility, best practices and SEO 100, first load under 900 KB).
+at least 0.90, accessibility, best practices and SEO 100, first load under 900 KB; each mode runs 3 times
+and the median-performance run is judged, because single runs on shared CI machines vary).
 The line under the intro says "Last updated <date>" (update it when a map changes), the ODbL licence and a
 link to /privacy/; the head links /favicon.svg.
 
