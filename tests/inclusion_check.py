@@ -20,7 +20,7 @@ import inclusion_fix as F  # noqa: E402
 errors = []
 R = I.registry()
 for key in ('updated', 'rule', 'separate_intro', 'separate', 'excluded_intro', 'excluded', 'rates', 'exceptions'):
-    if not R.get(key):
+    if key not in R or (key != 'separate' and not R[key]):
         errors.append(f'inclusion.json: "{key}" is missing or empty')
 ids = [g.get('id') for g in R['separate']]
 if len(set(ids)) != len(ids):
@@ -77,7 +77,7 @@ for city in F.cities_all():
             for w in want:
                 if w not in b.group(1):
                     errors.append(f'{city}/facts/: section does not say "{w}" (python3 tools/inclusion_fix.py {city})')
-        elif 'No listing on this map belongs' not in b.group(1):
+        elif R['separate'] and 'No listing on this map belongs' not in b.group(1):
             errors.append(f'{city}/facts/: section out of date (python3 tools/inclusion_fix.py {city})')
     if st['k'] and city in card_rate and F.fmt_rate(st['rate']) != card_rate[city]:
         errors.append(f'{city}: rate with the separate groups {F.fmt_rate(st["rate"])} differs from the home card {card_rate[city]}')

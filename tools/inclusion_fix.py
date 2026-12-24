@@ -4,8 +4,8 @@
     python3 tools/inclusion_fix.py --all            every template map page and English key facts page
     python3 tools/inclusion_fix.py lagos frankfurt  only these cities (all their language pages)
 
-Groups whose teaching other churches are divided over (today only the Witness Lee local churches)
-stay counted but are shown separately.
+Groups whose teaching other churches are divided over stay counted but are shown separately
+(none today: since 24 Dec 2026 every group that meets the test is counted as normal).
 This adds, on every template map page where the map lists any of them:
   * a line under the summary: listings per 10,000 residents with them and without them,
     with a link to the Methods page section that names the groups and says why;
@@ -150,7 +150,7 @@ def facts_section(city, st, R):
                 f'<p>Listings per 10,000 residents: <strong>{fmt_rate(st["rate"])}</strong> with these groups, '
                 f'<strong>{fmt_rate(st["rate_without"])}</strong> without them. Use “Show these groups on the map” on the map to hide them. '
                 f'Area colours, walking distances and Gap Index scores count every listing.</p>']
-    else:
+    elif R['separate']:
         out.append('<p>No listing on this map belongs to the groups that ChurchMaps shows separately.</p>')
     t = open(os.path.join(ROOT, city, 'facts', 'index.html'), encoding='utf-8').read()
     body = re.sub(r'<!-- inclusion:start -->.*?<!-- inclusion:end -->', '', t, flags=re.S)

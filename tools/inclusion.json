@@ -1,17 +1,9 @@
 {
   "updated": "2026-12-24",
   "about": "One definition of a church for every ChurchMaps map. Read by tools/inclusion.py (used by tools/inclusion_fix.py for the maps and key facts pages, and by tools/home_build.py for the Methods page). Checked by tests/inclusion_check.py. Patterns are case-insensitive regular expressions that work the same in Python and JavaScript. family_re is tested against a family's name in the map data (D.fam), name_re against each listing's name.",
-  "rule": "A church on these maps is a congregation that meets for Christian worship and confesses Jesus Christ as Lord and the Trinity as the Nicene Creed states it. Every map uses this one test. Catholic, Orthodox, Oriental Orthodox, Anglican, Protestant, Adventist, Pentecostal, New Apostolic, African-instituted (such as Celestial Church of Christ and Cherubim and Seraphim), Universal Church and independent churches that meet it are counted.",
-  "separate_intro": "Where other churches are divided over whether a group's teaching meets the test, the group is counted but shown as its own family, so you can hide it and see the figure without it.",
-  "separate": [
-    {
-      "id": "local-churches",
-      "label": "Local churches associated with Witness Lee (召會)",
-      "why": "Other churches have questioned how their teaching describes the Trinity. No listing on the current maps matches; the entry is here so that one rule applies when one does.",
-      "family_re": "",
-      "name_re": "(^|[^神])召會|living stream ministry"
-    }
-  ],
+  "rule": "A church on these maps is a congregation that meets for Christian worship and confesses Jesus Christ as Lord and the Trinity as the Nicene Creed states it. Every map uses this one test. Catholic, Orthodox, Oriental Orthodox, Anglican, Protestant, Adventist, Pentecostal, New Apostolic, African-instituted (such as Celestial Church of Christ and Cherubim and Seraphim), Universal Church, Witness Lee local church and independent churches that meet it are counted.",
+  "separate_intro": "No group is shown separately today. If other churches become divided over whether a group meets the test, it can be listed here: it stays counted, each map shows it as its own family that you can hide, and the map gives its figure with and without it.",
+  "separate": [],
   "excluded_intro": "These groups are left off every map because they do not confess the Trinity as the Nicene Creed states it. Leaving them off is not a judgement of their members.",
   "excluded": [
     "Jehovah’s Witnesses",
@@ -26,6 +18,6 @@
     "Shincheonji",
     "World Mission Society Church of God"
   ],
-  "rates": "A map that lists any such group gives its figure per 10,000 residents twice: with the group and without it. Area colours, walking distances and Gap Index scores count every listing.",
+  "rates": "The figure per 10,000 residents on each card and map counts every listing that meets the test, and so do area colours, walking distances and Gap Index scores.",
   "exceptions": "Maps that show only public church buildings (for example Tehran, Karachi or Riyadh) list fewer groups, because only recognised, public churches are shown there for safety. The London, Hong Kong, Tokyo, Shenzhen, São Paulo and Jakarta maps are built differently and follow their own notes until their next rebuild."
 }

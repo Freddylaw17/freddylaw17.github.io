@@ -200,9 +200,9 @@ the public-buildings wording, the rank-1 area card, the area search and the pray
 Freddy chose one rule for every map (24 Dec 2026): a church is a congregation that confesses Christ and the
 Trinity as the Nicene Creed states it ("Follow nicea credo and trinity"). Seventh-day Adventist, New Apostolic,
 African-instituted (Celestial, Cherubim and Seraphim, Kimbanguist, Zionist) and Universal Church congregations
-meet it and are counted like every other church. Only groups whose teaching on the Trinity other churches
-question (today the Witness Lee local churches; none on the current maps) are shown as their own family that
-the reader can switch off, with the rate both with and without them. Groups that fail the test are left off
+meet it and are counted like every other church, and so are the Witness Lee local churches (Freddy: "Can
+count as normal"). No group is shown separately today; the registry can still list one, and the map then shows
+it as its own family with a switch and the rate with and without it. Groups that fail the test are left off
 (`tests/denylist_check.js` keeps their names off).
 
 - **`tools/inclusion.json`** is the single list: the rule, each group shown separately with why and with the
