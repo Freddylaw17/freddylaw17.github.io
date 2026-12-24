@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google tag --><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){try{if(localStorage.getItem('cm-analytics')==='off'||navigator.globalPrivacyControl===true)return}catch(e){}var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-SY36GE11P8',{allow_google_signals:false,allow_ad_personalization_signals:false})})();</script>
 <title>Church Maps: Free Maps of Churches in World Cities</title>
-<!-- brand:fonts --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Lora&display=swap" onload="this.onload=null;this.rel='stylesheet'"><!-- /brand:fonts -->
+<!-- brand:fonts --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Lora&display=swap" onload="this.onload=null;this.rel='stylesheet'"><script>document.documentElement.classList.add('js')</script><!-- /brand:fonts -->
 <meta name="description" content="Free, open maps of churches in world cities with census and community data, showing where people live far from a church. Sources, coverage and data downloads.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://churchmaps.org/">
@@ -155,8 +155,14 @@ footer{padding:0 24px 40px;color:var(--muted)}
 .card:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
 @media(max-width:710px){.world{padding:8px}.world circle{r:7}}
 /* brand: Marine 1.1 */
+/* with JS on, show the search panel and map-mode switch from the first paint (the script unhides them later; showing them late moved the map, CLS) */
+.js .tools[hidden],.js .wmode[hidden]{display:flex}
+/* metric-matched fallbacks so the swap to DM Sans / Lora does not move the page (CLS); values measured from the Google Fonts latin files vs Arial/Liberation and Times/Liberation */
+@font-face{font-family:"DM Sans Fallback";font-weight:400;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica"),local("Roboto");size-adjust:104.8%;ascent-override:94.7%;descent-override:29.6%;line-gap-override:0%}
+@font-face{font-family:"DM Sans Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold"),local("Roboto Bold");size-adjust:102.3%;ascent-override:97%;descent-override:30.3%;line-gap-override:0%}
+@font-face{font-family:"Lora Fallback";src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("Times");size-adjust:114.5%;ascent-override:87.9%;descent-override:23.9%;line-gap-override:0%}
 :root{--bg:#F7F6EF;--panel:#fff;--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--accent:#1D426F;--accent-ink:#fff;--link:#1D426F;--focus:#10263F;--hl:#E4EDF7;--field:#6E8090;--logo:#1D426F;
- --body:"DM Sans","Noto Sans TC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--display:Lora,Georgia,serif;--r:6px}
+ --body:"DM Sans","DM Sans Fallback","Noto Sans TC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--display:Lora,"Lora Fallback",Georgia,serif;--r:6px}
 @media (prefers-color-scheme:dark){:root{--bg:#10263F;--panel:#183451;--ink:#F7F6EF;--muted:#E4EDF7;--line:#2B4A6B;--accent:#FFBD58;--accent-ink:#10263F;--link:#E4EDF7;--focus:#FFBD58;--hl:#1D426F;--field:#6E8AA8;--logo:#fff}
  .d-broad,.k.cov-broad,.cov-broad::before{fill:#3FB57A;background:#3FB57A}.d-partial,.k.cov-partial,.cov-partial::before{fill:#E0A33A;background:#E0A33A}
  .d-low,.k.cov-low,.cov-low::before{fill:#F07A6B;background:#F07A6B}.d-public,.k.cov-public,.cov-public::before{fill:#A9A6C4;background:#A9A6C4}
