@@ -15,7 +15,7 @@
 // It also fails when any page or download links to a website domain listed in
 // tools/bad_websites.tsv (church domains that lapsed and now show a casino,
 // betting site or domain-for-sale page). Clear such links with
-// tools/clear_websites.py.
+// tools/clear_websites.py. Monthly reports in audits/links/ (tools/link_check.py) are not scanned.
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '..');
 
@@ -102,6 +102,7 @@ const walk = dir => {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.name.startsWith('.') || e.name === 'node_modules' || e.name === 'tools' || e.name === 'tests') continue;
     const f = path.join(dir, e.name);
+    if (path.relative(ROOT, f) === path.join('audits', 'links')) continue;  // monthly link reports list lapsed hosts on purpose
     if (e.isDirectory()) { walk(f); continue }
     if (!/\.(html|js|csv|geojson|json|txt)$/.test(e.name)) continue;
     const t = fs.readFileSync(f, 'utf8'); filesScanned++;

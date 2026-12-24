@@ -282,7 +282,7 @@ Key facts (December 2026):
 - [Athens: areas with the largest church presence gap](https://churchmaps.org/athens/areas/): 1 areas, each with its own page.
 - [Auckland: statistical areas with the largest church presence gap](https://churchmaps.org/auckland/areas/): 6 areas, each with its own page.
 - [Bangkok: areas with the largest church presence gap](https://churchmaps.org/bangkok/areas/): 12 areas, each with its own page.
-- [Bogotá: neighbourhoods with the largest church presence gap](https://churchmaps.org/bogota/areas/): 52 areas, each with its own page.
+- [Bogotá: neighbourhoods with the largest church presence gap](https://churchmaps.org/bogota/areas/): 53 areas, each with its own page.
 - [Brussels: neighbourhoods with the largest church presence gap](https://churchmaps.org/brussels/areas/): 1 areas, each with its own page.
 - [Bucharest: areas with the largest church presence gap](https://churchmaps.org/bucharest/areas/): 7 areas, each with its own page.
 - [Budapest: areas with the largest church presence gap](https://churchmaps.org/budapest/areas/): 9 areas, each with its own page.

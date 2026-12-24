@@ -853,7 +853,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <button data-v="map" aria-pressed="true">Map</button><button data-v="find" aria-pressed="false">Findings</button>
       <button data-v="table" aria-pressed="false">Compare<span class="lg"> table</span></button><button data-v="about" aria-pressed="false">Method<span class="lg"> and sources</span></button>
     </nav>
-    <a class="uxcopy" href="ko/" lang="ko" hreflang="ko" title="Switch to Korean" aria-label="Switch to Korean" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash" style="text-decoration:none">🌐 한국어</a> <button type="button" class="uxcopy" id="uxcopy">Copy link</button>
+    <a class="uxcopy" href="ko/" lang="ko" hreflang="ko" title="Switch to Korean" aria-label="한국어 (Switch to Korean)" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash" style="text-decoration:none">🌐 한국어</a> <button type="button" class="uxcopy" id="uxcopy">Copy link</button>
   </div>
 </header>
 <div class="notice" role="note"><b>A sourced directory, not a census.</b> <span id="ntot"></span> churches are shown: <span id="nd"></span> from the Catholic, PCK (Hapdong) and Methodist directories and <span id="ns"></span> from OpenStreetMap only. The directories of other Protestant denominations could not be read, so many churches are missing. Few dots in an area means "not collected", not "no church". Religion figures for dongs are estimates.</div>
@@ -877,7 +877,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Copy the churches in this list to paste into a spreadsheet">Copy list</button><button class="xbtn" id="xcsv" title="Download the churches in this list as a CSV file">CSV</button>
         <select id="sort" aria-label="Sort list"><option value="n">Sort: name</option><option value="b">Sort: district</option><option value="nt">Sort: dong</option><option value="g">Sort: family</option></select>
         <span class="listkey">On each row: the church, its family and dong, and the evidence for it (a denomination directory, or OpenStreetMap only). There is no ranking: attendance and finances are not published.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1044,7 +1044,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString()+' of '+D.cong.length.toLocaleString():'All '+D.cong.length.toLocaleString())+' churches shown';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+(c.nl?'<span lang="ko">'+esc(c.nl)+'</span> · ':'')+esc(c.fm)+' · '+esc(c.nt||'not placed')+(c.b?', '+esc(c.b):'')+'</span></span><span class="r">'+(c.ti=='d'?'directory':'OpenStreetMap')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Show '+Math.min(60,rows.length-S.limit)+' more';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

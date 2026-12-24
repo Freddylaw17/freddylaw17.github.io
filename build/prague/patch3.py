@@ -1,0 +1,36 @@
+s=open('site_build.py').read()
+miss=[]
+def R(a,b,cnt=None):
+    global s
+    if a not in s: miss.append(a[:80]);return
+    s=s.replace(a,b)
+i=s.index("    RS=t('GUS");j=s.index("    app=app[:i]+'const MEAS={'")
+s=s[:i]+open('/tmp/pr/build/meas_block.txt').read()+s[j:]
+R("const PCT=new Set(['beyond','chg','chg21','kid','old'])","const PCT=new Set(['beyond','chg','chg21','kid','old','fb','need'])")
+R("(LOC=='pl-PL'?'\\u00a0%':'%')","(LOC=='cs-CZ'?'\\u00a0%':'%')")
+R("const SGB=[[52.09,20.85],[52.37,21.28]];","const SGB=[[49.94,14.22],[50.18,14.71]];")
+R("maxBounds:[[51.9,20.4],[52.6,21.8]]","maxBounds:[[49.7,13.8],[50.4,15.1]]")
+R("t('Data: GUS, Archdiocese of Warsaw, Baptist Union of Poland, Church of God in Christ, Seventh-day Adventist Church, Wikidata','Dane: GUS, Archidiecezja Warszawska, Kościół Chrześcijan Baptystów, Kościół Boży w Chrystusie, Kościół Adwentystów Dnia Siódmego, Wikidata')",
+  "t('Data: ČSÚ, ČÚZK, Eurostat, Archdiocese of Prague, ČCE, BJB, Seventh-day Adventist Church, Old Catholic Church, Overture Maps, Wikidata','Data: ČSÚ, ČÚZK, Eurostat, Arcibiskupství pražské, ČCE, BJB, Církev adventistů s. d., Starokatolická církev, Overture Maps, Wikidata')")
+R("t('at the church building, as mapped on OpenStreetMap.','przy budynku kościoła, jak w OpenStreetMap.')","t('at the church building, as mapped on OpenStreetMap.','u budovy kostela podle OpenStreetMap.')")
+R("t('at the address in the church body’s list or on Wikidata; not on OpenStreetMap yet.','pod adresem z wykazu Kościoła lub z Wikidata; jeszcze nie ma go w OpenStreetMap.')","t('at the address in the church body’s list, the place listing or on Wikidata; not on OpenStreetMap yet.','na adrese ze seznamu církve, katalogu míst nebo Wikidata; zatím není v OpenStreetMap.')")
+R("t('not placed on the map.','nie umieszczono na mapie.')","t('not placed on the map.','neumístěno na mapě.')")
+s=s.replace("t('two sources','dwa źródła')","t('two sources','dva zdroje')").replace("t('one source','jedno źródło')","t('one source','jeden zdroj')")
+R("t('station','stacja')","t('station','stanice')")
+R("t('of its two parts','jego dwóch części')","t('of its three parts','jeho tří částí')")
+R("encodeURIComponent('Warsaw')","encodeURIComponent('Prague')")
+R("t('building','budynek')","t('building','budova')");R("t('listed address','adres z wykazu')","t('listed address','adresa ze seznamu')")
+R("(o.lo-c.lo)*68300)","(o.lo-c.lo)*71500)")
+R("""const LOC='pl-PL'")""","""const LOC='cs-CZ'")""")
+R("""t('Metro and SKM stations only (','Tylko stacje metra i SKM (')""","""t('Metro and Esko stations only (','Jen stanice metra a Esko (')""")
+R("""t('stations','stacji')""","""t('stations','stanic')""")
+R("exec(open(W+'build/pl_dict.py').read())","exec(open(W+'build/cs_dict.py').read())")
+R("P=SITE+'warsaw/data/'","P=SITE+'prague/data/'")
+R("for lang in ('en','pl'):","for lang in ('en','cs'):")
+R("if lang=='pl': s=pl_atoms(s)","if lang=='cs': s=pl_atoms(s)")
+R("path=SITE+('warsaw/pl/' if lang=='pl' else 'warsaw/')","path=SITE+('prague/cs/' if lang=='cs' else 'prague/')")
+R("w.writerow(['id','name','name_en','family','tradition','sources','address','district','area'","w.writerow(['id','name','name_en','family','denomination','sources','address','administrative_district','area'")
+R("w.writerow(['area_id','area','district']","w.writerow(['area_id','area','administrative_district']")
+s=s.replace("print('PL_FIX missing',a)","print('CS_FIX missing',a)")
+open('site_build.py','w').write(s)
+print('missing',miss)
