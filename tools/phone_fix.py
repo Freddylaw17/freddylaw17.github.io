@@ -19,6 +19,14 @@ Fixes (phones only, max-width 860px; desktop is pixel-identical):
  9. A page with two or more language versions (Brussels) gets one globe button with a language menu.
 10. View tabs shrink their text (down to 11 px, language button to its code) until they fit, then wrap, whatever font the phone has.
 11. The notice's More/Less button is in the page language (any language missing from the list L falls back to English and fails tests/phone_check.js).
+12. Choosing a church or area in the list scrolls the map back into view, so the card that
+    opens on the map is seen (before, on phones the card opened 500+ px above the screen and
+    nothing seemed to happen; found in the UI/UX review of 24 Dec 2026).
+13. Every map shows a "Church Maps" link to the home page at the start of the byline (all
+    screen sizes; before, the only home link was in the no-JavaScript text).
+14. While the full legend is closed on a phone, a small legend (measure name, colour bar,
+    Lowest/Highest) stays on the map, so the area colours are never unexplained. Tapping it
+    opens the full legend. It copies the page's own legend, so it is always in the page language.
 Usage: python3 phone_fix.py path/to/index.html [...]
 """
 import re, sys
@@ -57,6 +65,12 @@ CSS = r"""<style id="phonefix">
  .uxtab{white-space:nowrap;font-size:13px;padding-left:4px;padding-right:4px}
  .notice.pf-clamp .pf-ntxt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
  .notice .pf-more{border:0;background:none;color:#402a00;font:inherit;font-weight:700;text-decoration:underline;padding:6px 0 0;min-height:32px;cursor:pointer}
+ .pf-mini{position:absolute;left:8px;z-index:999;max-width:min(230px,calc(100% - 70px));background:var(--panel,#fff);border:1px solid var(--line,#d0d0d8);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.15);padding:5px 8px 4px;font:inherit;font-size:12px;line-height:1.25;text-align:left;color:inherit;cursor:pointer}
+ .pf-mini[hidden]{display:none}
+ .pf-mini .pf-mt{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .pf-mini .pf-mr{display:flex;height:8px;border-radius:3px;overflow:hidden;margin:3px 0 2px}
+ .pf-mini .pf-mr i{flex:1}
+ .pf-mini .pf-me{display:flex;justify-content:space-between;gap:8px;font-size:12px}
 }
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>"""
@@ -117,6 +131,40 @@ JS = r"""<script id="phonefix-js">
    var clamp=function(){ if(!mq.matches){n.classList.remove('pf-clamp');b.hidden=true;return;}
      if(open)return; n.classList.add('pf-clamp'); b.textContent=T[0]; b.hidden=!(w.scrollHeight>w.clientHeight+2); };
    clamp(); setTimeout(clamp,800); mq.addEventListener('change',clamp); addEventListener('resize',clamp);
+ }
+
+ // 13. visible link back to the home page
+ var by=document.querySelector('.topbar .byline');
+ if(by&&!by.querySelector('.pf-home')){var hm=document.createElement('a');hm.href='/';hm.className='pf-home';hm.textContent='Church Maps';hm.lang='en';by.insertBefore(document.createTextNode(' \u00b7 '),by.firstChild);by.insertBefore(hm,by.firstChild);}
+ // 12. list choice on a phone: bring the map (and its card) into view
+ var mapBox=document.querySelector('.main'), card=document.getElementById('card'), fromList=0;
+ document.addEventListener('click',function(e){var t=e.target&&e.target.closest&&e.target.closest('.side button, .side a, aside button');fromList=t?Date.now():0},true);
+ if(card&&mapBox)new MutationObserver(function(){
+   if(!mq.matches||!fromList||Date.now()-fromList>1500)return; fromList=0;
+   setTimeout(function(){var r=mapBox.getBoundingClientRect(); if(r.top<-4||r.bottom>innerHeight+4)mapBox.scrollIntoView({block:'start',behavior:'smooth'})},60);
+ }).observe(card,{childList:true,attributes:true,attributeFilter:['class','hidden','style']});
+
+ // 14. small legend on the map while the full legend is closed (phones)
+ var wl=document.getElementById('wlegend'), bl=document.getElementById('blegend'), mm=document.getElementById('mainmap')||document.querySelector('.main');
+ if(wl&&bl&&mm&&!document.querySelector('.pf-mini')){
+   var mini=document.createElement('button'); mini.type='button'; mini.className='pf-mini'; mini.hidden=true; mm.appendChild(mini);
+   mini.onclick=function(){bl.click()};
+   var syncMini=function(){
+     var ramp=wl.querySelectorAll('.ramp > *'), h=wl.querySelector('h3 span'), ends=wl.querySelectorAll('.ends b');
+     var show=mq.matches&&wl.hidden&&ramp.length>1&&!!h;
+     if(show){
+       var cols=[].map.call(ramp,function(r){return '<i style="background:'+(r.style.background||getComputedStyle(r).backgroundColor)+'"></i>'}).join('');
+       var lo=ends[0]?ends[0].textContent:'', hi=ends[1]?ends[1].textContent:'';
+       mini.innerHTML='<span class="pf-mt"></span><span class="pf-mr">'+cols+'</span><span class="pf-me"><span></span><span></span></span>';
+       mini.querySelector('.pf-mt').textContent=h.textContent; var e2=mini.querySelectorAll('.pf-me span'); e2[0].textContent=lo; e2[1].textContent=hi;
+       mini.setAttribute('aria-label',h.textContent+'. '+bl.textContent.replace(/[\u25b4\u25be]/g,'').trim());
+       var mbx=document.querySelector('.mapbtns'), M=mm.getBoundingClientRect(), B=mbx&&mbx.getBoundingClientRect();
+       mini.style.bottom=(B&&B.height?Math.round(M.bottom-B.top+8):60)+'px';
+     }
+     mini.hidden=!show;
+   };
+   new MutationObserver(syncMini).observe(wl,{attributes:true,childList:true,subtree:true,characterData:true});
+   mq.addEventListener('change',syncMini); addEventListener('resize',syncMini); setTimeout(syncMini,300); setTimeout(syncMini,1500); syncMini();
  }
  // 3. legend above the map buttons
  var main=document.querySelector('.main'), lg=document.querySelector('.wlegend'), mb=document.querySelector('.mapbtns');
