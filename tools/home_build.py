@@ -29,6 +29,8 @@ London/NYC layout, add the city to tools/home_cities.json, run tools/home_webp.p
 (it puts the card in rank order), then python3 tools/analytics.py.
 """
 import datetime, html, json, pathlib, re, subprocess, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import inclusion  # noqa: E402  (tools/inclusion.json: one definition of a church)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://churchmaps.org'
@@ -553,7 +555,7 @@ def build_methods(h, order, cities, upd):
     defs = ''.join(f'<dt><span class="cov cov-{k}">{l}</span></dt><dd>{d}</dd>' for k, l, d in COVERAGE)
     tpl = (ROOT / 'tools/methods_template.html').read_text(encoding='utf8')
     return (tpl.replace('{{UPDATED_ISO}}', upd).replace('{{UPDATED}}', nice(upd)).replace('{{DEFS}}', defs)
-               .replace('{{ROWS}}', '\n'.join(rows)))
+               .replace('{{ROWS}}', '\n'.join(rows)).replace('{{INCLUSION}}', inclusion.methods_html()))
 
 
 def build_changelog():

@@ -11,6 +11,8 @@ on:
       - 'tools/home_build.py'
       - 'tools/home_cities.json'
       - 'tools/methods_template.html'
+      - 'tools/inclusion.json'
+      - 'tools/inclusion.py'
       - 'methods/**'
       - '.github/workflows/check-home.yml'
   pull_request:
@@ -22,6 +24,8 @@ on:
       - 'tools/home_build.py'
       - 'tools/home_cities.json'
       - 'tools/methods_template.html'
+      - 'tools/inclusion.json'
+      - 'tools/inclusion.py'
       - 'methods/**'
       - '.github/workflows/check-home.yml'
 permissions:

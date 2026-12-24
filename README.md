@@ -195,6 +195,28 @@ compares the summary with an independent sum of the area data and with the page'
 the public-buildings wording, the rank-1 area card, the area search and the prayer sheet, and fails on any JavaScript error.
 `.github/workflows/check-mission.yml` runs it on every pull request.
 
+## One definition of a church (rule set 24 Dec 2026)
+
+Freddy chose one rule for every map (24 Dec 2026): a church is a congregation that confesses Christ and the
+Trinity as the Nicene Creed states it. Groups that meet the test but that other churches are divided over
+(New Apostolic, Seventh-day Adventist, African spiritual churches such as Celestial and Cherubim and Seraphim,
+the Universal Church, Witness Lee local churches) stay counted, are shown as their own family that the
+reader can switch off, and get the rate both with and without them. Groups that fail the test are left off
+(`tests/denylist_check.js` keeps their names off).
+
+- **`tools/inclusion.json`** is the single list: the rule, each group shown separately with why and with the
+  patterns that find it (family name or listing name), and the groups left out. Change a group only there.
+- **`tools/inclusion_fix.py`** writes, on every template map page, a line with both rates and a "Show these
+  groups on the map" switch (27 languages), and a "What counts as a church" section on each English key
+  facts page. Residents come from the home card, so the rate with the groups equals the card.
+  `tools/home_build.py` writes the Methods page section `#what-counts` from the same file.
+- When a map is added or rebuilt, after `seo_pages.js` and `mission_fix.py`, **run
+  `python3 tools/inclusion_fix.py <city>`** (or `--all` after changing the registry), then
+  **`python3 tests/inclusion_check.py`**. `.github/workflows/check-inclusion.yml` runs the check on every
+  pull request.
+- About 25 maps were first built with notes that left New Apostolic or similar groups out. Their key facts
+  pages say so; the groups are added as their own family when each map is next rebuilt from its sources.
+
 ## Brand (Marine edition 1.2, 24 Dec 2026)
 
 ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London City Mission's. The guide is
