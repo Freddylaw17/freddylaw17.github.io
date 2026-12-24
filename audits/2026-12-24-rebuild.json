@@ -97,7 +97,8 @@
     "largest_increase_pct": 6.1,
     "rank_changes": 103,
     "stable_added": [],
-    "stable_removed": []
+    "stable_removed": [],
+    "note": "superseded: the Lagos map was rebuilt in full with second sources on 24 Dec 2026 (PR 109), walking access included"
    }
   },
   "lima": {
@@ -125,11 +126,22 @@
     "beyond_spearman": 0.675
    },
    "effect": {
-    "areas_with_new_access": 194,
-    "largest_increase_pct": 8.2,
-    "rank_changes": 1113,
-    "stable_added": [],
-    "stable_removed": []
+    "areas_with_new_access": 935,
+    "largest_increase_pct": 31.0,
+    "rank_changes": 1306,
+    "stable_added": [
+     "Barangay 112",
+     "Barangay 230",
+     "Barangay 647",
+     "Barangay 71",
+     "Ilaya"
+    ],
+    "stable_removed": [
+     "Barangay 162",
+     "Barangay 650",
+     "Barangay 763"
+    ],
+    "note": "church list of 24 Dec 2026 after second sources (PR 109), against the list the published figures were built from"
    }
   },
   "nairobi": {

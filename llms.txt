@@ -305,7 +305,7 @@ Key facts (December 2026):
 - [Lisbon: parishes with the largest church presence gap](https://churchmaps.org/lisbon/areas/): 2 areas, each with its own page.
 - [Luanda: hexagon areas with the largest church presence gap](https://churchmaps.org/luanda/areas/): 41 areas, each with its own page.
 - [Luxembourg: communes and quartiers with the largest church presence gap](https://churchmaps.org/luxembourg/areas/): 5 areas, each with its own page.
-- [Manila: barangays with the largest church presence gap](https://churchmaps.org/manila/areas/): 67 areas, each with its own page.
+- [Manila: barangays with the largest church presence gap](https://churchmaps.org/manila/areas/): 69 areas, each with its own page.
 - [Mexico City: neighbourhoods with the largest church presence gap](https://churchmaps.org/mexico-city/areas/): 29 areas, each with its own page.
 - [Milan: neighbourhoods with the largest church presence gap](https://churchmaps.org/milan/areas/): 2 areas, each with its own page.
 - [Moscow: districts with the largest church presence gap](https://churchmaps.org/moscow/areas/): 4 areas, each with its own page.
