@@ -1262,6 +1262,17 @@ $('#uxlang').onclick=e=>{e.preventDefault();const p=new URLSearchParams(location
      if(open)return; n.classList.add('pf-clamp'); b.textContent=T[0]; b.hidden=!(w.scrollHeight>w.clientHeight+2); };
    clamp(); setTimeout(clamp,800); mq.addEventListener('change',clamp); addEventListener('resize',clamp);
  }
+
+ // 13. visible link back to the home page
+ var by=document.querySelector('.topbar .byline');
+ if(by&&!by.querySelector('.pf-home')){var hm=document.createElement('a');hm.href='/';hm.className='pf-home';hm.textContent='Church Maps';hm.lang='en';by.insertBefore(document.createTextNode(' \u00b7 '),by.firstChild);by.insertBefore(hm,by.firstChild);}
+ // 12. list choice on a phone: bring the map (and its card) into view
+ var mapBox=document.querySelector('.main'), card=document.getElementById('card'), fromList=0;
+ document.addEventListener('click',function(e){var t=e.target&&e.target.closest&&e.target.closest('.side button, .side a, aside button');fromList=t?Date.now():0},true);
+ if(card&&mapBox)new MutationObserver(function(){
+   if(!mq.matches||!fromList||Date.now()-fromList>1500)return; fromList=0;
+   setTimeout(function(){var r=mapBox.getBoundingClientRect(); if(r.top<-4||r.bottom>innerHeight+4)mapBox.scrollIntoView({block:'start',behavior:'smooth'})},60);
+ }).observe(card,{childList:true,attributes:true,attributeFilter:['class','hidden','style']});
  // 3. legend above the map buttons
  var main=document.querySelector('.main'), lg=document.querySelector('.wlegend'), mb=document.querySelector('.mapbtns');
  function fit(){
