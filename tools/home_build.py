@@ -91,12 +91,12 @@ def overview(cards, cities):
     return f"""  <div class="browse">
     <nav class="quick" aria-label="Featured cities"><a href="/london/">London</a><a href="/nyc/">New York City</a><a href="/hk/">Hong Kong</a><a href="/shenzhen/">Shenzhen</a></nav>
     <dl class="metrics">
-      <div><dt>City maps</dt><dd>{len(cards)}</dd></div>
+      <div><dt>Cities mapped</dt><dd>{len(cards)}</dd></div>
       <div><dt>Public listings</dt><dd>{total:,}</dd></div>
       <div><dt>Population across maps</dt><dd>{pop / 1e6:.1f}m</dd></div>
       <div><dt>Buildings-only maps</dt><dd>{public}</dd></div>
     </dl>
-    <p class="basis">Totals add the figures on the city cards. Populations come from different years and may overlap. Listings include public buildings and do not count individual worshippers. <a href="/methods/">Check coverage</a></p>
+    <p class="basis">Totals use the figures in the directory. Populations come from different years and may overlap. Listings include public buildings and do not count individual worshippers. <a href="/methods/">Check coverage</a></p>
   </div>"""
 
 
@@ -494,7 +494,7 @@ def build_home(h, cities):
     h = h.replace('</style>', CSS + '</style>', 1)
     parts = [{'@type': 'WebPage', 'name': page_title(c['slug']) or f"{html.unescape(c['name'])} church map", 'url': f'{SITE}/{c["slug"]}/'} for c in order]
     ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h).group(1))
-    h = h.replace('Church Maps: Where do churches meet?', 'ChurchMaps: Explore churches by city')
+    h = h.replace('Church Maps: Where do churches meet?', 'ChurchMaps: Where do churches meet?')
     title = 'Church Maps by City | ChurchMaps'
     desc = 'Explore church maps by city. Find public church listings, compare neighbourhoods using census data and check the sources behind each map.'
     h = re.sub(r'<title>[^<]*</title>', '<title>' + title + '</title>', h, count=1)
