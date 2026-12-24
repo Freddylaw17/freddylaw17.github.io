@@ -42,6 +42,9 @@ const DENY = new RegExp('\\b(' + [
   'dootoku', 'cabocla', 'solo sagrado', 'consci[eê]ncia suprema', 'sagrada flor de l[oó]tus', 'serpente sagrada', 'recanto sagrado',
   'odontolog\\w*', 'dentista', 'lanchonete', 'restaurante', 'pet shop', 'veterin[aá]ria', 'imobili[aá]rios?', 'padaria', 'farm[aá]cia',
   'mercado', 'estacionamento', 'grill', 'hostel', 'secretariado', 'pintura de imagens', 'pastoral da crian[cç]a',
+  // one definition of a church, 24 Dec 2026 (tools/inclusion.json "excluded")
+  'testigos de geova', 'united pentecostal church', 'christadelph\\w*', 'unification church', 'family federation for world peace',
+  'shincheonji', '신천지', 'world mission society', 'ahnsahnghong', '안상홍',
 ].join('|') + ')\\b', 'i');
 
 // city|exact name -> why it stays (checked 24 Dec 2026 unless stated)
