@@ -65,10 +65,15 @@ function independent(html){const m=html.match(/const D=(\{[\s\S]*?\});\s*\n/);if
    if(pub)good=ok(!use.pray&&!use.links.some(h=>/docs\.google/.test(h)),rel+': no prayer sheet or form on a public-buildings map')&&good;
    else{good=ok(use.pray,rel+': prayer sheet button')&&good;
     if(use.pray){await p.click('.mf-use button');await p.waitForTimeout(200);
-     const sh=await p.evaluate(()=>{const d=document.getElementById('mf-sheet');if(!d)return null;return {open:d.open,first:(d.querySelector('ol li')||{}).textContent||'',text:d.textContent}});
+     const sh=await p.evaluate(()=>{const d=document.getElementById('mf-sheet');if(!d)return null;const ols=[...d.querySelectorAll('ol')];return {open:d.open,first:(d.querySelector('ol li')||{}).textContent||'',text:d.textContent,lists:ols.map(o=>[...o.querySelectorAll('li')].map(l=>l.textContent)),how:d.querySelectorAll('.mf-how').length,note:(d.querySelector('.mf-note')||{}).textContent||''}});
      good=ok(sh&&sh.open,rel+': prayer sheet opens')&&good;
      if(sh&&r.mf&&r.mf.top.length){good=ok(sh.first.startsWith(r.mf.top[0][0]),rel+': sheet lists '+r.mf.top[0][0]+' first ('+sh.first.slice(0,60)+')')&&good;
       good=ok(sh.text.includes(r.sum.split(/(?<=[.。])\s/)[0].slice(0,30)),rel+': sheet repeats the summary')&&good;
+      // 24 Dec 2026 content review: every line on both lists gives a number of people, each list says how
+      // it is ranked, and the sheet carries the date of its figures.
+      good=ok(sh.lists.every(l=>l.every(x=>/\d/.test(x))),rel+': every area on the sheet has a number of people')&&good;
+      good=ok(sh.how===sh.lists.length,rel+': each list says how it is ranked ('+sh.how+'/'+sh.lists.length+')')&&good;
+      good=ok(/(20|25)\d\d/.test(sh.note),rel+': sheet note carries the date of the figures (Thai pages use the Buddhist year)')&&good;
       good=ok(!/christian|chrétien|cristian|christen|krześcij|христиан|مسيحي|נוצר|基督徒/i.test(sh.text),rel+': sheet names no Christians')&&good;
       await p.evaluate(()=>[...document.querySelectorAll('#mf-sheet .mf-btns button')].pop().click());await p.waitForTimeout(100);
       good=ok(await p.evaluate(()=>!document.getElementById('mf-sheet')),rel+': sheet closes')&&good}}}}

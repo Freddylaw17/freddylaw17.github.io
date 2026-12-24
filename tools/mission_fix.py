@@ -217,6 +217,39 @@ U = {
 for _k, _v in U.items():
     T[_k].update(_v)
 
+# Prayer sheet: residents on the gap list, one line on how each list is ranked, and the date of the
+# figures (added 24 Dec 2026 after the church-leader content review: the index list put small areas
+# first with no numbers, and a printed sheet had no date).
+U2 = {
+ 'en': dict(res='{n} residents', farx='Ranked by the number of people with no church on this map within a 15-minute walk.', gapx='Ranked by the Church Presence Gap Index, which also weighs need and growth, so some of these areas have few residents.', asof='Figures as of {d}.'),
+ 'fr': dict(res='{n} habitants', farx='Classés selon le nombre de personnes sans église de cette carte à 15 minutes à pied.', gapx='Classés selon l’indice d’écart de présence d’Église, qui tient aussi compte des besoins et de la croissance : certains de ces secteurs comptent peu d’habitants.', asof='Chiffres au {d}.'),
+ 'es': dict(res='{n} habitantes', farx='Ordenadas por el número de personas sin ninguna iglesia de este mapa a 15 minutos a pie.', gapx='Ordenadas por el índice de brecha de presencia de iglesias, que también pondera la necesidad y el crecimiento, por lo que algunas de estas zonas tienen pocos habitantes.', asof='Cifras a {d}.'),
+ 'pt': dict(res='{n} residentes', farx='Ordenadas pelo número de pessoas sem nenhuma igreja deste mapa a 15 minutos a pé.', gapx='Ordenadas pelo índice de lacuna de presença de igrejas, que também pondera necessidade e crescimento, por isso algumas destas áreas têm poucos residentes.', asof='Números de {d}.'),
+ 'it': dict(res='{n} residenti', farx='In ordine di numero di persone senza alcuna chiesa di questa mappa entro 15 minuti a piedi.', gapx='In ordine di indice di divario di presenza di chiese, che considera anche bisogno e crescita: alcune di queste zone hanno pochi residenti.', asof='Dati al {d}.'),
+ 'nl': dict(res='{n} inwoners', farx='Gerangschikt naar het aantal mensen zonder kerk van deze kaart binnen 15 minuten lopen.', gapx='Gerangschikt naar de index voor kerkelijke aanwezigheid, die ook nood en groei meeweegt; sommige van deze gebieden hebben weinig inwoners.', asof='Cijfers per {d}.'),
+ 'de': dict(res='{n} Einwohner', farx='Geordnet nach der Zahl der Menschen ohne Kirche dieser Karte in 15 Gehminuten.', gapx='Geordnet nach dem Index der kirchlichen Präsenz, der auch Bedarf und Wachstum gewichtet; manche dieser Gebiete haben wenige Einwohner.', asof='Stand der Zahlen: {d}.'),
+ 'sw': dict(res='wakazi {n}', farx='Yamepangwa kwa idadi ya watu wasio na kanisa la ramani hii ndani ya mwendo wa dakika 15.', gapx='Yamepangwa kwa kipimo cha pengo la uwepo wa kanisa, kinachopima pia mahitaji na ukuaji, kwa hiyo baadhi ya maeneo haya yana wakazi wachache.', asof='Takwimu za tarehe {d}.'),
+ 'ar': dict(res='{n} نسمة', farx='مرتبة حسب عدد الأشخاص الذين لا توجد كنيسة على هذه الخريطة على مسافة 15 دقيقة سيرًا منهم.', gapx='مرتبة حسب مؤشر فجوة حضور الكنيسة، الذي يأخذ في الحسبان أيضًا الحاجة والنمو، لذا فبعض هذه المناطق قليل السكان.', asof='الأرقام حتى {d}.'),
+ 'he': dict(res='{n} תושבים', farx='מסודרים לפי מספר האנשים שאין להם כנסייה מהמפה במרחק הליכה של 15 דקות.', gapx='מסודרים לפי מדד הפער בנוכחות כנסייה, ששוקל גם צורך וגידול, ולכן בחלק מהאזורים האלה מעט תושבים.', asof='הנתונים נכונים ל־{d}.'),
+ 'am': dict(res='{n} ነዋሪዎች', farx='በ15 ደቂቃ የእግር መንገድ ውስጥ በዚህ ካርታ ላይ ያለ ቤተ ክርስቲያን በሌላቸው ሰዎች ቁጥር የተደረደሩ።', gapx='ፍላጎትንና እድገትንም በሚያካትተው የቤተ ክርስቲያን መገኘት ክፍተት መለኪያ የተደረደሩ፤ ስለዚህ ከእነዚህ አካባቢዎች አንዳንዶቹ ጥቂት ነዋሪዎች አሏቸው።', asof='ቁጥሮቹ እስከ {d} ድረስ ናቸው።'),
+ 'th': dict(res='ผู้อยู่อาศัย {n} คน', farx='เรียงตามจำนวนคนที่ไม่มีคริสตจักรบนแผนที่นี้ภายในระยะเดิน 15 นาที', gapx='เรียงตามดัชนีช่องว่างการมีอยู่ของคริสตจักร ซึ่งคำนึงถึงความต้องการและการเติบโตด้วย บางพื้นที่จึงมีผู้อยู่อาศัยไม่มาก', asof='ตัวเลข ณ วันที่ {d}'),
+ 'zh-Hant': dict(res='居民 {n} 人', farx='按步行 15 分鐘內沒有本地圖所載教會的人數排列。', gapx='按教會存在差距指數排列；該指數同時計及需要和增長，因此部分地區居民不多。', asof='數字截至 {d}。'),
+ 'ru': dict(res='{n} жителей', farx='По числу людей, у которых нет церкви с этой карты в 15 минутах ходьбы.', gapx='По индексу разрыва в присутствии церкви, который учитывает также нужды и рост, поэтому в некоторых из этих районов мало жителей.', asof='Данные на {d}.'),
+ 'uk': dict(res='{n} мешканців', farx='За кількістю людей, які не мають церкви з цієї мапи в межах 15 хвилин пішки.', gapx='За індексом розриву в присутності церкви, що враховує також потреби та зростання, тож у деяких із цих районів мало мешканців.', asof='Дані станом на {d}.'),
+ 'el': dict(res='{n} κάτοικοι', farx='Κατά αριθμό ανθρώπων χωρίς εκκλησία αυτού του χάρτη σε 15 λεπτά με τα πόδια.', gapx='Κατά τον δείκτη κενού εκκλησιαστικής παρουσίας, που σταθμίζει και ανάγκη και αύξηση, γι’ αυτό ορισμένες από αυτές τις περιοχές έχουν λίγους κατοίκους.', asof='Στοιχεία έως {d}.'),
+ 'ro': dict(res='{n} locuitori', farx='Ordonate după numărul de oameni fără nicio biserică de pe această hartă la 15 minute de mers pe jos.', gapx='Ordonate după indicele decalajului de prezență a bisericii, care ține seama și de nevoi și de creștere, așa că unele dintre aceste zone au puțini locuitori.', asof='Cifre la {d}.'),
+ 'hu': dict(res='{n} lakos', farx='Azoknak a száma szerint, akiknek nincs a térképen szereplő temploma 15 perces sétán belül.', gapx='A gyülekezeti jelenlét hiányát mérő index szerint, amely a szükségletet és a növekedést is figyelembe veszi, ezért e területek egy részén kevesen laknak.', asof='Az adatok állapota: {d}.'),
+ 'da': dict(res='{n} indbyggere', farx='Ordnet efter antallet af mennesker uden en kirke fra dette kort inden for 15 minutters gang.', gapx='Ordnet efter indekset for kirkens tilstedeværelse, som også vægter behov og vækst, så nogle af disse områder har få indbyggere.', asof='Tal pr. {d}.'),
+ 'nb': dict(res='{n} innbyggere', farx='Ordnet etter antall mennesker uten en kirke fra dette kartet innen 15 minutters gange.', gapx='Ordnet etter indeksen for kirkelig tilstedeværelse, som også vekter behov og vekst, så noen av disse områdene har få innbyggere.', asof='Tall per {d}.'),
+ 'sv': dict(res='{n} invånare', farx='Ordnade efter antalet människor utan en kyrka från den här kartan inom 15 minuters promenad.', gapx='Ordnade efter indexet för kyrklig närvaro, som också väger in behov och tillväxt, så några av dessa områden har få invånare.', asof='Siffror per {d}.'),
+ 'fi': dict(res='{n} asukasta', farx='Järjestetty niiden ihmisten määrän mukaan, joilla ei ole tämän kartan kirkkoa 15 minuutin kävelymatkan päässä.', gapx='Järjestetty kirkon läsnäolon vajetta kuvaavan indeksin mukaan, joka painottaa myös tarvetta ja kasvua, joten osalla näistä alueista on vähän asukkaita.', asof='Luvut {d}.'),
+ 'cs': dict(res='{n} obyvatel', farx='Seřazeno podle počtu lidí bez kostela z této mapy do 15 minut chůze.', gapx='Seřazeno podle indexu mezery v přítomnosti církve, který zohledňuje i potřebu a růst, takže některé z těchto oblastí mají málo obyvatel.', asof='Údaje k {d}.'),
+ 'pl': dict(res='{n} mieszkańców', farx='Według liczby osób bez kościoła z tej mapy w odległości 15 minut pieszo.', gapx='Według wskaźnika luki w obecności Kościoła, który uwzględnia też potrzeby i wzrost, więc niektóre z tych obszarów mają niewielu mieszkańców.', asof='Dane na {d}.'),
+ 'id': dict(res='{n} warga', farx='Diurutkan menurut jumlah orang yang tidak memiliki gereja di peta ini dalam jarak 15 menit berjalan kaki.', gapx='Diurutkan menurut indeks kesenjangan kehadiran gereja, yang juga menimbang kebutuhan dan pertumbuhan, sehingga sebagian wilayah ini berpenduduk sedikit.', asof='Angka per {d}.'),
+}
+for _k, _v in U2.items():
+    T[_k].update(_v)
+
 CSS = """<style id="missionfix">
 .mf-sum{margin:0;padding:8px 18px;font-size:14px;line-height:1.4;font-weight:600;background:var(--panel,#fff);border-bottom:1px solid var(--line,#e2e2ea)}
 .mf-line{margin:6px 0 10px;font-size:14px;line-height:1.4}
@@ -232,6 +265,7 @@ CSS = """<style id="missionfix">
 #mf-sheet::backdrop{background:rgba(20,20,40,.45)}
 #mf-sheet h2{margin:0 0 8px;font-size:22px}#mf-sheet h3{margin:16px 0 6px;font-size:16px}
 #mf-sheet ol{margin:0;padding-left:22px}#mf-sheet li{margin:2px 0}
+#mf-sheet .mf-how{margin:0 0 6px;font-size:13px;color:#444}
 #mf-sheet .mf-pr{font-weight:600;margin-top:16px}#mf-sheet .mf-note{font-size:12px;color:#555}
 #mf-sheet .mf-btns{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
 #mf-sheet .mf-btns button{border:1px solid #bbb;background:#fff;border-radius:10px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer;min-height:40px}
@@ -274,13 +308,15 @@ JS = r"""<script id="missionfix-js">
   var add=function(tag,txt,cls){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;dg.appendChild(e);return e};
   add('h2',f(t.title,{city:CITY})).id='mf-sh';
   add('p',f(t.sum,{pop:big(pop),n:big(bey),p:pct(bey/pop)}));
-  add('h3',t.far);var ol=add('ol');
+  add('h3',t.far);add('p',t.farx,'mf-how');var ol=add('ol');
   R.slice(0,10).forEach(function(p){var li=document.createElement('li');li.textContent=p.n+(p.b?' ('+p.b+')':'')+': '+f(t.abt,{n:nf.format(rnd(p.__mfb))});ol.appendChild(li)});
   var G=A.filter(function(p){return p.cc==='l'&&p.gr}).sort(function(a,b){return a.gr[0]-b.gr[0]}).slice(0,10);
-  if(G.length){add('h3',t.gap);var og=add('ol');G.forEach(function(p){var li=document.createElement('li');li.textContent=p.n+(p.b?' ('+p.b+')':'');og.appendChild(li)})}
+  if(G.length){add('h3',t.gap);add('p',t.gapx,'mf-how');var og=add('ol');G.forEach(function(p){var li=document.createElement('li'),r=p.m&&p.m.pop&&p.m.pop[0];li.textContent=p.n+(p.b?' ('+p.b+')':'')+(r!=null?': '+f(t.res,{n:nf.format(rnd(r))}):'');og.appendChild(li)})}
   add('p',t.pr,'mf-pr');
   var dt=(document.querySelector('meta[name="date"],meta[property="article:modified_time"]')||{}).content||'';
-  add('p',t.note+' '+location.origin+location.pathname+(dt?' · '+dt.slice(0,10):''),'mf-note');
+  if(!dt){var jm=document.documentElement.innerHTML.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})/);if(jm)dt=jm[1]}
+  var ds='';if(/^\d{4}-\d{2}-\d{2}/.test(dt)){try{ds=new Intl.DateTimeFormat(lang==='en'?'en-GB':lang,{dateStyle:'long',timeZone:'UTC'}).format(new Date(dt.slice(0,10)+'T12:00:00Z'))}catch(e){ds=dt.slice(0,10)}}
+  add('p',t.note+(ds?' '+f(t.asof,{d:ds}):'')+' '+location.origin+location.pathname,'mf-note');
   var bx=add('div',null,'mf-btns'),b1=document.createElement('button'),b2=document.createElement('button');
   b1.type=b2.type='button';b1.textContent=t.print;b2.textContent=t.close;bx.appendChild(b1);bx.appendChild(b2);
   b1.onclick=function(){document.body.classList.add('mf-printing');window.print();setTimeout(function(){document.body.classList.remove('mf-printing')},500)};

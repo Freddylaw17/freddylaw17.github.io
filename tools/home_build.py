@@ -156,7 +156,15 @@ def parse_cards(block):
     return cards
 
 
+def card_count(count):
+    # One word for every card (brand voice, 24 Dec 2026 content review): a list entry is a
+    # "listing", not a counted church. Public-buildings-only maps keep "church buildings",
+    # which says exactly what they count.
+    return re.sub(r'^([\d,]+) churches$', r'\1 listings', count.strip())
+
+
 def card_html(c, meta):
+    c = dict(c, count=card_count(c['count']))
     return f'''    <a class="card" href="/{c['slug']}/" id="c-{c['slug']}" data-name="{html.escape(html.unescape(c['name']))}" data-country="{html.escape(meta['country'])}" data-coverage="{meta['coverage']}">
       {c['pic']}
       <div class="copy">
