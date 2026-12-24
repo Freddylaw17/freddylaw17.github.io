@@ -43,6 +43,8 @@ function staticCheck(pg){
   const s=fs.readFileSync(path.join(ROOT,pg,'index.html'),'utf8');
   if(!/class="mapbtns"/.test(s))return;
   BLOCKS.forEach((blk,i)=>ok(blk&&s.includes(blk),pg+': '+(i?'script':'style')+' block from tools/phone_fix.py missing or out of date (run: python3 tools/phone_fix.py '+pg.slice(1)+'index.html)'));
+  // web fonts must not block the first paint (5-6 s of blank page on a slow phone before 24 Dec 2026)
+  ok(!/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com/.test(s.replace(/<noscript>[\s\S]*?<\/noscript>/g,'')),pg+': Google Fonts stylesheet blocks the first paint (run: python3 tools/perf_fix.py '+pg.slice(1)+'index.html)');
 }
 
 async function check(b,base,pg,[w,h]){
@@ -79,12 +81,23 @@ async function check(b,base,pg,[w,h]){
     });
     r.o.forEach(x=>ok(false,tag+' '+x));
     if(r.template){
+      // the colours are explained while the full legend is closed, and there is a link home
+      const m=await p.evaluate(()=>{const L=document.querySelector('.wlegend'),ramp=L&&L.querySelectorAll('.ramp > *').length>1,mi=document.querySelector('.pf-mini');
+        const o=[];if(!document.querySelector('.topbar a.pf-home[href="/"]'))o.push('no "Church Maps" home link in the header');
+        if(L&&L.hidden&&ramp&&!(mi&&!mi.hidden&&mi.getBoundingClientRect().height>0))o.push('legend closed and no small legend on the map');return o});
+      m.forEach(x=>ok(false,tag+' '+x));
       const opened=await p.evaluate(()=>{const L=document.querySelector('.wlegend'),b=document.getElementById('blegend');
         const shown=L&&getComputedStyle(L).display!=='none'&&L.getBoundingClientRect().height>0;if(!shown&&b){b.click();return 'clicked'}return shown?'open':'none'});
       if(opened!=='none'){await p.waitForTimeout(400);
         const c=await p.evaluate(()=>{const L=document.querySelector('.wlegend');if(!L||getComputedStyle(L).display==='none'||!L.getBoundingClientRect().height)return [];
           const q=L.getBoundingClientRect(),o=[];for(const b of document.querySelectorAll('.mapbtns .pill,.mapbtns button')){const r=b.getBoundingClientRect();if(r.width&&q.left<r.right-1&&r.left<q.right-1&&q.top<r.bottom-1&&r.top<q.bottom-1)o.push('open legend covers the "'+b.textContent.trim().slice(0,20)+'" button')}return o});
         c.forEach(x=>ok(false,tag+' '+x));}
+      // choosing a church in the list must show its card on screen
+      const row=await p.evaluate(()=>{const r=document.querySelector('#list .rowb');if(!r)return false;r.scrollIntoView({block:'center'});return true});
+      if(row){await p.waitForTimeout(300);await p.locator('#list .rowb').first().tap({timeout:5000}).catch(()=>{});await p.waitForTimeout(1200);
+        const seen=await p.evaluate(()=>{const c=document.getElementById('card');if(!c||!c.innerHTML.trim())return 'no card opened';const q=c.getBoundingClientRect();
+          return q.height&&q.top>=-2&&q.top<innerHeight-60?'':'card opened off screen (top '+Math.round(q.top)+' px)'});
+        if(seen)ok(false,tag+' list choice: '+seen);}
     }
   }catch(e){ok(false,tag+' '+e.message.split('\n')[0])}
   await ctx.close();

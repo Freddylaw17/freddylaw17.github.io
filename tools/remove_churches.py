@@ -22,7 +22,11 @@ recomputes them. Say so in the changelog entry of the PR.
 Afterwards run, for the city: node tools/seo_pages.js <city>,
 node tools/area_pages.js <city>, then update the home-page card by hand
 (count and, if it changes, the per-10,000 figure) and run
-python3 tools/home_build.py. tests/denylist_check.js keeps them off.
+python3 tools/home_build.py. Redraw the home-page preview too, or its "N mapped"
+figure stays old (found 24 Dec 2026: São Paulo preview said 21,351, card 21,344):
+python3 -m http.server 8765 & node tools/make_home_previews.js <city>, then the
+quantize line in that file's header and python3 tools/home_webp.py <city>.
+tests/denylist_check.js keeps them off.
 """
 import csv, glob, json, os, re, subprocess, sys
 
@@ -212,6 +216,7 @@ def main():
         open(p, 'w', encoding='utf8').write(h)
         print(f'  {os.path.relpath(p, ROOT)}: total {total} -> {after} in {n} places')
     print(f'{city}: removed {len(gone)}: ' + '; '.join(g['n'] for g in gone))
+    print(f'  next: seo_pages.js, area_pages.js, home card, home_build.py, and redraw previews/{city}.png (make_home_previews.js + home_webp.py)')
 
 
 if __name__ == '__main__':
