@@ -15,6 +15,8 @@ Coverage grade, basis and sources for every city: https://churchmaps.org/methods
 - [How many churches are there in a city? Why the answer depends on what you count](https://churchmaps.org/insights/counting-churches/): London has 5,090 church listings but 3,335 confirmed worship locations. What each count means, which one ChurchMaps uses where, and how to quote church numbers without mixing them up.
 - [How many people live more than a 15-minute walk from a listed church?](https://churchmaps.org/insights/walking-distance/): The share of residents with no listed church within a 15-minute walk, city by city, grouped by how complete each list is, with what the figure can and cannot show.
 - [Compare cities: churches per 10,000 residents](https://churchmaps.org/compare/): Church listings per resident for every city, on one stated basis, grouped by coverage grade.
+- [Which London boroughs have the fewest churches per resident?](https://churchmaps.org/london/insights/boroughs/): All 33 boroughs on two bases, every listed church and confirmed worship locations only, with how far the two rankings agree.
+- [Which languages spoken in London have the fewest churches named for them?](https://churchmaps.org/london/insights/languages/): The 32 main languages other than English (Census 2021) beside the churches whose records name each one, with why a zero is a question, not a finding.
 <!-- data_catalog:end -->
 
 Key facts (December 2026):
