@@ -20,7 +20,7 @@ def check(browser, origin, width, height):
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(origin + "/")
-    page.locator('a[href="/research/"]').click()
+    page.locator('a[href="/research/"]:visible').first.click()  # header nav and the page body both link here
     expect(page.locator("main h1")).to_contain_text("Data & citations")
     for city in ("london", "hk", "nyc", "shenzhen"):
         page.locator(f'nav a[href="#{city}"]').click()
