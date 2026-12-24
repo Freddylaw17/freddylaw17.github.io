@@ -1,0 +1,27 @@
+name: Mission-reader checks
+# Runs on every pull request and push: a rebuilt city map can lose the people-beyond-a-walk summary,
+# area card line or area search from tools/mission_fix.py, or its figures can drift from the area data.
+# See README "Mission-reader additions".
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  mission:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Every page with the mission-reader block
+        run: node tests/mission_check.js

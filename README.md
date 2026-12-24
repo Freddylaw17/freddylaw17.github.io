@@ -156,6 +156,27 @@ small legend (measure, colour bar, Lowest / Highest) stays on the map and opens 
 
 `.github/workflows/check-phone.yml` runs `tests/phone_check.js` on every pull request.
 
+## Mission-reader additions (rule set 24 Dec 2026)
+
+From the mission-reader journey review of 24 Dec 2026: a reader who comes to see where the need is should
+see how many people are affected, not only rates. City template pages whose `beyond` measure is a 15-minute
+walk carry one block written by `tools/mission_fix.py`:
+
+1. a one-line summary above the yellow notice: residents, and how many of them (number and share) have no
+   church on this map within a 15-minute walk, with the reminder that unlisted congregations make the true
+   number lower (maps with coverage `public` in `tools/home_cities.json` say they show public buildings only);
+2. on every area card, about how many residents there are beyond a 15-minute walk and the area's rank by
+   that number (1 = most people), beside the Gap Index, which ranks rates;
+3. area names in the church search: 3+ letters show up to 5 matching areas; choosing one opens its card.
+
+Figures are summed from the page's own area data; nothing about numbers of Christians or private gatherings
+is added. When a map is added or rebuilt, after `tools/phone_fix.py` and `tools/perf_fix.py`, **run
+`python3 tools/mission_fix.py <city>/index.html <city>/<lang>/index.html`** (safe to re-run; pages without the
+template or a 15-minute `beyond` measure are skipped), then **`node tests/mission_check.js <city>`**. The check
+compares the summary with an independent sum of the area data and with the page's own access figure, checks
+the public-buildings wording, the rank-1 area card and the area search, and fails on any JavaScript error.
+`.github/workflows/check-mission.yml` runs it on every pull request.
+
 ## Home page cards (rule set 22 Dec 2026)
 
 Every city on the home page gets one card in the London / New York style, and the cards are
