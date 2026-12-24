@@ -124,7 +124,7 @@ for l in left: print('LEFT',l)
 assert not left
 desc=f"Free map of {N:,} churches in the Auckland Region, for churches, denominations, mission groups and researchers planning where to serve. Churches from church lists, the Charities Register, OpenStreetMap and Overture Maps across {NALL} statistical areas, with 2023 Census religion, ethnicity, languages, crowding, social housing, NZDep2023, growth since 2018, walking access and a Church Presence Gap Index."
 short=f"Free map of {N:,} churches in the Auckland Region, for churches, denominations, mission groups and researchers planning where to serve."
-title=f"Auckland church map: {N:,} churches by neighbourhood | Church Maps"
+title=f"Auckland church map: {N:,} churches by neighbourhood | ChurchMaps"
 head=src[:src.index('<style')]
 m=re.search(r'<script type="application/ld\+json">(.*?)</script>',head,re.S);ld=json.loads(m.group(1))
 ldS=json.dumps(ld,ensure_ascii=False)

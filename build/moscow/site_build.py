@@ -95,7 +95,7 @@ def build(lang):
     DESC=t(f'Free map of {N:,} Christian churches in Moscow, for churches, mission groups and researchers planning where to serve. All 12 okrugs and 132 districts with 2025 residents, growth since 2010, walking access to churches and a Church Presence Gap Index. A sourced directory with stated gaps.',
            f'Бесплатная карта {fN(N)} христианских храмов и церквей Москвы для церквей, миссий и исследователей, которые решают, где служить. Все 12 округов и 132 района: жители в 2025 году, рост с 2010 года, пешая доступность храмов и индекс нехватки церквей (Church Presence Gap Index). Справочник с указанием источников и пробелов.')
     DS=t('Moscow Churches and City Data','Храмы и городские данные Москвы')
-    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
         {"@type":"WebPage","@id":"https://churchmaps.org"+me,"url":"https://churchmaps.org"+me,"name":TITLE,"inLanguage":lang,"dateModified":ISO,"isPartOf":{"@id":"https://churchmaps.org/#site"}},
         {"@type":"Dataset","@id":"https://churchmaps.org"+me+"#dataset","name":DS,"url":"https://churchmaps.org"+me,"description":DESC,"version":VERSION,"dateModified":ISO,"datePublished":ISO,"inLanguage":lang,"isAccessibleForFree":True,
          "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Москва / Moscow"},"temporalCoverage":"2010/2025",
@@ -104,7 +104,7 @@ def build(lang):
     head=('<meta name="description" content="'+DESC[:157].rsplit(' ',1)[0]+'…">\n<link rel="canonical" href="https://churchmaps.org'+me+'">\n'
       '<link rel="alternate" hreflang="ru" href="https://churchmaps.org/moscow/ru/">\n<link rel="alternate" hreflang="en" href="https://churchmaps.org/moscow/">\n<link rel="alternate" hreflang="x-default" href="https://churchmaps.org/moscow/">\n')
     i=src.index('<meta name="description"');j=src.index('<link rel="preconnect"');src=src[:i]+head+src[j:]
-    src=re.sub(r'<title>.*?</title>','<title>'+TITLE+' | Church Maps</title>',src,1)
+    src=re.sub(r'<title>.*?</title>','<title>'+TITLE+' | ChurchMaps</title>',src,1)
     src=re.sub(r'<meta property="og:title" content="[^"]*">','<meta property="og:title" content="'+TITLE+'">',src,1)
     src=re.sub(r'<meta property="og:description" content="[^"]*">','<meta property="og:description" content="'+DESC+'">',src,1)
     src=re.sub(r'<meta property="og:url" content="[^"]*"><meta property="og:image" content="[^"]*">','<meta property="og:url" content="https://churchmaps.org'+me+'"><meta property="og:image" content="https://churchmaps.org/previews/moscow.png">',src,1)
@@ -117,7 +117,7 @@ def build(lang):
       t(f'A free, open map of {N:,} Christian churches in Moscow, Russia: all 12 administrative okrugs and 132 districts, {POP/1e6:.2f} million residents on 1 January 2025. Area colours show residents, density, population change since 2010 and 2021, walking access to churches and a two-part Church Presence Gap Index.',
         f'Бесплатная открытая карта {fN(N)} христианских храмов и церквей Москвы: все 12 административных округов и 132 района, {POP/1e6:.2f} млн жителей на 1 января 2025 года. Цвет районов показывает число жителей, плотность, изменение населения с 2010 и 2021 года, пешую доступность храмов и двухчастный индекс нехватки церквей.'.replace('13.27','13,27'))+
       '</p><p>'+t('It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.','Это справочник с указанием источников и пробелов, а не перепись. Для интерактивной карты нужен JavaScript.')+
-      '</p><p>'+t('Also: <a href="/moscow/ru/">Русская версия</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.','Также: <a href="/moscow/">English version</a> · <a href="/london/">карта церквей Лондона</a> · <a href="/">Church Maps</a>. Автор: Freddy Law.')+'</p></div></noscript>\n'
+      '</p><p>'+t('Also: <a href="/moscow/ru/">Русская версия</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.','Также: <a href="/moscow/">English version</a> · <a href="/london/">карта церквей Лондона</a> · <a href="/">ChurchMaps</a>. Автор: Freddy Law.')+'</p></div></noscript>\n'
       '<div class="shell" id="shell">\n<header class="topbar">\n  <div class="brand"><h1 class="title">'+t('Moscow Churches and <em>City Data</em>','Храмы и <em>городские данные</em> Москвы')+' <span class="pv">'+t('Version','Версия')+' '+VERSION+'</span></h1>\n'
       '  <div class="byline">'+t('Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · a sourced directory with stated gaps · '+DATE+' · <a href="/moscow/ru/" hreflang="ru" lang="ru">Русский</a>',
         'Автор: <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · справочник с указанием источников и пробелов · '+DATE_RU+' · <a href="/moscow/" hreflang="en" lang="en">English</a>')+'</div></div>\n'

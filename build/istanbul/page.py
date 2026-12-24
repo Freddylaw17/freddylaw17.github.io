@@ -15,16 +15,16 @@ for i,lang in enumerate(['en','tr']):
     assert '⟦' not in js+b and '‖' not in js+b
     url='https://churchmaps.org/istanbul/'+('tr/' if lang=='tr' else '')
     if lang=='en':
-        title='Istanbul church map: churches by neighbourhood and district | Church Maps'
+        title='Istanbul church map: churches by neighbourhood and district | ChurchMaps'
         h1='Istanbul Churches and Istanbul Data'
         desc=f"Free map of the {N} churches in Istanbul with a public source (Greek, Armenian, Syriac, Bulgarian and Russian Orthodox, Catholic, Anglican and Protestant), with Istanbul's 963 neighbourhoods coloured by residents, growth and distance to the nearest church. A sourced directory with stated gaps."
         ogl='en_GB'
     else:
-        title='İstanbul kilise haritası: mahalle ve ilçelere göre kiliseler | Church Maps'
+        title='İstanbul kilise haritası: mahalle ve ilçelere göre kiliseler | ChurchMaps'
         h1='İstanbul Kiliseleri ve İstanbul Verileri'
         desc=f"İstanbul’da kamuya açık kaynağı olan {N} kilisenin ücretsiz haritası (Rum, Ermeni, Süryani, Bulgar ve Rus Ortodoks, Katolik, Anglikan ve Protestan); İstanbul’un 963 mahallesi nüfus, büyüme ve en yakın kiliseye uzaklığa göre renklendirildi. Boşlukları belirtilmiş, kaynaklı bir rehber."
         ogl='tr_TR'
-    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
      {"@type":"WebPage","@id":url,"url":url,"name":h1,"inLanguage":lang,"dateModified":"2026-12-22","isPartOf":{"@id":"https://churchmaps.org/#site"}},
      {"@type":"Dataset","@id":"https://churchmaps.org/istanbul/#dataset","name":"Istanbul Churches and Istanbul Data","url":"https://churchmaps.org/istanbul/","description":desc,"version":"1.0","dateModified":"2026-12-22","datePublished":"2026-12-22","inLanguage":lang,"isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Istanbul, Türkiye"},"temporalCoverage":"2013/2026"}]}
     head=f'''<!doctype html>
@@ -38,7 +38,7 @@ for i,lang in enumerate(['en','tr']):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
 <title>{title}</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{h1}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="https://churchmaps.org/previews/istanbul.png"><meta property="og:locale" content="{ogl}">

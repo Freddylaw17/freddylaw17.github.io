@@ -128,7 +128,7 @@ ${MARK}
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Church Maps"><meta property="og:title" content="${esc(title)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ChurchMaps"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">${image?`<meta property="og:image" content="${image}"><meta name="twitter:card" content="summary_large_image">`:''}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 <style>${CSS}</style>
@@ -158,7 +158,7 @@ function areaPage(id,g,a,slugs,image){
  const noWalk=dd('No church within a 15-minute walk'),onMap=dd('Churches on this map');
  const peers=g.areas.filter(x=>x!==a&&x.b===a.b).sort((x,y)=>x.gr[0]-y.gr[0]);
  const name=a.n+(a.b&&!a.n.includes(a.b)?`, ${a.b}`:'');
- const title=clip(`${a.n}, ${city}: church presence and access`,84)+' | Church Maps';
+ const title=clip(`${a.n}, ${city}: church presence and access`,84)+' | ChurchMaps';
  let desc=`${a.n}, ${city}: rank ${a.gr[0]} of ${g.n} ${units} on the Church Presence Gap Index${res?`, ${res} residents`:''}${noWalk?`, ${noWalk.replace(/ of residents$/,'')} with no church within a 15-minute walk`:''}.`;
  if(desc.length>160)desc=`${a.n}, ${city}: rank ${a.gr[0]} of ${g.n} ${units} on the Church Presence Gap Index${res?`, ${res} residents`:''}.`;
  desc=clip(desc,160);
@@ -170,11 +170,11 @@ function areaPage(id,g,a,slugs,image){
  const cite=`Freddy Law, ${g.ds.name||city}${v?`, version ${v}`:''} (${(d||'2026').slice(0,4)}), area “${a.n}”. ${url}`;
  const ld={'@context':'https://schema.org','@graph':[
   {'@type':'WebPage','@id':url,url,name:title,description:desc,inLanguage:'en',dateModified:d||undefined,isPartOf:{'@id':SITE+'#site'},about:{'@id':url+'#place'},
-   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Church Maps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},
+   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'ChurchMaps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},
     {'@type':'ListItem',position:3,name:'High-gap areas',item:`${SITE}${id}/areas/`},{'@type':'ListItem',position:4,name:a.n,item:url}]}},
   {'@type':'Place','@id':url+'#place',name:a.n,...(a.c?{geo:{'@type':'GeoCoordinates',latitude:+a.c[1].toFixed(5),longitude:+a.c[0].toFixed(5)}}:{}),
    containedInPlace:{'@type':'Place',name:[a.b,g.ds.spatial||city].filter(Boolean).join(', ')},subjectOf:{'@id':map+'#dataset'}}]};
- const body=`<nav class="crumb"><a href="/">Church Maps</a> › <a href="/${id}/">${esc(city)}</a> › <a href="/${id}/areas/">High-gap areas</a> › ${esc(a.n)}</nav>
+ const body=`<nav class="crumb"><a href="/">ChurchMaps</a> › <a href="/${id}/">${esc(city)}</a> › <a href="/${id}/areas/">High-gap areas</a> › ${esc(a.n)}</nav>
 <h1>${esc(name)}: church presence and access</h1>
 <p class="lead">${lead}</p>
 <p><a class="cta" href="/${id}/">Open the ${esc(city)} church map</a> &nbsp; <a href="/${id}/areas/">All high-gap ${esc(units)}</a> · <a href="/${id}/facts/">Key facts</a></p>
@@ -205,13 +205,13 @@ ${g.people.map(a=>{const pg=page.get(a.id);return `<tr><td class="num">${a.rank}
 function indexPage(id,g,slugs,image){
  const city=g.city,units=unitOf(g.gapDef),url=`${SITE}${id}/areas/`,map=`${SITE}${id}/`,d=g.ds.dateModified||'';
  const rows=g.areas.slice().sort((x,y)=>x.gr[0]-y.gr[0]);
- const title=clip(`${city}: ${units} with the largest church presence gap`,84)+' | Church Maps';
+ const title=clip(`${city}: ${units} with the largest church presence gap`,84)+' | ChurchMaps';
  const desc=clip(`The ${rows.length} ${units} of ${city} that stay in the top fifth of the Church Presence Gap Index under almost every weighting, with residents, rank ranges and churches nearby.`,160);
  const ld={'@context':'https://schema.org','@graph':[
   {'@type':'CollectionPage','@id':url,url,name:title,description:desc,inLanguage:'en',dateModified:d||undefined,isPartOf:{'@id':SITE+'#site'},about:{'@id':map+'#dataset'},
-   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Church Maps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},{'@type':'ListItem',position:3,name:'High-gap areas',item:url}]},
+   breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'ChurchMaps',item:SITE},{'@type':'ListItem',position:2,name:city,item:map},{'@type':'ListItem',position:3,name:'High-gap areas',item:url}]},
    mainEntity:{'@type':'ItemList',numberOfItems:rows.length,itemListElement:rows.map((a,i)=>({'@type':'ListItem',position:i+1,name:a.n,url:`${url}${slugs.get(a)}/`}))}}]};
- const body=`<nav class="crumb"><a href="/">Church Maps</a> › <a href="/${id}/">${esc(city)}</a> › High-gap areas</nav>
+ const body=`<nav class="crumb"><a href="/">ChurchMaps</a> › <a href="/${id}/">${esc(city)}</a> › High-gap areas</nav>
 <h1>${esc(city)}: ${esc(units)} with the largest church presence gap</h1>
 <p class="lead">The ${esc(city)} church map ranks ${g.n.toLocaleString('en-GB')} ${esc(units)} on the Church Presence Gap Index. The ${rows.length} below stay in the top fifth when the parts of the index are weighted at random 1,000 times, so their place does not depend on one choice of weights. Each has its own page with the map’s figures, where it lies and the nearest churches on the map.</p>
 <p><a class="cta" href="/${id}/">Open the ${esc(city)} church map</a> &nbsp; <a href="/${id}/facts/">Key facts</a> · <a href="/${id}/churches/">Full list of churches</a></p>

@@ -15,7 +15,7 @@ enlong=re.search(r'<meta property="og:description" content="([^"]+)">',H).group(
 H=H.replace(enlong,DESCL).replace(endesc,DESC)
 H=H.replace('<html lang="en">','<html lang="es">')
 H=H.replace('<link rel="canonical" href="https://churchmaps.org/madrid/">','<link rel="canonical" href="https://churchmaps.org/madrid/es/">')
-H=H.replace(f'<title>Madrid church map: {NN} churches by neighbourhood | Church Maps</title>',f'<title>Mapa de iglesias de Madrid: {NN} iglesias por barrio | Church Maps</title>')
+H=H.replace(f'<title>Madrid church map: {NN} churches by neighbourhood | ChurchMaps</title>',f'<title>Mapa de iglesias de Madrid: {NN} iglesias por barrio | ChurchMaps</title>')
 H=H.replace(f'content="Map of {NN} churches in Madrid, by neighbourhood"',f'content="Mapa de {NN} iglesias en Madrid, por barrio"')
 H=H.replace('<meta property="og:url" content="https://churchmaps.org/madrid/">','<meta property="og:url" content="https://churchmaps.org/madrid/es/">').replace('content="en_GB"','content="es_ES"')
 ld=json.loads(H[H.index('{"@context"'):H.rindex('</script>')])

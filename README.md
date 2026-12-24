@@ -24,7 +24,7 @@ separate repositories served under this domain; the Shenzhen map is the `shenzhe
 - Yangon: `yangon/` in this repository → https://churchmaps.org/yangon/ (English only; a Burmese version needs a native-speaker review). Yangon City, the 33 townships of the YCDC area (MIMU/OCHA 2024 boundaries), in 655 areas: 634 wards mapped on OpenStreetMap (via Overture divisions) and 21 township remainders. 6,403,809 residents = Department of Population 2023 township projection from the 2014 census (OCHA COD-PS), shared out by WorldPop 2025. 124 churches of established denominations from OpenStreetMap and Overture Maps, each checked by hand with family and church body; independent congregations, house churches, offices, seminaries and non-mainstream bodies left out, Seventh-day Adventists kept; no contacts or street addresses. No Church Presence Gap Index (the list is too incomplete). Checked by `tests/yangon_check.js`. Built by scripts kept outside the repository (project files `yangon-church-map/`); the page embeds its data.
 - Baghdad: `baghdad/` in this repository → https://churchmaps.org/baghdad/ (English only; an Arabic version needs a native-speaker review). City of Baghdad (Amanat Baghdad, OpenStreetMap boundary): 517 areas, 503 numbered mahallas drawn on OpenStreetMap plus the rest of each quarter or subdistrict where none is drawn, in 7 OpenStreetMap districts; 7,245,597 residents (WorldPop 2025 estimate). 58 public church buildings of recognised churches from OpenStreetMap (HOT export) and Overture Maps, each checked by hand; denomination mostly from the Arabic Wikipedia list of Baghdad's churches (10 not found). Monasteries, offices, schools, hospitals, cemeteries and congregations with no recognised denomination left out; no contacts or street addresses; private gatherings never shown; Seventh-day Adventists kept. No wealth measure (no open small-area data for Iraq) and no Church Presence Gap Index. Checked by `tests/baghdad_check.js`. Built by scripts kept outside the repository (project files baghdad-church-map/); the page embeds its data.
 - Tehran: `tehran/` in this repository → https://churchmaps.org/tehran/ (English only, with Persian and Armenian church names; a Persian or Armenian page needs a native-speaker review). City of Tehran (Tehran Municipality, OpenStreetMap boundary, about 632 km²): 374 areas, 372 neighbourhoods drawn on OpenStreetMap plus two leftover pieces, in 22 municipal districts; 9,693,823 residents (WorldPop 2025 estimate). 17 church buildings, each checked by hand. SAFETY RULE: only church buildings of Iran's recognised Armenian and Assyrian/Chaldean communities and other historic Catholic and Orthodox churches already documented in Wikidata/Wikipedia, GCatholic or OpenStreetMap; no Protestant churches, no house churches or other gatherings, no Persian-speaking congregations, nothing counted or estimated beyond those buildings; no clergy names, contacts, service times, street addresses or Directions link. Distance map: no Church Presence Gap Index, default colour = distance to the nearest church. Checked by `tests/tehran_check.js` (allowed-denomination list). Built by scripts kept outside the repository (project files tehran-church-map/); the page embeds its data.
-- Karachi: `karachi/` in this repository → https://churchmaps.org/karachi/ (English only; an Urdu version needs a native-speaker review). Karachi Division: 178 union councils in the 18 towns of 2001–2011 plus the six cantonments (Alhasan Systems union council boundaries, HDX, CC0), 19,100,098 residents (WorldPop 2025 estimate; census 2023: 20.38 million). 77 public church buildings from OpenStreetMap (HOT export) and Overture Maps, each checked by hand with its denomination (6 not found). Only public church buildings of established denominations: small independent congregations, homes, upper floors, offices, schools and convents left out; no contacts or street addresses; Seventh-day Adventists kept. No Church Presence Gap Index (the list is too incomplete). Checked by `tests/karachi_check.js`. Built by scripts kept outside the repository; the page embeds its data.
+- Karachi: `karachi/` in this repository → https://churchmaps.org/karachi/ (English only; an Urdu version needs a native-speaker review). Karachi Division: 178 union councils in the 18 towns of 2001–2011 plus the six cantonments (Alhasan Systems union council boundaries, HDX, CC0), 19,100,098 residents (WorldPop 2025 estimate; census 2023: 20.38 million). 76 public church buildings from OpenStreetMap (HOT export) and Overture Maps, each checked by hand with its denomination (6 not found). Only public church buildings of established denominations: small independent congregations, homes, upper floors, offices, schools and convents left out; no contacts or street addresses; Seventh-day Adventists kept. No Church Presence Gap Index (the list is too incomplete). Checked by `tests/karachi_check.js`. Built by scripts kept outside the repository; the page embeds its data.
 - Dhaka: `dhaka/` in this repository → https://churchmaps.org/dhaka/ (English only, with Bengali church names; a Bengali page needs a native-speaker review). Dhaka North + Dhaka South City Corporations: 110 areas (2011 census wards, unions, cantonment) in 41 thanas, Census 2022 residents, 33 hand-checked public church buildings. Check: `node tests/dhaka_check.js`. Build scripts and notes outside the repo.
 - Athens: `athens/` in this repository → https://churchmaps.org/athens/ (English) and https://churchmaps.org/athens/el/ (Greek). Mainland Attica, 7 regional units and 102 areas (municipalities, municipal units and the city districts of Athens and Piraeus), 3,744,050 residents (ELSTAT census 2021), 1,625 mainstream churches from OpenStreetMap, Overture Maps and Wikidata (cemetery, institutional and small one-source chapels left out); Gap Index with three parts (residents per church, residents 15–64 not in work, growth); checked by `tests/athens_check.js`. Built by scripts kept outside the repository; the page embeds its data.
 - Almaty: `almaty/` in this repository → https://churchmaps.org/almaty/ (English) and https://churchmaps.org/almaty/ru/ (Russian). City of Almaty, 8 city districts and 143 neighbourhood areas drawn for the map (Voronoi of named places, not official units), 2,348,103 residents (1 Jan 2026 estimate). 92 churches: 91 from the official register of religious sites (religionmap.kz) plus the Armenian Church of St Karapet; registered congregations at flat or office addresses and all unregistered gatherings are never shown. Built by Claude from the cloud; build scripts in the project files (almaty-church-map/). Check: `node tests/almaty_check.js`.
@@ -131,7 +131,7 @@ Evidence level per listing (Lagos and Manila, 24 Dec 2026): each listing carries
 
 Every map must work on a phone as well as on a computer. Maps built on the city template (the page has
 `.mapbtns`) carry one phone block, written by `tools/phone_fix.py`; on a computer it only adds the
-"Church Maps" home link at the start of the byline.
+"ChurchMaps" home link at the start of the byline.
 When a map is added or rebuilt, **after** the page is written and before `node tools/seo_pages.js <city>`:
 
 1. **Run `python3 tools/phone_fix.py <city>/index.html <city>/<lang>/index.html`** for the page and each
@@ -142,7 +142,7 @@ When a map is added or rebuilt, **after** the page is written and before `node t
    a header button runs off the screen, a view tab or the "Version" badge breaks, a map button sits outside
    the map, under the +/- zoom control or on another button, the open legend covers the map buttons, the
    "Zoom in" pill is wider than the screen, or a template page lacks the current block from `tools/phone_fix.py`.
-   Since 24 Dec 2026 it also fails if there is no "Church Maps" home link, if the legend is closed with no
+   Since 24 Dec 2026 it also fails if there is no "ChurchMaps" home link, if the legend is closed with no
    small legend on the map, if choosing a church in the list opens its card off the screen, or if the page
    loads Google Fonts with a render-blocking stylesheet, or if reading text in the list or card is under 12 px
    (map credits under 11 px).
@@ -199,9 +199,10 @@ the public-buildings wording, the rank-1 area card, the area search and the pray
 
 Freddy chose one rule for every map (24 Dec 2026): a church is a congregation that confesses Christ and the
 Trinity as the Nicene Creed states it. Groups that meet the test but that other churches are divided over
-(New Apostolic, Seventh-day Adventist, African spiritual churches such as Celestial and Cherubim and Seraphim,
+(New Apostolic, African spiritual churches such as Celestial and Cherubim and Seraphim,
 the Universal Church, Witness Lee local churches) stay counted, are shown as their own family that the
-reader can switch off, and get the rate both with and without them. Groups that fail the test are left off
+reader can switch off, and get the rate both with and without them. Seventh-day Adventists affirm the
+Trinity and are counted like every other church (Freddy, 24 Dec 2026). Groups that fail the test are left off
 (`tests/denylist_check.js` keeps their names off).
 
 - **`tools/inclusion.json`** is the single list: the rule, each group shown separately with why and with the
@@ -293,6 +294,14 @@ this layout, if a card image lacks its WebP copies or lazy loading, if "Last upd
 this repository, if a figure does not match its count and population, if the order is wrong, or if the page
 states a number of cities or maps:
 `node tests/home_cards_check.js`.
+
+Phone layout of the home page (UI/UX review 24 Dec 2026; Freddy 24 Dec: no featured-city shortcuts, no count of
+cities, world map closed by default on phones). The cards come straight after the search; the world map, the
+listing and population totals and the topic links come after the cards. `tests/home_layout_check.js` (run by
+`check-home.yml`) fails at 360 and 390 px if the first card starts below 900 px, a compact card is taller than
+120 px, the page is wider than the screen, the world map does not start closed, a search result is off screen
+or Enter does not focus it, or a tap near a world-map dot does not reach its card (or, in a cluster, offer a list
+of cities with buttons at least 44 px tall): `node tests/home_layout_check.js` (needs `npm i --no-save playwright@1`).
 
 ## Privacy and analytics (rule set 23 Dec 2026)
 

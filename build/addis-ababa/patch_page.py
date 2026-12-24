@@ -33,7 +33,7 @@ R("$('#xst').options[2].textContent='Blue Line stations only ('","$('#xst').opti
 R("x=a.index('function findings(');z=a.index('\\n\\n/* ---------- views',x)\na=a[:x]+open('/tmp/lag/site/site_text.js').read()+a[z:]","x=a.index('function findings(');z=a.index('\\n\\n/* ---------- views',x)\na=a[:x]+open('/tmp/aa/build/site_text.js').read()+a[z:]\na=rep(a,'<span lang=\"zh-Hant\" style=\"font-weight:600\">','<span lang=\"am\" style=\"font-weight:600\">')")
 # head
 R('<link rel="canonical" href="https://churchmaps.org/lagos/">','<link rel="canonical" href="https://churchmaps.org/addis-ababa/">\n<link rel="alternate" hreflang="en" href="https://churchmaps.org/addis-ababa/"><link rel="alternate" hreflang="am" href="https://churchmaps.org/addis-ababa/am/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/addis-ababa/">')
-R('<title>Lagos church map: {N:,} churches by ward | Church Maps</title>','<title>Addis Ababa church map: {N:,} churches by woreda | Church Maps</title>')
+R('<title>Lagos church map: {N:,} churches by ward | ChurchMaps</title>','<title>Addis Ababa church map: {N:,} churches by woreda | ChurchMaps</title>')
 R('<meta property="og:title" content="Map of {N:,} Lagos churches, by ward">','<meta property="og:title" content="Map of {N:,} Addis Ababa churches, by woreda">')
 R('<meta property="og:url" content="https://churchmaps.org/lagos/"><meta property="og:image" content="https://churchmaps.org/previews/lagos.png"><meta property="og:locale" content="en_NG">','<meta property="og:url" content="https://churchmaps.org/addis-ababa/"><meta property="og:image" content="https://churchmaps.org/previews/addis-ababa.png"><meta property="og:locale" content="en_GB">')
 i=s.index('desc=f"');j=s.index('\n',i)

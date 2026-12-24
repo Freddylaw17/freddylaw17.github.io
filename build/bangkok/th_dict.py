@@ -9,7 +9,7 @@ TH = {
 'Also: ': 'ดูเพิ่ม: ',
 'London church map': 'แผนที่คริสตจักรลอนดอน',
 'Singapore church map': 'แผนที่คริสตจักรสิงคโปร์',
-'Church Maps home': 'หน้าแรก Church Maps',
+'ChurchMaps home': 'หน้าแรก ChurchMaps',
 '. Made by Freddy Law.': ' จัดทำโดย Freddy Law',
 'Bangkok Churches and ': 'คริสตจักรในกรุงเทพฯ และ',
 'Bangkok Data': 'ข้อมูลกรุงเทพฯ',

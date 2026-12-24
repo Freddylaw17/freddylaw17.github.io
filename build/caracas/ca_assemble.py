@@ -35,14 +35,14 @@ def head(l):
     if l=='en':
         desc=f'Free map of {n} churches in Caracas, for churches, parishes, mission groups and researchers planning where to serve.'
         long=desc+f' Covers churches with a public source (Catholic parish lists, OpenStreetMap, Wikidata and online listings) across the 5 municipalities and 32 parishes of Caracas and {na} small areas, with residents (a 2026 model on Census 2011 parish shares), walking access and a Church Presence Gap Index. A sourced directory with stated gaps.'
-        title=f'Caracas church map: {n} churches in Caracas | Church Maps';ogt=f'Map of {n} churches in Caracas, by area';url='https://churchmaps.org/caracas/';loc='en_GB';name='Caracas Churches and Caracas Data';place='Caracas (5 municipalities, 32 parishes), Venezuela'
+        title=f'Caracas church map: {n} churches in Caracas | ChurchMaps';ogt=f'Map of {n} churches in Caracas, by area';url='https://churchmaps.org/caracas/';loc='en_GB';name='Caracas Churches and Caracas Data';place='Caracas (5 municipalities, 32 parishes), Venezuela'
     else:
         desc=f'Mapa libre y gratuito de {n} iglesias de Caracas, para iglesias, parroquias, grupos misioneros e investigadores que planean dónde servir.'
         long=desc+f' Iglesias con fuente pública (listas de parroquias católicas, OpenStreetMap, Wikidata y listados en línea) en los 5 municipios y 32 parroquias de Caracas y {na.replace(",",".")} zonas pequeñas, con habitantes (un modelo 2026 sobre los pesos parroquiales del Censo 2011), acceso a pie y un índice de brecha de presencia de iglesias. Un directorio con fuentes y vacíos declarados.'
-        title=f'Mapa de iglesias de Caracas: {n} iglesias | Church Maps';ogt=f'Mapa de {n} iglesias de Caracas, por zona';url='https://churchmaps.org/caracas/es/';loc='es_VE';name='Iglesias de Caracas y datos de la ciudad';place='Caracas (5 municipios, 32 parroquias), Venezuela'
+        title=f'Mapa de iglesias de Caracas: {n} iglesias | ChurchMaps';ogt=f'Mapa de {n} iglesias de Caracas, por zona';url='https://churchmaps.org/caracas/es/';loc='es_VE';name='Iglesias de Caracas y datos de la ciudad';place='Caracas (5 municipios, 32 parroquias), Venezuela'
     assert len(desc)<=160,len(desc)
     dist=[{"@type":"DataDownload","name":f,"encodingFormat":t,"contentUrl":"https://churchmaps.org/caracas/data/"+f} for f,t in [('caracas_churches.csv','text/csv'),('caracas_churches.geojson','application/geo+json'),('caracas_areas.csv','text/csv')]]
-    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":url,"url":url,"name":ogt,"inLanguage":l,"dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":url+"#dataset","name":name,"url":url,"description":long,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":l,"isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":place},"temporalCoverage":"2011/2026","distribution":dist,"subjectOf":{"@type":"WebPage","url":"https://churchmaps.org/caracas/facts/"},"keywords":["churches","church map","church planting","mission","census","open data"]}]}
+    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":url,"url":url,"name":ogt,"inLanguage":l,"dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":url+"#dataset","name":name,"url":url,"description":long,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":l,"isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":place},"temporalCoverage":"2011/2026","distribution":dist,"subjectOf":{"@type":"WebPage","url":"https://churchmaps.org/caracas/facts/"},"keywords":["churches","church map","church planting","mission","census","open data"]}]}
     e=lambda s:s.replace('&','&amp;').replace('"','&quot;')
     return f'''<!doctype html>
 <html lang="{l}">
@@ -55,7 +55,7 @@ def head(l):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
 <title>{e(title)}</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{e(ogt)}">
 <meta property="og:description" content="{e(long)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="https://churchmaps.org/previews/caracas.png"><meta property="og:locale" content="{loc}">

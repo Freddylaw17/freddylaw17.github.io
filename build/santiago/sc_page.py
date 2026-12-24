@@ -20,18 +20,18 @@ def parts(p):
     pre=s[s.find('<style'):s.find('<style')]  # nothing
     return s[a:b],s[b:lf],s[lf:ds],s[app0:app1],tail
 CFG={'en':dict(url='https://churchmaps.org/santiago/',other='/santiago/es/',otherl='Versión en español',dl='data/',dpath='d.js',loc='en_GB',
-   title=f'Santiago church map: {N:,} churches in Gran Santiago | Church Maps',
+   title=f'Santiago church map: {N:,} churches in Gran Santiago | ChurchMaps',
    h=f'Map of {N:,} churches in Santiago, Chile, by neighbourhood',
    name='Santiago Churches and Santiago Data',
    desc=f"Free map of {N:,} churches in Santiago de Chile, for churches, parishes, mission groups and researchers planning where to serve. Covers churches with a public source (Archdiocese of Santiago, GCatholic, OpenStreetMap and online listings) across Gran Santiago, {NALL:,} census zones in {NB} comunas, with residents, religion, schooling, immigrants, walking access and a Church Presence Gap Index. A sourced directory with stated gaps."),
  'es':dict(url='https://churchmaps.org/santiago/es/',other='/santiago/',otherl='English version',dl='../data/',dpath='../d.js',loc='es_CL',
-   title=f'Mapa de iglesias de Santiago: {es(N)} iglesias en el Gran Santiago | Church Maps',
+   title=f'Mapa de iglesias de Santiago: {es(N)} iglesias en el Gran Santiago | ChurchMaps',
    h=f'Mapa de {es(N)} iglesias de Santiago de Chile, por barrio',
    name='Iglesias de Santiago y datos de la ciudad',
    desc=f"Mapa libre y gratuito de {es(N)} iglesias de Santiago de Chile, para iglesias, parroquias, grupos misioneros e investigadores que planean dónde servir. Iglesias con fuente pública (Arquidiócesis de Santiago, GCatholic, OpenStreetMap y listados en línea) en el Gran Santiago, {es(NALL)} zonas censales de {NB} comunas, con habitantes, religión, escolaridad, inmigrantes, acceso a pie y un índice de brecha de presencia de iglesias. Un directorio con fuentes y vacíos declarados.")}
 def head(l):
     c=CFG[l]
-    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":c['url'],"url":c['url'],"name":c['h'],"inLanguage":l,"dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/santiago/#dataset","name":c['name'],"url":c['url'],"description":c['desc'],"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":l,"isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Gran Santiago (Santiago de Chile urban area, INE 2024), "+str(NB)+" comunas"},"temporalCoverage":"2024/2026"}]}
+    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":c['url'],"url":c['url'],"name":c['h'],"inLanguage":l,"dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/santiago/#dataset","name":c['name'],"url":c['url'],"description":c['desc'],"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":l,"isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Gran Santiago (Santiago de Chile urban area, INE 2024), "+str(NB)+" comunas"},"temporalCoverage":"2024/2026"}]}
     return f'''<!doctype html>
 <html lang="{l}">
 <head>
@@ -43,7 +43,7 @@ def head(l):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
 <title>{c['title']}</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{c['h']}">
 <meta property="og:description" content="{c['desc']}">
 <meta property="og:url" content="{c['url']}"><meta property="og:image" content="https://churchmaps.org/previews/santiago.png"><meta property="og:locale" content="{c['loc']}">
@@ -133,7 +133,7 @@ def app(l,a):
 def body(l,b):
     E=l=='en'
     if E:
-        ns=f'<h1>Santiago Churches and Santiago Data</h1><p>A free, open map of {N:,} churches with a public source in Gran Santiago, the urban area of Santiago de Chile: {nd:,} from Catholic parish directories (the Archdiocese of Santiago and GCatholic), {ns_:,} from OpenStreetMap and {nv:,} from online listings only, across {NALL:,} census zones in {NB} comunas. Neighbourhood colours show residents, people with no religion, schooling, immigrants, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. Census figures: INE, Censo 2024. The interactive map needs JavaScript. <a href="/santiago/es/" hreflang="es" lang="es">Versión en español</a></p><p>Also: <a href="/buenos-aires/">Buenos Aires church map</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p>'
+        ns=f'<h1>Santiago Churches and Santiago Data</h1><p>A free, open map of {N:,} churches with a public source in Gran Santiago, the urban area of Santiago de Chile: {nd:,} from Catholic parish directories (the Archdiocese of Santiago and GCatholic), {ns_:,} from OpenStreetMap and {nv:,} from online listings only, across {NALL:,} census zones in {NB} comunas. Neighbourhood colours show residents, people with no religion, schooling, immigrants, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. Census figures: INE, Censo 2024. The interactive map needs JavaScript. <a href="/santiago/es/" hreflang="es" lang="es">Versión en español</a></p><p>Also: <a href="/buenos-aires/">Buenos Aires church map</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p>'
         ns+='<p class="seo-links"><a href="/santiago/facts/">Key facts</a></p>'
         R2=[('Bogotá Churches and <em>Bogotá Data</em>','Santiago Churches and <em>Santiago Data</em>'),
         ('the 20 localidades of Bogotá','Gran Santiago, 39 comunas'),
@@ -160,7 +160,7 @@ def body(l,b):
         ('title="Ver este mapa en español" aria-label="Ver este mapa en español">Español</a>','title="Ver este mapa en español" aria-label="Ver este mapa en español">Español</a>'),
         ]
     else:
-        ns=f'<h1>Iglesias de Santiago y datos de la ciudad</h1><p>Un mapa libre y gratuito de {es(N)} iglesias con fuente pública en el Gran Santiago, el área urbana de Santiago de Chile: {es(nd)} de directorios de parroquias católicas (Arquidiócesis de Santiago y GCatholic), {es(ns_)} de OpenStreetMap y {es(nv)} solo de listados en línea, en {es(NALL)} zonas censales de {NB} comunas. Los colores muestran habitantes, personas sin religión, escolaridad, inmigrantes, acceso a pie a las iglesias y un índice de brecha de presencia de iglesias.</p><p>Es un directorio con fuentes y vacíos declarados, no un censo. Cifras censales: INE, Censo 2024. El mapa interactivo necesita JavaScript. <a href="/santiago/" hreflang="en" lang="en">English version</a></p><p>También: <a href="/buenos-aires/es/">mapa de iglesias de Buenos Aires</a> · <a href="/">Church Maps</a>. Hecho por Freddy Law.</p>'
+        ns=f'<h1>Iglesias de Santiago y datos de la ciudad</h1><p>Un mapa libre y gratuito de {es(N)} iglesias con fuente pública en el Gran Santiago, el área urbana de Santiago de Chile: {es(nd)} de directorios de parroquias católicas (Arquidiócesis de Santiago y GCatholic), {es(ns_)} de OpenStreetMap y {es(nv)} solo de listados en línea, en {es(NALL)} zonas censales de {NB} comunas. Los colores muestran habitantes, personas sin religión, escolaridad, inmigrantes, acceso a pie a las iglesias y un índice de brecha de presencia de iglesias.</p><p>Es un directorio con fuentes y vacíos declarados, no un censo. Cifras censales: INE, Censo 2024. El mapa interactivo necesita JavaScript. <a href="/santiago/" hreflang="en" lang="en">English version</a></p><p>También: <a href="/buenos-aires/es/">mapa de iglesias de Buenos Aires</a> · <a href="/">ChurchMaps</a>. Hecho por Freddy Law.</p>'
         ns+='<p class="seo-links"><a href="/santiago/es/facts/">Cifras clave</a></p>'
         R2=[('Pocos puntos en un sector quiere decir','Pocos puntos en una zona quiere decir'),('Iglesias de Bogotá <em>y datos de la ciudad</em>','Iglesias de Santiago <em>y datos de la ciudad</em>'),
         ('las 20 localidades de Bogotá','Gran Santiago, 39 comunas'),

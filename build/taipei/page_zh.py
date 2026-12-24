@@ -16,7 +16,7 @@ enlong=re.search(r'<meta property="og:description" content="([^"]+)">',H).group(
 H=H.replace(enlong,DESCL).replace(endesc,DESC)
 H=H.replace('<html lang="en">','<html lang="zh-Hant">')
 H=H.replace('<link rel="canonical" href="https://churchmaps.org/taipei/">','<link rel="canonical" href="https://churchmaps.org/taipei/zh/">')
-H=H.replace(f'<title>Taipei church map: {NNs} churches by village | Church Maps</title>',f'<title>雙北教會地圖：臺北市及新北市 {NNs} 間教會（按里） | Church Maps</title>')
+H=H.replace(f'<title>Taipei church map: {NNs} churches by village | ChurchMaps</title>',f'<title>雙北教會地圖：臺北市及新北市 {NNs} 間教會（按里） | ChurchMaps</title>')
 H=H.replace(f'content="Map of {NNs} churches in Taipei and New Taipei, by village"',f'content="臺北市及新北市 {NNs} 間教會地圖（按里）"')
 H=H.replace('<meta property="og:url" content="https://churchmaps.org/taipei/">','<meta property="og:url" content="https://churchmaps.org/taipei/zh/">').replace('content="en_GB"','content="zh_TW"')
 ld=json.loads(H[H.index('{"@context"'):H.rindex('</script>')])

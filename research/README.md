@@ -1,4 +1,4 @@
-# Church Maps research editions
+# ChurchMaps research editions
 
 [Data and citations](https://churchmaps.org/research/) separates live maps, fixed
 GitHub source revisions and dated area tables. The two tables count directory

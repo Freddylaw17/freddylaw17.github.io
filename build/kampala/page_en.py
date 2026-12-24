@@ -19,7 +19,7 @@ U='https://churchmaps.org/kampala/'
 DESC=f"Free map of {N:,} churches in Kampala, Uganda, by parish, with 2024 census residents, sanitation, young adults out of work and walking access to churches."
 DESCL=f"Free map of {N:,} mainstream Christian churches in Kampala Capital City, Uganda ({NB} divisions, {NU} parishes) for churches, denominations, mission groups and researchers planning where to serve. Anglican, Catholic, Pentecostal, Adventist, Orthodox and other churches from OpenStreetMap and Overture Maps, with 2024 census residents, sanitation, young adults not in work or study, walking access and a Church Presence Gap Index. A sourced directory with stated gaps."
 H=f'Map of {N:,} churches in Kampala, by parish'
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":U,"url":U,"name":H,"inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":U+"#dataset","name":"Kampala Churches and Data","url":U,"description":DESCL,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":"en","isAccessibleForFree":True,
   "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},
@@ -32,8 +32,8 @@ src=src[:i]+f'''<head>
 <link rel="canonical" href="{U}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Kampala church map: {N:,} churches by parish | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Kampala church map: {N:,} churches by parish | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{H}">
 <meta property="og:description" content="{DESCL}">
 <meta property="og:url" content="{U}"><meta property="og:image" content="https://churchmaps.org/previews/kampala.png"><meta property="og:locale" content="en_UG">
@@ -44,7 +44,7 @@ src=src[:i]+f'''<head>
 # remove language-switch keep-view scripts (English only)
 if '<script id="mvkeep">' in src: cutx('<script id="mvkeep">','</script>')
 if '<script id="mvkeep-js">' in src: cutx('<script id="mvkeep-js">','</script>\n')
-cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Kampala Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in Kampala Capital City, Uganda. {ND} are mapped as church buildings on OpenStreetMap and {NS:,} come from online map listings (Overture Maps): Anglican (Church of Uganda), Catholic, Pentecostal and born-again, Adventist, Baptist, Orthodox and other churches, across {NU} parishes in {NB} divisions. Area colours show 2024 census residents, households without improved sanitation, young adults not in work or study, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.</p><p>Also: <a href="/london/">London church map</a> · <a href="/nairobi/">Nairobi church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div>')
+cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Kampala Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in Kampala Capital City, Uganda. {ND} are mapped as church buildings on OpenStreetMap and {NS:,} come from online map listings (Overture Maps): Anglican (Church of Uganda), Catholic, Pentecostal and born-again, Adventist, Baptist, Orthodox and other churches, across {NU} parishes in {NB} divisions. Area colours show 2024 census residents, households without improved sanitation, young adults not in work or study, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.</p><p>Also: <a href="/london/">London church map</a> · <a href="/nairobi/">Nairobi church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p></div>')
 rep('Nairobi Churches <em>and Data</em>','Kampala Churches <em>and Data</em>')
 rep(' · Nairobi City County · a sourced directory with stated gaps · 23 December 2026',' · Kampala Capital City · a sourced directory with stated gaps · 23 December 2026')
 rep('<a class="uxcopy langsw" id="langsw" href="/nairobi/sw/" hreflang="sw" lang="sw" title="Toleo la Kiswahili (same view)">Kiswahili</a>','')

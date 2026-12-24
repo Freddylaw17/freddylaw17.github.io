@@ -17,8 +17,8 @@ endesc=re.search(r'<meta name="description" content="([^"]+)">',H).group(1)
 enlong=re.search(r'<meta property="og:description" content="([^"]+)">',H).group(1)
 H=H.replace(enlong,DESCL).replace(endesc,DESC).replace('<html lang="en">','<html lang="sw">')
 H=H.replace(f'<link rel="canonical" href="{U}">',f'<link rel="canonical" href="{U}sw/">')
-T=f'Ramani ya makanisa ya Nairobi: makanisa {F(NN)} kwa wadi | Church Maps'
-H=H.replace(f'<title>Nairobi church map: {F(NN)} churches by ward | Church Maps</title>',f'<title>{T}</title>')
+T=f'Ramani ya makanisa ya Nairobi: makanisa {F(NN)} kwa wadi | ChurchMaps'
+H=H.replace(f'<title>Nairobi church map: {F(NN)} churches by ward | ChurchMaps</title>',f'<title>{T}</title>')
 OT=f'Ramani ya makanisa {F(NN)} jijini Nairobi, kwa wadi'
 H=H.replace(f'content="Map of {F(NN)} churches in Nairobi, by ward"',f'content="{OT}"')
 H=H.replace(f'<meta property="og:url" content="{U}">',f'<meta property="og:url" content="{U}sw/">').replace('content="en_KE"','content="sw_KE"')

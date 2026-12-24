@@ -45,7 +45,7 @@ EL={
 'Catholic':'Καθολική',
 'Change':'Αλλαγή',
 'Church':'Εκκλησία',
-'Church Maps':'Church Maps',
+'ChurchMaps':'ChurchMaps',
 'Church Presence Gap Index':'Δείκτης Κενού Εκκλησιαστικής Παρουσίας',
 'Church dot style':'Εμφάνιση σημείων εκκλησιών',
 'Church or place':'Εκκλησία ή τόπος',

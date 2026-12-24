@@ -13,8 +13,11 @@ What it does (rules in README "Home page cards"):
   box on three kinds of gap (data, access, gospel); the world map can colour its dots by list coverage
   (the default) or by churches per 10,000, with public-buildings-only cities kept grey in both because
   their figures count only public buildings (added 24 Dec 2026 for mission readers; card order unchanged);
-- a search box and a coverage filter at the top, above the world map and the cards (shown only with JavaScript; moved up 24 Dec 2026 so it is on the first phone screen),
-  and a Compact list button (the default on phones, choice kept in localStorage) that hides the pictures and descriptions;
+- a search box and a coverage filter at the top, then straight away the cards (UI/UX review 24 Dec 2026: on a phone the
+  first card must start within 900 px, tests/home_layout_check.js); the world map (closed by default on phones), the
+  listing/population totals and the topic links come after the cards; while a search is active only the results show;
+  a Compact list button (the default on phones, choice kept in localStorage) shows each city in about 90 px;
+- the world map: a tap picks the nearest dot within 24 px, or lists the cities when several dots are that close;
 - the look follows the ChurchMaps brand guide, Marine edition 1.2 (Freddy's Drive, 24 Dec 2026): Marine/Ink/Paper
   colours, Lora headings and DM Sans text, a header with the ChurchMaps lockup and site links, the question
   headline and one line above the search, a Find a city button, and the longer "how to read this" text as three
@@ -59,7 +62,8 @@ def rate_bin(v):
 PER10K_NOTE = ('<p class="permean">Churches per 10,000 counts the churches on each city’s list, so it rises and falls with how '
                'complete that list is. It is not a measure of spiritual need.</p>')
 GAPS = '''  <details class="gaps" id="gaps">
-    <summary>Three kinds of gap these maps can and cannot show</summary>
+    <summary>Where are the gaps?</summary>
+    <p>These maps can show some kinds of gap and not others. Most maps also have an <strong>Areas</strong> page listing the neighbourhoods with the largest gap, for example <a href="/lagos/areas/">Lagos</a>, <a href="/manila/areas/">Manila</a>, <a href="/nairobi/areas/">Nairobi</a> and <a href="/toronto/areas/">Toronto</a>.</p>
     <ul>
       <li><strong>Data gap.</strong> Churches that exist but are not yet on any public list. The coverage grade on each card shows how large it may be, and every map has a form to add a missing church.</li>
       <li><strong>Access gap.</strong> Residents who live far from any listed church. Each city map shows this area by area, with the number of people and not only the share.</li>
@@ -89,14 +93,12 @@ def overview(cards, cities):
         return int(re.search(r'[0-9,]+', label)[0].replace(',', ''))
     total = sum(number(c['count']) for c in cards)
     pop = sum(number(c['pop']) for c in cards)
-    public = sum(cities[c['slug']]['coverage'] == 'public' for c in cards)
+    # Freddy 24 Dec 2026: no featured cities ("no need to single out these four cities") and, as since 22 Dec,
+    # no count of cities or maps on the home page; only the listing and population totals stay.
     return f"""  <div class="browse">
-    <nav class="quick" aria-label="Featured cities"><a href="/london/">London</a><a href="/nyc/">New York City</a><a href="/hk/">Hong Kong</a><a href="/shenzhen/">Shenzhen</a></nav>
     <dl class="metrics">
-      <div><dt>Cities mapped</dt><dd>{len(cards)}</dd></div>
       <div><dt>Public listings</dt><dd>{total:,}</dd></div>
       <div><dt>Population across maps</dt><dd>{pop / 1e6:.1f}m</dd></div>
-      <div><dt>Buildings-only maps</dt><dd>{public}</dd></div>
     </dl>
     <p class="basis">Totals use the figures in the directory. Populations come from different years and may overlap. Listings include public buildings and do not count individual worshippers. <a href="/methods/">Check coverage</a></p>
   </div>"""
@@ -199,7 +201,8 @@ def world_map(cards, cities):
     legend = ''.join(f'<li><span class="k cov-{k}"></span>{l}</li>' for k, l, _ in COVERAGE)
     rlegend = (''.join(f'<li><span class="k kb-{i}"></span>{l}</li>' for i, (_, l) in enumerate(RATE_BINS)) +
                '<li><span class="k cov-public"></span>Public buildings only (not comparable)</li>')
-    return (f'''  <figure class="world" id="world">
+    return (f'''  <details class="wbox" id="wbox" open><summary>World map of the cities</summary>
+  <figure class="world" id="world">
     <fieldset class="wmode" id="wmode" hidden><legend>Colour the dots by</legend>
       <label><input type="radio" name="wm" value="cov" checked> List coverage</label>
       <label><input type="radio" name="wm" value="rate"> Churches per 10,000</label>
@@ -209,7 +212,8 @@ def world_map(cards, cities):
       {''.join(dots)}
     </svg>
     <figcaption><ul class="legend lg-cov">{legend}</ul><ul class="legend lg-rate" hidden><li class="lt">Churches per 10,000:</li>{rlegend}</ul><span>Select a dot to jump to its card. Land outline: Natural Earth.</span></figcaption>
-  </figure>''')
+  </figure>
+  </details>''')
 
 
 TOOLS = '''  <div class="tools" id="tools" hidden>
@@ -253,10 +257,28 @@ let t=0;q.addEventListener('input',()=>{apply(1);clearTimeout(t);t=setTimeout(()
 cov.addEventListener('change',()=>{apply(1);send('home_filter',{coverage:cov.value||'all'})});
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a');if(!a)return;
  if(a.classList.contains('card'))send('select_content',{content_type:'city_map',item_id:a.id.slice(2)});
- else if(a.closest('.world')){const el=$('c-'+a.dataset.city);send('world_map_click',{city:a.dataset.city});
-  if(el&&el.hidden){q.value='';cov.value='';apply(1)}
-  if(el){e.preventDefault();el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true});history.replaceState(null,'',location.pathname+location.search+'#'+el.id)}}});
-const wf=$('world'),wm=$('wmode');
+ else if(a.closest('.world')&&a.dataset.city){e.preventDefault();jump(a.dataset.city)}});
+function jump(city){const el=$('c-'+city);send('world_map_click',{city});
+ if(el&&el.hidden){q.value='';cov.value='';apply(1)}
+ if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true});history.replaceState(null,'',location.pathname+location.search+'#'+el.id)}}
+const wf=$('world'),wm=$('wmode'),wb=$('wbox');
+/* phones: the world map starts closed (Freddy 24 Dec 2026); it opens by itself when a link points into it */
+if(wb&&matchMedia('(max-width:710px)').matches&&!/^#(world|wbox)$/.test(location.hash))wb.open=false;
+/* world map on a phone (24 Dec 2026 review): a dot is only 4-7 px wide, so a tap picks the nearest dot within 24 px;
+   when other dots are about as close (within 10 px more, or 12 px of the tap), a short list asks which city. Keyboard users still tab through the dots. */
+if(wf){const ws=wf.querySelector('svg'),dots=[...ws.querySelectorAll('a[data-city]')],pk=document.createElement('div');
+ pk.className='wpick';pk.hidden=true;pk.setAttribute('role','group');pk.setAttribute('aria-label','Cities near where you tapped');wf.appendChild(pk);
+ const close=()=>{pk.hidden=true;pk.textContent=''};
+ ws.addEventListener('click',e=>{if(e.detail===0)return;e.preventDefault();e.stopPropagation();
+  const near=dots.map(a=>{const r=a.querySelector('circle').getBoundingClientRect();return [Math.hypot(r.left+r.width/2-e.clientX,r.top+r.height/2-e.clientY),a]}).filter(d=>d[0]<=24).sort((x,y)=>x[0]-y[0]);
+  close();if(!near.length)return;near.splice(near.findIndex(d=>d[0]>Math.max(12,near[0][0]+10))>>>0);if(near.length===1){jump(near[0][1].dataset.city);return}
+  const t=document.createElement('p');t.textContent='Which city?';pk.appendChild(t);
+  for(const [,a] of near.slice(0,8)){const b=document.createElement('button');b.type='button';b.textContent=a.getAttribute('aria-label').split(':')[0];b.addEventListener('click',()=>{close();jump(a.dataset.city)});pk.appendChild(b)}
+  const x=document.createElement('button');x.type='button';x.className='wx';x.textContent='Close';x.addEventListener('click',()=>{close();ws.focus&&ws.focus()});pk.appendChild(x);
+  const f=wf.getBoundingClientRect(),w=Math.min(240,f.width-16);pk.style.width=w+'px';pk.style.left=Math.max(8,Math.min(e.clientX-f.left-w/2,f.width-w-8))+'px';pk.style.top=(e.clientY-f.top+14)+'px';
+  pk.hidden=false;pk.querySelector('button').focus({preventScroll:true});send('world_map_pick',{count:near.length})});
+ pk.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ document.addEventListener('click',e=>{if(!pk.hidden&&!wf.contains(e.target))close()})}
 if(wf&&wm){const lc=wf.querySelector('.lg-cov'),lr=wf.querySelector('.lg-rate');
  const setm=m=>{wf.classList.toggle('byrate',m==='rate');lc.hidden=m==='rate';lr.hidden=m!=='rate'};
  wm.addEventListener('change',e=>{setm(e.target.value);send('home_worldmode',{mode:e.target.value})});wm.hidden=false}
@@ -305,12 +327,17 @@ CSS = '''
 .tools .find{flex:1 1 240px}
 .viewtog{font:inherit;font-size:15px;font-weight:600;color:var(--accent);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer}
 .viewtog:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
-.grid.compact{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.grid.compact .card picture,.grid.compact .card .desc,.grid.compact .card .action,.grid.compact .rate small{display:none}
-.grid.compact .card .copy{padding:12px 14px}
-.grid.compact .rate{margin:8px 0 0;padding:8px 0 0;border-bottom:0;gap:10px}
-.grid.compact .rate strong{font-size:26px}
-.grid.compact .unit{font-size:13px}
+.grid.compact{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+/* compact list (24 Dec 2026 review): one card is about 90 px, not 190-245 px; the basis line stays (home card rule) */
+.grid.compact .card picture,.grid.compact .card .desc,.grid.compact .card .action,.grid.compact .card .pop,.grid.compact .card .count{display:none}
+.grid.compact .card .copy{padding:9px 14px 10px;display:flex;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0 10px}
+.grid.compact .card .city{flex:none;margin:0}
+.grid.compact .card h2{font-size:18px;line-height:24px}
+.grid.compact .card .cov{flex:1 1 auto;margin:0!important;font-size:13px}
+.grid.compact .rate{flex:1 0 100%;min-width:0;max-width:100%;display:block;margin:2px 0 0;padding:0;border:0;min-height:0}
+.grid.compact .rate strong{font-size:20px;line-height:24px;margin-right:6px}
+.grid.compact .unit{display:inline;font-size:13px}
+.grid.compact .rate small{display:block;margin:0;font-size:12px;line-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:900px){.grid.compact{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.grid.compact{grid-template-columns:1fr}}
 .tools input,.tools select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 11px;min-height:44px}
@@ -387,21 +414,37 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
 .tools{margin:14px 0 8px}
 .quick,.topics{display:flex;flex-wrap:wrap;gap:0 22px}
 .quick a,.topics a{display:flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
-.metrics,.stories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:18px 0 8px}
+.metrics,.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 8px;max-width:640px}
 .metrics div{display:flex;flex-direction:column-reverse;justify-content:end;border-top:2px solid var(--link);padding-top:10px}
 .metrics dd{margin:0;font:700 clamp(24px,3vw,34px)/1.3 var(--body);color:var(--link)}
 .grid.compact .rate small{display:block}
 .metrics dt,.basis{color:var(--muted);font-size:14px}
 #insights{padding:24px 0;scroll-margin-top:20px}
 #insights h2{font:400 clamp(25px,3vw,34px)/1.25 var(--display);margin:16px 0}
-.stories{grid-template-columns:repeat(3,1fr);margin-bottom:28px}
+.stories{grid-template-columns:repeat(3,1fr);margin-bottom:28px;max-width:none}
 .stories article{background:var(--panel);padding:20px;border-top:4px solid var(--link)}
 .stories h3{margin:0;font:700 19px/1.35 var(--body)}
 .stories p{margin-bottom:0}
 #clear{cursor:pointer;background:var(--hl);color:var(--ink);padding:10px 14px;border:none;border-radius:6px;min-height:44px;font:700 16px var(--body);margin:8px}
 #clear:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.filtering :is(.browse,.world,.gaps,#insights),.noresults :is(.summary,.permean){display:none}
+.filtering :is(.browse,.world,.gaps,#insights,.summary,.permean),.noresults :is(.summary,.permean){display:none}
 @media(max-width:760px){.metrics{grid-template-columns:repeat(2,1fr)}.stories{grid-template-columns:1fr}.quick{gap:0 14px}}
+.world{position:relative}
+.world svg{touch-action:manipulation;cursor:pointer}
+.wpick{position:absolute;z-index:5;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 6px 20px rgba(16,38,63,.18);padding:6px}
+.wpick[hidden]{display:none}
+.wpick p{margin:4px 8px 2px;font-size:13px;color:var(--muted)}
+.wpick button{display:block;width:100%;min-height:44px;padding:8px 10px;text-align:left;font:700 15px/1.2 var(--body);color:var(--link);background:none;border:0;border-radius:4px;cursor:pointer}
+.wpick button:hover,.wpick button:focus-visible{background:var(--hl);outline:2px solid var(--focus)}
+.wpick .wx{font-weight:400;color:var(--muted);text-align:center;border-top:1px solid var(--line);border-radius:0}
+/* speed (24 Dec 2026 review): the browser skips layout and paint of a card until it comes near the screen */
+.grid .card{content-visibility:auto;contain-intrinsic-size:auto 630px}
+.grid.compact .card{contain-intrinsic-size:auto 92px}
+.wbox{margin:22px 0 8px;padding:0;border:0;background:none}
+.wbox>summary{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;font-weight:700;color:var(--link);background:var(--panel);border:1px solid var(--line);border-radius:var(--r);cursor:pointer}
+.wbox[open]>summary{margin-bottom:0}
+.wbox .world{margin-top:10px}
+.gaps p{margin:8px 0 4px}
 /* home_build:end */
 '''
 
@@ -464,8 +507,9 @@ def build_home(h, cities):
     order = sorted(cards, key=lambda c: (-c['value'], html.unescape(c['name']).casefold()))
     summary = re.sub(r'<div class="summary"[^>]*>', '<div class="summary" id="cities">', re.search(r'<div class="summary"[^>]*>[\s\S]*?</div>', h[a:b]).group(0))
     block = (s0 + '\n' + TOOLS + '\n  <span id="hits" role="status"></span><button id="clear" hidden>Clear filters</button>\n' +
-             overview(cards, cities) + '\n' + world_map(cards, cities) + '\n' + INSIGHTS + '\n' + GAPS + '\n  ' + summary + '\n  ' + PER10K_NOTE + '\n  <div class="grid">\n' +
-             '\n'.join(card_html(c, cities[c['slug']]) for c in order) + '\n  </div>\n  ' + s1)
+             GAPS + '\n  ' + summary + '\n  ' + PER10K_NOTE + '\n  <div class="grid">\n' +
+             '\n'.join(card_html(c, cities[c['slug']]) for c in order) + '\n  </div><!-- /grid -->\n' +
+             world_map(cards, cities) + '\n' + overview(cards, cities) + '\n' + INSIGHTS + '\n  ' + s1)
     h = h[:a] + block + h[b:]
 
     d0 = h.index('<details id="counts">')
@@ -504,8 +548,8 @@ def build_home(h, cities):
     h = h.replace('</style>', CSS + '</style>', 1)
     parts = [{'@type': 'WebPage', 'name': page_title(c['slug']) or f"{html.unescape(c['name'])} church map", 'url': f'{SITE}/{c["slug"]}/'} for c in order]
     ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h).group(1))
-    h = h.replace('Church Maps: Where do churches meet?', 'ChurchMaps: Where do churches meet?')
-    title = 'Church Maps by City | ChurchMaps'
+    h = h.replace('ChurchMaps: Where do churches meet?', 'ChurchMaps: Where do churches meet?')
+    title = 'ChurchMaps by City | ChurchMaps'
     desc = 'Explore church maps by city. Find public church listings, compare neighbourhoods using census data and check the sources behind each map.'
     h = re.sub(r'<title>[^<]*</title>', '<title>' + title + '</title>', h, count=1)
     for key, value in [('name="description"', desc), ('property="og:title"', title), ('property="og:description"', desc)]:

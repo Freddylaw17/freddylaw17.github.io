@@ -1,6 +1,6 @@
 ZH={
 'It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. ':'這是一份註明來源與缺漏的名錄，不是普查。互動地圖需要 JavaScript。',
-'Also: ':'另見：','London church map':'倫敦教會地圖','Church Maps home':'Church Maps 首頁','. Made by Freddy Law.':'。製作：Freddy Law。',
+'Also: ':'另見：','London church map':'倫敦教會地圖','ChurchMaps home':'ChurchMaps 首頁','. Made by Freddy Law.':'。製作：Freddy Law。',
 'and Data':'與社區資料','Made by ':'製作：','Version 1.0':'版本 1.0','View':'檢視','Map':'地圖','Findings':'發現','Compare':'比較','  table':'表',' table':'表','Method':'方法',' and sources':'與來源',
 'Copy link':'複製連結','A sourced directory, not a census.':'有來源的名錄，不是普查。',' churches are shown: ':' 間教會：',
 'not collected':'尚未收錄','no church':'沒有教會','Side panel':'側欄','Churches':'教會','Areas':'區域','Layers':'圖層','Family':'宗派','Evidence':'來源','Any':'全部',

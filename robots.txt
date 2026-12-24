@@ -1,4 +1,4 @@
-# Church Maps: open data, free to read, quote and cite (ODbL). Search engines and AI assistants are welcome.
+# ChurchMaps: open data, free to read, quote and cite (ODbL). Search engines and AI assistants are welcome.
 User-agent: *
 Allow: /
 

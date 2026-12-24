@@ -45,7 +45,7 @@ NB={
 'Catholic':'Katolske',
 'Change':'Endring',
 'Church':'Kirke',
-'Church Maps':'Church Maps',
+'ChurchMaps':'ChurchMaps',
 'Church Presence Gap Index':'Indeks for manglende kirkenærvær',
 'Church dot style':'Stil for kirkepunkter',
 'Church or place':'Kirke eller sted',

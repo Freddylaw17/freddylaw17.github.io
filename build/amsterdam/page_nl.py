@@ -13,7 +13,7 @@ H=src[:src.index('</script>',src.index('application/ld+json'))+9]
 endesc=re.search(r'<meta name="description" content="([^"]+)">',H).group(1)
 H=H.replace('<html lang="en">','<html lang="nl">').replace(endesc,DESC)
 H=H.replace('<link rel="canonical" href="https://churchmaps.org/amsterdam/">','<link rel="canonical" href="https://churchmaps.org/amsterdam/nl/">')
-H=H.replace('<title>Amsterdam church map: 143 churches by district | Church Maps</title>','<title>Kerkenkaart Amsterdam: 143 kerken per wijk | Church Maps</title>')
+H=H.replace('<title>Amsterdam church map: 143 churches by district | ChurchMaps</title>','<title>Kerkenkaart Amsterdam: 143 kerken per wijk | ChurchMaps</title>')
 H=H.replace('content="Map of 143 churches in Amsterdam, by district"','content="Kaart van 143 kerken in Amsterdam, per wijk"')
 H=H.replace('<meta property="og:url" content="https://churchmaps.org/amsterdam/">','<meta property="og:url" content="https://churchmaps.org/amsterdam/nl/">').replace('content="en_GB"','content="nl_NL"')
 ld=json.loads(H[H.index('{"@context"'):H.rindex('</script>')])

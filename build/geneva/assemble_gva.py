@@ -6,16 +6,16 @@ D=json.load(open('/tmp/gva/out/D.json'))
 N=len(D['cong']);NU=len(D['nta']['features'])
 style=open(S+'style.html').read().replace('</style>','@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}\n</style>',1); leaflet=open(S+'leaflet.html').read()
 CFG={'en':dict(url='https://churchmaps.org/geneva/',other='/geneva/fr/',otherl='Version française',dl='data/',dpath='d.js',loc='en_GB',
-   title=f'Geneva church map: {N} churches in Grand Genève | Church Maps',
+   title=f'Geneva church map: {N} churches in Grand Genève | ChurchMaps',
    h=f'Map of {N} churches in Grand Genève, by commune',
    desc=f"Free map of {N} churches in Grand Genève: the canton of Geneva, the district of Nyon and the French Genevois in Ain and Haute-Savoie, for churches, parishes, mission groups and researchers planning where to serve. Churches with a public source (church directories, the French Sirene register, church websites and OpenStreetMap) across {NU} communes and City of Geneva sectors, with residents, need, growth, walking access and a Church Presence Gap Index. A sourced directory with stated gaps."),
  'fr':dict(url='https://churchmaps.org/geneva/fr/',other='/geneva/',otherl='English version',dl='../data/',dpath='../d.js',loc='fr_CH',
-   title=f'Carte des églises du Grand Genève : {N} églises | Church Maps',
+   title=f'Carte des églises du Grand Genève : {N} églises | ChurchMaps',
    h=f'Carte de {N} églises du Grand Genève, par commune',
    desc=f"Carte libre et gratuite de {N} églises du Grand Genève : canton de Genève, district de Nyon et Genevois français (Ain et Haute-Savoie), pour les églises, paroisses, œuvres et chercheurs qui préparent leur action. Églises ayant une source publique (annuaires d’églises, répertoire Sirene, sites des églises et OpenStreetMap) dans {NU} communes et secteurs de la Ville de Genève, avec habitants, besoin, croissance, accès à pied et un indice d’écart de présence d’églises. Un répertoire sourcé aux lacunes déclarées.")}
 def head(l):
     c=CFG[l]
-    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":c['url'],"url":c['url'],"name":c['h'],"inLanguage":l,"dateModified":"2026-12-22","isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/geneva/#dataset","name":"Grand Genève Churches and Data" if l=='en' else "Églises et données du Grand Genève","url":c['url'],"description":c['desc'],"version":"1.0","dateModified":"2026-12-22","datePublished":"2026-12-22","inLanguage":l,"isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Grand Genève: canton of Geneva, district of Nyon (Vaud), Pays de Gex, Genevois, Annemasse, Chablais (France)"},"temporalCoverage":"2011/2026"}]}
+    ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":c['url'],"url":c['url'],"name":c['h'],"inLanguage":l,"dateModified":"2026-12-22","isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/geneva/#dataset","name":"Grand Genève Churches and Data" if l=='en' else "Églises et données du Grand Genève","url":c['url'],"description":c['desc'],"version":"1.0","dateModified":"2026-12-22","datePublished":"2026-12-22","inLanguage":l,"isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"Grand Genève: canton of Geneva, district of Nyon (Vaud), Pays de Gex, Genevois, Annemasse, Chablais (France)"},"temporalCoverage":"2011/2026"}]}
     return f'''<!doctype html>
 <html lang="{l}">
 <head>
@@ -27,7 +27,7 @@ def head(l):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
 <title>{c['title']}</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{c['h']}">
 <meta property="og:description" content="{c['desc']}">
 <meta property="og:url" content="{c['url']}"><meta property="og:image" content="https://churchmaps.org/previews/geneva.png"><meta property="og:locale" content="{c['loc']}">

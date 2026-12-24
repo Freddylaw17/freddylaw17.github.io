@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-24",
   "about": "One definition of a church for every ChurchMaps map. Read by tools/inclusion.py (used by tools/inclusion_fix.py for the maps and key facts pages, and by tools/home_build.py for the Methods page). Checked by tests/inclusion_check.py. Patterns are case-insensitive regular expressions that work the same in Python and JavaScript. family_re is tested against a family's name in the map data (D.fam), name_re against each listing's name.",
-  "rule": "A church on these maps is a congregation that meets for Christian worship and confesses Jesus Christ as Lord and the Trinity as the Nicene Creed states it. Every map uses this one test. Catholic, Orthodox, Oriental Orthodox, Anglican, Protestant, Pentecostal and independent churches that meet it are counted.",
+  "rule": "A church on these maps is a congregation that meets for Christian worship and confesses Jesus Christ as Lord and the Trinity as the Nicene Creed states it. Every map uses this one test. Catholic, Orthodox, Oriental Orthodox, Anglican, Protestant, Adventist, Pentecostal and independent churches that meet it are counted.",
   "separate_intro": "Some groups meet the test on paper, but other churches are divided over them. They are counted, and each map shows them as their own family, so you can hide them and see the figure without them.",
   "separate": [
     {
@@ -10,13 +10,6 @@
       "why": "Confesses the Trinity, but its teaching on today’s apostles and on sacraments for the dead is not shared by most churches. Some national councils of churches accept it as a member or guest; others do not.",
       "family_re": "new apostolic|neuapostol|nouvelle apostolique|nueva apost[oó]lica|nova apost[oó]lica|nya apostoliska",
       "name_re": "new apostolic church|neuapostolische|[ée]glise n(ouvelle|éo)[- ]apostolique|iglesia nueva apost[oó]lica|igreja nova apost[oó]lica"
-    },
-    {
-      "id": "adventist",
-      "label": "Seventh-day Adventist Church",
-      "why": "Confesses the Trinity and is counted as a Protestant church in many countries. In some countries, for example South Korea, other churches do not regard it as mainstream.",
-      "family_re": "adventist",
-      "name_re": ""
     },
     {
       "id": "african-spiritual",

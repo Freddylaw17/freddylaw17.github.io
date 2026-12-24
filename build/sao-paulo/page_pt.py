@@ -20,7 +20,7 @@ end=src.index('</script>',src.index('application/ld+json'))+9
 Hd=src[:end];endesc=re.search(r'<meta name="description" content="([^"]+)">',Hd).group(1)
 Hd=Hd.replace('<html lang="en">','<html lang="pt-BR">').replace(endesc,DESC)
 Hd=Hd.replace('<link rel="canonical" href="https://churchmaps.org/sao-paulo/">',f'<link rel="canonical" href="{U}">')
-Hd=re.sub(r'<title>[^<]*</title>',f'<title>Mapa das igrejas de São Paulo: {f(N)} igrejas por distrito | Church Maps</title>',Hd)
+Hd=re.sub(r'<title>[^<]*</title>',f'<title>Mapa das igrejas de São Paulo: {f(N)} igrejas por distrito | ChurchMaps</title>',Hd)
 Hd=Hd.replace(f'content="Map of {N:,} churches in São Paulo, by district"',f'content="{H}"')
 Hd=Hd.replace('<meta property="og:url" content="https://churchmaps.org/sao-paulo/">',f'<meta property="og:url" content="{U}">').replace('content="en_GB"','content="pt_BR"')
 ld=json.loads(Hd[Hd.index('{"@context"'):Hd.rindex('</script>')])

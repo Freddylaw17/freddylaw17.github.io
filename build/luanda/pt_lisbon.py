@@ -1,7 +1,7 @@
 # English -> European Portuguese, whole text pieces of the Lisbon English page.
 PT={
 "It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. ":"É um diretório com fontes e lacunas declaradas, não um censo. O mapa interativo precisa de JavaScript. ",
-"Also: ":"Veja também: ","London church map":"Mapa das igrejas de Londres","Church Maps home":"Página inicial do Church Maps",". Made by Freddy Law.":". Feito por Freddy Law.",
+"Also: ":"Veja também: ","London church map":"Mapa das igrejas de Londres","ChurchMaps home":"Página inicial do ChurchMaps",". Made by Freddy Law.":". Feito por Freddy Law.",
 "Lisbon Churches ":"Igrejas ","and Data":"e dados de Lisboa","Made by ":"Feito por ","Version 1.0":"Versão 1.0","View":"Vista","Map":"Mapa","Findings":"Resultados","Compare":"Tabela"," table":" comparativa","Method":"Método"," and sources":" e fontes",
 "Copy link":"Copiar ligação","A sourced directory, not a census.":"Um diretório com fontes, não um censo."," churches are shown: ":" igrejas no mapa: ",
 "not collected":"não recolhida","no church":"não há igreja","Side panel":"Painel lateral","Churches":"Igrejas","Areas":"Zonas","Layers":"Camadas","Family":"Família","Evidence":"Fonte","Any":"Todas",

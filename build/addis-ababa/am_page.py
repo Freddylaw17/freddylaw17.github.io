@@ -45,7 +45,7 @@ m = re.search(r'<meta property="og:description" content="([^"]+)">', H)
 if m and m.group(1) != DESC:
     H = H.replace(m.group(0), '<meta property="og:description" content="' + DESC + '">')
 H = rep_in(H, '<link rel="canonical" href="https://churchmaps.org/addis-ababa/">', '<link rel="canonical" href="https://churchmaps.org/addis-ababa/am/">')
-H = re.sub(r'<title>[^<]*</title>', '<title>የአዲስ አበባ አብያተ ክርስቲያናት ካርታ፦ 373 አብያተ ክርስቲያናት በወረዳ | Church Maps</title>', H, count=1)
+H = re.sub(r'<title>[^<]*</title>', '<title>የአዲስ አበባ አብያተ ክርስቲያናት ካርታ፦ 373 አብያተ ክርስቲያናት በወረዳ | ChurchMaps</title>', H, count=1)
 H = rep_in(H, 'content="Map of 373 Addis Ababa churches, by woreda"', 'content="' + TITLE_OG + '"', H.count('content="Map of 373 Addis Ababa churches, by woreda"'))
 H = rep_in(H, '<meta property="og:url" content="https://churchmaps.org/addis-ababa/">', '<meta property="og:url" content="https://churchmaps.org/addis-ababa/am/">')
 H = rep_in(H, 'content="en_GB"', 'content="am_ET"')
@@ -69,7 +69,7 @@ NOS = ('<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;fo
        'በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ፣ ካቶሊክ፣ መካነ ኢየሱስ (ሉተራን)፣ ቃለ ሕይወት፣ መሠረተ ክርስቶስ (መኖናይት)፣ ጴንጤቆስጤ እና ሌሎች ቤተ እምነቶች የተመደቡ፣ ስሞቻቸው በእንግሊዝኛ እና በአማርኛ። '
        'የወረዳ ቀለሞች የ2025 የነዋሪዎች ግምት፣ ከ2020 ወዲህ ያለውን ዕድገት፣ የቤተሰብ ሀብት፣ ወደ አብያተ ክርስቲያናት የእግር ተደራሽነት እና ባለ ሦስት ክፍል የቤተ ክርስቲያን መገኘት ክፍተት መለኪያ ያሳያሉ።</p>'
        '<p>ይህ ምንጩ የተጠቀሰ ዝርዝር እንጂ ቆጠራ አይደለም፤ ብዙ ጉባኤዎች ገና አልተዘረዘሩም። በይነተገናኙ ካርታ JavaScript ያስፈልገዋል። ይህ የአማርኛ ገጽ የመጀመሪያ ረቂቅ ነው፤ በአማርኛ ተናጋሪ ገና አልተገመገመም።</p>'
-       '<p>እንዲሁም፦ <a href="/addis-ababa/" lang="en" hreflang="en">English version</a> · <a href="/london/">London church map</a> · <a href="/">Church Maps</a>። ያዘጋጀው Freddy Law።</p></div></noscript>')
+       '<p>እንዲሁም፦ <a href="/addis-ababa/" lang="en" hreflang="en">English version</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps</a>። ያዘጋጀው Freddy Law።</p></div></noscript>')
 s = s[:ni] + NOS + s[nj:]
 
 # findings + about

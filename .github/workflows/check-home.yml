@@ -7,6 +7,7 @@ on:
       - 'previews/**'
       - 'tokyo/preview*'
       - 'tests/home_cards_check.js'
+      - 'tests/home_layout_check.js'
       - 'tools/home_webp.py'
       - 'tools/home_build.py'
       - 'tools/home_cities.json'
@@ -20,6 +21,7 @@ on:
       - 'index.html'
       - 'previews/**'
       - 'tests/home_cards_check.js'
+      - 'tests/home_layout_check.js'
       - 'tools/home_webp.py'
       - 'tools/home_build.py'
       - 'tools/home_cities.json'
@@ -33,7 +35,7 @@ permissions:
 jobs:
   home:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
         with:
@@ -45,3 +47,9 @@ jobs:
         run: node tests/home_cards_check.js
       - name: Home page, /methods/ and coverage grades are rebuilt from the cards
         run: python3 tools/home_build.py --check
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Phone layout budget (cards first, compact cards, search, world map taps)
+        run: node tests/home_layout_check.js

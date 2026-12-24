@@ -16,7 +16,7 @@ enlong=re.search(r'<meta property="og:description" content="([^"]+)">',H).group(
 H=H.replace(enlong,DESCL).replace(endesc,DESC)
 H=H.replace('<html lang="en">','<html lang="es">')
 H=H.replace('<link rel="canonical" href="https://churchmaps.org/buenos-aires/">','<link rel="canonical" href="https://churchmaps.org/buenos-aires/es/">')
-H=H.replace(f'<title>Buenos Aires church map: {NN:,} churches by census tract | Church Maps</title>',f'<title>Mapa de iglesias de Buenos Aires: {NN:,} iglesias por fracción censal | Church Maps</title>'.replace(',','.',1))
+H=H.replace(f'<title>Buenos Aires church map: {NN:,} churches by census tract | ChurchMaps</title>',f'<title>Mapa de iglesias de Buenos Aires: {NN:,} iglesias por fracción censal | ChurchMaps</title>'.replace(',','.',1))
 H=H.replace(f'content="Map of {NN:,} churches in Greater Buenos Aires, by census tract"',f'content="Mapa de {NN:,} iglesias del Gran Buenos Aires, por fracción censal"'.replace(',','.',1))
 H=H.replace('<meta property="og:url" content="https://churchmaps.org/buenos-aires/">','<meta property="og:url" content="https://churchmaps.org/buenos-aires/es/">').replace('content="en_GB"','content="es_AR"')
 ld=json.loads(H[H.index('{"@context"'):H.rindex('</script>')])

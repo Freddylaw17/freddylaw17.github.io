@@ -50,7 +50,7 @@ RU={
 'Catholic':'Католическая',
 'Change':'Изменение',
 'Church':'Храм',
-'Church Maps':'Church Maps',
+'ChurchMaps':'ChurchMaps',
 'Church Presence Gap Index':'Индекс нехватки церквей',
 'Church dot style':'Вид точек храмов',
 'Church or place':'Храм или место',

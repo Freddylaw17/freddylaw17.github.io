@@ -16,7 +16,7 @@ U='https://churchmaps.org/accra/'
 DESC=f"Free map of {N:,} churches in Greater Accra, Ghana, with 2021 census religion and poverty by district and walking access to churches."
 DESCL=f"Free map of {N:,} mainstream Christian churches in the Greater Accra Region, Ghana ({NB} districts, {NU} areas) for churches, denominations, mission groups and researchers planning where to serve. Church of Pentecost, Presbyterian, Methodist, Catholic, Anglican, charismatic, Adventist and other churches from OpenStreetMap and Overture Maps, with 2021 census religion and poverty, 2025 residents, walking access and a Church Presence Gap Index. A sourced directory with stated gaps."
 H=f'Map of {N:,} churches in Greater Accra'
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},
  {"@type":"WebPage","@id":U,"url":U,"name":H,"inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@id":"https://churchmaps.org/#site"}},
  {"@type":"Dataset","@id":U+"#dataset","name":"Accra Churches and Data","url":U,"description":DESCL,"version":"1.0","dateModified":"2026-12-23","datePublished":"2026-12-23","inLanguage":"en","isAccessibleForFree":True,
   "license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},
@@ -29,8 +29,8 @@ src=src[:i]+f'''<head>
 <link rel="canonical" href="{U}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Accra church map: {N:,} churches in Greater Accra | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Accra church map: {N:,} churches in Greater Accra | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="{H}">
 <meta property="og:description" content="{DESCL}">
 <meta property="og:url" content="{U}"><meta property="og:image" content="https://churchmaps.org/previews/accra.png"><meta property="og:locale" content="en_GH">
@@ -38,7 +38,7 @@ src=src[:i]+f'''<head>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 
 '''+src[j:]
-cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Accra Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in the Greater Accra Region, Ghana. {ND} are mapped as church buildings on OpenStreetMap and {NS:,} come from online map listings (Overture Maps): Church of Pentecost and other Pentecostal churches, Presbyterian, Methodist, Catholic, Anglican, charismatic, Adventist, Baptist, African independent and other churches, across {NU} areas in {NB} districts. Area colours show 2025 residents, the 2021 census share of residents who are not Christian, multidimensional poverty, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.</p><p>Also: <a href="/london/">London church map</a> · <a href="/lagos/">Lagos church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div>')
+cut('<noscript>','</noscript>',f'<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Accra Churches and Data</h1><p>A free, open map of {N:,} churches with a public source in the Greater Accra Region, Ghana. {ND} are mapped as church buildings on OpenStreetMap and {NS:,} come from online map listings (Overture Maps): Church of Pentecost and other Pentecostal churches, Presbyterian, Methodist, Catholic, Anglican, charismatic, Adventist, Baptist, African independent and other churches, across {NU} areas in {NB} districts. Area colours show 2025 residents, the 2021 census share of residents who are not Christian, multidimensional poverty, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.</p><p>Also: <a href="/london/">London church map</a> · <a href="/lagos/">Lagos church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p></div>')
 rep('Kampala Churches <em>and Data</em>','Accra Churches <em>and Data</em>')
 rep(' · Kampala Capital City · a sourced directory with stated gaps · 23 December 2026',' · Greater Accra Region · a sourced directory with stated gaps · 23 December 2026')
 rep('Thousands of Kampala congregations meet in rented halls, schools, tents and shop units that no open list names.','Thousands of Accra congregations meet in classrooms, canopies, unfinished buildings and rented halls that no open list names.')

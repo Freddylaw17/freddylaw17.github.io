@@ -44,8 +44,8 @@ head=f'''<!doctype html>
 <link rel="canonical" href="https://churchmaps.org/toronto/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional">
-<title>Toronto church map: {N:,} churches by neighbourhood | Church Maps</title>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Church Maps">
+<title>Toronto church map: {N:,} churches by neighbourhood | ChurchMaps</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of {N:,} Toronto churches, by neighbourhood">
 <meta property="og:description" content="DESC">
 <meta property="og:url" content="https://churchmaps.org/toronto/"><meta property="og:image" content="https://churchmaps.org/previews/toronto.png"><meta property="og:locale" content="en_CA">
@@ -53,7 +53,7 @@ head=f'''<!doctype html>
 <script type="application/ld+json">LD</script>
 '''
 desc=f"Free map of {N:,} churches in the City of Toronto, for churches, denominations, mission groups and researchers planning where to serve. Churches from the Canada Revenue Agency charity list and OpenStreetMap across {NA} neighbourhoods, with 2021 Census religion and languages, low income, planned homes, walking access and a Church Presence Gap Index. A sourced directory with stated gaps."
-ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"Church Maps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":"https://churchmaps.org/toronto/","url":"https://churchmaps.org/toronto/","name":f"Map of {N:,} Toronto churches, by neighbourhood","inLanguage":"en","dateModified":ISO,"isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/toronto/#dataset","name":"Toronto Churches and Toronto Data","url":"https://churchmaps.org/toronto/","description":desc,"version":VER,"dateModified":ISO,"datePublished":ISO,"inLanguage":"en","isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"City of Toronto, Ontario, Canada"},"temporalCoverage":"2021/2026"}]}
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://churchmaps.org/#site","name":"ChurchMaps","url":"https://churchmaps.org/"},{"@type":"WebPage","@id":"https://churchmaps.org/toronto/","url":"https://churchmaps.org/toronto/","name":f"Map of {N:,} Toronto churches, by neighbourhood","inLanguage":"en","dateModified":ISO,"isPartOf":{"@id":"https://churchmaps.org/#site"}},{"@type":"Dataset","@id":"https://churchmaps.org/toronto/#dataset","name":"Toronto Churches and Toronto Data","url":"https://churchmaps.org/toronto/","description":desc,"version":VER,"dateModified":ISO,"datePublished":ISO,"inLanguage":"en","isAccessibleForFree":True,"license":"https://opendatacommons.org/licenses/odbl/1-0/","creator":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"spatialCoverage":{"@type":"Place","name":"City of Toronto, Ontario, Canada"},"temporalCoverage":"2021/2026"}]}
 head=head.replace('DESC',desc).replace('LD',json.dumps(ld))
 page=head+style+body+'\n'+leaflet+'\n<script>\nconst D='+json.dumps(D,separators=(',',':'),ensure_ascii=False)+';\n'+a+'\n</script>\n<script src="../vendor/track.js" data-map="Toronto"></script>\n</body>\n</html>\n'
 os.makedirs(R+'toronto/data',exist_ok=True)

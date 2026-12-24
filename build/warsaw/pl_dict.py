@@ -44,7 +44,7 @@ PL={
 'Catholic':'Katolicy',
 'Change':'Zmiana',
 'Church':'Kościół',
-'Church Maps':'Church Maps',
+'ChurchMaps':'ChurchMaps',
 'Church Presence Gap Index':'Wskaźnik luki obecności Kościoła',
 'Church dot style':'Styl punktów kościołów',
 'Church or place':'Kościół lub miejsce',
