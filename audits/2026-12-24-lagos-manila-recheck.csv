@@ -1,0 +1,161 @@
+batch,city,sample_no,name,ward_or_barangay_on_map,verdict,evidence_or_note
+recheck (seed 20261227),lagos,0,Celestial Church of Christ Agbele,Agbowa II/Ado,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,1,The Elevation Church Alimosho,Alaguntan,B,"the only website is the Elevation Church network site, which does not confirm this branch"
+recheck (seed 20261227),lagos,2,"RCCG Chapel of His Glory, Oke-Afa",Ilamoshe,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,3,CAC City of David,Babalosa I,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,4,MFM KYC Family,Orile-Ketu,B,"""KYC"" may be a youth service of a Mountain of Fire branch rather than a separate church; nothing confirms either way"
+recheck (seed 20261227),lagos,5,The Commonwealth of Zion Assembly Lagos,Ojota,B,the website is the Assemblies of God Nigeria national site
+recheck (seed 20261227),lagos,6,Jesus Family Members Gospel Church,Botanical Garden,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,7,CCC Agbranla Prophetic Parish,Seriki-Okuta,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,8,Independent fire apostolic church,Aga/Ijomu,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,9,St Paul Anglican Church Oke Afa,Ilamoshe,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,10,The New and Living Way Church,Araromi-Ale,A,"found in Overture Maps and its own website, live when tested (nlwc.church)"
+recheck (seed 20261227),lagos,11,Redeemed Christian Church of God 2 Ebute Metta,Ojo-Oniyun,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,12,"First Baptist Church, Ajuwon",Ikate/Lekki,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,13,Christ Apotolic Church Owode Ajegunle,Odo-Ogun/Ajegunle,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,14,TACN Ijeshatedo Assembly,Owode/Orile Bariga,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,15,"Christ Methodist Church, AGUDA",Gbaja Obele-Odan,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,16,New Covenant Church - Ejigbo.,Fadu,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,17,ROYAL Fortress Church,Egbe-Agodo,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,18,The Elevation Church Jewels,Apese/VI Extension,B,"""Jewels"" may be a ministry of Elevation Church rather than a separate church"
+recheck (seed 20261227),lagos,19,Power Park Anointing Church International HQ Lagos,Kayode/Fadeyi,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,20,Celestial Church of God Ilasan,Ilasan/Orile,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,21,CCC Goshen Parish,Iwerekun II,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,22,Christ Embassy New Ojo Group,Ira,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,23,Assemblies of God Church Okobaba Idiagbon Agoro,Okobaba,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,24,Rhema Chapel Lekki,Ajiran/Osapa,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,25,"Foursquare gospel church ""strong tower""",Ishaga/Ire-Akari,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,26,CCC Esu Sao Okota Parish,Igbehinadun,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,27,United Africal Methodist Churc,Isalu/Iyafin,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,28,Rccg The Ark Church,Gowon Estate,A,"found in Overture Maps and its own website, live when tested (thearkchurch.com)"
+recheck (seed 20261227),lagos,29,Christ Evangelical and Prayer Ministry,Isheri-Olofin,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,30,Cac Oke Ife,Papa Ashafa,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,31,RCCG Trinity Tabernacle,G.R.A.,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,32,Victory Assembly Church,Igbehin,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,33,Spiritwind Bible Ministries Inc.,Sango,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,34,CCC Royal Parish,Igbehin,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,35,Assemblies of God church Ijegun Imore-ii,Kirikiri & Environ,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,36,CCC IDUN NU Cathedral,Gbethrome,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,37,"Daniel Generation Hall, RCCG Olive Tree Parish",Ikoyi I,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,38,"Good Shepherd Catholic Church, Moba",Olugbokere/Abomiti,A,on the Archdiocese of Lagos parish list
+recheck (seed 20261227),lagos,39,Methodist Church Oke Oja,Gaskiya,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,40,"Living Faith Church, Winners Chapel",Itumokun,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,41,Cornerstone Believers Church,Shangisha/Magodo,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,42,C C C oregun parish 2,Oregun,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,43,Living LIFE International Tabernacle,Iponri/Eric Moore,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,44,Ark Of Grace Ministry intl,Onilekere,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,45,Lifegate International Church,Okota,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,46,St David's Anglican Church Iludun Ekiti,Odam,C,named after Iludun Ekiti (Ekiti State) but placed on Lagos Island; an online listing in the wrong state. Removed.
+recheck (seed 20261227),lagos,47,CAC Gate of Praise Nigeria.,Badore/Langbasa,B,"the website is the network's UK site, which does not confirm this branch"
+recheck (seed 20261227),lagos,48,El-Bethel Shiloh Cathedral,Papa Uku/Olusanya,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,49,Archbishop Vining Memorial Church,G.R.A.,A,"found in Overture Maps and its own website, live when tested (avmcc.org.ng)"
+recheck (seed 20261227),lagos,50,Fountain of Fire Revival Ailegun,Ailegun,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,51,Anglican Cathedral Church Keke,Keke,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,52,Assemblies of God Church Shomolu,Bajulaiye,A,found in GRID3 Nigeria field survey (2017-18) and Overture Maps
+recheck (seed 20261227),lagos,53,TACN Abaranje Assembly,Oguntade/Bameke,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,54,RCCG Tabernacle of Blessing Area Headquarters,Igbehinadun,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,55,Spring of Light Church,Isawo,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,56,RCCG Victors' Sanctuary Area LP72,Isale Oja,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,57,Overcomers Church World Outreach,Oke-Afa,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,58,Mission for Deliverance Christ Ministry,Iba,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,59,God of Solution Ministry,Oke-Ira Powerline,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,60,Foursquare Gospel Church,Isheri Oshun,A,found in GRID3 Nigeria field survey (2017-18) and OpenStreetMap
+recheck (seed 20261227),lagos,61,CCC CBF Parish,Akoka/Anu-Oluwapo,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,62,Rccg Overcomers Sanctuary,Iju Obawole,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,63,RCCG Eagles Nest,Ikate/Lekki,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,64,Jesus In His Mightiness Global Church,Isale Oja,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),lagos,65,Grace Torrent Church,Isheri-Olofin,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,66,Winning Word Church,Keke,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,67,RCCG Jubilee Assembly parish,Oguntade/Bameke,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,68,Anglican Church of the Beautiful Gate,Ajiran/Osapa,B,"the website is the Church of Nigeria national site, which does not confirm this church"
+recheck (seed 20261227),lagos,69,RCCG Tree Of Righteousness,Ailegun,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,70,CCC House Of Solution Parish,Irone,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,71,Amen Glorious Evangelical Paryer Ministry,Ijegun (Alimosho),B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,72,Watchman Doyin Parish,Alabata,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,73,Deeper Life Ministry Gowon Estate,Gowon Estate,A,recorded on the ground by the GRID3 Nigeria field survey (2017-18)
+recheck (seed 20261227),lagos,74,Christ Confirmation Gospel Church,Iju Obawole,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,75,"Apostolic Faith Church, Iba Estate Branch",I Irede,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,76,Lowiem Church,Igbari,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,77,Araba Baptist Church,Igbehin,B,only in Overture Maps; no second trace
+recheck (seed 20261227),lagos,78,The Apostolic Church Nigeria,Isele,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),lagos,79,Overcomers Church Restoration Land,Okepopo West,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,0,Word Of Hope _ Happy Go,Bignay,B,"the website is the Word of Hope network site, which does not name this location"
+recheck (seed 20261227),manila,1,Bethany Baptist Church Camarin Caloocan City,Barangay 175,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,2,Berean Gospel Church of Quezon City,Santa Lucia,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,3,Life Source Ministry Assembly,Longos,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,4,Victory Heights Alliance Church,Barangay 180,B,only in OpenStreetMap; no second trace
+recheck (seed 20261227),manila,5,Church of the Holy Family,Almanza Dos,A,"on the GCatholic parish list; also in OpenStreetMap, Overture Maps, its own website, live when tested"
+recheck (seed 20261227),manila,6,Jesus The Living Hope World Harvest Ministry,Barangay 6,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,7,Providence Baptist Church,Concepcion Uno,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,8,Crossroads,Paligsahan,B,only in OpenStreetMap; no second trace
+recheck (seed 20261227),manila,9,CAA Fundamental Baptist Church,B. F. International Village,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,10,Divine Vision Bible Baptist Church Llano,Barangay 172,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,11,Everlasting Light Fellowship,Santa Monica,B,only in OpenStreetMap; no second trace
+recheck (seed 20261227),manila,12,Jesus Christ the Hope of Glory Ministry,Don Bosco,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,13,Foundation Baptist Church,San Antonio,A,"found in Overture Maps and its own website, live when tested (foundationbaptistchurch.org)"
+recheck (seed 20261227),manila,14,CCF Novaliches,Tandang Sora,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,15,Freedom IEMELIF Church,Putatan,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,16,Raah Power and Anointing Foursquare Church,Barangay 129,B,the website is the Foursquare Philippines national site
+recheck (seed 20261227),manila,17,Our Lady of Immaculate Conception Sub-Parish,Barangay 171,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,18,Christ Jesus Our Life Church Valenzuela,Malinta,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,19,Villamor Christian Baptist Church,Barangay 183,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,20,Jubilee in Christ Christian Church,Potrero,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,21,DDU Fairview -Christ The King of Glory Church,Santo Niño,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,22,AGS Innovative Education Center at Novaliches Alliance Church,Santa Monica,C,"a school (""Innovative Education Center"") at a church, not a congregation. Removed."
+recheck (seed 20261227),manila,23,Jesus Christ Light of Life,Pulang Lupa Dos,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,24,Servant of the Lord Christian Church - Caloocan,Barangay 120,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,25,International Bible Church,Hulo,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,26,Jesus is Lord Church,Barangay 167,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,27,Branch of the Lord Church,Barangay 176,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,28,Celebration Church Manila,Barangay 900,A,"found in Overture Maps and its own website, live when tested (celebrationchurchmanila.my.canva)"
+recheck (seed 20261227),manila,29,Jesus Christ The World Christian Fellowship Center,Paltok,B,only in OpenStreetMap; no second trace
+recheck (seed 20261227),manila,30,Voice of Hope in Christ Jesus Ministry,Pinagbuhatan,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,31,Seventh-Day Adventist Malinta,Malinta,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,32,Victory Church International Christian Ministries - C-5,Pinagsama,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,33,The Salvation Army,Bahay Toro,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,34,New Beginning Community Church,Bagumbayan,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,35,Jaime Cardinal Sin Church,Barangay 899,B,name shows the place (Jaime Cardinal Sin Village) but not the church; family not known
+recheck (seed 20261227),manila,36,Promise Land Seventh-day Adventist Church,Payatas,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,37,Door of Faith Church,Payatas,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,38,Restored Liberty International Church,Barangay 803,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,39,Church of San Nicolas de Tolentino,Cupang,A,"on the GCatholic parish list; also in OpenStreetMap, Overture Maps"
+recheck (seed 20261227),manila,40,Christ the Light Ministry Global Church,Barangay 646,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,41,JC IAM Church,North Signal Village,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,42,Capitol City Baptist Church,Bungad,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,43,Chesed Bible Church,Barangay 674,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,44,Jesus Christ the Messiah Christian Church,Barangay 172,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,45,God Is Alive Christian Ministries,Santo Niño,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,46,Christ the Cornerstone Church,Lower Bicutan,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,47,Church of the Holy Family,San Isidro,A,"on the GCatholic parish list; also in OpenStreetMap, Overture Maps"
+recheck (seed 20261227),manila,48,Celebrate Life Church,Greater Lagro,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,49,Union Church of Manila - UCM,San Lorenzo,A,"found in Overture Maps and its own website, live when tested (unionchurch.ph)"
+recheck (seed 20261227),manila,50,Jesus the Giver of Life Christian Church Pasay,Barangay 159,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,51,Christ,Highway Hills,B,"the name on the listing is cut short (""Christ""); its website is not confirmed as live"
+recheck (seed 20261227),manila,52,JIGS Christian Fellowship (Pasig),San Nicolas (Pob.),A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,53,Victory Church International Christian Ministry,Barangay 44,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,54,Wall of Fire City Church,Matandang Balara,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,55,God's Dwelling Place Metagoshin Church,Barangay 181,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,56,"C3 Good Shepherd, Pasig Central Church",Kapasigan,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,57,Christ The Living Intercession Church,Putatan,B,only in OpenStreetMap; no second trace
+recheck (seed 20261227),manila,58,Zion Church of Christ The Living Stone International,San Antonio,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,59,Lighthouse Christian Bible Church and International Ministries,E. Rodriguez,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,60,Marikina Valley Bible Baptist Church,Calumpang,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,61,Christian Bible Church of the Philippines,Talayan,A,"found in OpenStreetMap and Overture Maps and its own website, live when tested (cbcp.org)"
+recheck (seed 20261227),manila,62,"Loving God, Loving People",Pulang Lupa Dos,B,the blog does not clearly belong to this church
+recheck (seed 20261227),manila,63,PPH Seventh-Day Adventist Church,Barangay 158,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,64,Mount Moriah Christian Hope Community Center,Bagumbayan,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,65,Jesus is Lord Caloocan,Barangay 12,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,66,Almanza Bible Baptist Church,Almanza Uno,B,"the website is a Baptist directory blog, not the church's own"
+recheck (seed 20261227),manila,67,Christ Our Hope Foursquare Church,Pembo,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,68,Sto. Niño de Leyte Shrine,Holy Spirit,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,69,God Most High Community Church,Rizal,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,70,National City United Church,West Triangle,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,71,Church of the Lord of Divine Mercy,Sikatuna Village,A,"on the GCatholic parish list; also in OpenStreetMap, Overture Maps, its own website, live when tested"
+recheck (seed 20261227),manila,72,Morning Breeze Foursquare Gospel Church,Alabang,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,73,Grace Covenant Evangelical Church,Manresa,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,74,Christian Gospel Center,San Antonio,A,found in OpenStreetMap and Overture Maps
+recheck (seed 20261227),manila,75,"Church of St. Michael, the Archangel",Matandang Balara,A,"on the GCatholic parish list; also in Overture Maps, its own website, live when tested"
+recheck (seed 20261227),manila,76,International Bible Church,Plainview,A,"found in Overture Maps and its own website, live when tested (ibc.org.ph)"
+recheck (seed 20261227),manila,77,AMPAPP Church,Barangay 176,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,78,Jesus First Christian Ministries,Barangay 201,B,only in Overture Maps; no second trace
+recheck (seed 20261227),manila,79,Christ's Free Grace Bible Church (CFBC) - Muntinlupa,Putatan,B,only in Overture Maps; no second trace

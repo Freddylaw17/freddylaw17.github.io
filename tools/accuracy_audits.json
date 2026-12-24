@@ -1,13 +1,165 @@
 {
-  "_about": "Sample checks of map listings, shown on each city's facts page by tools/seo_pages.js. Verdicts: A = confirmed by an independent source, B = found only in the source it came from, C = an error (not a congregation, not Christian, outside the city or a duplicate). Ranges are Wilson 95% intervals. Coverage is a Chapman capture-recapture estimate from two independent sources; it is probably too high, because churches that are easy to find tend to be in both sources.",
-  "audits": [
-    {"date": "2026-12-24", "file": "audits/2026-12-24-five-city-sample.csv", "seeds": "20261224 and 20261225",
-     "cities": {
-      "toronto":   {"n": 80, "a": 73, "b": 5,  "c": 2, "aci": [83, 96], "cci": [1, 9], "errors": "a Hindu cultural association and a church in Brampton, outside the city", "coverage": 84, "covci": [81, 87], "sources": "the Canada Revenue Agency charity list and OpenStreetMap"},
-      "jakarta":   {"n": 80, "a": 72, "b": 8,  "c": 0, "aci": [81, 95], "cci": [0, 5], "coverage": 73, "covci": [70, 77], "sources": "the Jakarta government list of places of worship and OpenStreetMap"},
-      "sao-paulo": {"n": 80, "a": 72, "b": 8,  "c": 0, "aci": [81, 95], "cci": [0, 5], "coverage": 87, "covci": [84, 90], "sources": "the IBGE census address list and the open maps"},
-      "manila":    {"n": 80, "a": 19, "b": 60, "c": 1, "aci": [16, 34], "cci": [0, 7], "errors": "a children's ministry listed as if it were a separate church", "coverage": 57, "covci": [53, 62], "sources": "OpenStreetMap and Overture Maps"},
-      "lagos":     {"n": 80, "a": 4,  "b": 76, "c": 0, "aci": [2, 12],  "cci": [0, 5], "coverage": null, "nocoverage": "the two open sources cannot be matched reliably, and the parish list covers one denomination only"}
-     }}
-  ]
+ "_about": "Sample checks of map listings, shown on each city's facts page by tools/seo_pages.js. Verdicts: A = confirmed by an independent source, B = found only in the source it came from, C = an error (not a congregation, not Christian, outside the city or a duplicate). Ranges are Wilson 95% intervals. Coverage is a Chapman capture-recapture estimate from two independent sources; it is probably too high, because churches that are easy to find tend to be in both sources.",
+ "audits": [
+  {
+   "date": "2026-12-24",
+   "file": "audits/2026-12-24-five-city-sample.csv",
+   "seeds": "20261224 and 20261225",
+   "cities": {
+    "toronto": {
+     "n": 80,
+     "a": 73,
+     "b": 5,
+     "c": 2,
+     "aci": [
+      83,
+      96
+     ],
+     "cci": [
+      1,
+      9
+     ],
+     "errors": "a Hindu cultural association and a church in Brampton, outside the city",
+     "coverage": 84,
+     "covci": [
+      81,
+      87
+     ],
+     "sources": "the Canada Revenue Agency charity list and OpenStreetMap"
+    },
+    "jakarta": {
+     "n": 80,
+     "a": 72,
+     "b": 8,
+     "c": 0,
+     "aci": [
+      81,
+      95
+     ],
+     "cci": [
+      0,
+      5
+     ],
+     "coverage": 73,
+     "covci": [
+      70,
+      77
+     ],
+     "sources": "the Jakarta government list of places of worship and OpenStreetMap"
+    },
+    "sao-paulo": {
+     "n": 80,
+     "a": 72,
+     "b": 8,
+     "c": 0,
+     "aci": [
+      81,
+      95
+     ],
+     "cci": [
+      0,
+      5
+     ],
+     "coverage": 87,
+     "covci": [
+      84,
+      90
+     ],
+     "sources": "the IBGE census address list and the open maps"
+    },
+    "manila": {
+     "n": 80,
+     "a": 19,
+     "b": 60,
+     "c": 1,
+     "aci": [
+      16,
+      34
+     ],
+     "cci": [
+      0,
+      7
+     ],
+     "errors": "a children's ministry listed as if it were a separate church",
+     "coverage": 57,
+     "covci": [
+      53,
+      62
+     ],
+     "sources": "OpenStreetMap and Overture Maps"
+    },
+    "lagos": {
+     "n": 80,
+     "a": 4,
+     "b": 76,
+     "c": 0,
+     "aci": [
+      2,
+      12
+     ],
+     "cci": [
+      0,
+      5
+     ],
+     "coverage": null,
+     "nocoverage": "the two open sources cannot be matched reliably, and the parish list covers one denomination only"
+    }
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "file": "audits/2026-12-24-lagos-manila-recheck.csv",
+   "seeds": "20261227 (drawn from the list before the two errors it found were removed)",
+   "cities": {
+    "lagos": {
+     "n": 80,
+     "a": 18,
+     "b": 61,
+     "c": 1,
+     "aci": [
+      15,
+      33
+     ],
+     "cci": [
+      0,
+      7
+     ],
+     "errors": "a church named after a town in Ekiti State, placed on Lagos Island",
+     "coverage": 14,
+     "covci": [
+      13,
+      17
+     ],
+     "sources": "the GRID3 Nigeria field survey (2017-18) and the online listings (Overture Maps and OpenStreetMap)",
+     "covnote": "Here the error can go both ways: the survey is from 2017-18, so churches that opened or closed since then make the two sources overlap less and the total look too high, while churches that are easy to find make it look too low. Read it as a rough sign that this map holds a small share, perhaps one in seven, of the churches in Lagos State.",
+     "before": "In the first check (24 December 2026, before the GRID3 field survey was added), 4 of 80 (5%, 95% range 2–12%) were confirmed by an independent source and none was an error. Before it, a separate sample (seed 20261226) was used only to find faults, which were fixed across the whole list: Iglesia ni Cristo chapels, youth-church services and other non-congregations, the same church listed twice under one name, and websites that belong to a denomination rather than the church; the check above then used a fresh sample, so it was not tuned to the faults already fixed.",
+     "errsearch": "a search of the whole Lagos list"
+    },
+    "manila": {
+     "n": 80,
+     "a": 21,
+     "b": 58,
+     "c": 1,
+     "aci": [
+      18,
+      37
+     ],
+     "cci": [
+      0,
+      7
+     ],
+     "errors": "a school listed at a church as if it were a congregation",
+     "coverage": 57,
+     "covci": [
+      53,
+      62
+     ],
+     "sources": "OpenStreetMap and Overture Maps",
+     "covnote": "This is the estimate from the first check; it was not made again, because the new matching rules link more listings across the two sources and would make the share look better without any new evidence. It is probably too high: churches that are easy to find tend to be in both sources.",
+     "before": "In the first check (24 December 2026), 19 of 80 (24%, 95% range 16–34%) were confirmed by an independent source and 1 was an error. The difference is within what two samples of 80 can show by chance: most Protestant networks in Metro Manila publish no open list of their churches, so a second source is still missing for most of them. Before it, a separate sample (seed 20261226) was used only to find faults, which were fixed across the whole list: Iglesia ni Cristo chapels, youth-church services and other non-congregations, the same church listed twice under one name, and websites that belong to a denomination rather than the church; the check above then used a fresh sample, so it was not tuned to the faults already fixed.",
+     "errsearch": "a search of the whole Manila list"
+    }
+   }
+  }
+ ]
 }
