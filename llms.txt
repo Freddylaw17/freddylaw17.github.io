@@ -282,7 +282,7 @@ Key facts (December 2026):
 - [Athens: areas with the largest church presence gap](https://churchmaps.org/athens/areas/): 1 areas, each with its own page.
 - [Auckland: statistical areas with the largest church presence gap](https://churchmaps.org/auckland/areas/): 6 areas, each with its own page.
 - [Bangkok: areas with the largest church presence gap](https://churchmaps.org/bangkok/areas/): 12 areas, each with its own page.
-- [Bogotá: neighbourhoods with the largest church presence gap](https://churchmaps.org/bogota/areas/): 52 areas, each with its own page.
+- [Bogotá: neighbourhoods with the largest church presence gap](https://churchmaps.org/bogota/areas/): 53 areas, each with its own page.
 - [Brussels: neighbourhoods with the largest church presence gap](https://churchmaps.org/brussels/areas/): 1 areas, each with its own page.
 - [Bucharest: areas with the largest church presence gap](https://churchmaps.org/bucharest/areas/): 7 areas, each with its own page.
 - [Budapest: areas with the largest church presence gap](https://churchmaps.org/budapest/areas/): 9 areas, each with its own page.
@@ -305,7 +305,7 @@ Key facts (December 2026):
 - [Lisbon: parishes with the largest church presence gap](https://churchmaps.org/lisbon/areas/): 2 areas, each with its own page.
 - [Luanda: hexagon areas with the largest church presence gap](https://churchmaps.org/luanda/areas/): 41 areas, each with its own page.
 - [Luxembourg: communes and quartiers with the largest church presence gap](https://churchmaps.org/luxembourg/areas/): 5 areas, each with its own page.
-- [Manila: barangays with the largest church presence gap](https://churchmaps.org/manila/areas/): 67 areas, each with its own page.
+- [Manila: barangays with the largest church presence gap](https://churchmaps.org/manila/areas/): 69 areas, each with its own page.
 - [Mexico City: neighbourhoods with the largest church presence gap](https://churchmaps.org/mexico-city/areas/): 29 areas, each with its own page.
 - [Milan: neighbourhoods with the largest church presence gap](https://churchmaps.org/milan/areas/): 2 areas, each with its own page.
 - [Moscow: districts with the largest church presence gap](https://churchmaps.org/moscow/areas/): 4 areas, each with its own page.

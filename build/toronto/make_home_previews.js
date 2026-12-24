@@ -1,0 +1,58 @@
+// Redraws the home-page preview images (previews/<city>.png, 1200 x 630) in the London style:
+// "ChurchMaps", city name, area count, "N mapped" dot, legend title and Lower/Higher ramp on the left,
+// the map's own default area colours and church points on the right, short attribution at the bottom.
+// Counts and colours are read from each live map page, so nothing is typed by hand.
+// Works for maps built on the London/NYC page template (D.nta, D.cong, ntaLayer).
+// Run from the repository root while it is served on port 8765:
+//   python3 -m http.server 8765 &  node tools/make_home_previews.js [city ...]
+// Then reduce colours: python3 -c "from PIL import Image;import sys;[Image.open(p).convert('RGB').quantize(128).save(p,optimize=True) for p in sys.argv[1:]]" previews/*.png
+const {chromium}=require('playwright'),path=require('path');
+const ROOT='/home/user/site';
+const CITIES={
+ nyc:{page:'nyc/',name:'New York City',areas:'197 neighbourhoods',legend:'Foreign-born share',attr:'NYC DCP · U.S. Census Bureau, ACS 2020–24 · © OpenStreetMap contributors'},
+ singapore:{page:'singapore/',name:'Singapore',areas:'332 subzones',legend:'Church Presence Gap Index',attr:'SingStat · URA · Commissioner of Charities · © OpenStreetMap contributors'},
+ sydney:{page:'sydney/',name:'Sydney',areas:'359 local areas',legend:'Church Presence Gap Index',attr:'ABS (CC BY 4.0) · ACNC · © OpenStreetMap contributors',resOnly:true},
+ seoul:{page:'seoul/en/',name:'Seoul',areas:'425 dongs',legend:'Church Presence Gap Index',attr:'Seoul Metropolitan Government · church directories · © OpenStreetMap contributors'},
+ toronto:{page:'toronto/',name:'Toronto',areas:'158 neighbourhoods',legend:'Church Presence Gap Index',attr:'City of Toronto · Statistics Canada · CRA · © OpenStreetMap contributors'},
+ dubai:{page:'dubai/',name:'Dubai',areas:'222 communities',legend:'Road distance to a church',dot:n=>'2 church sites',dotR:7,attr:'Dubai Statistics Center · Dubai Municipality · © OpenStreetMap contributors',resOnly:true},
+};
+const RAMP=['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#bd0026','#800026'];
+async function grab(page,cfg){
+ await page.goto('http://localhost:8765/'+cfg.page,{waitUntil:'load'});await page.waitForTimeout(800);
+ return page.evaluate(()=>{const polys=[];ntaLayer.eachLayer(l=>{const ll=l.getLatLngs();const rings=[];
+  const walk=a=>{if(a.length&&a[0].lat!=null)rings.push(a.map(p=>[+p.lng.toFixed(5),+p.lat.toFixed(5)]));else a.forEach(walk)};walk(ll);
+  polys.push({c:l.options.fillColor,r:rings})});
+  return {polys,pts:D.cong.filter(c=>c.la!=null).map(c=>[c.lo,c.la]),all:D.cong.length}});
+}
+function html(cfg,d){
+ const pinned=d.pts.length,dot=cfg.dot?cfg.dot(pinned):pinned.toLocaleString('en-GB')+' mapped';
+ const size=cfg.name.length<=8?92:cfg.name.length<=10?80:62;
+ return `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#eef0f5;font-family:"DejaVu Sans",Verdana,sans-serif;color:#17192a}
+canvas{position:absolute;left:0;top:0}.t{position:absolute;left:45px}</style><canvas id="c" width="1200" height="630"></canvas>
+<div class="t" style="top:88px;font-size:30px;font-weight:700">ChurchMaps</div>
+<div class="t" style="top:${128+(92-size)/2}px;font-size:${size}px;font-weight:700;color:#3b2a8c;letter-spacing:-2px;white-space:nowrap">${cfg.name}</div>
+<div class="t" style="top:243px;font-size:37px;color:#4a4e69">${cfg.areas}</div>
+<div class="t" style="top:353px;font-size:31px"><span style="display:inline-block;width:22px;height:22px;border-radius:50%;background:#3b2a8c;margin-right:15px"></span>${dot}</div>
+<div class="t" style="top:418px;font-size:29px">${cfg.legend}</div><div class="t" style="top:463px;display:flex">${RAMP.map(s=>`<i style="width:37px;height:18px;background:${s}"></i>`).join('')}</div>
+<div class="t" style="top:492px;font-size:23px;width:296px;display:flex;justify-content:space-between"><span>Lower</span><span>Higher</span></div>
+<div class="t" style="top:594px;font-size:16px;color:#4a4e69">${cfg.attr}</div>
+<script>const P=${JSON.stringify(cfg.resOnly?d.polys.filter(p=>p.c!=='#d4d7de'&&p.c!=='#f4f2ec'):d.polys)},Q=${JSON.stringify(d.pts)},B=null;
+const c=document.getElementById('c').getContext('2d');let a=1e9,b=1e9,dd=-1e9,e=-1e9;
+const lat0=B?(B[0][0]+B[1][0])/2:null;
+if(B){a=B[0][1];dd=B[1][1];b=B[0][0];e=B[1][0]}else for(const p of P)for(const r of p.r)for(const [x,y] of r){a=Math.min(a,x);dd=Math.max(dd,x);b=Math.min(b,y);e=Math.max(e,y)}
+const k=Math.cos((b+e)/2*Math.PI/180),X=x=>x*k,Y=y=>-y;
+const w=(dd-a)*k,h=e-b,s=Math.min(690/w,590/h),ox=475+(690-w*s)/2-X(a)*s,oy=20+(590-h*s)/2-Y(e)*s;
+c.save();c.beginPath();c.rect(460,0,740,630);c.clip();c.setTransform(s,0,0,s,ox,oy);
+const shape=new Path2D;for(const p of P){const q=new Path2D;for(const r of p.r){r.forEach(([x,y],i)=>i?q.lineTo(X(x),Y(y)):q.moveTo(X(x),Y(y)));q.closePath()}c.fillStyle=p.c;c.fill(q,'evenodd');shape.addPath(q)}
+c.strokeStyle='#fff';c.lineWidth=1.1/s;c.lineJoin='round';c.stroke(shape);
+const R=${cfg.dotR||0}||Math.max(1.7,Math.min(4.2,4.2/Math.sqrt(Q.length/450)));
+for(const [x,y] of Q){c.beginPath();c.arc(X(x),Y(y),R/s,0,7);c.fillStyle='#3b2a8c';c.fill();c.lineWidth=(R>2.5?1.3:.7)/s;c.strokeStyle='#fff';c.stroke()}
+c.restore();
+document.title='done'</script>`;
+}
+(async()=>{const br=await chromium.launch();const list=process.argv.slice(2).length?process.argv.slice(2):Object.keys(CITIES);
+ for(const id of list){const cfg=CITIES[id];const p=await br.newPage({viewport:{width:1200,height:630},deviceScaleFactor:1});
+  await p.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const d=await grab(p,cfg);
+  const q=await br.newPage({viewport:{width:1200,height:630},deviceScaleFactor:1});await q.setContent(html(cfg,d));await q.waitForFunction(()=>document.title==='done');
+  await q.screenshot({path:path.join(ROOT,'previews',id+'.png')});console.log(id,d.pts.length,'mapped of',d.all);await p.close();await q.close()}
+ await br.close()})();

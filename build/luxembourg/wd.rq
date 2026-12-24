@@ -1,0 +1,8 @@
+SELECT ?i ?iLabel ?lb ?fr ?coord ?inst ?instLabel ?rel ?relLabel ?dio ?dioLabel WHERE {
+  ?i wdt:P17 wd:Q32; wdt:P625 ?coord; wdt:P31 ?inst .
+  ?inst wdt:P279* wd:Q16970 .
+  OPTIONAL{?i wdt:P140 ?rel} OPTIONAL{?i wdt:P708 ?dio}
+  OPTIONAL{?i rdfs:label ?lb FILTER(lang(?lb)='lb')} OPTIONAL{?i rdfs:label ?fr FILTER(lang(?fr)='fr')}
+  FILTER NOT EXISTS {?i wdt:P576 ?end}
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,fr,lb,de". }
+}

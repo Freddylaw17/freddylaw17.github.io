@@ -880,7 +880,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Αντιγράψτε τις εκκλησίες του καταλόγου για επικόλληση σε υπολογιστικό φύλλο">Αντιγραφή καταλόγου</button><button class="xbtn" id="xcsv" title="Λήψη των εκκλησιών του καταλόγου ως αρχείο CSV">CSV</button>
         <select id="sort" aria-label="Ταξινόμηση καταλόγου"><option value="n">Ταξινόμηση: όνομα</option><option value="b">Ταξινόμηση: περιφερειακή ενότητα</option><option value="nt">Ταξινόμηση: περιοχή</option><option value="g">Ταξινόμηση: ομολογία</option></select>
         <span class="listkey">Σε κάθε γραμμή: η εκκλησία, η ομολογία και η περιοχή της και το τεκμήριο (δύο πηγές ή μία). Δεν υπάρχει κατάταξη: η συμμετοχή και τα οικονομικά δεν δημοσιεύονται.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1063,7 +1063,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString(LOC)+' of '+D.cong.length.toLocaleString(LOC):'Όλες '+D.cong.length.toLocaleString(LOC))+' εκκλησίες στον χάρτη';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'δεν τοποθετήθηκε')+'</span></span><span class="r">'+(c.ti=='d'?'δύο πηγές':'μία πηγή')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Εμφάνιση '+Math.min(60,rows.length-S.limit)+' more';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

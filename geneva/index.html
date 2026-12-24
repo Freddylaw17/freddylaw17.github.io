@@ -878,7 +878,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
         <button class="xbtn" id="xcopy" title="Copy the churches in this list to paste into a spreadsheet">Copy list</button><button class="xbtn" id="xcsv" title="Download the churches in this list as a CSV file">CSV</button>
         <select id="sort" aria-label="Sort list"><option value="n">Sort: name</option><option value="b">Sort: area group</option><option value="nt">Sort: commune or sector</option><option value="g">Sort: family</option></select>
         <span class="listkey">On each row: the church, its family and commune, and the evidence for it (a directory or register, or OpenStreetMap only). There is no ranking: attendance and accounts are not published.</span></div>
-      <div class="list" id="list" role="list"></div>
+      <div class="list" id="list"></div>
     </div>
 
     <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
@@ -1059,7 +1059,7 @@ function drawPts(){ptLayer.clearLayers();const vis=ptsVisible();const dark=S.dot
 function render(){F=D.cong.filter(pass);const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q;
   $('#count').textContent=(any?F.length.toLocaleString(LOC)+' of '+D.cong.length.toLocaleString(LOC):'All '+D.cong.length.toLocaleString(LOC))+' churches shown';
   const L2=$('#list');L2.innerHTML='';const rows=sorted();
-  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');b.setAttribute('role','listitem');
+  rows.slice(0,S.limit).forEach(c=>{const b=document.createElement('button');b.className='rowb'+(S.sel==c.id?' sel':'');
     b.innerHTML='<i class="dt" style="background:'+DEN[c.g][1]+'"></i><span><b>'+esc(c.n)+'</b><span>'+esc(c.fm)+' · '+esc(c.nt||'not placed')+(c.b?', '+esc(c.b):'')+'</span></span><span class="r">'+(c.ti=='d'?'Directory':'OpenStreetMap')+'</span>';
     b.onclick=()=>openCong(c,true);L2.appendChild(b)});
   if(rows.length>S.limit){const m=document.createElement('button');m.className='xbtn more';m.textContent='Show '+Math.min(60,rows.length-S.limit)+' more';m.onclick=()=>{S.limit+=60;render()};L2.appendChild(m)}

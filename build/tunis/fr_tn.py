@@ -1,0 +1,16 @@
+FRT={
+'Full list of churches':'Liste complète des églises',
+'Only officially open churches.':'Seulement les églises officiellement ouvertes.',
+' church buildings in Grand Tunis that are officially recognised, publicly listed and open':' églises du Grand Tunis officiellement reconnues, publiquement répertoriées et ouvertes',
+': six in central Tunis, one in La Goulette and one in La Marsa. Former churches now used for other purposes and private gatherings are never shown. There are no religion figures for the areas.':' : six dans le centre de Tunis, une à La Goulette et une à La Marsa. Les anciennes églises affectées à d’autres usages et les réunions privées ne sont jamais montrées. Il n’existe pas de chiffres sur la religion par zone.',
+'Sort: delegation':'Tri : délégation',
+'Tunis data: colour the areas':'Données de Tunis : colorer les zones',
+'Colour the 332 areas by':'Colorer les 332 zones selon',
+' Light rail and railway lines':' Lignes de métro léger et de chemin de fer',
+'Map of Tunis areas and churches':'Carte des zones et des églises de Tunis',
+'Each dot is a area: first measure left to right, second measure bottom to top':'Chaque point est une zone : première mesure de gauche à droite, seconde de bas en haut',
+'Delegation figures are residents-weighted means of their areas.':'Les chiffres des délégations sont des moyennes de leurs zones pondérées par les habitants.',
+' in the middle Tunis area':' dans la zone médiane de Tunis',
+'Men and women, 2020':'Hommes et femmes, 2020',
+' Tunis churches with a source':' églises de Tunis avec une source',
+}

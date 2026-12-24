@@ -1,0 +1,7 @@
+SELECT ?i ?en ?fa ?hy ?coord (GROUP_CONCAT(DISTINCT ?il;separator=",") AS ?inst) (GROUP_CONCAT(DISTINCT ?rl;separator=",") AS ?rel) WHERE {
+ SERVICE wikibase:box { ?i wdt:P625 ?coord . bd:serviceParam wikibase:cornerSouthWest "Point(51.05 35.52)"^^geo:wktLiteral . bd:serviceParam wikibase:cornerNorthEast "Point(51.65 35.86)"^^geo:wktLiteral . }
+ ?i wdt:P31 ?in . ?in rdfs:label ?il FILTER(lang(?il)="en")
+ OPTIONAL{?i rdfs:label ?en FILTER(lang(?en)="en")} OPTIONAL{?i rdfs:label ?fa FILTER(lang(?fa)="fa")} OPTIONAL{?i rdfs:label ?hy FILTER(lang(?hy)="hy")}
+ OPTIONAL{?i wdt:P140 ?r . ?r rdfs:label ?rl FILTER(lang(?rl)="en")}
+ FILTER(CONTAINS(LCASE(?il),"church") || CONTAINS(LCASE(?il),"cathedral") || CONTAINS(LCASE(?il),"chapel") || CONTAINS(COALESCE(?fa,""),"کلیسا") || CONTAINS(LCASE(COALESCE(?en,"")),"church"))
+} GROUP BY ?i ?en ?fa ?hy ?coord

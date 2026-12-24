@@ -1,0 +1,82 @@
+<body>
+<noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Singapore Churches and Singapore Data</h1><p>A free, open map of 564 churches with a public source across Singapore's 55 planning areas and 241 residential subzones: 505 from the Commissioner of Charities register and 59 from OpenStreetMap only. Subzone colours show residents, estimated religion, housing, growth, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript.</p><p>Also: <a href="/london/">London church map</a> · <a href="/hk/">Hong Kong church map</a> · <a href="/">Church Maps home</a>. Made by Freddy Law.</p></div></noscript>
+<div class="shell" id="shell">
+<header class="topbar">
+  <div class="brand"><h1 class="title">Singapore Churches and <em>Singapore Data</em> <span class="pv">Version 1.1</span></h1>
+  <div class="byline">Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · a sourced directory with stated gaps · 22 December 2026</div></div>
+  <div class="uxhdr">
+    <nav class="views" aria-label="View">
+      <button data-v="map" aria-pressed="true">Map</button><button data-v="find" aria-pressed="false">Findings</button>
+      <button data-v="table" aria-pressed="false">Compare<span class="lg"> table</span></button><button data-v="about" aria-pressed="false">Method<span class="lg"> and sources</span></button>
+    </nav>
+    <button type="button" class="uxcopy" id="uxcopy">Copy link</button>
+  </div>
+</header>
+<div class="notice" role="note"><b>A sourced directory, not a census.</b> <span id="ntot"></span> churches are shown: <span id="nd"></span> from the Commissioner of Charities register and <span id="ns"></span> from OpenStreetMap only. Many churches meet in rented halls, schools and offices under another name. Few dots in an area means "not collected", not "no church". Religion figures for subzones are estimates.</div>
+
+<div class="app" id="app">
+  <aside class="side" id="side">
+    <div class="uxtabs" role="group" aria-label="Side panel"><button class="uxtab" data-p="c" aria-pressed="true">Churches</button><button class="uxtab" data-p="w" aria-pressed="false">Areas</button><button class="uxtab" data-p="x" aria-pressed="false">Layers</button></div>
+
+    <div class="pane" id="pane-c">
+      <div class="pad">
+        <h2 id="abouthead"></h2>
+        <div class="fgrid" style="grid-template-columns:1fr 1fr"><div><label class="lbl" for="fd">Family</label><select id="fd"></select></div><div><label class="lbl" for="ft">Evidence</label><select id="ft"><option value="">Any</option><option value="d">Charity register</option><option value="s">OpenStreetMap only</option></select></div></div>
+        <div class="fgrid">
+          <div><label class="lbl" for="fb">Planning area</label><select id="fb"></select></div>
+          <div><label class="lbl" for="fl">Language or community</label><select id="fl"></select></div>
+          <div><label class="lbl" for="fp">Placed</label><select id="fp"><option value="">Any</option><option value="building">At the church building</option><option value="address">At the address</option><option value="postcode">At the postcode</option><option value="street">On its street (approximate)</option><option value="area">Subzone centre (home address)</option><option value="none">Not placed</option></select></div>
+        </div>
+      </div>
+      <div class="findbox"><input class="search" id="q" type="search" autocomplete="off" placeholder="Church or place" aria-label="Find a church"></div>
+      <div class="listhead"><span class="count" id="count" role="status" aria-live="polite"></span>
+        <button class="xbtn" id="xcopy" title="Copy the churches in this list to paste into a spreadsheet">Copy list</button><button class="xbtn" id="xcsv" title="Download the churches in this list as a CSV file">CSV</button>
+        <select id="sort" aria-label="Sort list"><option value="n">Sort: name</option><option value="b">Sort: planning area</option><option value="nt">Sort: subzone</option><option value="g">Sort: family</option></select>
+        <span class="listkey">On each row: the church, its family and subzone, and the evidence for it (the charity register, or OpenStreetMap only). There is no ranking: church accounts are not open to read and attendance is not published.</span></div>
+      <div class="list" id="list" role="list"></div>
+    </div>
+
+    <div class="pane" id="pane-w" hidden><div class="pad" style="overflow:auto">
+      <h2>Singapore data: colour the subzones</h2>
+      <div class="fld"><label class="lbl" for="wm">Colour the 241 residential subzones by</label><select id="wm"></select><div class="hint" id="wmnote"></div></div>
+      <div class="fld"><label class="lbl" for="wm2">Compare with a second measure (optional)</label><select id="wm2"></select><div class="hint">Outlines the subzones in the highest quarter on both measures, and shows how closely the two go together.</div></div>
+      <div class="fld"><label class="lbl" for="wsch">Colour scale</label><select id="wsch"><option value="cb">Colour-blind friendly: dark red (highest) to pale yellow</option><option value="mono">One colour, light to dark</option></select></div>
+      <div class="fld"><label class="lbl" for="wunit">Show figures for</label><select id="wunit"><option value="nta">332 subzones</option><option value="bor">55 planning areas (residents-weighted)</option></select></div>
+      <div class="fld"><label class="lbl" for="wpts">Church points</label><select id="wpts"><option value="auto">Automatic: shown when zoomed in</option><option value="all">Always show</option><option value="none">Hide church points</option></select></div>
+      <div class="fld"><label class="lbl" for="wdot">Church dot style</label><select id="wdot"><option value="auto">Automatic: small dark dots when areas are coloured</option><option value="colour">Coloured by denomination</option><option value="dark">Small dark dots</option></select></div>
+      <label class="chk"><input type="checkbox" id="wcc"> <span>Outline the <span id="ncc"></span> subzones that stay in the top fifth of the Gap Index under almost every weighting</span></label><div class="hint">Point at a subzone to see its name. Tap it for its numbers. The Church Presence Gap Index follows the London map: four parts with equal weight (not Christian, need, residents per church within a 15-minute walk, growth). Other faiths are never counted as need. <a href="#" data-go="about">How the data is built</a></div>
+    </div></div>
+
+    <div class="pane" id="pane-x" hidden><div class="pad" style="overflow:auto">
+      <h2>Map layers</h2>
+      <div class="fld"><label class="lbl" for="xbase">Base map</label><select id="xbase"><option value="plain">Plain</option><option value="sat">Satellite photo</option></select><div class="hint">Satellite: Esri World Imagery (Maxar, Earthstar Geographics). Subzone colours turn half see-through.</div></div>
+      <label class="chk"><input type="checkbox" id="xbor" checked> Planning area outlines</label>
+      <label class="chk"><input type="checkbox" id="xlab" checked> Planning area names (when zoomed in)</label>
+      <label class="chk"><input type="checkbox" id="xnp"> Fade subzones with few or no residents</label>
+      <h2 style="margin-top:16px">Transport</h2>
+      <label class="chk"><input type="checkbox" id="xsub"> MRT and LRT lines</label>
+      <div class="fld"><label class="lbl" for="xst">Stations</label><select id="xst"><option value="none">Hide stations</option><option value="all">All stations</option><option value="ada">MRT stations only</option></select></div>
+      <h2 style="margin-top:16px">Housing</h2>
+      <div class="fld"><label class="lbl" for="xnh">New HDB blocks</label><select id="xnh"><option value="">Hide new HDB blocks</option><option value="b">HDB blocks under construction</option></select></div>
+      <h2 style="margin-top:16px">Christian schools and seminaries</h2>
+      <div class="fld"><label class="lbl" for="xsc">Schools</label><select id="xsc"><option value="">Hide schools</option><option value="c">All</option><option value="k">Catholic schools</option><option value="m">Methodist schools</option><option value="e">Anglican schools</option><option value="p">Presbyterian schools</option><option value="y">Seminaries and Bible colleges</option></select></div>
+      <div class="hint">Point at a station, block or school for its name. New HDB blocks: point at one for the number of churches on this map within 500 m. Sources: Land Transport Authority station exits; OpenStreetMap rail lines; Housing &amp; Development Board building outlines; Ministry of Education school directory (affiliation read from the school's name); Commissioner of Charities register for seminaries and Bible colleges. Migrant worker dormitories are not shown: their residents are outside the population figures.</div>
+    </div></div>
+  </aside>
+
+  <main class="main" id="mainmap">
+    <div id="map" aria-label="Map of Singapore subzones and churches"></div>
+    <div class="zoomhint" id="zoomhint" hidden>Zoom in to see church points <button id="shownow">Show them now</button></div>
+    <button type="button" class="sidetog" id="sidetog" aria-expanded="true">◀ Hide panel</button>
+    <div class="wlegend" id="wlegend"></div>
+    <div class="mapbtns"><button class="pill" id="blegend">Hide legend ▾</button><button class="pill" id="bpts"></button><button class="pill" id="bexp" title="Download the map as it is shown now, as a PNG image. The satellite photo is not included.">Export image</button></div>
+    <div class="card" id="card" hidden tabindex="-1" role="region" aria-label="Details of the selected church or subzone"></div>
+  </main>
+</div>
+
+<section class="view" id="view-find" hidden><div class="view-in" id="findIn"></div></section>
+<section class="view" id="view-table" hidden><div class="view-in" style="max-width:1200px"><div class="tbar"><b id="tcount"></b><button class="xbtn" id="tcsv">CSV</button><span class="hint" style="margin:0">Search and filters from the map apply here too. Tap a column heading to sort, or a row to open the church.</span></div><div class="tscroll"><table id="tbl"></table></div></div></section>
+<section class="view" id="view-about" hidden><div class="view-in" id="aboutIn"></div></section>
+</div>
+
+

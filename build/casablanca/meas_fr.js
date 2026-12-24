@@ -1,0 +1,10 @@
+const MEAS={none:['Pas de couleur (carte simple)'],
+ gap:['Écart de distance (0–100) : habitants loin d’une église','','Deux parties, chacune classée de 0 à 100 parmi les 33 zones, puis moyennées : les habitants et la distance par la route à l’église la plus proche. Plus haut = plus de personnes vivant loin. Touchez une zone pour voir l’étendue de son rang','Églises et accès'],
+ road:['Distance par la route à l’église la plus proche, km','km','De chaque carreau de population de 100 m à l’église la plus proche de cette carte, par le réseau routier OpenStreetMap (sens uniques respectés), moyenne pondérée par les habitants de la zone','Églises et accès'],
+ chg20:['Habitants à plus de 3 km par la route d’une église, %','%','Part des habitants de la zone (carreaux de population de 100 m, ajustés au recensement 2024) dont la distance par la route à l’église la plus proche dépasse 3 km','Églises et accès'],
+ line:['Distance à vol d’oiseau à l’église la plus proche, km','km','À vol d’oiseau, depuis chaque carreau de population de 100 m, moyenne pondérée par les habitants de la zone','Églises et accès'],
+ metro:['Distance à l’arrêt de tramway le plus proche, km','km','En ligne droite depuis chaque carreau de population de 100 m jusqu’à l’arrêt de tramway de Casablanca le plus proche (OpenStreetMap), moyenne pondérée par les habitants de la zone','Églises et accès'],
+ pop:['Habitants, recensement 2024','','Population légale du recensement 2024 (RGPH 2024, Haut-Commissariat au Plan)','Population'],
+ dens:['Habitants par km²','','Habitants du recensement 2024 divisés par la superficie, terres agricoles, forêt, port et aéroport compris','Population'],
+ chg15:['Croissance de la population 2014–2024, %','%','Évolution de la population recensée, 2014 à 2024 (HCP)','Population'],
+ men:['Indice de richesse relative (plus haut = plus aisé)','','Indice de richesse relative de Meta (carreaux de 2,4 km, CC BY-NC 4.0), moyenne pondérée par les habitants de la zone, par rapport au reste du Maroc','Logement et besoins']};
