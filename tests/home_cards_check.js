@@ -13,7 +13,8 @@ const text=s=>s.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
 const cjk=html.match(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\uf900-\ufaff]/);
 if(cjk)fail('','non-English script on the home page: '+cjk[0]);
 
-const gridEnd=html.includes('<!-- cards:end -->')?html.indexOf('<!-- cards:end -->'):html.indexOf('<details id="counts">');
+// the grid ends at <!-- /grid --> (since 24 Dec 2026 the world map and topics follow the cards), else at the old markers
+const gridEnd=html.includes('<!-- /grid -->')?html.indexOf('<!-- /grid -->'):html.includes('<!-- cards:end -->')?html.indexOf('<!-- cards:end -->'):html.indexOf('<details id="counts">');
 const grid=html.slice(html.indexOf('<div class="grid">'),gridEnd).replace(/<\/div>\s*$/,'');
 const cards=grid.split(/(?=<a class="card)/).slice(1);
 if(cards.length<2)fail('','fewer than two city cards found');
@@ -67,7 +68,7 @@ for(let i=1;i<rates.length;i++)if(rates[i][1]>rates[i-1][1])
 if(!/<div class="summary"[^>]*><strong>Most churches per 10,000 residents first<\/strong>/.test(html))fail('','summary line must say "Most churches per 10,000 residents first"');
 // No count of cities or maps anywhere on the page, including meta descriptions (Freddy 22 Dec 2026):
 // new cities keep arriving, so a number goes stale. Lists of city names in descriptions are banned for the same reason.
-const outsideCards=html.slice(0,html.indexOf('<div class="grid">'))+html.slice(html.indexOf('<details id="counts">'));
+const outsideCards=html.slice(0,html.indexOf('<div class="grid">'))+html.slice(html.includes('<!-- /grid -->')?gridEnd:html.indexOf('<details id="counts">'));
 const counted=outsideCards.match(/\b(?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|[a-z]+ty(?:-[a-z]+)?)\s+(?:free\s+|open\s+|interactive\s+|church\s+)*(?:maps|cities|city maps|cards)\b/i);
 if(counted)fail('','do not state how many cities or maps there are ("'+counted[0]+'")');
 for(const m of html.matchAll(/(?:name="description"|property="og:description"|"description":)\s*(?:content=)?"([^"]*)"/g))

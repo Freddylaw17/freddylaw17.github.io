@@ -272,6 +272,14 @@ this repository, if a figure does not match its count and population, if the ord
 states a number of cities or maps:
 `node tests/home_cards_check.js`.
 
+Phone layout of the home page (UI/UX review 24 Dec 2026; Freddy 24 Dec: no featured-city shortcuts, no count of
+cities, world map closed by default on phones). The cards come straight after the search; the world map, the
+listing and population totals and the topic links come after the cards. `tests/home_layout_check.js` (run by
+`check-home.yml`) fails at 360 and 390 px if the first card starts below 900 px, a compact card is taller than
+120 px, the page is wider than the screen, the world map does not start closed, a search result is off screen
+or Enter does not focus it, or a tap near a world-map dot does not reach its card (or, in a cluster, offer a list
+of cities with buttons at least 44 px tall): `node tests/home_layout_check.js` (needs `npm i --no-save playwright@1`).
+
 ## Privacy and analytics (rule set 23 Dec 2026)
 
 Every page carries the same analytics code, written by `python3 tools/analytics.py` (run it after adding
