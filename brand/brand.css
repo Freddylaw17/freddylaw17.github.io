@@ -18,7 +18,11 @@
  --accent:var(--cm-marine);--accent-ink:#fff;--link:var(--cm-marine);--focus:var(--cm-ink);--hl:var(--cm-mist);--field:#6E8090;--logo:var(--cm-marine);
  --body:"DM Sans","DM Sans Fallback","Noto Sans TC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
  --display:Lora,"Lora Fallback",Georgia,serif;
- --r:6px;color-scheme:light dark}
+ --r:6px;
+ /* spacing (guide p.9): 4 8 12 16 24 32 48, plus 64 and 96 for the rhythm between sections */
+ --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
+ /* grid (guide p.8): 1280 px limit, 24 px gutters, 16 px margins on phones */
+ --wrap:1280px;--pad:24px;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{
  --bg:var(--cm-ink);--panel:#183451;--ink:var(--cm-paper);--muted:var(--cm-mist);--line:#2B4A6B;
  --accent:var(--cm-amber);--accent-ink:var(--cm-ink);--link:var(--cm-mist);--focus:var(--cm-amber);--hl:var(--cm-marine);--field:#6E8AA8;--logo:#fff}}
@@ -28,8 +32,9 @@ body.cm-light{--bg:var(--cm-paper);--panel:#fff;--ink:var(--cm-ink);--muted:var(
 
 /* page: rules below are written :where(.cm) so they weigh no more than the page's own element rules
    (a page class such as .cta or a.b still wins); body.cm is kept heavier on purpose. */
-body.cm{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);-webkit-text-size-adjust:100%}
-:where(.cm) a{color:var(--link);text-underline-offset:3px}
+body.cm{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);font-variant-numeric:lining-nums;-webkit-text-size-adjust:100%}
+:where(.cm) a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+:where(.cm) a:hover{text-decoration-thickness:2px}
 :where(.cm) :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 :where(.cm) h1{font:400 40px/48px var(--display);letter-spacing:-.005em;margin:.4em 0 12px} /* finding title (guide p.6); the home hero keeps 56/64 */
 :where(.cm) h2{font:700 28px/36px var(--body);margin:32px 0 12px}
@@ -41,19 +46,25 @@ body.cm{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)
 :where(.cm) :lang(ja){font-family:"Noto Sans JP",var(--body);line-height:1.65}
 
 /* skip link */
-.cm-skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--accent);color:var(--accent-ink)!important;padding:10px 14px;border-radius:var(--r);font-weight:700;text-decoration:none}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--cm-amber);color:var(--cm-ink)!important;padding:10px 14px;border-radius:var(--r);font-weight:700;text-decoration:none}
 .cm-skip:focus{top:8px}
 
-/* header (guide p.7): lockup left, Cities / Data / Methods / About, Menu on phones */
-.cm-site{background:var(--panel);border-bottom:1px solid var(--line)}
-.cm-site .in{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;box-sizing:border-box}
-.cm-site .home{display:flex;align-items:center;min-height:44px;color:var(--logo)}
+/* header (guide p.7): the Marine masthead on every page. Lockup left in white, Cities / Data / Methods / About,
+   Menu on phones. On Marine, focus rings are Amber (guide p.11). */
+.cm-site{background:var(--cm-marine);color:#fff}
+.cm-site .in{max-width:calc(var(--wrap) + 2*var(--pad));margin:0 auto;padding:0 var(--pad);min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px;box-sizing:border-box}
+.cm-site .home{display:flex;align-items:center;min-height:44px;color:#fff}
 .cm-site .lockup{display:block;height:28px;width:auto}
 .cm-site nav{display:flex;gap:4px}
-.cm-site nav a,.cm-menu div a{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:var(--r);min-height:44px;display:flex;align-items:center;box-sizing:border-box}
-.cm-site nav a:hover,.cm-menu div a:hover,.cm-site nav a[aria-current=page]{background:var(--hl)}
+.cm-site nav a,.cm-menu div a{font:700 16px/22px var(--body);text-decoration:none;padding:11px 12px;border-radius:var(--r);min-height:44px;display:flex;align-items:center;box-sizing:border-box}
+.cm-site nav a{color:#fff}
+.cm-site nav a:hover,.cm-site nav a[aria-current=page]{background:rgba(255,255,255,.14)}
+.cm-site nav a[aria-current=page]{box-shadow:inset 0 -3px 0 var(--cm-amber)}
+.cm-site :focus-visible{outline-color:var(--cm-amber)}
+.cm-menu div a{color:var(--ink)}
+.cm-menu div a:hover{background:var(--hl)}
 .cm-menu{display:none;position:relative}
-.cm-menu summary{list-style:none;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:var(--r);cursor:pointer}
+.cm-menu summary{list-style:none;font:700 16px/22px var(--body);color:#fff;min-height:44px;display:flex;align-items:center;padding:0 14px;border:1px solid #fff;border-radius:var(--r);cursor:pointer}
 .cm-menu summary::-webkit-details-marker{display:none}
 .cm-menu div{position:absolute;right:0;top:52px;z-index:5;min-width:190px;display:flex;flex-direction:column;padding:8px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 24px rgba(16,38,63,.16)}
 
@@ -62,7 +73,7 @@ body.cm{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)
 :where(.cm) .cm-btn.quiet{background:transparent;color:var(--link);box-shadow:inset 0 0 0 1px var(--line)}
 
 @media(max-width:767px){
- .cm-site .in{padding:8px 16px}.cm-site .lockup{height:24px}.cm-site nav{display:none}.cm-menu{display:block}
+ .cm-site .in{padding:0 16px;min-height:60px}.cm-site .lockup{height:24px}.cm-site nav{display:none}.cm-menu{display:block}
  :where(.cm) h1{font-size:30px;line-height:38px}:where(.cm) h2{font-size:24px;line-height:30px}:where(.cm) .lead{font-size:16px;line-height:24px}}
 @media(max-width:379px){:where(.cm) h1{font-size:28px;line-height:36px}}
 @media (prefers-reduced-motion:reduce){:where(.cm) *{transition:none!important;animation:none!important}}
