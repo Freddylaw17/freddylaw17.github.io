@@ -1,0 +1,434 @@
+{
+ "accra": {
+  "dot": "2,744 mapped",
+  "areas": "583 areas · 29 districts",
+  "mapped": 2744,
+  "listings": 3035
+ },
+ "addis-ababa": {
+  "dot": "373 mapped",
+  "areas": "116 woredas · 11 sub-cities",
+  "mapped": 373,
+  "listings": 373
+ },
+ "algiers": {
+  "dot": "4 open church buildings",
+  "areas": "57 communes",
+  "mapped": 4,
+  "listings": 4
+ },
+ "almaty": {
+  "dot": "92 mapped",
+  "areas": "143 areas · 8 city districts",
+  "mapped": 92,
+  "listings": 92
+ },
+ "amsterdam": {
+  "dot": "142 mapped",
+  "areas": "110 districts",
+  "mapped": 142,
+  "listings": 142
+ },
+ "athens": {
+  "dot": "1,625 mapped",
+  "areas": "102 areas · Attica",
+  "mapped": 1625,
+  "listings": 1625
+ },
+ "auckland": {
+  "dot": "1,484 mapped",
+  "areas": "626 statistical areas",
+  "mapped": 1484,
+  "listings": 1484
+ },
+ "baghdad": {
+  "dot": "58 mapped",
+  "areas": "517 areas",
+  "mapped": 58,
+  "listings": 58
+ },
+ "bangkok": {
+  "dot": "536 mapped",
+  "areas": "169 subdistricts",
+  "mapped": 536,
+  "listings": 536
+ },
+ "bogota": {
+  "dot": "1,638 mapped",
+  "areas": "1,230 cadastral sectors",
+  "mapped": 1638,
+  "listings": 1638
+ },
+ "brussels": {
+  "dot": "415 mapped",
+  "areas": "145 neighbourhoods",
+  "mapped": 415,
+  "listings": 415
+ },
+ "bucharest": {
+  "dot": "602 mapped",
+  "areas": "133 areas · 6 sectors and Ilfov",
+  "mapped": 602,
+  "listings": 602
+ },
+ "budapest": {
+  "dot": "384 mapped",
+  "areas": "203 neighbourhoods",
+  "mapped": 384,
+  "listings": 384
+ },
+ "buenos-aires": {
+  "dot": "2,998 mapped",
+  "areas": "1,376 census tracts",
+  "mapped": 2998,
+  "listings": 2998
+ },
+ "cairo": {
+  "dot": "424 mapped",
+  "areas": "445 shiakhas · 64 districts",
+  "mapped": 424,
+  "listings": 424
+ },
+ "caracas": {
+  "dot": "361 mapped",
+  "areas": "731 small areas",
+  "mapped": 361,
+  "listings": 361
+ },
+ "casablanca": {
+  "dot": "10 recognised church buildings",
+  "areas": "33 areas",
+  "mapped": 10,
+  "listings": 10
+ },
+ "copenhagen": {
+  "dot": "301 mapped",
+  "areas": "128 parishes · 17 municipalities",
+  "mapped": 301,
+  "listings": 301
+ },
+ "dar-es-salaam": {
+  "dot": "1,059 mapped",
+  "areas": "102 wards",
+  "mapped": 1059,
+  "listings": 1090
+ },
+ "dhaka": {
+  "dot": "33 mapped",
+  "areas": "110 areas · 41 thanas",
+  "mapped": 33,
+  "listings": 33
+ },
+ "doha": {
+  "dot": "1 church site",
+  "areas": "91 census zones · all of Qatar",
+  "mapped": 15,
+  "listings": 15
+ },
+ "dubai": {
+  "dot": "2 church sites",
+  "areas": "222 communities",
+  "mapped": 13,
+  "listings": 14
+ },
+ "dublin": {
+  "dot": "388 mapped",
+  "areas": "322 electoral divisions",
+  "mapped": 388,
+  "listings": 388
+ },
+ "frankfurt": {
+  "dot": "3,111 mapped",
+  "areas": "Rhine-Main · 587 areas",
+  "mapped": 3111,
+  "listings": 3111
+ },
+ "geneva": {
+  "dot": "350 mapped",
+  "areas": "224 communes and sectors",
+  "mapped": 350,
+  "listings": 350
+ },
+ "havana": {
+  "dot": "182 mapped",
+  "areas": "1,344 small areas",
+  "mapped": 182,
+  "listings": 182
+ },
+ "helsinki": {
+  "dot": "116 mapped",
+  "areas": "147 areas · 8 districts",
+  "mapped": 116,
+  "listings": 116
+ },
+ "ho-chi-minh-city": {
+  "dot": "476 mapped",
+  "areas": "168 wards and communes",
+  "mapped": 476,
+  "listings": 476
+ },
+ "istanbul": {
+  "dot": "172 mapped",
+  "areas": "963 neighbourhoods",
+  "mapped": 172,
+  "listings": 175
+ },
+ "jakarta": {
+  "dot": "1,688 mapped",
+  "areas": "267 kelurahan",
+  "mapped": 1688,
+  "listings": 1706
+ },
+ "jerusalem": {
+  "dot": "92 mapped",
+  "areas": "200 census areas · 28 quarters",
+  "mapped": 92,
+  "listings": 92
+ },
+ "johannesburg": {
+  "dot": "1,330 mapped",
+  "areas": "135 wards",
+  "mapped": 1330,
+  "listings": 1330
+ },
+ "kabul": {
+  "dot": "0 public churches",
+  "areas": "22 districts · 1,278 cells",
+  "mapped": 5,
+  "listings": 5
+ },
+ "kampala": {
+  "dot": "788 mapped",
+  "areas": "96 parishes",
+  "mapped": 788,
+  "listings": 891
+ },
+ "karachi": {
+  "dot": "76 mapped",
+  "areas": "184 union councils",
+  "mapped": 76,
+  "listings": 76
+ },
+ "khartoum": {
+  "dot": "21 mapped",
+  "areas": "614 areas",
+  "mapped": 21,
+  "listings": 21
+ },
+ "kinshasa": {
+  "dot": "3,616 mapped",
+  "areas": "404 health areas",
+  "mapped": 3616,
+  "listings": 3701
+ },
+ "kuala-lumpur": {
+  "dot": "280 mapped",
+  "areas": "52 constituencies",
+  "mapped": 280,
+  "listings": 280
+ },
+ "kyiv": {
+  "dot": "486 mapped",
+  "areas": "107 areas · 10 districts",
+  "mapped": 486,
+  "listings": 486
+ },
+ "lagos": {
+  "dot": "6,319 mapped",
+  "areas": "376 wards",
+  "mapped": 6319,
+  "listings": 6319
+ },
+ "lima": {
+  "dot": "2,586 mapped",
+  "areas": "Lima and Callao · 2,160 areas",
+  "mapped": 2586,
+  "listings": 2586
+ },
+ "lisbon": {
+  "dot": "822 mapped",
+  "areas": "118 parishes",
+  "mapped": 822,
+  "listings": 822
+ },
+ "luanda": {
+  "dot": "459 mapped",
+  "areas": "561 areas · 16 municipalities",
+  "mapped": 459,
+  "listings": 488
+ },
+ "luxembourg": {
+  "dot": "428 mapped",
+  "areas": "99 communes · 24 quartiers",
+  "mapped": 428,
+  "listings": 428
+ },
+ "madrid": {
+  "dot": "843 mapped",
+  "areas": "131 neighbourhoods",
+  "mapped": 843,
+  "listings": 858
+ },
+ "manila": {
+  "dot": "3,669 mapped",
+  "areas": "1,710 barangays",
+  "mapped": 3669,
+  "listings": 3669
+ },
+ "mexico-city": {
+  "dot": "2,519 mapped",
+  "areas": "2,453 neighbourhoods",
+  "mapped": 2519,
+  "listings": 2519
+ },
+ "milan": {
+  "dot": "314 mapped",
+  "areas": "88 neighbourhoods",
+  "mapped": 314,
+  "listings": 314
+ },
+ "moscow": {
+  "dot": "855 mapped",
+  "areas": "132 districts · 12 okrugs",
+  "mapped": 855,
+  "listings": 855
+ },
+ "mumbai": {
+  "dot": "126 mapped",
+  "areas": "227 electoral wards",
+  "mapped": 126,
+  "listings": 126
+ },
+ "nairobi": {
+  "dot": "2,286 mapped",
+  "areas": "85 wards",
+  "mapped": 2286,
+  "listings": 2400
+ },
+ "niamey": {
+  "dot": "23 churches shown",
+  "areas": "160 quartiers and villages",
+  "mapped": 23,
+  "listings": 23
+ },
+ "nyc": {
+  "dot": "2,468 mapped",
+  "areas": "197 neighbourhoods",
+  "mapped": 2468,
+  "listings": 2644
+ },
+ "oslo": {
+  "dot": "184 mapped",
+  "areas": "98 sub-districts · 15 districts",
+  "mapped": 184,
+  "listings": 184
+ },
+ "paris": {
+  "dot": "1,182 mapped",
+  "areas": "2,752 neighbourhoods",
+  "mapped": 1182,
+  "listings": 1182
+ },
+ "phnom-penh": {
+  "dot": "157 mapped",
+  "areas": "105 sangkats",
+  "mapped": 157,
+  "listings": 157
+ },
+ "prague": {
+  "dot": "236 mapped",
+  "areas": "131 areas · 22 districts",
+  "mapped": 236,
+  "listings": 236
+ },
+ "riyadh": {
+  "dot": "0 public churches",
+  "areas": "189 districts",
+  "mapped": 6,
+  "listings": 6
+ },
+ "sanaa": {
+  "dot": "0 public churches",
+  "areas": "473 areas · 10 districts",
+  "mapped": 11,
+  "listings": 11
+ },
+ "santiago": {
+  "dot": "1,832 mapped",
+  "areas": "1,660 census zones",
+  "mapped": 1832,
+  "listings": 1832
+ },
+ "sao-paulo": {
+  "dot": "21,284 mapped",
+  "areas": "96 districts",
+  "mapped": 21284,
+  "listings": 21284
+ },
+ "seoul": {
+  "dot": "3,206 mapped",
+  "areas": "425 dongs",
+  "mapped": 3206,
+  "listings": 3295
+ },
+ "singapore": {
+  "dot": "572 mapped",
+  "areas": "332 subzones",
+  "mapped": 572,
+  "listings": 587
+ },
+ "stockholm": {
+  "dot": "142 mapped",
+  "areas": "127 areas · 11 districts",
+  "mapped": 142,
+  "listings": 142
+ },
+ "sydney": {
+  "dot": "1,962 mapped",
+  "areas": "359 local areas",
+  "mapped": 1962,
+  "listings": 1962
+ },
+ "taipei": {
+  "dot": "1,219 mapped",
+  "areas": "1,495 villages",
+  "mapped": 1219,
+  "listings": 1219
+ },
+ "tehran": {
+  "dot": "17 mapped",
+  "areas": "374 neighbourhoods",
+  "mapped": 17,
+  "listings": 17
+ },
+ "toronto": {
+  "dot": "1,634 mapped",
+  "areas": "158 neighbourhoods",
+  "mapped": 1634,
+  "listings": 1744
+ },
+ "tunis": {
+  "dot": "8 open church buildings",
+  "areas": "332 areas",
+  "mapped": 8,
+  "listings": 8
+ },
+ "vienna": {
+  "dot": "471 mapped",
+  "areas": "250 census districts",
+  "mapped": 471,
+  "listings": 471
+ },
+ "warsaw": {
+  "dot": "224 mapped",
+  "areas": "143 areas · 18 districts",
+  "mapped": 224,
+  "listings": 224
+ },
+ "yangon": {
+  "dot": "124 mapped",
+  "areas": "655 wards",
+  "mapped": 124,
+  "listings": 124
+ }
+}
