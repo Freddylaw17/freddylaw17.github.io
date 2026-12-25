@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://churchmaps.org/research/">
 <meta name="color-scheme" content="light dark">
 <style>
-:root{--bg:#f7f7fb;--panel:#fff;--ink:#17142e;--muted:#5b5875;--line:#e2e0ee;--accent:#1D426F;--accent-ink:#fff}
+:root{--bg:#F7F6EF;--panel:#fff;--ink:#17142e;--muted:#5b5875;--line:#e2e0ee;--accent:#1D426F;--accent-ink:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#12101f;--panel:#1c1930;--ink:#f3f2fb;--muted:#b3afcc;--line:#2f2b48;--accent:#E4EDF7;--accent-ink:#17142e}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang TC","Noto Sans TC",sans-serif}
@@ -27,7 +27,7 @@ nav a,button,.action{display:inline-flex;align-items:center;min-height:44px;padd
 .action{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 nav a:hover,button:hover{border-color:var(--accent)}
 .action:hover{text-decoration:underline}
-section{margin:20px 0;background:var(--panel);padding:clamp(16px,4vw,28px);border-radius:16px;border:1px solid var(--line);scroll-margin-top:15px;overflow-wrap:anywhere}
+section{margin:20px 0;background:var(--panel);padding:clamp(16px,4vw,28px);border-radius:6px;border:1px solid var(--line);scroll-margin-top:15px;overflow-wrap:anywhere}
 summary{cursor:pointer;padding:10px 0;color:var(--accent);font-weight:600}
 section:target{border-color:var(--accent)}
 .kicker{font-size:.93rem;font-weight:650;color:var(--accent);margin-top:4px}
@@ -139,7 +139,7 @@ footer{margin-top:26px}
 <h2 id="title-every-city">Every city: data files and key facts</h2>
 <p>Each map publishes its churches and area figures as CSV tables and GeoJSON map data under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>; census and boundary figures keep the licence of their source, named on the map. Read the key facts page before you use a file: it says what was counted, what is missing and how to cite it. Figures from different cities are not directly comparable.</p>
 <style>.every{width:100%;border-collapse:collapse;font-size:.95rem}.every th,.every td{text-align:left;vertical-align:top;padding:8px 6px;border-top:1px solid var(--line)}.every td a{display:inline-block;padding:4px 0;margin-right:10px}.every .cov{color:var(--muted)}.every a{overflow-wrap:anywhere}@media (max-width:640px){.every,.every tbody{display:block;width:100%}.every thead{display:none}.every tr{display:block;padding:8px 0;border-top:1px solid var(--line)}.every th,.every td{display:block;border:0;padding:2px 0}}</style>
-<table class="every"><thead><tr><th scope="col">City</th><th scope="col">Pages</th><th scope="col">Files</th></tr></thead><tbody>
+<div class="cm-scroll" tabindex="0"><table class="every"><thead><tr><th scope="col">City</th><th scope="col">Pages</th><th scope="col">Files</th></tr></thead><tbody>
 <tr id="data-accra"><th scope="row">Accra<br><span class="cov">Ghana · Partial coverage</span></th><td><a href="/accra/">Map</a> <a href="/accra/facts/">Key facts</a> <a href="/accra/churches/">All churches</a></td><td><a href="/accra/data/accra_areas.csv" download>accra_areas.csv (table, areas)</a> <a href="/accra/data/accra_churches.csv" download>accra_churches.csv (table, churches)</a> <a href="/accra/data/accra_churches.geojson" download>accra_churches.geojson (map data, churches)</a></td></tr>
 <tr id="data-addis-ababa"><th scope="row">Addis Ababa<br><span class="cov">Ethiopia · Low coverage</span></th><td><a href="/addis-ababa/">Map</a> <a href="/addis-ababa/facts/">Key facts</a> <a href="/addis-ababa/churches/">All churches</a></td><td><a href="/addis-ababa/data/addis_ababa_churches.csv" download>addis_ababa_churches.csv (table, churches)</a> <a href="/addis-ababa/data/addis_ababa_churches.geojson" download>addis_ababa_churches.geojson (map data, churches)</a> <a href="/addis-ababa/data/addis_ababa_woredas.csv" download>addis_ababa_woredas.csv (table, areas)</a></td></tr>
 <tr id="data-algiers"><th scope="row">Algiers<br><span class="cov">Algeria · Public buildings only</span></th><td><a href="/algiers/">Map</a> <a href="/algiers/facts/">Key facts</a> <a href="/algiers/churches/">All churches</a></td><td><a href="/algiers/data/algiers_churches.csv" download>algiers_churches.csv (table, churches)</a> <a href="/algiers/data/algiers_churches.geojson" download>algiers_churches.geojson (map data, churches)</a> <a href="/algiers/data/algiers_communes.csv" download>algiers_communes.csv (table, areas)</a></td></tr>
@@ -216,7 +216,7 @@ footer{margin-top:26px}
 <tr id="data-vienna"><th scope="row">Vienna<br><span class="cov">Austria · Broad coverage</span></th><td><a href="/vienna/">Map</a> <a href="/vienna/facts/">Key facts</a> <a href="/vienna/churches/">All churches</a></td><td><a href="/vienna/data/vienna_areas.csv" download>vienna_areas.csv (table, areas)</a> <a href="/vienna/data/vienna_churches.csv" download>vienna_churches.csv (table, churches)</a> <a href="/vienna/data/vienna_churches.geojson" download>vienna_churches.geojson (map data, churches)</a></td></tr>
 <tr id="data-warsaw"><th scope="row">Warsaw<br><span class="cov">Poland · Partial coverage</span></th><td><a href="/warsaw/">Map</a> <a href="/warsaw/facts/">Key facts</a> <a href="/warsaw/churches/">All churches</a></td><td><a href="/warsaw/data/warsaw_areas.csv" download>warsaw_areas.csv (table, areas)</a> <a href="/warsaw/data/warsaw_churches.csv" download>warsaw_churches.csv (table, churches)</a> <a href="/warsaw/data/warsaw_churches.geojson" download>warsaw_churches.geojson (map data, churches)</a></td></tr>
 <tr id="data-yangon"><th scope="row">Yangon<br><span class="cov">Myanmar · Public buildings only</span></th><td><a href="/yangon/">Map</a> <a href="/yangon/facts/">Key facts</a> <a href="/yangon/churches/">All churches</a></td><td><a href="/yangon/data/yangon_churches.csv" download>yangon_churches.csv (table, churches)</a> <a href="/yangon/data/yangon_churches.geojson" download>yangon_churches.geojson (map data, churches)</a> <a href="/yangon/data/yangon_wards.csv" download>yangon_wards.csv (table, areas)</a></td></tr>
-</tbody></table>
+</tbody></table></div>
 </section>
 <!-- cities:end -->
 <footer id="guide">

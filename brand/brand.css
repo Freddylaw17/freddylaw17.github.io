@@ -41,6 +41,10 @@ body.cm{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)
 :where(.cm) h3{font:700 22px/28px var(--body);margin:24px 0 8px}
 :where(.cm) .lead{font-size:18px;line-height:29px;max-width:60ch}
 :where(.cm) table{font-variant-numeric:tabular-nums}
+/* nothing may widen the page on a phone: wide tables scroll in their own box (tools/brand_shell.py adds .cm-scroll),
+   and long addresses in citations break */
+.cm-scroll{overflow-x:auto;max-width:100%}
+:where(.cm) blockquote,:where(.cm) p,:where(.cm) li,:where(.cm) dd{overflow-wrap:anywhere}
 :where(.cm) :lang(zh-Hant),:where(.cm) :lang(zh-HK),:where(.cm) :lang(zh-TW){font-family:"Noto Sans TC",var(--body);line-height:1.65}
 :where(.cm) :lang(zh-Hans),:where(.cm) :lang(zh-CN){font-family:"Noto Sans SC",var(--body);line-height:1.65}
 :where(.cm) :lang(ja){font-family:"Noto Sans JP",var(--body);line-height:1.65}

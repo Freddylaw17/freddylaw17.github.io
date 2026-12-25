@@ -89,9 +89,9 @@ figcaption{font-size:14px;color:#455C72;margin-top:6px}
 ul{padding-left:20px;max-width:70ch}
 @media (max-width:900px){.pair{grid-template-columns:minmax(0,720fr) minmax(0,260fr)}}
 </style></head><body>
-<header><h1>各頁前後對照</h1><p>第二步至今只改了共用頁首和規範變數，所以各內容頁的分別集中在頁首；內文的顏色和欄闊留待下一段處理。圖片為首屏截圖，並非可操作頁面。</p></header>
+<header><h1>各頁前後對照</h1><p>內容頁的改動：深藍共用頁首、舊的灰紫色文字和線條改為品牌色、圓角統一為 6 px，以及手機上闊表格改為在自己的框內橫向捲動。內文欄闊維持原狀，方便閱讀。圖片為首屏截圖，並非可操作頁面。</p></header>
 <main>
-<ul><li>共 1,604 個內容頁使用同一份共用樣式表，下列六頁各代表一類範本。</li><li>城市重點資料頁的手機版橫向溢出屬既有問題，尚未修正，截圖中可見內容被縮窄。</li></ul>
+<ul><li>共 1,604 個內容頁使用同一份共用樣式表，下列六頁各代表一類範本。</li><li>城市重點資料頁的手機版原本會橫向溢出，內容因而被縮窄；改動後已修正。</li></ul>
 ''' + '\n'.join(rows) + '\n</main></body></html>\n'
 open(os.path.join(OUT, 'pages', 'index.html'), 'w', encoding='utf-8').write(page)
 print('home %d bytes, %d previews, %d comparison images' % (len(h), len(cities), len(rows) * 4))

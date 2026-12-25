@@ -11,7 +11,10 @@ For each one this script, idempotently:
      Methods / About, Menu on phones), marking the current section with aria-current;
   4. gives <main> id="main" for the skip link;
   5. swaps the retired purple in the page's own <style> for Marine (#3B2A8C -> #1D426F,
-     dark-mode #B9A8FF -> Mist #E4EDF7).
+     dark-mode #B9A8FF -> Mist #E4EDF7), the old grey-violet neutrals for Ink, Paper, Slate,
+     Mist and the brand rule colour, and 10-16 px corners for 6 px.
+  6. wraps every table that has no scrolling wrapper in <div class="cm-scroll" tabindex="0"> and lets the
+     existing .wrap / .tw table scrollers take keyboard focus.
 Map apps keep their own look until the city-map phase (guide p.14: London and Hong Kong first).
 
 Run after any generator that writes content pages (seo_pages.js, area_pages.js,
@@ -26,6 +29,12 @@ SKIP_TOP = {'node_modules', 'build', 'tools', 'tests', 'brand', 'ukevents', 'ukc
 MAP_APP = re.compile(r'<script[^>]+src="[^"]*(?:maplibre|leaflet)[^"]*"|new maplibregl\.Map|L\.map\(|<div id="map"', re.I)
 FONTS_RE = re.compile(r'<!-- brand:fonts -->.*?<!-- /brand:fonts -->\n?', re.S)
 HEADER_RE = re.compile(r'<!-- brand:header -->.*?<!-- /brand:header -->\n?', re.S)
+NEUTRALS = {'#17192a': '#10263F',
+            '#fbfbfd': '#F7F6EF', '#f7f7fb': '#F7F6EF', '#f6f6fa': '#F7F6EF',
+            '#4a4e69': '#455C72', '#5d6278': '#455C72', '#555a70': '#455C72',
+            '#e3e4ec': '#D5DCE3', '#d9dce6': '#D5DCE3', '#e5e8f0': '#D5DCE3', '#dfe1ea': '#D5DCE3',
+            '#eef0f4': '#E4EDF7', '#efeafa': '#E4EDF7'}
+NEUTRAL_RE = re.compile('|'.join(NEUTRALS) + r'(?![0-9a-f])', re.I)
 SECTIONS = [('research/', '/research/'), ('methods/', '/methods/'), ('about/', '/about/')]
 
 
@@ -85,9 +94,21 @@ def brand(path, html, fonts, header):
     # 5. retired purple -> Marine, in the page's own CSS only
     def recolour(m):
         css = re.sub(r'#3b2a8[cf]\b', '#1D426F', m.group(0), flags=re.I)
-        return re.sub(r'#b9a8ff\b', '#E4EDF7', css, flags=re.I)
+        css = re.sub(r'#b9a8ff\b', '#E4EDF7', css, flags=re.I)
+        # 5b. the grey-violet neutrals of the old pages -> Ink, Paper, Slate, Mist and the brand rule colour;
+        #     10-16 px corners -> 6 px (guide p.11). Direction A, step 2 (25 Dec 2026).
+        css = NEUTRAL_RE.sub(lambda c: NEUTRALS[c.group(0).lower()], css)
+        return re.sub(r'border-radius:1[026]px', 'border-radius:6px', css)
     html = re.sub(r'<style[^>]*>[\s\S]*?</style>', recolour, html)
-    return html
+    # 6. tables on phones: a table that has no scrolling wrapper gets one (.cm-scroll in brand.css), so a wide
+    #    table scrolls inside the page instead of widening it; every table scroller can take keyboard focus
+    #    (WCAG 2.1.1; axe "scrollable-region-focusable").
+    html = re.sub(r'<div class="(wrap|tw)">(?=<table)', r'<div class="\1" tabindex="0">', html)
+    parts = re.split(r'(<table\b[\s\S]*?</table>)', html)
+    for i in range(1, len(parts), 2):
+        if not re.search(r'<div class="(?:wrap|tw|cm-scroll)" tabindex="0">\s*$', parts[i - 1]):
+            parts[i] = '<div class="cm-scroll" tabindex="0">' + parts[i] + '</div>'
+    return ''.join(parts)
 
 
 def main():

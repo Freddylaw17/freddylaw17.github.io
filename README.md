@@ -256,8 +256,8 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
 - Words: say "listings", write ChurchMaps as one word, never imply that no church exists, never give a colour to
   spiritual need. Data shading on maps uses the teal scale `#004640 #126960 #409887 #98CBB8 #E2F4EC`
   (darker = fewer churches per resident), kept apart from the Marine controls.
-- Phase 1 (home page) is done by `tools/home_build.py`. The other pages (About, Methods, city maps) still use the old
-  purple look until phases 2 and 3.
+- The home page is built by `tools/home_build.py`; content pages get the shell from `tools/brand_shell.py`; city map
+  apps keep their own look until the city-map phase.
 - Shared brand shell (`brand/`): `brand.css` (tokens, header, type, links, focus, buttons; scoped to `body.cm` and
   `.cm-*` classes so it can sit beside a page's own CSS), `header.snippet` (skip link, lockup, Cities / Data / Methods /
   About, Menu on phones), `fonts.snippet` (brand fonts + `brand.css`), and the kit's lockup/symbol SVGs. Page generators
@@ -279,6 +279,19 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
   (`seo_pages.js`, `area_pages.js`, `research_cities.py`, `remove_churches.py`, a city's facts builder); CI runs it with
   `--check`. `home_build.py` applies it to /methods/ and /changelog/ itself. City map apps keep their own look for now
   (Freddy 24 Dec 2026: keep the yellow-red Gap Index colours and legend wording on the maps).
+- Direction A "Atlas" (Freddy chose it on 25 Dec 2026 from two previewed directions; reference study and
+  preview tooling in `tools/design_preview/`). Rules it adds to the guide:
+  - The header on every page is a Marine masthead with the white lockup; on Marine, focus rings are Amber. On the home
+    page the masthead also holds the headline, the place search (first action) and, from 1024 px, the world map.
+  - Spacing tokens `--s1`…`--s9` = 4 8 12 16 24 32 48 64 96 px; grid limit 1280 px with 24 px gutters (16 px on
+    phones). Reading pages keep their own narrower column (720-880 px).
+  - Home cards have no boxes: a 1 px Ink rule, the rate in Lora 36 px (never for public-buildings-only cities, whose
+    figures are not comparable), and a three-bar coverage meter in Marine. Coverage never uses red or green; on the
+    world map it is drawn by fill and ring (full dot, ring, thin ring; Mist for public buildings only).
+  - Home card thumbnails keep each city map's yellow-red preview (Freddy, 25 Dec 2026: no teal plates).
+  - `brand_shell.py` also maps the old grey-violet neutrals in page CSS to Ink, Paper, Slate, Mist and the rule
+    colour `#D5DCE3`, sets 10-16 px corners to 6 px, wraps bare tables in `.cm-scroll` and makes table scrollers
+    focusable, so no content page scrolls sideways on a phone.
 
 The overview is calculated from city cards at build time. Never hard-code totals. Population is a mixed-year sum, not a unique headcount.
 
