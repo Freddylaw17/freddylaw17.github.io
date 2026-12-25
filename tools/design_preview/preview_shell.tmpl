@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ChurchMaps 首頁視覺升級：兩個方向預覽</title>
-<meta name="claude:search" content="ChurchMaps 首頁視覺升級的預覽稿，比較兩個設計方向：方向 A「地圖集」以深藍頁首和世界地圖為主，方向 B「街坊」以街景照片為主。可切換方向，並以手機、平板或桌面闊度檢視整個首頁。屬網站設計稿、原型及改版比較工具。">
+<meta name="claude:search" content="ChurchMaps 首頁視覺升級的預覽稿，比較兩個設計方向：方向 A「地圖集」以深藍頁首和世界地圖為主，方向 B「街坊」以街景照片為主。設有總覽頁（比較表、九個參考網站研究及驗證紀錄），可切換方向，並以手機、平板或桌面闊度檢視整個首頁。屬網站設計稿、原型及改版比較工具。">
 <style>
 html, body { height: 100%; margin: 0; }
 body {
@@ -61,9 +61,10 @@ body {
 <header class="bar">
   <h1>ChurchMaps 首頁設計預覽稿<small>尚未上線</small></h1>
   <fieldset class="group">
-    <legend>方向</legend>
+    <legend>檢視</legend>
     <div class="seg" id="dirs">
-      <button type="button" data-dir="a" aria-pressed="true">A 地圖集</button>
+      <button type="button" data-dir="overview" aria-pressed="true">總覽</button>
+      <button type="button" data-dir="a" aria-pressed="false">A 地圖集</button>
       <button type="button" data-dir="b" aria-pressed="false">B 街坊</button>
     </div>
   </fieldset>
@@ -78,7 +79,7 @@ body {
   </fieldset>
 </header>
 <main class="stage" id="stage">
-  <iframe id="view" title="方向 A「地圖集」首頁設計稿" src="a/index.html"></iframe>
+  <iframe id="view" title="總覽：兩個方向、比較及參考研究" src="overview/index.html"></iframe>
   <div class="note" id="note" role="status" hidden>
     <p>此預覽只包含首頁。這個連結在現行網站通往 <code id="note-path"></code></p>
     <a id="note-open" href="https://churchmaps.org/">開啟現行頁面</a>
@@ -91,8 +92,8 @@ body {
   var frame = document.getElementById('view');
   var stage = document.getElementById('stage');
   var note = document.getElementById('note');
-  var names = { a: '方向 A「地圖集」首頁設計稿', b: '方向 B「街坊」首頁設計稿' };
-  var dir = 'a';
+  var names = { overview: '總覽：兩個方向、比較及參考研究', a: '方向 A「地圖集」首頁設計稿', b: '方向 B「街坊」首頁設計稿' };
+  var dir = 'overview';
   var width = 0; // 0 = as wide as this window
 
   function press(group, attr, value) {
@@ -113,7 +114,7 @@ body {
 
   function layout() {
     var sw = stage.clientWidth, sh = stage.clientHeight;
-    var w = width ? width + gutter() : sw;
+    var w = width && dir !== 'overview' ? width + gutter() : sw;
     var k = Math.min(1, sw / w);
     frame.style.width = w + 'px';
     frame.style.height = Math.round(sh / k) + 'px';
@@ -122,19 +123,22 @@ body {
   }
 
   function show(next) {
-    if (next !== 'a' && next !== 'b') next = 'a';
+    if (!names[next]) next = 'overview';
     note.hidden = true;
+    document.getElementById('width-group').style.visibility = next === 'overview' ? 'hidden' : '';
     press('dirs', 'data-dir', next);
     if (next === dir && frame.getAttribute('src')) return;
     dir = next;
     frame.title = names[dir];
     frame.src = dir + '/index.html';
+    layout();
   }
 
   document.getElementById('dirs').addEventListener('click', function (e) {
     var b = e.target.closest('button');
     if (!b) return;
-    location.hash = 'direction-' + b.getAttribute('data-dir');
+    var d = b.getAttribute('data-dir');
+    location.hash = d === 'overview' ? 'overview' : 'direction-' + d;
   });
   document.getElementById('widths').addEventListener('click', function (e) {
     var b = e.target.closest('button');
@@ -147,7 +151,9 @@ body {
 
   // A mock-up reports a link that would leave the home page; say where it leads instead of following it.
   window.addEventListener('message', function (e) {
-    if (e.source !== frame.contentWindow || !e.data || typeof e.data.previewLink !== 'string') return;
+    if (e.source !== frame.contentWindow || !e.data) return;
+    if (e.data.previewView === 'a' || e.data.previewView === 'b') { location.hash = 'direction-' + e.data.previewView; return; }
+    if (typeof e.data.previewLink !== 'string') return;
     var href = e.data.previewLink;
     var open = document.getElementById('note-open');
     var url = /^https:\/\//.test(href) ? href : (href.charAt(0) === '/' ? 'https://churchmaps.org' + href : '');
@@ -157,7 +163,7 @@ body {
     note.hidden = false;
   });
 
-  function route() { show(location.hash === '#direction-b' ? 'b' : 'a'); }
+  function route() { show(location.hash === '#direction-b' ? 'b' : location.hash === '#direction-a' ? 'a' : 'overview'); layout(); }
   window.addEventListener('hashchange', route);
   window.addEventListener('resize', layout);
   frame.addEventListener('load', layout);
