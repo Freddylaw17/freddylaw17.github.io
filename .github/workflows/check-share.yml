@@ -1,0 +1,43 @@
+name: Link preview checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/index.html'
+      - 'previews/**'
+      - '*/preview.png'
+      - 'tools/make_home_previews.js'
+      - 'tests/share_check.js'
+      - '.github/workflows/check-share.yml'
+  pull_request:
+    paths:
+      - '**/index.html'
+      - 'previews/**'
+      - '*/preview.png'
+      - 'tools/make_home_previews.js'
+      - 'tests/share_check.js'
+      - '.github/workflows/check-share.yml'
+permissions:
+  contents: read
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Every page shares a branded 1200 x 630 preview
+        run: node tests/share_check.js
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Each preview still shows its map's current counts
+        run: |
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          node tools/make_home_previews.js --check
