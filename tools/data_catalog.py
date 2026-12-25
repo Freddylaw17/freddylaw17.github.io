@@ -51,6 +51,15 @@ LD_START, LD_END = '<!-- catalog:start -->', '<!-- catalog:end -->'
 CORR = 'https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform'
 PUBLISHED = '2026-12-24'   # first publication of /compare/ and /insights/
 
+# Insights articles published from a city's own repository (built there from that city's data and
+# checked by that repository's CI). Listed on the hub, in sitemap.xml and in llms.txt from here.
+EXTERNAL_ARTICLES = [
+    ('/london/insights/boroughs/', 'Which London boroughs have the fewest churches per resident?',
+     'All 33 boroughs on two bases, every listed church and confirmed worship locations only, with how far the two rankings agree.'),
+    ('/london/insights/languages/', 'Which languages spoken in London have the fewest churches named for them?',
+     'The 32 main languages other than English (Census 2021) beside the churches whose records name each one, with why a zero is a question, not a finding.'),
+]
+
 # London's own counts, from Freddylaw17/london data/churches.csv and data/wards.csv (10 Dec 2026
 # data). They explain why the London card and the London key facts page use different numbers.
 LONDON = {
@@ -497,7 +506,7 @@ def insights_page(rows, arts):
 <p>All figures used here: <a href="/data/cities.csv">cities.csv</a> · <a href="/data/cities.json">cities.json</a> · <a href="/data/catalog.json">data catalogue (JSON-LD)</a> · every city’s files on <a href="/research/">Data</a>.</p>'''
     ld = [{'@type': 'CollectionPage', '@id': SITE + '/insights/#hub', 'name': title, 'description': desc, 'url': SITE + path,
            'inLanguage': 'en', 'isPartOf': SITE_REF, 'author': PERSON, 'dateModified': max(PUBLISHED, as_of(rows)),
-           'hasPart': [{'@id': SITE + p + '#article'} for p, _, _ in arts] + [{'@id': SITE + '/compare/'}]},
+           'hasPart': [{'@id': SITE + p + ('' if p == '/compare/' else '#article')} for p, _, _ in arts]},
           crumbs(('ChurchMaps', '/'), ('Insights', '/insights/'))]
     return path, page(path, title, desc, ld, body)
 
@@ -558,10 +567,11 @@ def outputs():
         arts.append((p, head, d))
     arts.append(('/compare/', 'Compare cities: churches per 10,000 residents',
                  'Church listings per resident for every city, on one stated basis, grouped by coverage grade.'))
+    arts += EXTERNAL_ARTICLES
     p, h = insights_page(rows, arts)
     out['insights/index.html'] = h
     out['research/index.html'] = research_html(read('research/index.html'), rows)
-    out['sitemap.xml'] = sitemap_xml(read('sitemap.xml'), ['/compare/', '/insights/'] + [a[0] for a in arts if a[0] != '/compare/'], rows)
+    out['sitemap.xml'] = sitemap_xml(read('sitemap.xml'), ['/compare/', '/insights/'] + [a[0] for a in arts if a[0] != '/compare/' and a not in EXTERNAL_ARTICLES] + [a[0] for a in EXTERNAL_ARTICLES], rows)
     out['llms.txt'] = llms_txt(read('llms.txt'), rows, arts)
     return out
 
