@@ -5,11 +5,13 @@ on:
     paths:
       - 'tokyo/**'
       - 'tests/tokyo_*.js'
+      - 'tools/brand_shell.py'
       - '.github/workflows/check-tokyo.yml'
   pull_request:
     paths:
       - 'tokyo/**'
       - 'tests/tokyo_*.js'
+      - 'tools/brand_shell.py'
       - '.github/workflows/check-tokyo.yml'
 permissions:
   contents: read
@@ -28,8 +30,11 @@ jobs:
         with:
           python-version: '3.12'
       - name: Text pages and downloads match the data
+        # build_pages.py writes plain pages; tools/brand_shell.py then adds the site header and brand
+        # styles to every content page, exactly as it does after any content generator.
         run: |
           (cd tokyo && python tools/build_pages.py)
+          python tools/brand_shell.py
           git diff --exit-code -- tokyo sitemap.xml llms.txt
       - name: Install browser and test libraries
         run: |
