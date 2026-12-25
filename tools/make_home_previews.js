@@ -5,6 +5,8 @@
 // Works for maps built on the London/NYC page template (D.nta, D.cong, ntaLayer).
 // Run from the repository root while it is served on port 8765:
 //   python3 -m http.server 8765 &  node tools/make_home_previews.js [city ...]
+// It also records what each image says in previews/previews.json, so a stale image can be caught:
+//   node tools/make_home_previews.js --check [city ...]   (reads the live pages, draws nothing, exits 1 if a count changed)
 // Then reduce colours: python3 -c "from PIL import Image;import sys;[Image.open(p).convert('RGB').quantize(128).save(p,optimize=True) for p in sys.argv[1:]]" previews/*.png
 const {chromium}=require('playwright'),path=require('path');
 const ROOT=path.join(__dirname,'..');
@@ -116,9 +118,21 @@ for(const [x,y] of Q){c.beginPath();c.arc(X(x),Y(y),R/s,0,7);c.fillStyle='#3b2a8
 c.restore();
 document.title='done'</script>`;
 }
-(async()=>{const br=await chromium.launch();const list=process.argv.slice(2).length?process.argv.slice(2):Object.keys(CITIES);
+const MANIFEST=path.join(ROOT,'previews','previews.json'),fs=require('fs');
+(async()=>{const args=process.argv.slice(2),check=args.includes('--check'),ids=args.filter(a=>a!=='--check');
+ const list=ids.length?ids:Object.keys(CITIES);const bad=ids.filter(id=>!CITIES[id]);if(bad.length){console.error('Unknown city:',bad.join(' '));process.exit(2)}
+ const man=fs.existsSync(MANIFEST)?JSON.parse(fs.readFileSync(MANIFEST,'utf8')):{};const stale=[];
+ const br=await chromium.launch();
  for(const id of list){const cfg=CITIES[id];const p=await br.newPage({viewport:{width:1200,height:630},deviceScaleFactor:1});
   await p.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const d=await grab(p,cfg);
+  const pinned=d.pts.length,said={dot:cfg.dot?cfg.dot(pinned):pinned.toLocaleString('en-GB')+' mapped',areas:cfg.areas,mapped:pinned,listings:d.all};
+  if(check){const was=man[id];
+   if(!was)stale.push(id+': no entry in previews/previews.json');
+   else if(was.dot!==said.dot||was.areas!==said.areas)stale.push(`${id}: image says "${was.dot}, ${was.areas}", page now gives "${said.dot}, ${said.areas}"`);
+   await p.close();continue}
   const q=await br.newPage({viewport:{width:1200,height:630},deviceScaleFactor:1});await q.setContent(html(cfg,d));await q.waitForFunction(()=>document.title==='done');
-  await q.screenshot({path:path.join(ROOT,'previews',id+'.png')});console.log(id,d.pts.length,'mapped of',d.all);await p.close();await q.close()}
- await br.close()})();
+  await q.screenshot({path:path.join(ROOT,'previews',id+'.png')});man[id]=said;console.log(id,pinned,'mapped of',d.all);await p.close();await q.close()}
+ await br.close();
+ if(check){if(stale.length){console.error('Share images out of date (redraw with node tools/make_home_previews.js <city>):\n  '+stale.join('\n  '));process.exit(1)}
+  console.log('share images match their maps:',list.length,'checked');return}
+ const sorted={};for(const k of Object.keys(man).sort())sorted[k]=man[k];fs.writeFileSync(MANIFEST,JSON.stringify(sorted,null,1)+'\n')})();

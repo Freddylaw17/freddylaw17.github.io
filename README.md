@@ -301,6 +301,14 @@ ordered by **churches per 10,000 residents, highest first**. When a new map is a
      `tools/make_home_previews.js` and run it (instructions at the top of the file): it reads the
      colours and counts from the live page, so nothing is typed by hand. Tokyo has its own
      `tokyo/tools/make_preview.js` in the same style.
+   - The same PNG is the map's **link preview** (what WhatsApp, iMessage, Facebook, LinkedIn and X show):
+     every page of the city, its sub-pages included, sets `og:image` and `twitter:image` to
+     `https://churchmaps.org/previews/<city>.png` (London and HK pages too, from their own repos).
+     `tests/share_check.js` fails any page that shares a screenshot, a missing file, or an image that is not
+     1200 × 630 under 300 KB. `make_home_previews.js` records what each image says in `previews/previews.json`,
+     and `node tools/make_home_previews.js --check` fails when a map's counts have changed since its image was
+     drawn: redraw that city, then run `home_webp.py`. Both run in `check-share.yml`. Apps cache previews,
+     so a link already sent keeps its old picture; new shares fetch the new one.
 2. `<h2>` city name and the listings count; `N residents · source` on the next line.
 3. The rate block worded exactly as London's: the figure, "churches per 10,000 residents",
    and a basis line that starts "Based on N …" saying what was counted.
