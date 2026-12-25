@@ -65,6 +65,7 @@ body {
     <div class="seg" id="dirs">
       <button type="button" data-dir="home" aria-pressed="true">第二步首頁</button>
       <button type="button" data-dir="pages" aria-pressed="false">各頁對照</button>
+      <button type="button" data-dir="step4" aria-pressed="false">第四步報告</button>
       <button type="button" data-dir="overview" aria-pressed="false">第一步</button>
     </div>
   </fieldset>
@@ -92,9 +93,9 @@ body {
   var frame = document.getElementById('view');
   var stage = document.getElementById('stage');
   var note = document.getElementById('note');
-  var names = { home: '第二步：方向 A 套用後的首頁', pages: '第二步：各頁前後對照', overview: '第一步總覽：兩個方向、比較及參考研究', a: '方向 A「地圖集」首頁設計稿', b: '方向 B「街坊」首頁設計稿' };
+  var names = { home: '第二步：方向 A 套用後的首頁', pages: '第二步：各頁前後對照', step4: '第四步：上線前報告（效能、對比度、五秒測試）', overview: '第一步總覽：兩個方向、比較及參考研究', a: '方向 A「地圖集」首頁設計稿', b: '方向 B「街坊」首頁設計稿' };
   var dir = 'home';
-  var flat = { overview: 1, pages: 1 }; // views that are read at the window's own width
+  var flat = { overview: 1, pages: 1, step4: 1 }; // views that are read at the window's own width
   var width = 0; // 0 = as wide as this window
 
   function press(group, attr, value) {
