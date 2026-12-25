@@ -290,8 +290,9 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
     world map it is drawn by fill and ring (full dot, ring, thin ring; Mist for public buildings only).
   - Home card thumbnails keep each city map's yellow-red preview (Freddy, 25 Dec 2026: no teal plates).
   - `brand_shell.py` also maps the old grey-violet neutrals in page CSS to Ink, Paper, Slate, Mist and the rule
-    colour `#D5DCE3`, sets 10-16 px corners to 6 px, wraps bare tables in `.cm-scroll` and makes table scrollers
-    focusable, so no content page scrolls sideways on a phone.
+    colour `#D5DCE3` and sets 10-16 px corners to 6 px. A short script in `header.snippet` puts each table that
+    has no scroller into `.cm-scroll` and lets overflowing scrollers take keyboard focus, so no content page
+    scrolls sideways on a phone (generators keep writing plain tables).
 
 The overview is calculated from city cards at build time. Never hard-code totals. Population is a mixed-year sum, not a unique headcount.
 

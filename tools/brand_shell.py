@@ -13,8 +13,6 @@ For each one this script, idempotently:
   5. swaps the retired purple in the page's own <style> for Marine (#3B2A8C -> #1D426F,
      dark-mode #B9A8FF -> Mist #E4EDF7), the old grey-violet neutrals for Ink, Paper, Slate,
      Mist and the brand rule colour, and 10-16 px corners for 6 px.
-  6. wraps every table that has no scrolling wrapper in <div class="cm-scroll" tabindex="0"> and lets the
-     existing .wrap / .tw table scrollers take keyboard focus.
 Map apps keep their own look until the city-map phase (guide p.14: London and Hong Kong first).
 
 Run after any generator that writes content pages (seo_pages.js, area_pages.js,
@@ -100,15 +98,7 @@ def brand(path, html, fonts, header):
         css = NEUTRAL_RE.sub(lambda c: NEUTRALS[c.group(0).lower()], css)
         return re.sub(r'border-radius:1[026]px', 'border-radius:6px', css)
     html = re.sub(r'<style[^>]*>[\s\S]*?</style>', recolour, html)
-    # 6. tables on phones: a table that has no scrolling wrapper gets one (.cm-scroll in brand.css), so a wide
-    #    table scrolls inside the page instead of widening it; every table scroller can take keyboard focus
-    #    (WCAG 2.1.1; axe "scrollable-region-focusable").
-    html = re.sub(r'<div class="(wrap|tw)">(?=<table)', r'<div class="\1" tabindex="0">', html)
-    parts = re.split(r'(<table\b[\s\S]*?</table>)', html)
-    for i in range(1, len(parts), 2):
-        if not re.search(r'<div class="(?:wrap|tw|cm-scroll)" tabindex="0">\s*$', parts[i - 1]):
-            parts[i] = '<div class="cm-scroll" tabindex="0">' + parts[i] + '</div>'
-    return ''.join(parts)
+    return html
 
 
 def main():
