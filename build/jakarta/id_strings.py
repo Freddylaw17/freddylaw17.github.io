@@ -69,7 +69,7 @@ PAIRS=[
  ("<h3>Nearest churches shown</h3>","<h3>Gereja terdekat yang tampil</h3>"),
  ("<h3>Churches and access</h3><dl><dt>Churches on this map</dt>","<h3>Gereja dan akses</h3><dl><dt>Gereja di peta ini</dt>"),
  ("' per 10,000 residents)</dd>","' per 10.000 penduduk)</dd>"),
- ("<dt>No listed church within a 15-minute walk</dt>","<dt>Tanpa gereja dalam 15 menit jalan kaki</dt>"),
+ ("<dt>No listed church within a 15-minute walk</dt>","<dt>Tanpa gereja di peta ini dalam 15 menit jalan kaki</dt>"),
  ("' of residents</dd></dl>'","' penduduk</dd></dl>'"),
  ("<dt>Score</dt><dd>","<dt>Skor</dt><dd>"),
  ("' of 100</dd><dt>Rank</dt><dd>'","' dari 100</dd><dt>Peringkat</dt><dd>'"),

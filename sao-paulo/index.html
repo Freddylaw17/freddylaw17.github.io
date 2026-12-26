@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/sao-paulo/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/sao-paulo/"><link rel="alternate" hreflang="pt" href="https://churchmaps.org/sao-paulo/pt/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/sao-paulo/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>São Paulo church map: 21,284 churches by district | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of 21,284 churches in São Paulo, by district">
@@ -678,9 +678,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}
 </style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -874,12 +874,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 @media (max-width:860px){.mf-sum{font-size:13px;font-weight:500;padding:6px 12px;line-height:1.35}}
 .mf-areas button{border:1px solid var(--line,#ccc);background:var(--panel,#fff);border-radius:999px;padding:6px 10px;min-height:32px;font:inherit;cursor:pointer;color:var(--accent,#2a2a8a)}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>São Paulo Churches and Data</h1><p>A free, open map of 21,284 mainstream Christian churches in the city (município) of São Paulo, Brazil. 19,071 are recorded as religious establishments in the IBGE Census 2022 address list (CNEFE), 243 come from OpenStreetMap and 2,030 from Overture Maps, across all 96 districts in 32 subprefectures. Area colours show residents, income, residents in favelas, growth since 2010, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census of believers. The interactive map needs JavaScript. <a href="/sao-paulo/pt/" hreflang="pt" lang="pt">Versão em português</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/sao-paulo/facts/">Key facts</a> · <a href="/sao-paulo/churches/">Full list of churches</a> · <a href="/sao-paulo/data/sao_paulo_churches.csv">sao_paulo_churches.csv</a> · <a href="/sao-paulo/data/sao_paulo_churches.geojson">sao_paulo_churches.geojson</a> · <a href="/sao-paulo/data/sao_paulo_districts.csv">sao_paulo_districts.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Skip to the map</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;São Paulo Churches &lt;em&gt;and Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">São Paulo <em>church map</em></h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;São Paulo Churches &lt;em&gt;and Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">São Paulo <em>church map</em></h1>
   <div class="byline">Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · city of São Paulo · a sourced directory with stated gaps · 23 December 2026<span class="pvx"> · Version 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="View">
@@ -1069,10 +1091,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=ptR(dark,z),BB=map.getBounds().pad(.05);F.forEach(c=>{if(c.la==null||!BB.contains([c.la,c.lo]))return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Subprefectures: ':'Districts: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText(TITLE,x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Subprefectures: ':'Districts: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText(TITLE,x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString(LOC)+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString(LOC)+' of ':'')+D.cong.length.toLocaleString(LOC)+' churches with a source · ':'')+'churchmaps.org/sao-paulo · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='sao_paulo_church_map.png';a.click()},'image/png')}
@@ -1184,7 +1206,7 @@ function findings(){const nc=D.cong.filter(c=>c.ti=='c').length,no=D.cong.filter
   '<div class="tiles"><div class="tile"><b>'+D.cong.length.toLocaleString(LOC)+'</b><span>mainstream churches with a public source ('+N1.format(1e4*D.cong.length/tp)+' per 10,000 residents)</span></div><div class="tile"><b>'+nc.toLocaleString(LOC)+'</b><span>recorded as religious establishments in the IBGE Census 2022 address list (CNEFE)</span></div><div class="tile"><b>'+(no+nv).toLocaleString(LOC)+'</b><span>not in the census list: '+no.toLocaleString(LOC)+' from OpenStreetMap and '+nv.toLocaleString(LOC)+' from Overture Maps</span></div><div class="tile"><b>'+N0.format(100*(D.cong.length-ni-nf)/D.cong.length)+'%</b><span>in a named church family; '+N0.format(100*nn/D.cong.length)+'% with a named denomination or network</span></div><div class="tile"><b>'+N1.format(100*out/tp)+'%</b><span>of residents ('+N0.format(Math.round(out/1000))+',000) have no church on this map within a 15-minute walk</span></div></div>'+
   '<h3>By family</h3>'+bars(FM.map(([k,v])=>[k,[[v[0],v[2]],[v[1],'#c9ccd6']],v[0].toLocaleString(LOC)+' + '+v[1].toLocaleString(LOC)]),FM[0][1][0]+FM[0][1][1])+'<p class="hint">Colour: in the census address list. Pale grey: OpenStreetMap or Overture Maps only. The family comes from the census enumerator’s description of the building (for example “Igreja Evangélica Assembleia de Deus”), or from the church’s name on OpenStreetMap or Overture Maps when that is more specific. '+ni.toLocaleString(LOC)+' churches ('+N0.format(100*ni/D.cong.length)+'%) are described only as “igreja evangélica” or “igreja” with no name, and '+nf.toLocaleString(LOC)+' ('+N0.format(100*nf/D.cong.length)+'%) have a name that belongs to no family this map can identify: most are small independent Pentecostal churches.</p>'+
   '<h3>The largest named denominations and networks</h3>'+bars(NW.map(([k,v])=>[k,[[v,'#17192a']],v.toLocaleString(LOC)]),NW[0][1])+'<p class="hint">Found from the name or census description. Assemblies of God “ministries” (Belém, Brás, Madureira, Perus and others) are separate networks. A church whose name does not say its network is not counted here, so every figure is a lower limit.</p>'+
-  '<h3>Churches per 10,000 residents, by region</h3>'+bars(PA.map(([k,v])=>[k,[[1e4*v[1]/v[0],'#3b2a8c']],N1.format(1e4*v[1]/v[0])+' ('+N0.format(Math.round(v[1]))+' churches)']),Math.max(...PA.map(([k,v])=>1e4*v[1]/v[0])))+'<p class="hint">Regions as used by the City of São Paulo (Prefeitura). The census counts a church wherever an enumerator saw one in 2022, so a storefront church counts the same as a cathedral.</p>'+
+  '<h3>Churches per 10,000 residents, by region</h3>'+bars(PA.map(([k,v])=>[k,[[1e4*v[1]/v[0],'#1D426F']],N1.format(1e4*v[1]/v[0])+' ('+N0.format(Math.round(v[1]))+' churches)']),Math.max(...PA.map(([k,v])=>1e4*v[1]/v[0])))+'<p class="hint">Regions as used by the City of São Paulo (Prefeitura). The census counts a church wherever an enumerator saw one in 2022, so a storefront church counts the same as a cathedral.</p>'+
   '<h3>Church Presence Gap Index: the 20 highest districts</h3><p>The index follows the ChurchMaps London map, with one change: IBGE publishes religion only for the whole city, not by district, so the \u201cnot Christian\u201d part is left out and three parts remain, with equal weight: need (lower average income of household heads), residents per church within a 15-minute walk, and growth 2010\u20132022.</p>'+
   '<div class="tscroll"><table><thead><tr><th>Rank</th><th>District</th><th>Subprefecture</th><th class="num">Residents</th><th class="num">Score</th><th>Rank range</th><th>Parts: need · residents per church · growth</th></tr></thead><tbody>'+top.map(n=>'<tr><td class="num">'+n.gr[0]+'</td><td>'+esc(n.n)+'</td><td>'+esc(n.b)+'</td><td class="num">'+fmt('pop',n.m.pop[0])+'</td><td class="num">'+N1.format(n.m.gap[0])+'</td><td>'+n.gr[1]+'\u2013'+n.gr[2]+'</td><td>'+n.gr[3].join(' · ')+'</td></tr>').join('')+'</tbody></table></div>'+
   '<p><b>'+(rob.length?rob.length+' district'+(rob.length==1?' stays':'s stay')+' in the top fifth under almost every weighting.':'No district stays in the top fifth under almost every weighting.')+'</b> The order depends on how much weight growth gets: see the tests below. <b>The top '+K+' (about 15%) by subprefecture:</b> '+DP.map(([k,v])=>esc(k)+' '+v).join(', ')+'.</p>'+

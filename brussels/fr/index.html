@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/brussels/fr/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/brussels/"><link rel="alternate" hreflang="fr" href="https://churchmaps.org/brussels/fr/"><link rel="alternate" hreflang="nl" href="https://churchmaps.org/brussels/nl/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/brussels/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Carte des églises de Bruxelles : 415 églises par quartier | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Carte de 415 églises à Bruxelles, par quartier">
@@ -678,9 +678,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}
 </style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -882,12 +882,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .inc-line input{width:18px;height:18px;margin:0}
 .inc-line a{margin-left:6px}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Églises et données de Bruxelles</h1><p>Une carte libre et ouverte de 415 églises avec une source publique dans la Région de Bruxelles-Capitale. 357 sont répertoriées par une instance d’Église (le répertoire officiel des lieux de culte protestants et évangéliques tenu par le CACPE, ou l’Église catholique à Bruxelles) et 58 viennent seulement d’OpenStreetMap, dans les 145 quartiers du Monitoring des Quartiers et les 19 communes. Les couleurs montrent les habitants, le besoin, la croissance, l’accès à pied aux églises et un indice d’écart de présence d’églises.</p><p>C’est un répertoire sourcé aux lacunes déclarées, pas un recensement. La carte interactive nécessite JavaScript. <a href="/brussels/" hreflang="en" lang="en">English version</a> · <a href="/brussels/nl/" hreflang="nl" lang="nl">Nederlandse versie</a></p><p>Voir aussi : <a href="/london/">Carte des églises de Londres</a> · <a href="/">Accueil ChurchMaps</a>. Réalisé par Freddy Law.</p><p class="seo-links"><a href="/brussels/fr/facts/">Chiffres clés</a> · <a href="/brussels/fr/churches/">Liste complète des églises</a> · <a href="/brussels/data/brussels_churches.csv">brussels_churches.csv</a> · <a href="/brussels/data/brussels_churches.geojson">brussels_churches.geojson</a> · <a href="/brussels/data/brussels_neighbourhoods.csv">brussels_neighbourhoods.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Aller à la carte</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Églises de Bruxelles &lt;em&gt;et données&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Carte des églises de Bruxelles</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Églises de Bruxelles &lt;em&gt;et données&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Carte des églises de Bruxelles</h1>
   <div class="byline">Réalisé par <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · Région de Bruxelles-Capitale · un répertoire sourcé aux lacunes déclarées · 23 décembre 2026<span class="pvx"> · Version 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="Vue">
@@ -982,7 +1004,7 @@ const RAMPS={cb:['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#b
 const MEAS={none:['Pas de couleur (carte simple)'],
  gap:['Indice d’écart de présence d’églises (0–100)','','Trois composantes, chacune classée de 0 à 100 parmi les '+D.gap.n.toLocaleString(LOC)+' quartiers de 2 000 habitants ou plus, puis moyennées : besoin (15–64 ans sans emploi), habitants par église à 15 minutes à pied, et croissance de la population. Plus haut = écart plus grand. La Belgique ne publie pas de chiffres sur la religion, il n’y a donc pas de composante « non chrétiens ». Touchez un quartier pour sa fourchette de rang','Indice d’écart de présence d’églises'],
  ppc:['Habitants par église à 15 minutes à pied','','Méthode de bassin flottant à deux étapes sur le réseau de chemins OpenStreetMap : 1 200 m à pied des logements aux églises de cette carte. Vide quand aucun habitant n’atteint une église en 15 minutes','Églises et accès'],
- beyond:['Habitants sans église à 15 minutes à pied, %','%','1 200 m à pied par les rues et chemins OpenStreetMap, des habitants placés dans des carrés de 100 m jusqu’aux églises de cette carte','Églises et accès'],
+ beyond:['Habitants sans église de cette carte à 15 minutes à pied, %','%','1 200 m à pied par les rues et chemins OpenStreetMap, des habitants placés dans des carrés de 100 m jusqu’aux églises de cette carte','Églises et accès'],
  ch:['Églises de cette carte pour 10 000 habitants','','Églises situées dans le quartier, habitants au 1er janvier 2026. La liste est incomplète : à lire avec les mesures de marche','Églises et accès'],
  pop:['Habitants (1er janvier 2026, estimation)','','Total Statbel de la région au 1er janvier 2026 (1 255 834), réparti entre les quartiers avec la grille de population WorldPop 2025 à 100 m. Une estimation : les chiffres de Statbel par quartier n’ont pas pu être téléchargés pour cette version','Population'],
  u15:['Moins de 15 ans','%','Recensement 2021, grille Eurostat de 1 km, reportée aux quartiers via les habitants à 100 m','Population'],o65:['65 ans ou plus','%','Recensement 2021, grille Eurostat de 1 km, reportée aux quartiers via les habitants à 100 m','Population'],
@@ -1072,10 +1094,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Communes : ':'Quartiers : ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText(TITLE,x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Communes : ':'Quartiers : ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText(TITLE,x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Le plus bas : moins de '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' ou plus',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Plus foncé = plus élevé. '+(CHM.has(S.m)?'Les couleurs comptent les '+D.cong.length.toLocaleString(LOC)+' églises, pas seulement celles affichées.':'Les couleurs ne dépendent pas des filtres.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString(LOC)+' sur ':'')+D.cong.length.toLocaleString(LOC)+' églises avec une source · ':'')+'churchmaps.org/brussels · data '+DATA_DATE+' · ODbL · exporté le '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='brussels_church_map.png';a.click()},'image/png')}
@@ -1185,7 +1207,7 @@ function findings(){const nd=D.cong.filter(c=>c.ti=='d').length,ns=D.cong.length
   '<p><b>Les '+K+' premiers (environ 15 %) par commune :</b> '+DP.map(([k,v])=>esc(k)+' '+v).join(', ')+'.</p>'+
   '<p class="hint">Les quartiers les plus élevés sont dans le haut de Molenbeek (Karreveld, Machtens, Korenbeek), à Evere, autour du Mutsaard et de Laeken au nord de Bruxelles-Ville, et à l’est d’Anderlecht. Le vieux croissant du canal (Cureghem, bas Molenbeek, Saint-Josse, Schaerbeek) a le besoin le plus élevé mais aussi beaucoup d’églises, surtout des Églises du Réveil et pentecôtistes à Cureghem, et se classe donc plus bas. Un rang élevé est un lieu à examiner, pas la preuve qu’aucune église ne sert le quartier : beaucoup de communautés se réunissent dans des salles louées qu’aucune liste ouverte ne situe.</p>'+
   '<h3>L’ordre tient-il quand la méthode change ?</h3><p>Chaque ligne change un choix et compare le nouvel ordre au principal : la corrélation de rang (1 = même ordre) et combien des '+K+' premiers restent dans les '+K+'.</p><div class="tscroll"><table><thead><tr><th>Changement</th><th class="num">Corrélation de rang</th><th class="num">Top '+K+' gardés</th></tr></thead><tbody>'+Object.entries(D.gap.sens).map(([k,v])=>trow(k,v)).join('')+Object.entries(D.gap.drop).map(([k,v])=>trow(k,v)).join('')+'</tbody></table></div><p class="hint">La limite de marche compte peu. Chaque composante compte : en omettre une garde environ la moitié à quatre cinquièmes des '+K+' premiers. Lisez l’indice avec ses composantes.</p>'+
-  '<h3>Où le plus d’habitants n’ont pas d’église à 15 minutes à pied</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#3b2a8c']],N0.format(Math.round(v[1]))+' sur '+N0.format(Math.round(v[0]))+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Habitants placés dans des carrés de 100 m, marchant 1 200 m par les rues et chemins. Une église absente de cette carte ne compte pas : ce sont des maxima. La plupart des habitants au-delà de 15 minutes à pied vivent aux franges vertes de la région : Uccle, Neder-Over-Heembeek et Haren, et les Woluwe.</p>'+
+  '<h3>Où le plus d’habitants n’ont pas d’église à 15 minutes à pied</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#1D426F']],N0.format(Math.round(v[1]))+' sur '+N0.format(Math.round(v[0]))+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Habitants placés dans des carrés de 100 m, marchant 1 200 m par les rues et chemins. Une église absente de cette carte ne compte pas : ce sont des maxima. La plupart des habitants au-delà de 15 minutes à pied vivent aux franges vertes de la région : Uccle, Neder-Over-Heembeek et Haren, et les Woluwe.</p>'+
   '<h3>Langues et communautés</h3>'+(LG.length?bars(LG.map(([l,n])=>[l,[[n,'#17192a']],String(n)]),LG[0][1]):'<p>Aucune.</p>')+'<p class="hint">D’après les langues des cultes dans le répertoire du CACPE, et quand le nom d’une église cite une langue ou une communauté. Les paroisses catholiques célèbrent la messe dans bien plus de langues (polonais, espagnol, portugais, italien, anglais et d’autres) que ce qui est montré, car la carte de l’archidiocèse ne les indique pas.</p>'}
 function about(){$('#aboutIn').innerHTML='<h2>Méthode et sources</h2><p>Cette carte s’adresse aux églises, paroisses, groupes missionnaires et chercheurs de Bruxelles qui veulent voir où se trouvent les communautés, qui vit autour d’elles et quels quartiers grandissent. Elle couvre la Région de Bruxelles-Capitale : '+NT.length+' quartiers du Monitoring des Quartiers dans '+D.boro.length+' communes, environ 1,26 million d’habitants. C’est un répertoire sourcé aux lacunes déclarées, pas un recensement des églises : envoyez vos corrections avec le bouton de chaque fiche d’église. Elle reprend la présentation et l’indice d’écart de présence d’églises de la carte de Londres de ChurchMaps, pour que les villes puissent être comparées. Version 1.0, 23 décembre 2026. <a href="'+OTHER+'">'+OTHERL+'</a> · <a href="'+OTHER2+'">'+OTHERL2+'</a></p>'+
   '<h3>Pourquoi la Région de Bruxelles-Capitale, et pourquoi trois langues ?</h3><p>La région est le territoire avec lequel travaillent le gouvernement bruxellois, son institut de statistique (IBSA/perspective.brussels) et les Églises : le vicariat catholique de Bruxelles et le district bruxellois des Églises protestantes et évangéliques suivent tous deux sa limite. Ses 145 quartiers du Monitoring des Quartiers sont les unités qu’utilisent les urbanistes bruxellois. La zone métropolitaine (environ 2,6 millions d’habitants, jusque dans le Brabant flamand et le Brabant wallon) a ses propres instances d’Église dans chaque région et pourrait faire l’objet d’une version ultérieure. La carte s’ouvre en anglais parce que Bruxelles accueille les institutions européennes, l’OTAN et une large population internationale, et que beaucoup de ses églises célèbrent en anglais. Le français et le néerlandais sont les deux langues officielles de la région : chacune a sa version.</p>'+

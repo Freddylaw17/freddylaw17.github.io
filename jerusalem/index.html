@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/jerusalem/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/jerusalem/"><link rel="alternate" hreflang="ar" href="https://churchmaps.org/jerusalem/ar/"><link rel="alternate" hreflang="he" href="https://churchmaps.org/jerusalem/he/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/jerusalem/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Jerusalem church map: 92 churches by census area | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of 92 Jerusalem churches, by census area">
@@ -677,9 +677,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}</style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -881,12 +881,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .inc-line input{width:18px;height:18px;margin:0}
 .inc-line a{margin-left:6px}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Jerusalem Churches and Jerusalem Data</h1><p>A free, open map of 92 churches with a public source in Jerusalem, each checked by hand: Greek Orthodox, Catholic, Armenian, Syriac, Coptic, Ethiopian, Russian, Melkite, Anglican, Lutheran, evangelical and Messianic churches, each marked as a local congregation, a holy site or pilgrimage church, or a monastery or convent chapel, with names in English, Arabic and Hebrew where known. It covers the Jerusalem municipal area as used by Israel's Central Bureau of Statistics for the 2022 census (200 census areas in 28 quarters, including East Jerusalem, whose status is disputed). Area colours show 2022 census residents, wages, households without a car, growth and walking access to churches.</p><p>It is a sourced directory with stated gaps, not a census: many small congregations are not listed. The interactive map needs JavaScript.</p><p>Also: <a href="/london/">London church map</a> · <a href="/cairo/">Cairo church map</a> · <a href="/jerusalem/ar/" lang="ar">العربية</a> · <a href="/jerusalem/he/" lang="he">עברית</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/jerusalem/facts/">Key facts</a> · <a href="/jerusalem/churches/">Full list of churches</a> · <a href="/jerusalem/data/jerusalem_census_areas.csv">jerusalem_census_areas.csv</a> · <a href="/jerusalem/data/jerusalem_churches.csv">jerusalem_churches.csv</a> · <a href="/jerusalem/data/jerusalem_churches.geojson">jerusalem_churches.geojson</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Skip to the map</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Jerusalem Churches and &lt;em&gt;Jerusalem Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Jerusalem <em>church map</em></h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Jerusalem Churches and &lt;em&gt;Jerusalem Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Jerusalem <em>church map</em></h1>
   <div class="byline">Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · a sourced directory with stated gaps · 23 December 2026<span class="pvx"> · Version 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="View">
@@ -1072,10 +1094,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==3)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Quarters: ':'Census areas: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText('Jerusalem Churches and Jerusalem Data',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Quarters: ':'Census areas: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText('Jerusalem Churches and Jerusalem Data',x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString()+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/jerusalem · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='jerusalem_church_map.png';a.click()},'image/png')}
@@ -1184,8 +1206,8 @@ function findings(){const ns=D.cong.filter(c=>c.ti=='s').length,no=D.cong.filter
   '<h3>By family</h3>'+bars(FM.map(([k,v])=>[k,[[v[0],v[1]]],v[0].toLocaleString()]),FM[0][1][0])+'<p class="hint">Each church was given its family and its denomination or network by hand, from its name, its OpenStreetMap tag and the church\u2019s own website or patriarchate. '+ni+' could not be placed. The Church of the Holy Sepulchre and the Chapel of the Ascension are shown as shared: several churches hold rights there under the historic Status Quo.</p>'+
   '<h3>What kind of church</h3>'+bars(KK.map(([k,v])=>[k,[[v,'#17192a']],String(v)]),KK[0][1])+'<p class="hint">Jerusalem is unusual: many of its churches are pilgrimage churches at holy sites or chapels of monasteries, convents and religious houses, served by clergy and religious orders from abroad, rather than parish churches with a local congregation. The type is shown on every card and in the downloads.</p>'+
   '<h3>The largest denominations and networks on the map</h3>'+bars(NW.map(([k,v])=>[k,[[v,'#17192a']],String(v)]),NW[0][1])+
-  '<h3>Churches on this map per 10,000 residents, by quarter</h3>'+bars(LG.map(([k,v])=>[k,[[v,'#3b2a8c']],v.toFixed(2)]),LG[0][1])+'<p class="hint">Quarters are the Central Bureau of Statistics\u2019 groups of census areas; their names here are those of their largest neighbourhoods. The Old City and the areas around it hold most churches. The ultra-Orthodox and secular Jewish neighbourhoods of the north and west and the Arab neighbourhoods of the north, east and south have few or none on this map. The new neighbourhoods built since 1967 have none.</p>'+
-  '<h3>Where most residents have no church on this map within a 15-minute walk</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#3b2a8c']],Math.round(v[1]).toLocaleString()+' of '+Math.round(v[0]).toLocaleString()+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Residents from the 2022 census; within each census area they are spread over WorldPop\u2019s 100 m cells. Walking reach is a straight line of 863 m, which is about 1,200 m on streets (see Method). With a 20-minute walk the share falls to '+Math.round(D.acc['1600'].beyond)+'%; with a 10-minute walk it rises to '+Math.round(D.acc['800'].beyond)+'%. Hills, valleys, walls and the separation barrier make many real walks longer.</p>'+
+  '<h3>Churches on this map per 10,000 residents, by quarter</h3>'+bars(LG.map(([k,v])=>[k,[[v,'#1D426F']],v.toFixed(2)]),LG[0][1])+'<p class="hint">Quarters are the Central Bureau of Statistics\u2019 groups of census areas; their names here are those of their largest neighbourhoods. The Old City and the areas around it hold most churches. The ultra-Orthodox and secular Jewish neighbourhoods of the north and west and the Arab neighbourhoods of the north, east and south have few or none on this map. The new neighbourhoods built since 1967 have none.</p>'+
+  '<h3>Where most residents have no church on this map within a 15-minute walk</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#1D426F']],Math.round(v[1]).toLocaleString()+' of '+Math.round(v[0]).toLocaleString()+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Residents from the 2022 census; within each census area they are spread over WorldPop\u2019s 100 m cells. Walking reach is a straight line of 863 m, which is about 1,200 m on streets (see Method). With a 20-minute walk the share falls to '+Math.round(D.acc['1600'].beyond)+'%; with a 10-minute walk it rises to '+Math.round(D.acc['800'].beyond)+'%. Hills, valleys, walls and the separation barrier make many real walks longer.</p>'+
   '<h3>Why there is no Church Presence Gap Index here</h3><p>On the London map and most other city maps, an index ranks areas where church presence is lowest relative to need. In Jerusalem almost every area far from a church is a Jewish or Muslim neighbourhood, so such a ranking would in effect rank other faith communities. This map is a directory for Jerusalem\u2019s churches and for those who serve them, so it shows distances and census figures but does not rank areas as gaps.</p>'}
 function about(){$('#aboutIn').innerHTML='<h2>Method and sources</h2><p>This map is for churches, church bodies, pilgrims, researchers and anyone who wants to see where Jerusalem\u2019s churches are and who lives around them. It is a sourced directory with stated gaps, not a census of churches: please send corrections with the button on any church card. It uses the same layout as the ChurchMaps London map. Version 1.0, 23 December 2026. There are Arabic and Hebrew versions at <a href="ar/" hreflang="ar" lang="ar">churchmaps.org/jerusalem/ar</a> and <a href="he/" hreflang="he" lang="he">churchmaps.org/jerusalem/he</a>.</p>'+
   '<h3>Which area, and why</h3><p>The map covers the area inside the Jerusalem municipal boundary as used by Israel\u2019s Central Bureau of Statistics (CBS) for the 2022 census: '+NT.length+' census areas in '+BORO.length+' statistical quarters, about 126 km\u00b2 and 1.0 million residents. This boundary includes East Jerusalem, whose status is disputed: Israel applies its law there, while most countries and the United Nations regard it as occupied territory. The map takes no position on this; it uses the CBS boundary only because it is the one unit with consistent census figures for the whole city. Places that are part of the Palestinian Jerusalem Governorate but lie outside this boundary, such as al-Eizariya (Bethany), Abu Dis, al-Ram and Bir Nabala, and nearby Bethlehem and Beit Jala, are not included, nor are their churches.</p>'+

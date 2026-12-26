@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/tunis/fr/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/tunis/"><link rel="alternate" hreflang="fr" href="https://churchmaps.org/tunis/fr/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/tunis/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Carte des églises de Tunis : églises ouvertes et 332 zones | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Carte des églises et des zones de Tunis">
@@ -677,9 +677,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}</style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -852,11 +852,33 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 }
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>
-<body>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --><body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Églises et données de Tunis</h1><p>Une carte libre et ouverte des 8 églises du Grand Tunis officiellement reconnues, publiques et ouvertes : la cathédrale catholique Saint-Vincent-de-Paul, Sainte-Jeanne-d’Arc, Saint-Augustin-et-Saint-Fidèle à La Goulette et la paroisse Saint-Cyprien à La Marsa, l’église anglicane Saint-Georges, l’Église réformée de Tunisie et les églises orthodoxes grecque et russe, chacune vérifiée à la main. Les couleurs montrent 332 zones (imadas) des gouvernorats de Tunis, de l’Ariana, de Ben Arous et de La Manouba (2 995 866 habitants, estimation WorldPop 2025) selon les habitants, la croissance, la richesse des ménages et la distance par la route à l’église la plus proche. Les anciennes églises affectées à d’autres usages et les réunions privées ne sont jamais montrées.</p><p>La carte interactive demande JavaScript. Données : <a href="/tunis/data/tunis_churches.csv">tunis_churches.csv</a> · <a href="/tunis/data/tunis_churches.geojson">tunis_churches.geojson</a> · <a href="/tunis/data/tunis_areas.csv">tunis_areas.csv</a></p><p>Voir aussi : <a href="/tunis/" hreflang="en" lang="en">English version</a> · <a href="/algiers/">Carte des églises d’Alger</a> · <a href="/cairo/">Carte des églises du Caire</a> · <a href="/london/">Carte des églises de Londres</a> · <a href="/">Accueil ChurchMaps</a>. Réalisé par Freddy Law.</p><p class="seo-links"><a href="/tunis/fr/facts/">Chiffres clés</a> · <a href="/tunis/fr/churches/">Liste complète des églises</a> · <a href="/tunis/data/tunis_areas.csv">tunis_areas.csv</a> · <a href="/tunis/data/tunis_churches.csv">tunis_churches.csv</a> · <a href="/tunis/data/tunis_churches.geojson">tunis_churches.geojson</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Aller à la carte</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Églises et &lt;em&gt;données de Tunis&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Carte des églises de Tunis</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Églises et &lt;em&gt;données de Tunis&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Carte des églises de Tunis</h1>
   <div class="byline">Réalisé par <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · un répertoire sourcé aux lacunes déclarées · 23 décembre 2026<span class="pvx"> · Version 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="Vue">
@@ -1043,10 +1065,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Délégations : ':'Zones : ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText('Églises et données de Tunis',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Délégations : ':'Zones : ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText('Églises et données de Tunis',x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Le plus bas : moins de '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' ou plus',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Plus foncé = plus élevé. '+(CHM.has(S.m)?'Les couleurs comptent les '+D.cong.length.toLocaleString()+' églises, pas seulement celles affichées.':'Les couleurs ne dépendent pas des filtres.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' sur ':'')+D.cong.length.toLocaleString()+' églises avec une source · ':'')+'churchmaps.org/dubai · data '+DATA_DATE+' · ODbL · exporté le '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='dubai_church_map.png';a.click()},'image/png')}
@@ -1153,7 +1175,7 @@ function findings(){const nb=D.cong.length,SU=D.summ;
   $('#findIn').innerHTML='<h2>Ce que montre le travail à ce jour</h2><p>Ces résultats portent sur les quelques églises officiellement ouvertes du Grand Tunis et sur les personnes qui vivent près ou loin d’elles. Ce n’est pas un décompte des chrétiens de Tunis. Chaque église montrée renvoie aux sources publiques citées sur sa fiche.</p>'+
   '<div class="tiles"><div class="tile"><b>'+nb+'</b><span>églises ouvertes avec une source publique : six dans le centre de Tunis, une à La Goulette et une à La Marsa</span></div><div class="tile"><b>'+mil(tp)+'</b><span>d’habitants dans le Grand Tunis en 2025 (estimation WorldPop)</span></div><div class="tile"><b>'+Math.round(SU.wmedian)+' km</b><span>par la route entre l’habitant médian et l’église la plus proche</span></div><div class="tile"><b>'+Math.round(SU.far10)+' %</b><span>des habitants vivent à plus de 10 km par la route d’une église</span></div><div class="tile"><b>'+Math.round(100-SU.walk)+' %</b><span>des habitants n’ont aucune église à moins de 15 minutes à pied</span></div></div>'+
   '<h3>Où sont les églises</h3><p>Six des '+nb+' églises se trouvent à moins de 2 km les unes des autres dans le centre de Tunis de l’époque coloniale, autour de l’avenue Habib-Bourguiba et de l’avenue Mohamed-V : la cathédrale catholique, Sainte-Jeanne-d’Arc, l’église anglicane Saint-Georges, le temple réformé et les églises orthodoxes grecque et russe. Les deux autres sont sur la côte au nord-est, à La Goulette et à La Marsa. Le Grand Tunis s’est depuis étendu loin vers l’ouest et le sud, dans les gouvernorats de Ben Arous et de La Manouba et dans l’extérieur de l’Ariana, où aucune église n’est ouverte. Par la route, l’habitant moyen du gouvernorat de Tunis vit à environ 6 km d’une église montrée, celui de l’Ariana à 11 km, de Ben Arous à 14 km et de La Manouba à 21 km.</p>'+
-  '<h3>À quelle distance d’une église vivent les habitants, par la route</h3>'+bars(band.map(([l,v])=>[l,[[v,'#3b2a8c']],(Math.round(v/1000)*1000).toLocaleString('fr-FR')+' ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
+  '<h3>À quelle distance d’une église vivent les habitants, par la route</h3>'+bars(band.map(([l,v])=>[l,[[v,'#1D426F']],(Math.round(v/1000)*1000).toLocaleString('fr-FR')+' ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
   '<p class="hint">Distance moyenne par la route dans chaque zone, pondérée par les habitants, depuis les carreaux WorldPop de 100 m le long du réseau routier OpenStreetMap (sens uniques respectés). Chaque zone est comptée en entier dans une seule tranche : les tranches sont donc approximatives. Comptés carreau par carreau, '+Math.round(SU.far5)+' % des habitants vivent à plus de 5 km par la route d’une église et '+Math.round(SU.far10)+' % à plus de 10 km.</p>'+
   '<h3>Écart de distance : les 20 zones les plus hautes</h3><p>À Londres, l’indice d’écart de présence d’églises a quatre parties : part de non-chrétiens, besoins, habitants par église à distance de marche, et croissance. La Tunisie ne publie aucun chiffre sur la religion et, avec '+nb+' églises, une mesure à pied est vide presque partout. Comme les cartes d’Alger, de Dubaï et de Doha, cette carte utilise deux parties de même poids, chacune classée de 0 à 100 parmi les '+D.gap.n+' zones habitées : <b>les habitants</b> et <b>la distance par la route à l’église la plus proche</b>. Un score élevé signifie beaucoup de personnes loin de toute église ouverte. L’étendue du rang montre le meilleur et le pire rang avec la méthode principale et quatre variantes.</p>'+
   '<div class="tscroll"><table><thead><tr><th>Rang</th><th>Zone</th><th>Délégation</th><th class="num">Habitants</th><th class="num">Km par la route</th><th class="num">Indice de richesse</th><th>Étendue du rang</th></tr></thead><tbody>'+top.map(n=>'<tr><td class="num">'+n.gr[0]+'</td><td>'+esc(n.n)+'</td><td>'+esc(n.b)+'</td><td class="num">'+fmt('pop',n.m.pop[0])+'</td><td class="num">'+km1(n.m.road[0])+'</td><td class="num">'+(n.m.men[0]==null?'–':n.m.men[0].toFixed(2).replace('.',','))+'</td><td>'+n.gr[1]+'\u2013'+n.gr[2]+'</td></tr>').join('')+'</tbody></table></div>'+

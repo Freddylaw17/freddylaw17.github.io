@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/sao-paulo/pt/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/sao-paulo/"><link rel="alternate" hreflang="pt" href="https://churchmaps.org/sao-paulo/pt/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/sao-paulo/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Mapa das igrejas de São Paulo: 21.284 igrejas por distrito | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Mapa de 21.284 igrejas em São Paulo, por distrito">
@@ -678,9 +678,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}
 </style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -874,12 +874,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 @media (max-width:860px){.mf-sum{font-size:13px;font-weight:500;padding:6px 12px;line-height:1.35}}
 .mf-areas button{border:1px solid var(--line,#ccc);background:var(--panel,#fff);border-radius:999px;padding:6px 10px;min-height:32px;font:inherit;cursor:pointer;color:var(--accent,#2a2a8a)}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Igrejas e dados de São Paulo</h1><p>Um mapa gratuito e aberto de 21.284 igrejas cristãs na cidade de São Paulo. 19.071 estão registradas como estabelecimentos religiosos no cadastro de endereços do Censo 2022 do IBGE (CNEFE), 243 vêm do OpenStreetMap e 2.030 do Overture Maps, nos 96 distritos e 32 subprefeituras. As cores das áreas mostram moradores, renda, moradores em favelas, crescimento desde 2010, acesso a pé às igrejas e um Índice de Lacuna de Presença de Igrejas.</p><p>É um cadastro com fontes e lacunas declaradas, não um censo de fiéis. O mapa interativo precisa de JavaScript. <a href="/sao-paulo/" hreflang="en" lang="en">English version</a></p><p>Veja também: <a href="/london/">Mapa das igrejas de Londres</a> · <a href="/">Página inicial do ChurchMaps</a>. Feito por Freddy Law.</p><p class="seo-links"><a href="/sao-paulo/pt/facts/">Números principais</a> · <a href="/sao-paulo/pt/churches/">Lista completa das igrejas</a> · <a href="/sao-paulo/data/sao_paulo_churches.csv">sao_paulo_churches.csv</a> · <a href="/sao-paulo/data/sao_paulo_churches.geojson">sao_paulo_churches.geojson</a> · <a href="/sao-paulo/data/sao_paulo_districts.csv">sao_paulo_districts.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Pular para o mapa</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Igrejas de São Paulo &lt;em&gt;e dados&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Versão 1.0&lt;/span&gt;&lt;/h1&gt;">Mapa das igrejas de São Paulo</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Igrejas de São Paulo &lt;em&gt;e dados&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Versão 1.0&lt;/span&gt;&lt;/h1&gt;">Mapa das igrejas de São Paulo</h1>
   <div class="byline">Feito por <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · cidade de São Paulo · um cadastro com fontes e lacunas declaradas · 23 de dezembro de 2026<span class="pvx"> · Versão 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="Visualização">
@@ -974,7 +996,7 @@ const RAMPS={cb:['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#b
 const MEAS={none:['Sem cor (mapa simples)'],
  gap:['Índice de Lacuna de Presença de Igrejas (0–100)','','Três partes, cada uma classificada de 0 a 100 entre os '+D.gap.n.toLocaleString(LOC)+' distritos, e depois a média: necessidade (menor renda média dos responsáveis pelo domicílio), moradores por igreja a 15 minutos a pé e crescimento da população 2010–2022. Mais alto = lacuna maior. O IBGE publica religião só para a cidade inteira, por isso não há parte “não cristãos”','Índice de Lacuna'],
  ppc:['Moradores por igreja a 15 minutos a pé','','Área de captação flutuante em dois passos na rede de caminhos do OpenStreetMap: 1.200 m a pé das casas às igrejas deste mapa. Em branco onde nenhum morador chega a uma igreja em 15 minutos','Igrejas e acesso'],
- beyond:['Moradores sem igreja a 15 minutos a pé, %','%','1.200 m a pé por ruas e caminhos do OpenStreetMap, das casas do cadastro de endereços do censo às igrejas deste mapa','Igrejas e acesso'],
+ beyond:['Moradores sem nenhuma igreja deste mapa a 15 minutos a pé, %','%','1.200 m a pé por ruas e caminhos do OpenStreetMap, das casas do cadastro de endereços do censo às igrejas deste mapa','Igrejas e acesso'],
  ch:['Igrejas deste mapa por 10.000 moradores','','Igrejas localizadas no distrito, moradores no Censo 2022. O cadastro do censo conta salões pequenos e igrejas grandes do mesmo modo','Igrejas e acesso'],
  pop:['Moradores (Censo 2022)','','IBGE, Censo 2022, resultados por distrito','Pessoas'],
  u15:['Menores de 15 anos','%','IBGE, Censo 2022, resultados por distrito','Pessoas'],o65:['60 anos ou mais','%','IBGE, Censo 2022, resultados por distrito','Pessoas'],
@@ -1069,10 +1091,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=ptR(dark,z),BB=map.getBounds().pad(.05);F.forEach(c=>{if(c.la==null||!BB.contains([c.la,c.lo]))return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Subprefeituras: ':'Distritos: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText(TITLE,x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Subprefeituras: ':'Distritos: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText(TITLE,x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Mais baixo: abaixo de '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' ou mais',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'As cores contam todas as '+D.cong.length.toLocaleString(LOC)+' igrejas, não só as mostradas.':'Os filtros não mudam as cores.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString(LOC)+' de ':'')+D.cong.length.toLocaleString(LOC)+' igrejas com fonte · ':'')+'churchmaps.org/sao-paulo · data '+DATA_DATE+' · ODbL · exportado em '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='sao_paulo_church_map.png';a.click()},'image/png')}
@@ -1145,7 +1167,7 @@ function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.ni==n.id).sort((a
   const gr=n.gr,NG=D.gap.n;
   $('#card').innerHTML='<button class="x" aria-label="Fechar">×</button><div class="tag">Distrito · Subprefeitura '+esc(n.b)+' · '+esc(n.r)+'</div><h2>'+esc(n.n)+'</h2>'+refLine(n)+
   (n.res?'<dl><dt>Moradores, Censo 2022</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n,['chg','u15','o65','etr','sa','pov','med'])+'</dl>'+
-   '<h3>Igrejas e acesso</h3><dl><dt>Igrejas neste mapa</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' por 10.000 moradores)</dd><dt>Moradores por igreja a 15 minutos a pé</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>Sem igreja a 15 minutos a pé</dt><dd>'+fmt('beyond',n.m.beyond[0])+' dos moradores</dd></dl>'+
+   '<h3>Igrejas e acesso</h3><dl><dt>Igrejas neste mapa</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' por 10.000 moradores)</dd><dt>Moradores por igreja a 15 minutos a pé</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>Sem nenhuma igreja deste mapa a 15 minutos a pé</dt><dd>'+fmt('beyond',n.m.beyond[0])+' dos moradores</dd></dl>'+
    (gr?'<h3>Índice de Lacuna de Presença de Igrejas</h3><dl><dt>Pontuação</dt><dd>'+N1.format(n.m.gap[0])+' de 100</dd><dt>Posição</dt><dd>'+gr[0].toLocaleString(LOC)+' de '+NG.toLocaleString(LOC)+' (1 = largest gap)</dd><dt>Faixa de posição</dt><dd>'+gr[1].toLocaleString(LOC)+'–'+gr[2].toLocaleString(LOC)+' em 90% de 1.000 ponderações aleatórias</dd><dt>Partes (0–100)</dt><dd>need '+gr[3][0]+' · moradores por igreja '+gr[3][1]+' · crescimento '+gr[3][2]+'</dd>'+(n.cc=='l'?'<dt>Leitura</dt><dd>No quinto mais alto em pelo menos 95% das ponderações</dd>':'')+'</dl>':'<p class="hint">Sem posição: menos de 1.000 moradores.</p>')+
    '<div class="acts"><button id="zoomnta">Aproximar desta área</button></div>'+
    '<h3>Neste mapa aqui: '+here.length.toLocaleString(LOC)+' ('+here.filter(o=>o.ti=='c').length.toLocaleString(LOC)+' no cadastro do censo, '+here.filter(o=>o.ti!='c').length+' só do OpenStreetMap ou Overture)</h3>'+(here.length>200?'<p class="hint">As 200 primeiras por nome. Use a aba Igrejas com esta subprefeitura, ou aproxime, para ver as demais.</p>':'')+(here.length?'<ul>'+here.slice(0,200).map(o=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+'</small></button></li>').join('')+'</ul>':'<p class="hint">Nada coletado aqui ainda. Isso não quer dizer que não haja igreja: muitas se reúnem em salões alugados, lojas e escritórios.</p>')+
@@ -1185,7 +1207,7 @@ function findings(){const nc=D.cong.filter(c=>c.ti=='c').length,no=D.cong.filter
   '<div class="tiles"><div class="tile"><b>'+D.cong.length.toLocaleString(LOC)+'</b><span>igrejas cristãs históricas, evangélicas e católicas com fonte pública ('+N1.format(1e4*D.cong.length/tp)+' por 10.000 moradores)</span></div><div class="tile"><b>'+nc.toLocaleString(LOC)+'</b><span>registradas como estabelecimentos religiosos no cadastro de endereços do Censo 2022 do IBGE (CNEFE)</span></div><div class="tile"><b>'+(no+nv).toLocaleString(LOC)+'</b><span>fora do cadastro do censo: '+no.toLocaleString(LOC)+' do OpenStreetMap e '+nv.toLocaleString(LOC)+' do Overture Maps</span></div><div class="tile"><b>'+N0.format(100*(D.cong.length-ni-nf)/D.cong.length)+'%</b><span>numa família de igrejas identificada; '+N0.format(100*nn/D.cong.length)+'% com denominação ou rede identificada</span></div><div class="tile"><b>'+N1.format(100*out/tp)+'%</b><span>dos moradores ('+N0.format(Math.round(out/1000))+' mil) não têm igreja deste mapa a 15 minutos a pé</span></div></div>'+
   '<h3>Por família</h3>'+bars(FM.map(([k,v])=>[k,[[v[0],v[2]],[v[1],'#c9ccd6']],v[0].toLocaleString(LOC)+' + '+v[1].toLocaleString(LOC)]),FM[0][1][0]+FM[0][1][1])+'<p class="hint">Cor: no cadastro do censo. Cinza-claro: só OpenStreetMap ou Overture Maps. A família vem da descrição do recenseador (por exemplo “Igreja Evangélica Assembleia de Deus”), ou do nome da igreja no OpenStreetMap ou no Overture Maps quando ele é mais específico. '+ni.toLocaleString(LOC)+' igrejas ('+N0.format(100*ni/D.cong.length)+'%) aparecem só como “igreja evangélica” ou “igreja” sem nome, e '+nf.toLocaleString(LOC)+' ('+N0.format(100*nf/D.cong.length)+'%) têm um nome que não pertence a nenhuma família que este mapa consiga identificar: a maioria são pequenas igrejas pentecostais independentes.</p>'+
   '<h3>As maiores denominações e redes identificadas</h3>'+bars(NW.map(([k,v])=>[k,[[v,'#17192a']],v.toLocaleString(LOC)]),NW[0][1])+'<p class="hint">Identificadas pelo nome ou pela descrição do censo. Os “ministérios” das Assembleias de Deus (Belém, Brás, Madureira, Perus e outros) são redes distintas. Uma igreja cujo nome não diz a rede não entra aqui, por isso cada número é um mínimo.</p>'+
-  '<h3>Igrejas por 10.000 moradores, por região</h3>'+bars(PA.map(([k,v])=>[k,[[1e4*v[1]/v[0],'#3b2a8c']],N1.format(1e4*v[1]/v[0])+' ('+N0.format(Math.round(v[1]))+' igrejas)']),Math.max(...PA.map(([k,v])=>1e4*v[1]/v[0])))+'<p class="hint">Regiões como usadas pela Prefeitura de São Paulo. O censo conta uma igreja onde quer que o recenseador a tenha visto em 2022, então uma igreja de porta de loja conta o mesmo que uma catedral.</p>'+
+  '<h3>Igrejas por 10.000 moradores, por região</h3>'+bars(PA.map(([k,v])=>[k,[[1e4*v[1]/v[0],'#1D426F']],N1.format(1e4*v[1]/v[0])+' ('+N0.format(Math.round(v[1]))+' igrejas)']),Math.max(...PA.map(([k,v])=>1e4*v[1]/v[0])))+'<p class="hint">Regiões como usadas pela Prefeitura de São Paulo. O censo conta uma igreja onde quer que o recenseador a tenha visto em 2022, então uma igreja de porta de loja conta o mesmo que uma catedral.</p>'+
   '<h3>Índice de Lacuna de Presença de Igrejas: os 20 distritos mais altos</h3><p>O índice segue o mapa de Londres do ChurchMaps, com uma mudança: o IBGE publica religião só para a cidade inteira, não por distrito, por isso a parte “não cristãos” fica de fora e restam três partes de peso igual: necessidade (menor renda média dos responsáveis pelo domicílio), moradores por igreja a 15 minutos a pé e crescimento 2010\u20132022.</p>'+
   '<div class="tscroll"><table><thead><tr><th>Posição</th><th>Distrito</th><th>Subprefeitura</th><th class="num">Moradores</th><th class="num">Pontuação</th><th>Faixa de posição</th><th>Partes: necessidade · moradores por igreja · crescimento</th></tr></thead><tbody>'+top.map(n=>'<tr><td class="num">'+n.gr[0]+'</td><td>'+esc(n.n)+'</td><td>'+esc(n.b)+'</td><td class="num">'+fmt('pop',n.m.pop[0])+'</td><td class="num">'+N1.format(n.m.gap[0])+'</td><td>'+n.gr[1]+'\u2013'+n.gr[2]+'</td><td>'+n.gr[3].join(' · ')+'</td></tr>').join('')+'</tbody></table></div>'+
   '<p><b>'+(rob.length?rob.length+' distrito'+(rob.length==1?' fica':'s ficam')+' no quinto mais alto em quase todas as ponderações.':'Nenhum distrito fica no quinto mais alto em quase todas as ponderações.')+'</b> A ordem depende do peso dado ao crescimento: veja os testes abaixo. <b>Os '+K+' primeiros (cerca de 15%) por subprefeitura:</b> '+DP.map(([k,v])=>esc(k)+' '+v).join(', ')+'.</p>'+

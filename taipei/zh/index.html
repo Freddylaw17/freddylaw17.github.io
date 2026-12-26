@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/taipei/zh/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/taipei/"><link rel="alternate" hreflang="zh-Hant" href="https://churchmaps.org/taipei/zh/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/taipei/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>雙北教會地圖：臺北市及新北市 1,219 間教會（按里） | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="臺北市及新北市 1,219 間教會地圖（按里）">
@@ -679,9 +679,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}
 </style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -883,12 +883,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .inc-line input{width:18px;height:18px;margin:0}
 .inc-line a{margin-left:6px}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>雙北教會與社區資料</h1><p>一份免費、開放的地圖，收錄臺北市及新北市 1,219 間有公開來源的教會。其中 1,138 間列於華人教會名錄、GCatholic 天主教台北總教區名單或市府教會登記，82 間僅來自 OpenStreetMap，涵蓋 41 個行政區的 1,495 個里。區域顏色顯示居民、所得、人口成長、步行到教會的可及性，以及教會分布缺口指數。</p><p>這是一份註明來源與缺漏的名錄，不是普查。互動地圖需要 JavaScript。<a href="/taipei/" hreflang="en" lang="en">English version</a></p><p>另見：<a href="/london/">倫敦教會地圖</a> · <a href="/">ChurchMaps 首頁</a>。製作：Freddy Law。</p><p class="seo-links"><a href="/taipei/zh/facts/">重點數據</a> · <a href="/taipei/zh/churches/">完整教會名單</a> · <a href="/taipei/data/taipei_churches.csv">taipei_churches.csv</a> · <a href="/taipei/data/taipei_churches.geojson">taipei_churches.geojson</a> · <a href="/taipei/data/taipei_villages.csv">taipei_villages.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">跳至地圖</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;雙北教會&lt;em&gt;與社區資料&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;版本 1.0&lt;/span&gt;&lt;/h1&gt;">雙北教會地圖</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;雙北教會&lt;em&gt;與社區資料&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;版本 1.0&lt;/span&gt;&lt;/h1&gt;">雙北教會地圖</h1>
   <div class="byline">製作：<a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · 臺北市及新北市 · 註明來源與缺漏的名錄 · 2026 年 12 月 23 日<span class="pvx"> · 版本 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="檢視">
@@ -983,7 +1005,7 @@ const RAMPS={cb:['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#b
 const MEAS={none:['不上色（簡潔地圖）'],
  gap:['教會分布缺口指數（0–100）','','三個部分，各在 '+D.gap.n.toLocaleString(LOC)+' 個居民 1,000 人以上的里之間排名為 0–100，再取平均：需要（所得中位數低）、步行約 15 分鐘內每間教會的居民數、人口成長。越高 = 缺口越大。台灣沒有按地區公布宗教數據，因此沒有「非基督徒」部分。點選里可看排名範圍','教會分布缺口指數'],
  ppc:['步行約 15 分鐘內每間教會的居民數','','兩步移動搜尋法：住處到本地圖教會的直線距離 900 公尺（步行約 1,200 公尺）。沒有居民在此距離內有教會時留空','教會與可及性'],
- beyond:['步行約 15 分鐘內沒有教會的居民（%）','%','直線 900 公尺（步行約 1,200 公尺），從分布在各里住宅用地上的居民到本地圖上的教會','教會與可及性'],
+ beyond:['步行約 15 分鐘內沒有本地圖所載教會的居民（%）','%','直線 900 公尺（步行約 1,200 公尺），從分布在各里住宅用地上的居民到本地圖上的教會','教會與可及性'],
  ch:['每萬名居民的教會數（本地圖）','','位於該里的教會；居民數為 2026 年 11 月。名單並不完整，請配合步行指標一起閱讀','教會與可及性'],
  pop:['居民人數（2026 年 11 月）','','內政部戶政司，村里戶籍人口，2026 年 11 月','人口'],
  u15:['未滿 15 歲','%','村里戶數、單一年齡人口，2026 年 11 月','人口'],o65:['65 歲以上','%','村里戶數、單一年齡人口，2026 年 11 月','人口'],
@@ -993,7 +1015,7 @@ const MEAS={none:['不上色（簡潔地圖）'],
  chg:['居民人數，每年平均變化','%','2020 年 12 月至 2026 年 11 月，戶籍人口。每年平均變化（複合計算）','成長']};
 const PCT=new Set(['beyond','u15','o65','chg']),SURVEY=new Set();const N1=new Intl.NumberFormat(LOC,{minimumFractionDigits:1,maximumFractionDigits:1}),N0=new Intl.NumberFormat(LOC,{maximumFractionDigits:0}),N2=new Intl.NumberFormat(LOC,{minimumFractionDigits:2,maximumFractionDigits:2});
 const S={view:'map',tier:'',den:'',bor:'',lang:'',prec:'',q:'',sort:'n',m:'gap',m2:'',cc:false,sch:'cb',unit:'nta',pts:'auto',dot:'auto',force:false,cls:null,sel:null,limit:60};
-const fmt=(k,v)=>v==null?(k=='ppc'?'步行 15 分鐘內沒有教會':'無數據'):(k=='med'||k=='q1')?'NT$'+N0.format(Math.round(v/1000)*1000):k=='pop'?N0.format(Math.round(v)):k=='ppc'?(v>=50000?'50,000 或以上':N0.format(Math.round(v))):k=='chg'?(v>0?'+':'')+N1.format(v)+'%':PCT.has(k)?N1.format(v)+'%':N1.format(v);
+const fmt=(k,v)=>v==null?(k=='ppc'?'步行 15 分鐘內沒有本地圖所載教會':'無數據'):(k=='med'||k=='q1')?'NT$'+N0.format(Math.round(v/1000)*1000):k=='pop'?N0.format(Math.round(v)):k=='ppc'?(v>=50000?'50,000 或以上':N0.format(Math.round(v))):k=='chg'?(v>0?'+':'')+N1.format(v)+'%':PCT.has(k)?N1.format(v)+'%':N1.format(v);
 const NT=D.nta.features.map(f=>f.properties);const ntaByName=Object.fromEntries(NT.map(n=>[n.n,n]));
 
 D.cong.forEach(c=>{c.L=c.lt||[]});
@@ -1072,10 +1094,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'行政區：':'里：')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText(TITLE,x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'行政區：':'里：')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText(TITLE,x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('最低：低於 '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' 或以上',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('顏色越深 = 數值越高。'+(CHM.has(S.m)?'顏色計算全部 '+D.cong.length.toLocaleString(LOC)+' 間教會，不只顯示的部分。':'顏色不受篩選影響。'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString(LOC)+' / ':'')+D.cong.length.toLocaleString(LOC)+' 間有來源的教會 · ':'')+'churchmaps.org/taipei · data '+DATA_DATE+' · ODbL · 匯出於 '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='taipei_church_map.png';a.click()},'image/png')}
@@ -1143,7 +1165,7 @@ function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.ni==n.id);
   const gr=n.gr,NG=D.gap.n;
   $('#card').innerHTML='<button class="x" aria-label="關閉">×</button><div class="tag">里 · '+esc(n.b)+' · '+esc(n.r)+'</div><h2>'+esc(n.n)+'</h2>'+refLine(n)+
   (n.res?'<dl><dt>居民人數，2026 年 11 月</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n,['chg','u15','o65','hhs','med','q1'])+'</dl>'+
-   '<h3>教會與可及性</h3><dl><dt>本地圖上的教會</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' 每萬名居民）</dd><dt>步行 15 分鐘內每間教會的居民數</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>步行約 15 分鐘內沒有教會</dt><dd>'+fmt('beyond',n.m.beyond[0])+' 的居民</dd></dl>'+
+   '<h3>教會與可及性</h3><dl><dt>本地圖上的教會</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' 每萬名居民）</dd><dt>步行 15 分鐘內每間教會的居民數</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>步行約 15 分鐘內沒有本地圖所載教會</dt><dd>'+fmt('beyond',n.m.beyond[0])+' 的居民</dd></dl>'+
    (gr?'<h3>教會分布缺口指數</h3><dl><dt>分數</dt><dd>'+N1.format(n.m.gap[0])+' / 100</dd><dt>排名</dt><dd>'+gr[0].toLocaleString(LOC)+' / '+NG.toLocaleString(LOC)+'（1 = 缺口最大）</dd><dt>排名範圍</dt><dd>'+gr[1].toLocaleString(LOC)+'–'+gr[2].toLocaleString(LOC)+'（1,000 次隨機權重中的 90%）</dd><dt>各部分（0–100）</dt><dd>需要 '+gr[3][0]+' · 每間教會居民數 '+gr[3][1]+' · 成長 '+gr[3][2]+'</dd>'+(n.cc=='l'?'<dt>解讀</dt><dd>至少 95% 的權重下位於最高五分之一</dd>':'')+'</dl>':'<p class="hint">未排名：居民少於 1,000 人。</p>')+
    '<div class="acts"><button id="zoomnta">放大到此區域</button></div>'+
    '<h3>本地圖在此：'+here.length+' ('+here.filter(o=>o.ti=='d').length+' 間列於名錄、'+here.filter(o=>o.ti=='s').length+' 僅 OpenStreetMap）</h3>'+(here.length?'<ul>'+here.map(o=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+'</small></button></li>').join('')+'</ul>':'<p class="hint">這裡尚未收錄任何教會。這不代表沒有教會：許多教會在租用的店面、辦公室或大樓樓層聚會。</p>')+
@@ -1186,7 +1208,7 @@ function findings(){const nd=D.cong.filter(c=>c.ti=='d').length,ns=D.cong.length
    [['臺北市',601],['新北市',578]].map(([k,cc])=>'<tr><td>'+k+'</td><td class="num">'+N0.format(popC[k])+'</td><td class="num">'+byC[k][0]+'</td><td class="num">'+byC[k][1]+'</td><td class="num">'+N2.format(1e4*(byC[k][0]+byC[k][1])/popC[k])+'</td><td class="num">'+cc+'</td></tr>').join('')+'</tbody></table></div>'+
   '<p class="hint">中華基督教福音協進會（CCEA）2024 年的台灣基督教會普查，臺北市有 601 間堂會、新北市有 578 間。普查數字包括本地圖不收錄的召會（李常受）聚會所（臺北 99 間、新北 50 間），而且同樣以華人教會名錄為起點。扣除召會後，普查約有臺北 500 間、新北 530 間。本地圖在臺北較多，因為加入了 OpenStreetMap 及登記資料，並保留了普查可能併入母會計算的福音中心。新北市每位居民所對應的教會比臺北市少。</p>'+
   '<h3>按宗派</h3>'+bars(FM.map(([k,v])=>[k,[[v[0],v[2]],[v[1],'#c9ccd6']],v[0]+' + '+v[1]]),FM[0][1][0]+FM[0][1][1])+'<p class="hint">彩色：列於名錄、天主教名單或登記。淺灰：僅 OpenStreetMap。台灣大多數教會的名稱已標明宗派（例如台灣基督長老教會、浸信會、靈糧堂），因此宗派由名稱判讀，再與 2024 年普查的宗派名單核對。獨立教會在台灣很常見：全國普查本身也把 4,509 間堂會中的 792 間（18%）列為獨立或無法分類。</p>'+
-  '<h3>最大的宗派及教會網絡</h3>'+bars(NW.map(([k,n])=>[k,[[n,'#3b2a8c']],String(n)]),NW[0][1])+
+  '<h3>最大的宗派及教會網絡</h3>'+bars(NW.map(([k,n])=>[k,[[n,'#1D426F']],String(n)]),NW[0][1])+
   '<h3>未收錄：主流基督教以外的團體</h3><p>來源中有 '+nlo+' 個聚會地點沒有放在地圖上：'+LO.map(([k,v])=>esc(LOZ[k]||k)+' '+v).join('、')+'。其中以召會在雙北最多。基督復臨安息日會則保留。</p>'+
   '<h3>教會分布缺口指數：最高的 20 個里</h3><p>指數沿用 ChurchMaps 倫敦地圖的做法，三個部分權重相同：需要（家戶所得中位數低）、步行約 15 分鐘內每間教會的居民數，以及 2020–2026 年的人口成長。台灣沒有按地區公布的宗教數據，因此不採用倫敦版的「非基督徒」部分。</p>'+
   '<div class="tscroll"><table><thead><tr><th>排名</th><th>里</th><th>行政區</th><th class="num">居民</th><th class="num">分數</th><th>排名範圍</th><th>各部分：需要 · 每間教會居民數 · 成長</th></tr></thead><tbody>'+top.map(n=>'<tr><td class="num">'+n.gr[0]+'</td><td>'+esc(n.n)+'</td><td>'+esc(n.b)+'</td><td class="num">'+fmt('pop',n.m.pop[0])+'</td><td class="num">'+N1.format(n.m.gap[0])+'</td><td>'+n.gr[1]+'–'+n.gr[2]+'</td><td>'+n.gr[3].join(' · ')+'</td></tr>').join('')+'</tbody></table></div>'+
@@ -1194,7 +1216,7 @@ function findings(){const nd=D.cong.filter(c=>c.ti=='d').length,ns=D.cong.length
   '<p><b>最高的 '+K+' 個里（約 15%），按行政區：</b>'+DP.map(([k,v])=>esc(k)+' '+v).join('、')+'。</p>'+
   '<p class="hint">排名最高的里都在新北市：北海岸及淡水河口（三芝、淡水、八里、金山）、五股、三重、蘆洲、新莊、土城和樹林，這些地方所得較低、成長較快、教會較少。臺北市中心步行範圍內的教會很多。排名高代表值得關注，不代表沒有教會服事該里：許多教會在店面大樓的樓上聚會，也有些教會不在任何名單上。</p>'+
   '<h3>改變方法時，排序是否穩定？</h3><p>每一列只改變一項設定，再與主要排序比較：等級相關（1 = 排序相同），以及主要排序前 '+K+' 名中有多少仍在前 '+K+' 名。</p><div class="tscroll"><table><thead><tr><th>改變</th><th class="num">等級相關</th><th class="num">前 '+K+' 名保留</th></tr></thead><tbody>'+Object.entries(D.gap.sens).map(([k,v])=>trow(k,v)).join('')+Object.entries(D.gap.drop).map(([k,v])=>trow(k,v)).join('')+'</tbody></table></div><p class="hint">步行上限幾乎沒有影響。拿掉任何一個部分，前 '+K+' 名約保留一半多一點。請配合各部分一起閱讀指數。</p>'+
-  '<h3>步行約 15 分鐘內沒有教會的居民在哪裡</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#3b2a8c']],N0.format(Math.round(v[1]))+' / '+N0.format(Math.round(v[0]))+'（'+Math.round(100*v[1]/v[0])+'%）']),PA[0][1][1])+'<p class="hint">'+N1.format(100*(1-out/tp))+'% 的居民步行約 1,200 公尺內有本地圖上的教會。沒有的居民多住在新北市的山坡社區及山區、沿海行政區（新店、汐止、八里、五股、淡水、樹林、瑞芳），以及士林、北投的山坡。距離以直線計算（見「方法」），不在本地圖上的教會也不計入，所以這些數字只是粗略的上限。</p>'+
+  '<h3>步行約 15 分鐘內沒有本地圖所載教會的居民在哪裡</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#1D426F']],N0.format(Math.round(v[1]))+' / '+N0.format(Math.round(v[0]))+'（'+Math.round(100*v[1]/v[0])+'%）']),PA[0][1][1])+'<p class="hint">'+N1.format(100*(1-out/tp))+'% 的居民步行約 1,200 公尺內有本地圖上的教會。沒有的居民多住在新北市的山坡社區及山區、沿海行政區（新店、汐止、八里、五股、淡水、樹林、瑞芳），以及士林、北投的山坡。距離以直線計算（見「方法」），不在本地圖上的教會也不計入，所以這些數字只是粗略的上限。</p>'+
   '<h3>語言及群體</h3>'+(LG.length?bars(LG.map(([l,n])=>[l,[[n,'#17192a']],String(n)]),LG[0][1]):'<p>無。</p>')+'<p class="hint">只計算教會名稱標明語言或群體，或所屬長老教會中會為原住民中會的教會。大多數教會以華語聚會；許多長老教會也使用台語，但名稱不會標明。</p>'}
 function about(){$('#aboutIn').innerHTML='<h2>方法與來源</h2><p>這份地圖是給雙北的教會、宣教團體和研究者使用，讓大家看見教會在哪裡、周圍住著誰，以及哪些里正在成長。範圍涵蓋臺北市及新北市：'+D.boro.length+' 個行政區、'+NT.length.toLocaleString(LOC)+' 個里，約 640 萬人。這是一份註明來源與缺漏的名錄，不是教會普查：如有錯漏，請用每張教會卡片上的按鈕回報。地圖採用與 ChurchMaps 倫敦地圖相同的版面及教會分布缺口指數，方便城市之間比較。版本 1.0，2026 年 12 月 23 日。<a href="'+OTHER+'">'+OTHERL+'</a></p>'+
   '<h3>為甚麼把臺北和新北放在一起？為甚麼有英文和中文？</h3><p>臺北市（250 萬人）四面都被新北市（400 萬人）包圍。兩市是同一片市區，共用捷運，很多人住在一市、在另一市工作或聚會；天主教台北總教區和多數基督新教中會都同時涵蓋兩市。只畫臺北市，等於從大家實際生活的城市中間切開。同屬都會區的基隆市日後可以加入。地圖和所有 ChurchMaps 城市一樣先以英文開啟，方便宣教機構和國際教會使用；繁體中文版給最常使用的本地教會。兩個版本的教會名稱都保留中文，因為那是門口招牌上的名字。</p>'+

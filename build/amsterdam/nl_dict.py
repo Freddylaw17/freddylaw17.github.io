@@ -65,7 +65,7 @@ NL={
 'Residents per church within a 15-minute walk':'Inwoners per kerk binnen 15 minuten lopen',
 'Two-step floating catchment on the OpenStreetMap path network: 1,200 m on foot from homes to churches on this map. Blank where no resident can reach any church in 15 minutes':'Tweestaps-bereikbaarheidsmethode (2SFCA) over het padennetwerk van OpenStreetMap: 1.200 m lopen van woningen naar kerken op deze kaart. Leeg waar geen inwoner binnen 15 minuten een kerk kan bereiken',
 'Churches and access':'Kerken en bereikbaarheid',
-'Residents with no listed church within a 15-minute walk, %':'Inwoners zonder kerk binnen 15 minuten lopen, %',
+'Residents with no listed church within a 15-minute walk, %':'Inwoners zonder kerk van deze kaart binnen 15 minuten lopen, %',
 '1,200 m on foot along OpenStreetMap streets and paths, from residents in CBS 100 m squares, to churches on this map':'1.200 m lopen over straten en paden van OpenStreetMap, van inwoners in CBS-vierkanten van 100 m naar kerken op deze kaart',
 'Churches on this map per 10,000 residents':'Kerken op deze kaart per 10.000 inwoners',
 'Churches placed in the district, residents on 1 January 2024. The list is incomplete: read it with the walk measures':'Kerken die in de wijk geplaatst zijn, inwoners op 1 januari 2024. De lijst is onvolledig: lees dit samen met de loopmaten',

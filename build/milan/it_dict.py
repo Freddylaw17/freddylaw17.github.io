@@ -33,7 +33,7 @@ IT={
 "Three parts, each ranked 0–100 across the ":"Tre componenti, ciascuna in scala 0–100 tra i ","Church Presence Gap Index":"Indice di divario di presenza delle chiese",
 "Residents per church within a 15-minute walk":"Residenti per chiesa entro 15 minuti a piedi",
 "Two-step floating catchment on the OpenStreetMap path network: 1,200 m on foot from homes to churches on this map. Blank where no resident can reach any church in 15 minutes":"Bacino mobile a due fasi sulla rete pedonale di OpenStreetMap: 1.200 m a piedi dalle abitazioni alle chiese della mappa. Vuoto dove nessun residente raggiunge una chiesa in 15 minuti",
-"Churches and access":"Chiese e accesso","Residents with no listed church within a 15-minute walk, %":"Residenti senza una chiesa entro 15 minuti a piedi, %",
+"Churches and access":"Chiese e accesso","Residents with no listed church within a 15-minute walk, %":"Residenti senza alcuna chiesa di questa mappa entro 15 minuti a piedi, %",
 "Churches on this map per 10,000 residents":"Chiese della mappa ogni 10.000 residenti","People":"Popolazione","Aged under 15":"Con meno di 15 anni",
 "Aged 65 or over":"Con 65 anni o più","Need":"Bisogno","Residents, average change per year":"Residenti, variazione media annua","Growth":"Crescita",
 "no listed church within a 15-minute walk":"nessuna chiesa entro 15 minuti a piedi","no figure":"nessun dato","50,000 or more":"50.000 o più",

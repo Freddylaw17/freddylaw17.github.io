@@ -9,7 +9,7 @@ T={
 19:(None,'příliš nejisté'),20:(None,'zde'),21:('in the middle area of Prague','v prostředním území Prahy'),22:(None,'Zdroj'),
 23:('Area (cadastral area)','Území (katastrální území)'),24:('Residents (31 December 2024, estimate)','Obyvatelé (31. 12. 2024, odhad)'),
 25:(None,'Kostely a dostupnost'),26:(None,'Kostely na této mapě'),27:(None,'na 10 000 obyvatel'),
-28:(None,'Obyvatel na kostel do 15 minut chůze'),29:(None,'Bez kostela do 15 minut chůze'),30:(None,'obyvatel'),
+28:(None,'Obyvatel na kostel do 15 minut chůze'),29:(None,'Bez kostela z této mapy do 15 minut chůze'),30:(None,'obyvatel'),
 31:(None,'Průměrná cesta k nejbližšímu kostelu'),32:(None,'Index mezer v přítomnosti církve'),33:(None,'Skóre'),34:(None,'ze'),
 35:(None,'Pořadí'),36:(None,'z'),37:(None,'největší mezera'),38:(None,'Rozpětí pořadí'),39:(None,'v 90 % z 1 000 náhodných vah'),
 40:(None,'Části (0–100)'),41:(None,'obyvatel na kostel'),42:(None,'růst'),43:(None,'Jak číst'),

@@ -11,7 +11,7 @@ M={
 23:('District','Kerület'),24:(None,'Városrész'),
 25:('Residents (1 January 2026, estimate)','Lakosok (2026. január 1., becslés)'),
 26:(None,'Templomok és elérhetőség'),27:(None,'Templomok a térképen'),28:(None,'tízezer lakosra'),
-29:(None,'Lakos templomonként 15 perces sétán belül'),30:(None,'Nincs templom 15 perces sétán belül'),31:(None,'a lakosok közül'),
+29:(None,'Lakos templomonként 15 perces sétán belül'),30:(None,'Nincs a térképen szereplő templom 15 perces sétán belül'),31:(None,'a lakosok közül'),
 32:(None,'Átlagos gyaloglás a legközelebbi templomig'),33:(None,'Egyházi jelenlét hiányindexe'),34:(None,'Pontszám'),35:(None,'/'),36:(None,'Helyezés'),37:(None,'/'),
 38:(None,'legnagyobb hiány'),39:(None,'Helyezési sáv'),40:(None,'1000 véletlen súlyozás 90%-ában'),41:(None,'Részek (0–100)'),42:(None,'lakos templomonként'),43:(None,'növekedés'),
 44:(None,'Értelmezés'),45:(None,'A súlyozások legalább 95%-ában a felső ötödben'),46:(None,'Nincs rangsorolva: 1000-nél kevesebb lakos.'),47:(None,'Nagyítás erre a területre'),

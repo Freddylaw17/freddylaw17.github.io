@@ -211,7 +211,7 @@ NTA['ko']=r"""function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.nt=
   const gr=n.gr,NG=D.gap.n;
   $('#card').innerHTML='<button class="x" aria-label="닫기">×</button><div class="tag">행정동 · '+esc(n.b)+'</div><h2>'+esc(n.n)+'</h2>'+refLine(n)+
   (n.res?'<dl><dt>주민 수, 2026년 9월</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n,['chg','chr','prot','cath','norel','guchr','u15','o65','fgn','basic','alone','one','apt','villa','det'])+'</dl>'+
-   '<h3>교회와 접근성</h3><dl><dt>이 지도의 교회</dt><dd>'+here.length+'곳 (주민 1만 명당 '+fmt('ch',n.m.ch[0])+')</dd><dt>걸어서 15분 안 교회 1곳당 주민 수</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>걸어서 15분 안에 교회가 없는 주민</dt><dd>'+fmt('beyond',n.m.beyond[0])+'</dd></dl>'+
+   '<h3>교회와 접근성</h3><dl><dt>이 지도의 교회</dt><dd>'+here.length+'곳 (주민 1만 명당 '+fmt('ch',n.m.ch[0])+')</dd><dt>걸어서 15분 안 교회 1곳당 주민 수</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>걸어서 15분 안에 이 지도의 교회가 없는 주민</dt><dd>'+fmt('beyond',n.m.beyond[0])+'</dd></dl>'+
    (gr?'<h3>교회 공백 지수</h3><dl><dt>점수</dt><dd>100점 중 '+n.m.gap[0].toFixed(1)+'</dd><dt>순위</dt><dd>'+NG+'곳 중 '+gr[0]+'위 (1 = 공백이 가장 큼)</dd><dt>순위 범위</dt><dd>무작위 가중치 1,000번 중 90%에서 '+gr[1]+'–'+gr[2]+'위</dd><dt>요소 (0–100)</dt><dd>비기독교인 '+gr[3][0]+' · 필요 '+gr[3][1]+' · 교회 1곳당 주민 '+gr[3][2]+' · 성장 '+gr[3][3]+'</dd>'+(n.cc=='l'?'<dt>읽기</dt><dd>가중치의 95% 이상에서 상위 5분의 1</dd>':'')+'</dl>':'<p class="hint">순위 없음: 주민 1,000명 미만.</p>')+
    '<div class="acts"><button id="zoomnta">이 행정동 확대</button></div>'+
    '<h3>이 지도에서 여기 있는 교회: '+here.length+'곳 (주소록 '+here.filter(o=>o.ti=='d').length+', 오픈스트리트맵만 '+here.filter(o=>o.ti=='s').length+')</h3>'+(here.length?'<ul>'+here.map(o=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+'</small></button></li>').join('')+'</ul>':'<p class="hint">아직 수집된 교회가 없습니다. 교회가 없다는 뜻은 아닙니다.</p>')+

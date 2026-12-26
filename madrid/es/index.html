@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/madrid/es/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/madrid/"><link rel="alternate" hreflang="es" href="https://churchmaps.org/madrid/es/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/madrid/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Mapa de iglesias de Madrid: 858 iglesias por barrio | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Mapa de 858 iglesias en Madrid, por barrio">
@@ -679,9 +679,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}
 </style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -883,12 +883,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .inc-line input{width:18px;height:18px;margin:0}
 .inc-line a{margin-left:6px}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Iglesias y datos de Madrid</h1><p>Un mapa libre y abierto de 858 iglesias con una fuente pública en la ciudad de Madrid. 334 son parroquias católicas del directorio del Arzobispado de Madrid, 373 son iglesias protestantes, anglicanas y ortodoxas inscritas en el Registro de Entidades Religiosas del Ministerio de Justicia y 151 proceden solo de OpenStreetMap, en 131 barrios de 21 distritos. Los colores muestran residentes, pobreza de renta, crecimiento, acceso a pie a las iglesias y un Índice de Brecha de Presencia de Iglesias.</p><p>Es un directorio con fuentes y lagunas declaradas, no un censo. El mapa interactivo necesita JavaScript. <a href="/madrid/" hreflang="en" lang="en">English version</a></p><p>También: <a href="/london/">Mapa de iglesias de Londres</a> · <a href="/">Inicio de ChurchMaps</a>. Hecho por Freddy Law.</p><p class="seo-links"><a href="/madrid/es/facts/">Cifras clave</a> · <a href="/madrid/es/churches/">Lista completa de iglesias</a> · <a href="/madrid/data/madrid_churches.csv">madrid_churches.csv</a> · <a href="/madrid/data/madrid_churches.geojson">madrid_churches.geojson</a> · <a href="/madrid/data/madrid_neighbourhoods.csv">madrid_neighbourhoods.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Saltar al mapa</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Iglesias &lt;em&gt;y datos de Madrid&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Versión 1.0&lt;/span&gt;&lt;/h1&gt;">Mapa de iglesias de Madrid</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Iglesias &lt;em&gt;y datos de Madrid&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Versión 1.0&lt;/span&gt;&lt;/h1&gt;">Mapa de iglesias de Madrid</h1>
   <div class="byline">Hecho por <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · Ciudad de Madrid · un directorio con fuentes y lagunas declaradas · 23 de diciembre de 2026<span class="pvx"> · Versión 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="Vista">
@@ -983,7 +1005,7 @@ const RAMPS={cb:['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#b
 const MEAS={none:['Sin color (mapa simple)'],
  gap:['Índice de Brecha de Presencia de Iglesias (0–100)','','Tres partes, cada una clasificada de 0 a 100 entre los '+D.gap.n.toLocaleString(LOC)+' barrios con 1.000 residentes o más, y luego promediadas: necesidad (residentes por debajo del 60% de la renta mediana nacional), residentes por iglesia a 15 minutos a pie y crecimiento de la población. Más alto = mayor brecha. El censo español no publica datos de religión, así que no hay parte «no cristianos». Toque un barrio para ver su intervalo de puestos','Índice de Brecha de Presencia de Iglesias'],
  ppc:['Residentes por iglesia a 15 minutos a pie','','Área de captación flotante en dos pasos sobre la red de calles de OpenStreetMap: 1.200 m a pie desde las viviendas hasta las iglesias del mapa. En blanco donde ningún residente llega a una iglesia en 15 minutos','Iglesias y acceso'],
- beyond:['Residentes sin iglesia a 15 minutos a pie, %','%','1.200 m a pie por las calles y caminos de OpenStreetMap, desde los residentes situados en los portales de su sección censal hasta las iglesias del mapa','Iglesias y acceso'],
+ beyond:['Residentes sin ninguna iglesia de este mapa a 15 minutos a pie, %','%','1.200 m a pie por las calles y caminos de OpenStreetMap, desde los residentes situados en los portales de su sección censal hasta las iglesias del mapa','Iglesias y acceso'],
  ch:['Iglesias del mapa por cada 10.000 residentes','','Iglesias situadas en el barrio, residentes a 1 de enero de 2026. La lista está incompleta: léala junto con los indicadores a pie','Iglesias y acceso'],
  pop:['Residentes (1 de enero de 2026)','','Ayuntamiento de Madrid, Panel de indicadores de distritos y barrios 2026 (Padrón municipal)','Población'],
  u15:['Menores de 15 años','%','Panel de indicadores del Ayuntamiento de Madrid 2026 (1 de enero de 2026)','Población'],o65:['De 65 años o más','%','Panel de indicadores del Ayuntamiento de Madrid 2026 (1 de enero de 2026)','Población'],
@@ -994,7 +1016,7 @@ const MEAS={none:['Sin color (mapa simple)'],
  chg:['Residentes, variación media anual','%','Del 1 de enero de 2020 al 1 de enero de 2026, Padrón municipal del Ayuntamiento de Madrid. Variación media anual compuesta','Crecimiento']};
 const PCT=new Set(['beyond','u15','o65','etr','sa','pov','chg']),SURVEY=new Set();const N1=new Intl.NumberFormat(LOC,{minimumFractionDigits:1,maximumFractionDigits:1}),N0=new Intl.NumberFormat(LOC,{maximumFractionDigits:0});
 const S={view:'map',tier:'',den:'',bor:'',lang:'',prec:'',q:'',sort:'n',m:'gap',m2:'',cc:false,sch:'cb',unit:'nta',pts:'auto',dot:'auto',force:false,cls:null,sel:null,limit:60};
-const fmt=(k,v)=>v==null?(k=='ppc'?'sin iglesia a 15 minutos a pie':'sin dato'):k=='med'?'€'+N0.format(Math.round(v/10)*10):k=='pop'?N0.format(Math.round(v)):k=='ppc'?(v>=50000?'50.000 o más':N0.format(Math.round(v))):k=='chg'?(v>0?'+':'')+N1.format(v)+'%':PCT.has(k)?N1.format(v)+'%':N1.format(v);
+const fmt=(k,v)=>v==null?(k=='ppc'?'sin ninguna iglesia de este mapa a 15 minutos a pie':'sin dato'):k=='med'?'€'+N0.format(Math.round(v/10)*10):k=='pop'?N0.format(Math.round(v)):k=='ppc'?(v>=50000?'50.000 o más':N0.format(Math.round(v))):k=='chg'?(v>0?'+':'')+N1.format(v)+'%':PCT.has(k)?N1.format(v)+'%':N1.format(v);
 const NT=D.nta.features.map(f=>f.properties);const ntaByName=Object.fromEntries(NT.map(n=>[n.n,n]));
 
 D.cong.forEach(c=>{c.L=c.lt||[];c.fm=c.ff;c.dn=c.dnf||c.dn});
@@ -1073,10 +1095,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Distritos: ':'Barrios: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText(TITLE,x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Distritos: ':'Barrios: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText(TITLE,x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Más bajo: menos de '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' o más',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Más oscuro = más alto. '+(CHM.has(S.m)?'Los colores cuentan las '+D.cong.length.toLocaleString(LOC)+' iglesias, no solo las mostradas.':'Los filtros no cambian los colores.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString(LOC)+' de ':'')+D.cong.length.toLocaleString(LOC)+' iglesias con fuente · ':'')+'churchmaps.org/madrid · datos '+DATA_DATE+' · ODbL · exportado '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='madrid_church_map.png';a.click()},'image/png')}
@@ -1144,7 +1166,7 @@ function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.ni==n.id);
   const gr=n.gr,NG=D.gap.n;
   $('#card').innerHTML='<button class="x" aria-label="Cerrar">×</button><div class="tag">Barrio · '+esc(n.b)+' · Madrid</div><h2>'+esc(n.n)+'</h2>'+refLine(n)+
   (n.res?'<dl><dt>Residentes, 1 de enero de 2026</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n,['chg','u15','o65','etr','sa','pov','med'])+'</dl>'+
-   '<h3>Iglesias y acceso</h3><dl><dt>Iglesias en este mapa</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' por cada 10.000 residentes)</dd><dt>Residentes por iglesia a 15 minutos a pie</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>Sin iglesia a 15 minutos a pie</dt><dd>'+fmt('beyond',n.m.beyond[0])+' de los residentes</dd></dl>'+
+   '<h3>Iglesias y acceso</h3><dl><dt>Iglesias en este mapa</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' por cada 10.000 residentes)</dd><dt>Residentes por iglesia a 15 minutos a pie</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>Sin ninguna iglesia de este mapa a 15 minutos a pie</dt><dd>'+fmt('beyond',n.m.beyond[0])+' de los residentes</dd></dl>'+
    (gr?'<h3>Índice de Brecha de Presencia de Iglesias</h3><dl><dt>Puntuación</dt><dd>'+N1.format(n.m.gap[0])+' de 100</dd><dt>Puesto</dt><dd>'+gr[0].toLocaleString(LOC)+' de '+NG.toLocaleString(LOC)+' (1 = mayor brecha)</dd><dt>Intervalo de puestos</dt><dd>'+gr[1].toLocaleString(LOC)+'–'+gr[2].toLocaleString(LOC)+' con el 90% de 1.000 ponderaciones aleatorias</dd><dt>Partes (0–100)</dt><dd>necesidad '+gr[3][0]+' · residentes por iglesia '+gr[3][1]+' · crecimiento '+gr[3][2]+'</dd>'+(n.cc=='l'?'<dt>Lectura</dt><dd>En el quinto más alto con al menos el 95% de las ponderaciones</dd>':'')+'</dl>':'<p class="hint">Sin puesto: menos de 1.000 residentes.</p>')+
    '<div class="acts"><button id="zoomnta">Acercar a esta zona</button></div>'+
    '<h3>En el mapa aquí: '+here.length+' ('+here.filter(o=>o.ti=='d').length+' registradas, '+here.filter(o=>o.ti=='s').length+' solo OpenStreetMap)</h3>'+(here.length?'<ul>'+here.map(o=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+'</small></button></li>').join('')+'</ul>':'<p class="hint">Aún no se ha recogido nada aquí. No significa que no haya iglesia: muchas iglesias se reúnen en locales, naves y oficinas alquiladas.</p>')+
@@ -1187,7 +1209,7 @@ function findings(){const nd=D.cong.filter(c=>c.ti=='d').length,ns=D.cong.length
   '<p><b>Los '+K+' primeros (en torno al 15%) por distrito:</b> '+DP.map(([k,v])=>esc(k)+' '+v).join(', ')+'.</p>'+
   '<p class="hint">Los barrios más altos están en el sur (Usera, Villaverde, Puente y Villa de Vallecas, Latina), en San Blas-Canillejas y en los nuevos desarrollos del borde de la ciudad (Ensanche de Vallecas, El Cañaveral, Valdefuentes). Un puesto alto indica dónde mirar, no prueba que ninguna iglesia atienda el barrio: cada calle de Madrid pertenece a una parroquia católica, y muchas congregaciones evangélicas se reúnen en locales alquilados que ninguna lista abierta sitúa.</p>'+
   '<h3>¿Se mantiene el orden si cambia el método?</h3><p>Cada fila cambia una decisión y compara el nuevo orden con el principal: la correlación de rangos (1 = mismo orden) y cuántos de los '+K+' primeros siguen entre los '+K+' primeros.</p><div class="tscroll"><table><thead><tr><th>Cambio</th><th class="num">Correlación de rangos</th><th class="num">De los '+K+' primeros, se mantienen</th></tr></thead><tbody>'+Object.entries(D.gap.sens).map(([k,v])=>trow(k,v)).join('')+Object.entries(D.gap.drop).map(([k,v])=>trow(k,v)).join('')+'</tbody></table></div><p class="hint">El límite a pie apenas influye. Cada parte sí importa: si se quita una, solo se mantiene entre la mitad y dos tercios de los '+K+' primeros. Lea el índice junto con sus partes.</p>'+
-  '<h3>Dónde no hay ninguna iglesia a 15 minutos a pie</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#3b2a8c']],N0.format(Math.round(v[1]))+' de '+N0.format(Math.round(v[0]))+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Madrid es densa: el '+N1.format(100*(1-out/tp))+'% de los residentes tiene una iglesia del mapa a menos de 1.200 m a pie. Quienes no la tienen viven sobre todo en zonas de baja densidad de Moncloa-Aravaca (Aravaca, El Plantío, Valdemarín) y en los nuevos desarrollos del borde de la ciudad. Una iglesia que no está en el mapa no cuenta, así que son límites superiores.</p>'+
+  '<h3>Dónde no hay ninguna iglesia a 15 minutos a pie</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#1D426F']],N0.format(Math.round(v[1]))+' de '+N0.format(Math.round(v[0]))+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Madrid es densa: el '+N1.format(100*(1-out/tp))+'% de los residentes tiene una iglesia del mapa a menos de 1.200 m a pie. Quienes no la tienen viven sobre todo en zonas de baja densidad de Moncloa-Aravaca (Aravaca, El Plantío, Valdemarín) y en los nuevos desarrollos del borde de la ciudad. Una iglesia que no está en el mapa no cuenta, así que son límites superiores.</p>'+
   '<h3>Idiomas y comunidades</h3>'+(LG.length?bars(LG.map(([l,n])=>[l,[[n,'#17192a']],String(n)]),LG[0][1]):'<p>Ninguno.</p>')+'<p class="hint">Solo cuando el nombre de la iglesia menciona un idioma o una comunidad («gitana» es la Iglesia Evangélica Filadelfia del pueblo gitano). La mayoría de las congregaciones latinoamericanas celebran en español y no aparecen aquí.</p>'}
 function about(){$('#aboutIn').innerHTML='<h2>Método y fuentes</h2><p>Este mapa es para iglesias, parroquias, entidades misioneras e investigadores de Madrid que quieren ver dónde están las congregaciones, quién vive a su alrededor y qué barrios crecen. Abarca el municipio de Madrid: '+NT.length+' barrios en '+D.boro.length+' distritos, unos 3,5 millones de personas. Es un directorio con fuentes y lagunas declaradas, no un censo de iglesias: envíe correcciones con el botón de la ficha de cada iglesia. Usa el mismo diseño y el mismo Índice de Brecha de Presencia de Iglesias que el mapa de Londres de ChurchMaps, para poder comparar ciudades. Versión 1.0, 23 de diciembre de 2026. <a href="'+OTHER+'">'+OTHERL+'</a></p>'+
   '<h3>¿Por qué la ciudad de Madrid, y por qué inglés y español?</h3><p>El municipio es el ámbito para el que el Ayuntamiento publica sus estadísticas por barrio, y está entero dentro de la Archidiócesis de Madrid, así que la lista de parroquias católicas es completa. La Comunidad de Madrid (7 millones de personas, 179 municipios, tres diócesis) añadiría ciudades como Móstoles, Alcalá de Henares o Fuenlabrada; podría ser una versión posterior. El mapa se abre en inglés, como todas las ciudades de ChurchMaps, para entidades misioneras e iglesias internacionales; la versión en español es para las iglesias y parroquias locales, que serán quienes más la usen.</p>'+

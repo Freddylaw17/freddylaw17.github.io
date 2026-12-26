@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/brussels/nl/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/brussels/"><link rel="alternate" hreflang="fr" href="https://churchmaps.org/brussels/fr/"><link rel="alternate" hreflang="nl" href="https://churchmaps.org/brussels/nl/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/brussels/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Kerkenkaart Brussel: 415 kerken per wijk | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Kaart van 415 kerken in Brussel, per wijk">
@@ -678,9 +678,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}
 </style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -882,12 +882,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .inc-line input{width:18px;height:18px;margin:0}
 .inc-line a{margin-left:6px}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Kerken en data Brussel</h1><p>Een vrije, open kaart van 415 kerken met een openbare bron in het Brussels Hoofdstedelijk Gewest. 357 worden genoemd door een kerkgenootschap (het officiële register van protestantse en evangelische gebedshuizen van de ACPEC, of de Katholieke Kerk in Brussel) en 58 komen alleen van OpenStreetMap, verdeeld over de 145 wijken van de Wijkmonitoring in de 19 gemeenten. De kleuren tonen inwoners, behoefte, groei, bereikbaarheid van kerken te voet en een Kerkelijke Aanwezigheidskloof-index.</p><p>Het is een overzicht met bronnen en benoemde lacunes, geen volledige telling. De interactieve kaart heeft JavaScript nodig. <a href="/brussels/" hreflang="en" lang="en">English version</a> · <a href="/brussels/fr/" hreflang="fr" lang="fr">Version française</a></p><p>Ook: <a href="/london/">Kerkenkaart Londen</a> · <a href="/">ChurchMaps startpagina</a>. Gemaakt door Freddy Law.</p><p class="seo-links"><a href="/brussels/nl/facts/">Kerncijfers</a> · <a href="/brussels/nl/churches/">Volledige lijst van kerken</a> · <a href="/brussels/data/brussels_churches.csv">brussels_churches.csv</a> · <a href="/brussels/data/brussels_churches.geojson">brussels_churches.geojson</a> · <a href="/brussels/data/brussels_neighbourhoods.csv">brussels_neighbourhoods.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Naar de kaart</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Kerken Brussel &lt;em&gt;en data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Versie 1.0&lt;/span&gt;&lt;/h1&gt;">Kerkenkaart Brussel</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Kerken Brussel &lt;em&gt;en data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Versie 1.0&lt;/span&gt;&lt;/h1&gt;">Kerkenkaart Brussel</h1>
   <div class="byline">Gemaakt door <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · Brussels Hoofdstedelijk Gewest · een overzicht met bronnen en benoemde lacunes · 23 december 2026<span class="pvx"> · Versie 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="Weergave">
@@ -982,7 +1004,7 @@ const RAMPS={cb:['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#b
 const MEAS={none:['Geen kleur (gewone kaart)'],
  gap:['Kerkelijke Aanwezigheidskloof-index (0–100)','','Drie delen, elk gerangschikt van 0 tot 100 over de '+D.gap.n.toLocaleString(LOC)+' wijken met 2.000 of meer inwoners, daarna gemiddeld: behoefte (15- tot 64-jarigen zonder werk), inwoners per kerk binnen 15 minuten lopen, en bevolkingsgroei. Hoger = grotere kloof. België publiceert geen cijfers over religie, dus er is geen deel ‘niet christelijk’. Tik op een wijk voor de spreiding van de rang','Kerkelijke Aanwezigheidskloof-index'],
  ppc:['Inwoners per kerk binnen 15 minuten lopen','','Tweestaps-bereikbaarheidsmethode (2SFCA) over het padennetwerk van OpenStreetMap: 1.200 m lopen van woningen naar kerken op deze kaart. Leeg waar geen inwoner binnen 15 minuten een kerk kan bereiken','Kerken en bereikbaarheid'],
- beyond:['Inwoners zonder kerk binnen 15 minuten lopen, %','%','1.200 m te voet langs straten en paden van OpenStreetMap, van inwoners in vierkanten van 100 m naar kerken op deze kaart','Kerken en bereikbaarheid'],
+ beyond:['Inwoners zonder kerk van deze kaart binnen 15 minuten lopen, %','%','1.200 m te voet langs straten en paden van OpenStreetMap, van inwoners in vierkanten van 100 m naar kerken op deze kaart','Kerken en bereikbaarheid'],
  ch:['Kerken op deze kaart per 10.000 inwoners','','Kerken in de wijk, inwoners op 1 januari 2026. De lijst is onvolledig: lees ze samen met de wandelmaten','Kerken en bereikbaarheid'],
  pop:['Inwoners (1 januari 2026, schatting)','','Totaal van Statbel voor het gewest op 1 januari 2026 (1.255.834), over de wijken verdeeld met het bevolkingsraster van 100 m van WorldPop 2025. Een schatting: de wijkcijfers van Statbel konden voor deze versie niet worden gedownload','Mensen'],
  u15:['Jonger dan 15','%','Volkstelling 2021, Eurostat-raster van 1 km, via de inwoners per 100 m naar de wijken overgezet','Mensen'],o65:['65 jaar of ouder','%','Volkstelling 2021, Eurostat-raster van 1 km, via de inwoners per 100 m naar de wijken overgezet','Mensen'],
@@ -1072,10 +1094,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Gemeenten: ':'Wijken: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText(TITLE,x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Gemeenten: ':'Wijken: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText(TITLE,x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Laagst: onder '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' of meer',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Donkerder = hoger. '+(CHM.has(S.m)?'Kleuren tellen alle '+D.cong.length.toLocaleString(LOC)+' kerken, niet alleen de getoonde.':'Filters veranderen de kleuren niet.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString(LOC)+' van ':'')+D.cong.length.toLocaleString(LOC)+' kerken met een bron · ':'')+'churchmaps.org/brussels · data '+DATA_DATE+' · ODbL · opgeslagen '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='brussels_church_map.png';a.click()},'image/png')}
@@ -1185,7 +1207,7 @@ function findings(){const nd=D.cong.filter(c=>c.ti=='d').length,ns=D.cong.length
   '<p><b>De top '+K+' (ongeveer 15%) per gemeente:</b> '+DP.map(([k,v])=>esc(k)+' '+v).join(', ')+'.</p>'+
   '<p class="hint">De hoogste wijken liggen in hoog-Molenbeek (Karreveld, Machtens, Korenbeek), in Evere, rond Mutsaard en Laken in het noorden van Brussel-Stad, en in het oosten van Anderlecht. De oude kanaalzone (Kuregem, laag-Molenbeek, Sint-Joost, Schaarbeek) heeft de hoogste behoefte maar ook veel kerken, vooral opwekkings- en pinksterkerken in Kuregem, en scoort daardoor lager. Een hoge rang is een plek om te gaan kijken, geen bewijs dat geen kerk de wijk dient: veel gemeenten komen samen in gehuurde zalen die geen open lijst vermeldt.</p>'+
   '<h3>Blijft de volgorde staan als de methode verandert?</h3><p>Elke regel verandert één keuze en vergelijkt de nieuwe volgorde met de hoofdvolgorde: de rangcorrelatie (1 = dezelfde volgorde) en hoeveel van de hoofd-top '+K+' in de top '+K+'.</p><div class="tscroll"><table><thead><tr><th>Wijziging</th><th class="num">Rangcorrelatie</th><th class="num">Top '+K+' behouden</th></tr></thead><tbody>'+Object.entries(D.gap.sens).map(([k,v])=>trow(k,v)).join('')+Object.entries(D.gap.drop).map(([k,v])=>trow(k,v)).join('')+'</tbody></table></div><p class="hint">De wandelgrens maakt weinig uit. Elk deel telt: als je er één weglaat, blijft ongeveer de helft tot vier vijfde van de top '+K+'. Lees de index samen met zijn delen.</p>'+
-  '<h3>Waar de meeste inwoners geen kerk binnen 15 minuten lopen hebben</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#3b2a8c']],N0.format(Math.round(v[1]))+' van '+N0.format(Math.round(v[0]))+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Inwoners in vierkanten van 100 m, die 1.200 m lopen langs straten en paden. Een kerk die niet op deze kaart staat telt niet mee, dus dit zijn bovengrenzen. De meeste inwoners verder dan 15 minuten lopen wonen aan de groene randen van het gewest: Ukkel, Neder-Over-Heembeek en Haren, en de Woluwes.</p>'+
+  '<h3>Waar de meeste inwoners geen kerk binnen 15 minuten lopen hebben</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#1D426F']],N0.format(Math.round(v[1]))+' van '+N0.format(Math.round(v[0]))+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Inwoners in vierkanten van 100 m, die 1.200 m lopen langs straten en paden. Een kerk die niet op deze kaart staat telt niet mee, dus dit zijn bovengrenzen. De meeste inwoners verder dan 15 minuten lopen wonen aan de groene randen van het gewest: Ukkel, Neder-Over-Heembeek en Haren, en de Woluwes.</p>'+
   '<h3>Talen en gemeenschappen</h3>'+(LG.length?bars(LG.map(([l,n])=>[l,[[n,'#17192a']],String(n)]),LG[0][1]):'<p>Geen.</p>')+'<p class="hint">Uit de talen van de diensten in het ACPEC-register, en waar de naam van een kerk een taal of gemeenschap noemt. Katholieke parochies vieren de mis in veel meer talen (Pools, Spaans, Portugees, Italiaans, Engels en andere) dan hier blijkt, omdat de kaart van het aartsbisdom ze niet vermeldt.</p>'}
 function about(){$('#aboutIn').innerHTML='<h2>Methode en bronnen</h2><p>Deze kaart is bedoeld voor kerken, parochies, zendingsgroepen en onderzoekers in Brussel die willen zien waar gemeenten samenkomen, wie er rondom woont en welke wijken groeien. Ze beslaat het Brussels Hoofdstedelijk Gewest: '+NT.length+' wijken van de Wijkmonitoring in '+D.boro.length+' gemeenten, ongeveer 1,26 miljoen mensen. Het is een overzicht met bronnen en benoemde lacunes, geen telling van kerken: stuur correcties met de knop op elke kerkkaart. Ze gebruikt dezelfde opbouw en Kerkelijke Aanwezigheidskloof-index als de Londense kaart van ChurchMaps, zodat steden vergeleken kunnen worden. Versie 1.0, 23 december 2026. <a href="'+OTHER+'">'+OTHERL+'</a> · <a href="'+OTHER2+'">'+OTHERL2+'</a></p>'+
   '<h3>Waarom het Brussels Hoofdstedelijk Gewest, en waarom drie talen?</h3><p>Het gewest is het gebied waarmee de Brusselse regering, haar statistiekinstituut (BISA/perspective.brussels) en de kerken werken: het katholieke vicariaat Brussel en het Brusselse district van de protestantse en evangelische kerken volgen allebei de gewestgrens. De 145 wijken van de Wijkmonitoring zijn de eenheden die Brusselse planners gebruiken. Het grootstedelijk gebied (ongeveer 2,6 miljoen mensen, tot in Vlaams- en Waals-Brabant) heeft in elk gewest eigen kerkelijke structuren en kan een latere versie worden. De kaart opent in het Engels omdat Brussel de Europese instellingen, de NAVO en een grote internationale bevolking huisvest, en veel kerken er in het Engels vieren. Nederlands en Frans zijn de twee officiële talen van het gewest, dus elk heeft een eigen versie.</p>'+

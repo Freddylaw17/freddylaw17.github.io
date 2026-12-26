@@ -278,6 +278,13 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
   (`seo_pages.js`, `area_pages.js`, `research_cities.py`, `remove_churches.py`, a city's facts builder); CI runs it with
   `--check`. `home_build.py` applies it to /methods/ and /changelog/ itself. City map apps keep their own look for now
   (Freddy 24 Dec 2026: keep the yellow-red Gap Index colours and legend wording on the maps).
+- `tools/map_shell.py` gives the city map pages (the ones with `<header class="topbar">`) the brand look without
+  touching their content, data or scripts: Marine masthead with the ChurchMaps mark, Lora and DM Sans, Marine in place
+  of the old purple, 6 px corners and a translated "Skip to the map" link. The yellow-red map colours stay. It is
+  idempotent and has `--check` (run in CI). **Run `python3 tools/map_shell.py` after any city builder.** Approved by
+  Freddy on the Toronto mock-up, 26 Dec 2026.
+- Wording in every language: say "no church **of this map** within a 15-minute walk" (the phrase each language's prayer
+  sheet already uses), never a bare "no church within". Disclaimers such as 'not collected, not "no church"' stay.
 - Direction A "Atlas" (Freddy chose it on 25 Dec 2026 from two previewed directions; reference study and
   preview tooling in `tools/design_preview/`). Rules it adds to the guide:
   - The header on every page is a Marine masthead with the white lockup; on Marine, focus rings are Amber. On the home

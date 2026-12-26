@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/jerusalem/he/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/jerusalem/"><link rel="alternate" hreflang="ar" href="https://churchmaps.org/jerusalem/ar/"><link rel="alternate" hreflang="he" href="https://churchmaps.org/jerusalem/he/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/jerusalem/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=Noto+Sans+Hebrew:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>מפת הכנסיות של ירושלים: 92 כנסיות לפי אזור מפקד | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="מפה של 92 כנסיות בירושלים לפי אזור מפקד">
@@ -677,9 +677,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}</style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Noto Sans Hebrew","Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Noto Sans Hebrew","Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Noto Sans Hebrew","Lora","Segoe UI",system-ui,sans-serif;--f-body:"Noto Sans Hebrew","DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -882,12 +882,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .inc-line input{width:18px;height:18px;margin:0}
 .inc-line a{margin-left:6px}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.6 system-ui,sans-serif" dir="rtl"><h1>כנסיות ירושלים ונתוני ירושלים</h1><p>מפה חינמית ופתוחה של 92 כנסיות עם מקור ציבורי בירושלים, כל אחת נבדקה ידנית: יוונים-אורתודוקסים, קתולים, ארמנים, סורים, קופטים, אתיופים, רוסים, מלכיטים, אנגליקנים, לותרנים, אוונגלים וקהילות משיחיות, עם ציון אם זו קהילה מקומית, מקום קדוש או כנסיית מנזר, ושמות בעברית, בערבית ובאנגלית. המפה מכסה את השטח העירוני של ירושלים כפי שהלשכה המרכזית לסטטיסטיקה השתמשה בו במפקד 2022 (200 אזורי מפקד ב-28 רבעים, כולל מזרח ירושלים, שמעמדה שנוי במחלוקת).</p><p>זהו מדריך מבוסס מקורות ולא מפקד: קהילות קטנות רבות עדיין חסרות. המפה האינטראקטיבית דורשת JavaScript. העמוד העברי הוא טיוטה ראשונה שטרם נבדקה בידי דובר שפת אם.</p><p>ראו גם: <a href="/jerusalem/" lang="en" hreflang="en">English version</a> · <a href="/jerusalem/ar/" lang="ar" hreflang="ar">العربية</a> · <a href="/london/">מפת הכנסיות של לונדון</a> · <a href="/">ChurchMaps</a>. הוכן בידי Freddy Law.</p><p class="seo-links"><a href="/jerusalem/he/facts/">Key facts</a> · <a href="/jerusalem/he/churches/">Full list of churches</a> · <a href="/jerusalem/data/jerusalem_census_areas.csv">jerusalem_census_areas.csv</a> · <a href="/jerusalem/data/jerusalem_churches.csv">jerusalem_churches.csv</a> · <a href="/jerusalem/data/jerusalem_churches.geojson">jerusalem_churches.geojson</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">דלג למפה</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;כנסיות ירושלים ו&lt;em&gt;נתוני ירושלים&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;גרסה 1.0&lt;/span&gt;&lt;/h1&gt;">מפת הכנסיות של ירושלים</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;כנסיות ירושלים ו&lt;em&gt;נתוני ירושלים&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;גרסה 1.0&lt;/span&gt;&lt;/h1&gt;">מפת הכנסיות של ירושלים</h1>
   <div class="byline">הוכן על ידי <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · מדריך עם מקורות ופערים מוצהרים · 23 בדצמבר 2026<span class="pvx"> · גרסה 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="תצוגה">
@@ -1074,10 +1096,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==3)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'רבעים: ':'אזורי מפקד: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText('כנסיות ירושלים ונתוני ירושלים',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'רבעים: ':'אזורי מפקד: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText('כנסיות ירושלים ונתוני ירושלים',x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('הנמוך: פחות מ-'+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' ומעלה',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('כהה יותר = גבוה יותר. '+(CHM.has(S.m)?'הצבעים סופרים את כל '+D.cong.length.toLocaleString()+' הכנסיות, לא רק את המוצגות.':'הסינון אינו משפיע על הצבעים.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' כנסיות עם מקור · ':'')+'churchmaps.org/jerusalem · data '+DATA_DATE+' · ODbL · יוצא '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='jerusalem_church_map.png';a.click()},'image/png')}
@@ -1186,8 +1208,8 @@ function findings(){const ns=D.cong.filter(c=>c.ti=='s').length,no=D.cong.filter
   '<h3>לפי משפחה כנסייתית</h3>'+bars(FM.map(([k,v])=>[k,[[v[0],v[1]]],v[0].toLocaleString()]),FM[0][1][0])+'<p class="hint">המשפחה והזרם או הרשת של כל כנסייה נקבעו ידנית, לפי שמה, התיוג שלה ב-OpenStreetMap ואתר הכנסייה או הפטריארכיה. '+ni+' לא זוהו. כנסיית הקבר וקפלת העלייה מוצגות כמשותפות: לכמה כנסיות יש בהן זכויות לפי הסטטוס קוו ההיסטורי.</p>'+
   '<h3>סוג הכנסייה</h3>'+bars(KK.map(([k,v])=>[k,[[v,'#17192a']],String(v)]),KK[0][1])+'<p class="hint">ירושלים חריגה: רבות מכנסיותיה הן כנסיות עלייה לרגל במקומות קדושים או כנסיות של מנזרים ובתי מסדרים, שמשרתים בהן כמרים ונזירים מחו"ל, ולא כנסיות קהילה עם קהילה מקומית. הסוג מופיע בכל כרטיס ובקבצים להורדה.</p>'+
   '<h3>הזרמים והרשתות הגדולים במפה</h3>'+bars(NW.map(([k,v])=>[k,[[v,'#17192a']],String(v)]),NW[0][1])+
-  '<h3>כנסיות במפה זו לכל 10,000 תושבים, לפי רובע</h3>'+bars(LG.map(([k,v])=>[k,[[v,'#3b2a8c']],v.toFixed(2)]),LG[0][1])+'<p class="hint">הרבעים הם קבוצות אזורי המפקד של הלשכה המרכזית לסטטיסטיקה; שמותיהם כאן הם שמות השכונות הגדולות בהם. העיר העתיקה וסביבתה מרכזות את רוב הכנסיות. בשכונות היהודיות החרדיות והחילוניות בצפון ובמערב ובשכונות הערביות בצפון, במזרח ובדרום יש מעט כנסיות במפה זו או אין כלל, ובשכונות החדשות שנבנו אחרי 1967 אין כלל.</p>'+
-  '<h3>היכן לרוב התושבים אין כנסייה במפה זו במרחק הליכה של 15 דקות</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#3b2a8c']],Math.round(v[1]).toLocaleString()+' מתוך '+Math.round(v[0]).toLocaleString()+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">התושבים לפי מפקד 2022; בתוך כל אזור מפקד הם פוזרו על תאי WorldPop של 100 מ׳. טווח ההליכה הוא קו ישר של 863 מ׳, כ-1,200 מ׳ ברחובות (ראו שיטה). בהליכה של 20 דקות השיעור יורד ל-'+Math.round(D.acc['1600'].beyond)+'%; בהליכה של 10 דקות הוא עולה ל-'+Math.round(D.acc['800'].beyond)+'%. גבעות, עמקים, חומות וגדר ההפרדה מאריכים הליכות רבות.</p>'+
+  '<h3>כנסיות במפה זו לכל 10,000 תושבים, לפי רובע</h3>'+bars(LG.map(([k,v])=>[k,[[v,'#1D426F']],v.toFixed(2)]),LG[0][1])+'<p class="hint">הרבעים הם קבוצות אזורי המפקד של הלשכה המרכזית לסטטיסטיקה; שמותיהם כאן הם שמות השכונות הגדולות בהם. העיר העתיקה וסביבתה מרכזות את רוב הכנסיות. בשכונות היהודיות החרדיות והחילוניות בצפון ובמערב ובשכונות הערביות בצפון, במזרח ובדרום יש מעט כנסיות במפה זו או אין כלל, ובשכונות החדשות שנבנו אחרי 1967 אין כלל.</p>'+
+  '<h3>היכן לרוב התושבים אין כנסייה במפה זו במרחק הליכה של 15 דקות</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#1D426F']],Math.round(v[1]).toLocaleString()+' מתוך '+Math.round(v[0]).toLocaleString()+' ('+Math.round(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">התושבים לפי מפקד 2022; בתוך כל אזור מפקד הם פוזרו על תאי WorldPop של 100 מ׳. טווח ההליכה הוא קו ישר של 863 מ׳, כ-1,200 מ׳ ברחובות (ראו שיטה). בהליכה של 20 דקות השיעור יורד ל-'+Math.round(D.acc['1600'].beyond)+'%; בהליכה של 10 דקות הוא עולה ל-'+Math.round(D.acc['800'].beyond)+'%. גבעות, עמקים, חומות וגדר ההפרדה מאריכים הליכות רבות.</p>'+
   '<h3>מדוע אין כאן מדד פער בנוכחות כנסיות</h3><p>במפת לונדון וברוב מפות הערים האחרות, מדד מדרג אזורים שבהם נוכחות הכנסיות נמוכה ביחס לצורך. בירושלים כמעט כל אזור רחוק מכנסייה הוא שכונה יהודית או מוסלמית, ולכן דירוג כזה היה למעשה מדרג קהילות דת אחרות. מפה זו היא מדריך לכנסיות ירושלים ולמי שמשרת אותן, ולכן היא מציגה מרחקים ונתוני מפקד אך אינה מדרגת אזורים כפערים.</p>'}
 function about(){$('#aboutIn').innerHTML='<h2>שיטה ומקורות</h2><p>המפה מיועדת לכנסיות, לגופים כנסייתיים, לצליינים, לחוקרים ולכל מי שרוצה לראות היכן נמצאות כנסיות ירושלים ומי גר סביבן. זהו מדריך מבוסס מקורות עם פערים מוצהרים, ולא מפקד של כנסיות: אנא שלחו תיקונים בכפתור שבכרטיס של כל כנסייה. העיצוב זהה למפת לונדון של ChurchMaps. גרסה 1.0, 23 בדצמבר 2026. העמוד העברי הוא טיוטה ראשונה שטרם נבדקה בידי דובר שפת אם. הגרסה האנגלית ב-<a href="../" hreflang="en" lang="en">churchmaps.org/jerusalem</a> והערבית ב-<a href="../ar/" hreflang="ar" lang="ar">churchmaps.org/jerusalem/ar</a>.</p>'+
   '<h3>איזה אזור, ומדוע</h3><p>המפה מכסה את השטח שבתוך גבול שיפוט עיריית ירושלים כפי שהלשכה המרכזית לסטטיסטיקה (למ"ס) השתמשה בו במפקד 2022: '+NT.length+' אזורי מפקד ב-'+BORO.length+' רבעים סטטיסטיים, כ-126 קמ"ר ומיליון תושבים. גבול זה כולל את מזרח ירושלים, שמעמדה שנוי במחלוקת: ישראל מחילה בה את החוק הישראלי, ואילו רוב המדינות והאו"ם רואים בה שטח כבוש. המפה אינה נוקטת עמדה בעניין; היא משתמשת בגבול הלמ"ס רק משום שזו היחידה היחידה עם נתוני מפקד עקביים לכל העיר. מקומות במחוז ירושלים הפלסטיני שמחוץ לגבול זה, כמו אל-עיזריה, אבו דיס, א-ראם וביר נבאלה, וכן בית לחם ובית ג׳אלה הסמוכות, אינם כלולים, וגם לא כנסיותיהם.</p>'+

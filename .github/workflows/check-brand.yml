@@ -20,5 +20,7 @@ jobs:
         run: node tests/brand_check.js
       - name: Every content page carries the shared brand shell (run tools/brand_shell.py after a generator)
         run: python3 tools/brand_shell.py --check
+      - name: Every city map page carries the brand look (run tools/map_shell.py after a city builder)
+        run: python3 tools/map_shell.py --check
       - name: City map titles read "<City> church map" with the version in the byline (run tools/title_fix.py after a city builder)
         run: python3 tools/title_fix.py --check
