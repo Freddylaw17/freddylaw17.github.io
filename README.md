@@ -283,6 +283,7 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
   of the old purple, 6 px corners and a translated "Skip to the map" link. The yellow-red map colours stay. It is
   idempotent and has `--check` (run in CI). **Run `python3 tools/map_shell.py` after any city builder.** Approved by
   Freddy on the Toronto mock-up, 26 Dec 2026.
+- Tokyo and Shenzhen have their own templates, so `tools/map_shell.py` does not touch them: the same brand look is written into `tokyo/style.css` and `tokyo/app.js` (the header) and into the `brand:map` block of `shenzhen/index.html`. Shenzhen keeps its own neutral colours and its two themes; district labels on its map stay sans-serif (Freddy, 26 Dec 2026).
 - Wording in every language: say "no church **of this map** within a 15-minute walk" (the phrase each language's prayer
   sheet already uses), never a bare "no church within". Disclaimers such as 'not collected, not "no church"' stay.
 - Direction A "Atlas" (Freddy chose it on 25 Dec 2026 from two previewed directions; reference study and

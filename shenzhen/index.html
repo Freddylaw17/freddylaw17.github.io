@@ -14,12 +14,12 @@
 /* Layout: fixed header with tabs; map view = control column (left) + vector map (right); stacks on phones. Land is drawn from subdistrict polygons over a bay-water ground. */
 :root{
  --bg:#f4f6f3; --panel:#ffffff; --ink:#15241f; --muted:#5a6b65; --line:#d6ded9;
- --sea:#dbe7e6; --land:#eef1ec; --accent:#3b2a8c; --accent-ink:#ffffff;
+ --sea:#dbe7e6; --land:#eef1ec; --accent:#1D426F; --accent-ink:#ffffff;
  --reg:#b3342a; --map:#c98112;--med:#e0663a;--hk:#d9d9d6;--hkline:#a3a3a0;--hsr:#1f2a44;--rail:#5b6577; --cath:#5b2a86;--chgrey:#4a565b; --metro:#1f5fa8; --school:#6f7d2a; --hist:#7a4b1f;
  --f-display:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif; --f-body:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif; --f-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101816;--panel:#16211e;--ink:#e6eee9;--muted:#9fb1aa;--line:#2b3a35;--sea:#0d1b1d;--land:#1b2724;--accent:#b9a8ff;--accent-ink:#17142e;--reg:#ff7a66;--map:#f0b24a;--med:#ff9a6b;--hk:#3a3d42;--hkline:#5d6168;--hsr:#e8ecf5;--rail:#9aa4b8;--cath:#c59cf0;--chgrey:#c6cfd3;--metro:#7fb2f0;--school:#c3d16a;--hist:#e0a96c;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#101816;--panel:#16211e;--ink:#e6eee9;--muted:#9fb1aa;--line:#2b3a35;--sea:#0d1b1d;--land:#1b2724;--accent:#b9a8ff;--accent-ink:#17142e;--reg:#ff7a66;--map:#f0b24a;--med:#ff9a6b;--hk:#3a3d42;--hkline:#5d6168;--hsr:#e8ecf5;--rail:#9aa4b8;--cath:#c59cf0;--chgrey:#c6cfd3;--metro:#7fb2f0;--school:#c3d16a;--hist:#e0a96c;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101816;--panel:#16211e;--ink:#e6eee9;--muted:#9fb1aa;--line:#2b3a35;--sea:#0d1b1d;--land:#1b2724;--accent:#A9C8EC;--accent-ink:#10263F;--reg:#ff7a66;--map:#f0b24a;--med:#ff9a6b;--hk:#3a3d42;--hkline:#5d6168;--hsr:#e8ecf5;--rail:#9aa4b8;--cath:#c59cf0;--chgrey:#c6cfd3;--metro:#7fb2f0;--school:#c3d16a;--hist:#e0a96c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101816;--panel:#16211e;--ink:#e6eee9;--muted:#9fb1aa;--line:#2b3a35;--sea:#0d1b1d;--land:#1b2724;--accent:#A9C8EC;--accent-ink:#10263F;--reg:#ff7a66;--map:#f0b24a;--med:#ff9a6b;--hk:#3a3d42;--hkline:#5d6168;--hsr:#e8ecf5;--rail:#9aa4b8;--cath:#c59cf0;--chgrey:#c6cfd3;--metro:#7fb2f0;--school:#c3d16a;--hist:#e0a96c;color-scheme:dark}
 [hidden]{display:none!important}
 html,body{height:100%}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.5}
@@ -187,12 +187,12 @@ nav button[aria-selected="true"]{color:var(--accent-ink)}
 .bivclr{flex:none;font:inherit;font-size:.82rem;line-height:1;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);cursor:pointer;padding:0}
 .bivclr:hover,.bivclr:focus-visible{color:var(--ink);border-color:var(--ink)}
 .lghead{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px;font-size:.82rem}.lghead .hb{display:flex;gap:6px;flex:none}
-.lgchoose{font:inherit;font-size:.76rem;font-weight:600;border:1.5px solid var(--accent,#3b2a8c);color:var(--accent,#3b2a8c);background:var(--bg);border-radius:999px;padding:2px 10px;cursor:pointer;min-height:24px}
+.lgchoose{font:inherit;font-size:.76rem;font-weight:600;border:1.5px solid var(--accent,#1D426F);color:var(--accent,#1D426F);background:var(--bg);border-radius:999px;padding:2px 10px;cursor:pointer;min-height:24px}
 button.legend-row{width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:1px 2px;cursor:pointer;border-radius:4px}button.legend-row:hover{background:var(--soft,rgba(0,0,0,.05))}
 button.legend-row[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-1px}button.legend-row.dim{opacity:.4}
 .lgdark{font-size:.8rem;margin:4px 0 6px}.lghint{font-size:.74rem;color:var(--muted);margin:4px 0 0}
 .lgscope{font-size:.76rem;margin:6px 0 2px;padding:5px 7px;border-radius:6px;background:rgba(240,196,60,.18);color:var(--ink)}
-.refline{margin:6px 0 8px;padding:5px 8px;border-left:3px solid var(--accent,#3b2a8c);background:var(--soft,rgba(0,0,0,.04));font-size:.84rem}.refline small{display:block;color:var(--muted)}
+.refline{margin:6px 0 8px;padding:5px 8px;border-left:3px solid var(--accent,#1D426F);background:var(--soft,rgba(0,0,0,.04));font-size:.84rem}.refline small{display:block;color:var(--muted)}
 #walknote{font-size:.76rem;color:var(--muted);margin:8px 0 0}
 @media (min-width:821px){
  header{position:static}
@@ -214,11 +214,28 @@ button.legend-row[aria-pressed=true]{outline:2px solid var(--ink);outline-offset
  #chcard{width:min(340px,calc(100% - 76px))}
 }
 @media (min-width:821px) and (max-width:1000px){#chcard{width:min(300px,calc(100% - 230px))}}
-</style><style id="a11y-fix">nav button small{opacity:1}.legend-row{min-height:24px}details>summary{min-height:24px}</style></head><body>
+</style><style id="a11y-fix">nav button small{opacity:1}.legend-row{min-height:24px}details>summary{min-height:24px}</style><!-- brand:map --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+/* ChurchMaps brand look (Marine 1.2): Marine masthead, the mark as the home link, Lora and DM Sans. Map colours and both themes are kept. */
+:root{--f-display:Lora,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",Georgia,serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+.dlbl{font-family:var(--f-body)}
+body>header{background:#1D426F!important;color:#fff!important;border-bottom:0!important}
+body>header .brand{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center}
+body>header .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:40px;min-height:44px;color:#fff!important;margin-left:-4px}
+body>header .cm-mark{height:26px;width:auto;display:block;fill:currentColor;stroke:none}
+body>header .brand>a:not(.cm-home){color:#E4EDF7!important}
+body>header h1{color:#fff!important;font-weight:500!important;letter-spacing:-.005em}
+body>header h1 span{color:#E4EDF7!important}
+body>header nav{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.28)!important;border-radius:6px!important}
+body>header nav button{color:#fff!important;background:transparent!important;border-radius:4px!important}
+body>header nav button small{color:inherit!important}
+body>header nav button[aria-selected=true]{background:#F7F6EF!important;color:#10263F!important}
+body>header .hbtn,body>header h1 button{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.7)!important;border-radius:6px!important}
+body>header :focus-visible{outline-color:#FFBD58!important}
+</style><!-- /brand:map --></head><body>
 
 <a class="skip" href="#cq">Skip to church search 跳至教堂搜索</a>
 <header>
- <div class="brand"><a href="https://churchmaps.org/" style="font-size:.78rem;color:var(--muted);text-decoration:none">ChurchMaps 教會地圖 ›</a><h1>Shenzhen Churches and City Data<span>深圳教会与城市数据</span></h1></div>
+ <div class="brand"><a class="cm-home" href="https://churchmaps.org/" aria-label="ChurchMaps home 主页"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><a href="https://churchmaps.org/" style="font-size:.78rem;color:var(--muted);text-decoration:none">ChurchMaps 教會地圖 ›</a><h1>Shenzhen Churches and City Data<span>深圳教会与城市数据</span></h1></div>
  <nav role="tablist" aria-label="Views 视图">
   <button role="tab" id="t-map" aria-controls="v-map" aria-selected="true" data-v="map">Map<small>地图</small></button>
   <button role="tab" id="t-table" aria-controls="v-table" aria-selected="false" data-v="table">Subdistricts<small>街道一览</small></button>

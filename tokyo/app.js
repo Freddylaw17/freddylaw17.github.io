@@ -85,7 +85,7 @@ const coverage=()=>t('Pins mark neighbourhoods. Coverage varies by denomination.
 function header(){
  document.documentElement.lang=ja?'ja':'en';
  if(ja){document.title='東京23区のキリスト教会マップと地域データ｜ChurchMaps';const cl=document.querySelector('link[rel=canonical]');if(cl)cl.href='https://churchmaps.org/tokyo/?lang=ja';const md=document.querySelector('meta[name=description]');if(md)md.content='東京23区のキリスト教会'+C.length+'件の掲載、礼拝言語、人口・外国人住民・昼間人口などの地域データを地図で確認できます。全数調査ではありません。'}
- $('head').innerHTML=`<div class="brand"><h1>${t('Tokyo Churches and <em>Tokyo Data</em>','東京23区の教会と<em>地域データ</em>')}</h1><div class="by">${t('Made by','制作')} <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform" target="_blank" rel="noopener">${t('Report a correction','修正を報告')}</a> · <button data-act="locale" lang="${ja?'en':'ja'}">${t('日本語','English')}</button></div></div>
+ $('head').innerHTML=`<div class="brand"><a class="cm-home" href="/" aria-label="${t('ChurchMaps home','ChurchMaps ホーム')}"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1>${t('Tokyo Churches and <em>Tokyo Data</em>','東京23区の教会と<em>地域データ</em>')}</h1><div class="by">${t('Made by','制作')} <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/viewform" target="_blank" rel="noopener">${t('Report a correction','修正を報告')}</a> · <button data-act="locale" lang="${ja?'en':'ja'}">${t('日本語','English')}</button></div></div>
  <nav class="views" aria-label="${t('View','表示切替')}">${[['map','map',t('Map','地図')],['find','chart',t('Findings','分析')],['table','table',t('Compare<span> table</span>','比較')],['about','info',t('Method<span> and sources</span>','出典')]].map(([v,i,s])=>btn('page',ic(i)+s,'',`data-v="${v}" aria-pressed="${mode===v}"`)).join('')}</nav>${btn('share',ic('copy')+'<span>'+t('Copy link','リンクをコピー')+'</span>','share',`aria-label="${t('Copy link','リンクをコピー')}"`)}`;
  $('tabs').innerHTML=[['c',t('Churches','教会')],['w',t('Areas','地域')],['x',t('Layers','レイヤー')]].map(([k,a])=>btn('panel',a,'',`data-panel="${k}" aria-pressed="${panel===k}"`)).join('');
  $('tabs').ariaLabel=t('Side panel','表示設定');$('workspace').ariaLabel=t('Interactive map','地図');
@@ -260,13 +260,13 @@ function draw(){
   }
  }
  if(labels&&(!mobile()||z>1.4||cw>520)){
-  g.fillStyle='#25273b';g.strokeStyle='#ffffffdf';g.lineWidth=3;g.lineJoin='round';g.font='600 '+(mobile()?12:13)+'px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';let boxes=[];
+  g.fillStyle='#25273b';g.strokeStyle='#ffffffdf';g.lineWidth=3;g.lineJoin='round';g.font='600 '+(mobile()?12:13)+'px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';let boxes=[];
   for(let w of W){
     let [x,y]=screen(w.x,w.y),label=wt(w),two=!ja,hh=two?26:17,len=g.measureText(label).width/2;
     if(x<len||x>cw-len||y<10||y>ch-(two?24:10)||boxes.some(b=>Math.abs(b.x-x)<len+b.len+3&&Math.abs(b.y-y)<hh))continue;
     if(points&&markers.some(a=>Math.abs(a.x-x)<len+4&&Math.abs(a.y-y)<11))continue;
     boxes.push({x,y,len});g.strokeText(label,x,y);g.fillText(label,x,y);
-    if(two){const f=g.font;g.font='500 '+(mobile()?10.5:11.5)+'px "Public Sans","Hiragino Sans","Noto Sans JP",system-ui,sans-serif';g.strokeText(w.ward_ja,x,y+14);g.fillText(w.ward_ja,x,y+14);g.font=f}
+    if(two){const f=g.font;g.font='500 '+(mobile()?10.5:11.5)+'px "DM Sans","Hiragino Sans","Noto Sans JP",system-ui,sans-serif';g.strokeText(w.ward_ja,x,y+14);g.fillText(w.ward_ja,x,y+14);g.font=f}
   }
  }
  if(active||hot){
@@ -532,7 +532,7 @@ function picture(){
  line(format(boundaries.flat()[0]),22,top+35,14,650);
  g.textAlign='right';line(format(boundaries.flat().at(-1)),w-22,top+35,14,650);g.textAlign='center';line(t('Wards grouped by rank','区別の順位による色分け')+(band>=0?' · '+t('Highlighted group ','強調グループ ')+(band+1):''),w/2,top+35,14,500,'#515773');g.textAlign='left'}
  line('ChurchMaps · '+D.review_date+' · '+t('Tokyo Metropolitan Government','東京都')+' · © OpenStreetMap · MLIT · Geolonia',22,top+66,14);
- line(location.href,22,top+91,13,500,'#3b2a8c');
+ line(location.href,22,top+91,13,500,'#1D426F');
  out.toBlob(b=>save(b,'map.png'),'image/png')
 }
 function sync(){
