@@ -14,7 +14,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'build', 'tests', 'tools', 'vendor', 'brand']);
 // Unlisted sections (noindex, not on the home page): checked only if they declare an image.
-const UNLISTED = [/^ukchinese\//, /^ukevents\//, /^ppt\//];
+const UNLISTED = [/^ppt\//];
 const BRANDED = [/^previews\/(?!world-land)[a-z0-9-]+\.png$/, /^[a-z0-9-]+\/preview\.png$/];
 const MAX_BYTES = 300 * 1024;
 
