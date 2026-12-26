@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Hong Kong 1500 Churches and Community Data"
+type: dataset
+authors:
+  - family-names: Law
+    given-names: Freddy
+repository-code: "https://github.com/Freddylaw17/hk"
+url: "https://churchmaps.org/hk/"
+doi: 10.5281/zenodo.25258060
+license: ODbL-1.0
+version: "1.0.1"
+date-released: "2026-12-15"
+keywords:
+  - Hong Kong
+  - churches
+  - census
+  - open data
+  - map

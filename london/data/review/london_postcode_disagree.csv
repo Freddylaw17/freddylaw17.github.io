@@ -1,0 +1,12 @@
+id,name,borough,postcode,postcode_borough,metres,location_precision,location_basis,note
+RC172,St Theresa of the Infant Jesus,Bromley,TN16 1TB,Sevenoaks,5731,address,Church address (diocesan directory),"postcode lies in None, record lists Bromley: not moved"
+1156050,South Harrow Christian Fellowship,Brent,HA3 0UF,Brent,4792,address,"Worship address (church website, postcode)","postcode lies in Harrow, record lists Brent: not moved"
+RC078,Our Lady of Lebanon,Westminster,NW6 4RS,Camden,2607,address,Church address (diocesan directory),"postcode lies in Camden, record lists Westminster: not moved"
+1134122,Winchmore Hill Baptist Church,Enfield,EN1 1BL,Enfield,2292,building,"Church building (OpenStreetMap), matched by name",building point far from its postcode: check which is right
+OSMw189669253,Wellspring Pentecostal Church,Bexley,DA16 3LS,Bexley,979,building,Church building (OpenStreetMap),building point far from its postcode: check which is right
+OSMw198371761,St Martin of Tours,Bromley,BR6 7SN,Bromley,706,building,Church building (OpenStreetMap),building point far from its postcode: check which is right
+OSMw860091774,Holy Trinity,Wandsworth,SW19 6SP,Wandsworth,627,building,Church building (OpenStreetMap),building point far from its postcode: check which is right
+OSMw189914178,Queen Street Baptist Church,Bexley,DA8 2PR,Bexley,614,building,Church building (OpenStreetMap),building point far from its postcode: check which is right
+1205497,Parish of St James Clapton,Hackney,E5 0RG,Hackney,582,building,"Church building (OpenStreetMap), matched by name",building point far from its postcode: check which is right
+OSMw581634218,Calvary Church of God In Christ UK,Lewisham,SE6 2AU,Lewisham,549,building,Church building (OpenStreetMap),building point far from its postcode: check which is right
+OSMw39645279,St Matthew's Camberwell,Lambeth,SE5 9HY,Lambeth,501,building,Church building (OpenStreetMap),building point far from its postcode: check which is right

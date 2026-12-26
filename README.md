@@ -1,10 +1,17 @@
 # churchmaps.org
 
-Home page for [churchmaps.org](https://churchmaps.org/). The London and Hong Kong maps are
-separate repositories served under this domain; the Shenzhen map is the `shenzhen/` folder here:
+Home page for [churchmaps.org](https://churchmaps.org/). The London, Hong Kong and Shenzhen maps
+are folders here:
 
-- London: [Freddylaw17/london](https://github.com/Freddylaw17/london) → https://churchmaps.org/london/
-- Hong Kong: [Freddylaw17/hk](https://github.com/Freddylaw17/hk) → https://churchmaps.org/hk/
+- London: `london/` → https://churchmaps.org/london/
+- Hong Kong: `hk/` → https://churchmaps.org/hk/
+
+London and Hong Kong moved in from their own repositories ([Freddylaw17/london](https://github.com/Freddylaw17/london),
+[Freddylaw17/hk](https://github.com/Freddylaw17/hk)) on 26 Dec 2026, when this repository was renamed `churchmaps`: only a
+repository named `<user>.github.io` lends its domain to other repositories, so their pages stopped being served. Each folder
+keeps its own README, scripts and tests; run them from inside the folder. Their checks are `check-london.yml` and
+`check-hk.yml`, their monthly source fetches `fetch-london.yml` and `fetch-hk.yml`. History before the move, and the Zenodo
+records, stay with the old repositories.
 - Shenzhen: `shenzhen/` in this repository → https://churchmaps.org/shenzhen/
 - New York: `nyc/` in this repository → https://churchmaps.org/nyc/. Versions 1.1 to 1.4 (15–16 Dec 2026) and the 22 Dec legend and usage-count changes were made here, not in [Freddylaw17/nyc](https://github.com/Freddylaw17/nyc), whose `index.html` is still version 1.0. Do not copy that file over `nyc/index.html` until the two are brought back together.
 - Toronto: `toronto/` in this repository → https://churchmaps.org/toronto/ (City of Toronto, 158 neighbourhoods, English only). Built by scripts kept outside the repository; the page embeds its data.
@@ -92,7 +99,7 @@ or breaks the title, description, canonical, markup or privacy rules.
 
 The home-page cards are the one reference for each city's headline figures. **`python3 tools/data_catalog.py`**
 reads them (with `tools/home_cities.json`, each map's `Dataset` markup, and `tools/external_datasets.json`
-for London and Hong Kong, whose maps live in their own repositories) and writes:
+for London and Hong Kong, whose folders keep their own builders) and writes:
 
 - `data/cities.json` and `data/cities.csv`: one row per city with listings, residents and their source,
   the card rate and its basis, `listings_per_10k` (listings ÷ residents × 10,000, the same sum for every

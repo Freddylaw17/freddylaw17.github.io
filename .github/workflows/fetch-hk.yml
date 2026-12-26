@@ -1,0 +1,46 @@
+name: Fetch sources (Hong Kong)
+
+# Looks up raw source data that needs the internet and commits it with its
+# retrieval date. Changing the data from it is a separate, offline step
+# (scripts/apply_*.py), so every change can be reviewed and re-run.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 3 1 * *"   # the 1st of each month, UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-sources-hk-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: hk
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Probe the ALS (one request, timed)
+        run: |
+          curl -sS -m 25 -o /tmp/probe.json -w 'HTTP %{http_code}, %{time_total} s\n' \
+            -H 'Accept: application/json' 'https://www.als.gov.hk/lookup?q=%E5%A4%A7%E5%9F%94%E9%BA%97%E5%92%8C%E9%96%A3&n=1' || true
+          head -c 600 /tmp/probe.json || true; echo
+      - name: Fetch
+        run: python3 -u scripts/fetch/als.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sources
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Fetch sources: als.py (hk, GitHub Actions)"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"

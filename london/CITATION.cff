@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "5000 London Churches and London Data"
+type: dataset
+authors:
+  - family-names: Law
+    given-names: Freddy
+repository-code: "https://github.com/Freddylaw17/london"
+url: "https://churchmaps.org/london/"
+doi: 10.5281/zenodo.25258058
+license: ODbL-1.0
+version: "1.0.1"
+date-released: "2026-12-15"
+keywords:
+  - London
+  - churches
+  - charities
+  - census
+  - open data
+  - map

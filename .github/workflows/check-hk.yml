@@ -1,0 +1,76 @@
+name: Check Hong Kong
+
+# Hong Kong lives in hk/ of this repository (moved from the hk repository on 26 Dec 2026).
+# Its own data, page and phone checks run from inside that folder.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'hk/**'
+      - '.github/workflows/check-hk.yml'
+  pull_request:
+    paths:
+      - 'hk/**'
+      - '.github/workflows/check-hk.yml'
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: hk
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Derived CSV and GeoJSON match data.json
+        run: python3 scripts/build.py --check
+      - name: Data checks
+        run: python3 scripts/validate.py
+      - name: Every file the page loads exists
+        run: python3 scripts/check_assets.py
+      - name: Shared-points review list is current
+        run: python3 scripts/review_shared_points.py --check
+      - name: Address Lookup Service fixes are applied
+        run: python3 scripts/apply_als.py --check
+      - name: District pages match data.json
+        run: python3 scripts/build_area_pages.py --check
+      - name: Every page carries the ChurchMaps brand look
+        run: python3 scripts/brand_look.py --check
+
+  page:
+    name: Page check (real browser)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "20"
+      - name: Install the test browser
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+      - name: The page loads, matches the data and does not jump about
+        run: node tests/page_check.js
+
+  phone-a11y:
+    name: Phone layout and axe (WCAG 2.2 AA)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Install Playwright and axe-core
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1 axe-core@4
+          npx playwright install --with-deps chromium
+      - name: Phone widths 360 and 390 px, home link, axe on phone and laptop
+        run: node tests/phone_a11y_check.js

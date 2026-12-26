@@ -1,0 +1,89 @@
+name: Check London
+
+# London lives in london/ of this repository (moved from the london repository on 26 Dec 2026).
+# Its own data, page and phone checks run from inside that folder.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'london/**'
+      - '.github/workflows/check-london.yml'
+  pull_request:
+    paths:
+      - 'london/**'
+      - '.github/workflows/check-london.yml'
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: london
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Derived CSV and GeoJSON match the JSON
+        run: python3 scripts/build.py --check
+      - name: Data checks
+        run: python3 scripts/validate.py
+      - name: Postcode moves are applied
+        run: python3 scripts/apply_postcodes.py --check
+      - name: Borough pages match the data
+        run: python3 scripts/build_area_pages.py --check
+      - name: Every page carries the ChurchMaps brand look
+        run: python3 scripts/brand_look.py --check
+      - name: Every file the page loads exists (and every data script parses)
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          html = open("index.html", encoding="utf-8").read()
+          scripts = re.findall(r'<script src="(data/js/[^"]+\.js)"', html)
+          assert len(scripts) == 8, f"expected 8 data scripts, found {len(scripts)}"
+          for f in scripts:
+              text = open(f, encoding="utf-8").read()
+              m = re.fullmatch(r"const ([A-Z]+)=(.*);\n", text, re.S)
+              assert m, f"{f} is not `const NAME=<json>;`"
+              json.loads(m.group(2))
+              print("ok", f, m.group(1))
+          for f in ["layers.json", "streets.json", "osbase/index.json"] + re.findall(r"""['"]((?:act8|bar9|dots8|sg9|ur7)\.js)['"]""", html):
+              assert os.path.exists(f), f"missing {f}"
+              print("ok", f)
+          PY
+
+  page:
+    name: Page check (real browser)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "20"
+      - name: Install the test browser
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+      - name: The page loads, matches the data and does not jump about
+        run: node tests/page_check.js
+
+  phone-a11y:
+    name: Phone layout and axe (WCAG 2.2 AA)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Install Playwright and axe-core
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1 axe-core@4
+          npx playwright install --with-deps chromium
+      - name: Phone widths 360 and 390 px, home link, axe on phone and laptop
+        run: node tests/phone_a11y_check.js

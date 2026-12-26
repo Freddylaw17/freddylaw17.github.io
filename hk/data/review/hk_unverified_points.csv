@@ -1,0 +1,144 @@
+id,name_zh,district,address,g,als_first_match_score,note
+000014,北角福音堂,東區,香港北角英皇道272-276號三樓,ok,73.33,no ALS candidate on the same street and number (or same building): check the point by hand
+000027,香港日本基督者教會,灣仔區,香港灣仔摩利臣山道70-74號凱利商業大廈21字樓,ok,88.98,no ALS candidate on the same street and number (or same building): check the point by hand
+000052,迦密山堂,九龍城區,九龍何文田忠孝街55號,ok,76.27,no ALS candidate on the same street and number (or same building): check the point by hand
+000197,中國基督徒傳道會中心堂,油尖旺區,九龍旺角煙廠街9號興發商業大廈一樓1室,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000202,中國基督徒會堂,九龍城區,九龍何文田石鼓街7號,ok,88.7,no ALS candidate on the same street and number (or same building): check the point by hand
+000229,中國基督教播道會恩泉堂,九龍城區,九龍九龍城侯王道39-43號,ok,73.33,no ALS candidate on the same street and number (or same building): check the point by hand
+000244,中國基督教播道會彩福堂,黃大仙區,九龍彩虹彩雲村熟食亭9-10號,ok,74.42,no ALS candidate on the same street and number (or same building): check the point by hand
+000247,中國基督教播道會港福堂,中西區,香港金鐘夏愨道16號遠東金融中心1樓,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000258,中國基督教播道會同福堂,灣仔區,香港銅鑼灣摩頓台11號,ok,88.47,no ALS candidate on the same street and number (or same building): check the point by hand
+000277,基督教靈糧世界佈道會西環靈糧堂,中西區,香港西環皇大道西590-596號兆宜大廈1字樓108-110室,ok,93.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000280,基督教靈糧世界佈道會元朗靈糧堂,元朗區,新界元朗大馬路39號金豐大廈1樓A室,ok,74.29,no ALS candidate on the same street and number (or same building): check the point by hand
+000282,基督教靈糧世界佈道會洪水橋靈糧堂,元朗區,新界元朗洪水橋亦園路口,ok,76.86,no ALS candidate on the same street and number (or same building): check the point by hand
+000284,中國基督教靈糧世界佈道會荃灣靈糧堂,荃灣區,新界荃灣海濱花園海雅閣C平台128-129號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000385,中華基督教會合一堂香港堂,中西區,香港半山般含道2號,ok,70.83,no ALS candidate on the same street and number (or same building): check the point by hand
+000387,中華基督教會公理堂,灣仔區,香港銅鑼灣禮頓道119號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000394,中華基督教會長洲堂,離島區,長洲學校道14號,ok,77.67,no ALS candidate on the same street and number (or same building): check the point by hand
+000395,中華基督教會林馬堂,離島區,南丫島榕樹灣寶華園45號,ok,83.75,no ALS candidate on the same street and number (or same building): check the point by hand
+000402,中華基督教會深愛堂,深水埗區,九龍石硤尾窩仔街80號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000403,中華基督教會錦江紀念禮拜堂,黃大仙區,九龍黃大仙東頭村道161號,ok,73.07,no ALS candidate on the same street and number (or same building): check the point by hand
+000404,中華基督教會傳恩堂,觀塘區,九龍觀塘瑞寧道20號基智中學內,ok,91.67,no ALS candidate on the same street and number (or same building): check the point by hand
+000440,中華基督教禮賢會灣仔堂,灣仔區,香港銅鑼灣銅鑼灣道禮賢里10號,ok,84.25,no ALS candidate on the same street and number (or same building): check the point by hand
+000488,中華傳道會白沙灣基督教會,西貢區,新界西貢白沙灣81號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000567,荃灣平安福音堂,荃灣區,新界荃灣西樓角道218-224號豪輝商業中心一座201室,ok,77.68,no ALS candidate on the same street and number (or same building): check the point by hand
+000570,屯門平安福音堂,屯門區,新界屯門青柏徑號鹿苑大廈高層地下,ok,92.85,no ALS candidate on the same street and number (or same building): check the point by hand
+000641,金巴崙長老會北角堂,東區,香港北角七姊妹道14-16 號兆景大廈一字樓B座,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000643,金巴崙長老會沙田堂,沙田區,新界沙田大圍田心村251號地下及2樓,ok,80.52,no ALS candidate on the same street and number (or same building): check the point by hand
+000644,金巴崙長老會寶臨堂,東區,香港北角七姊妹道14-16號兆景大廈1字樓B室,ok,77.5,no ALS candidate on the same street and number (or same building): check the point by hand
+000659,中華便以利會長洲堂,離島區,長洲學校道1號,ok,80.53,no ALS candidate on the same street and number (or same building): check the point by hand
+000682,南亞路德會友愛堂,屯門區,新界屯門友愛村愛勇樓411-416號四樓,ok,80.56,no ALS candidate on the same street and number (or same building): check the point by hand
+000831,鰂魚涌浸信會,東區,香港鰂魚涌七姊妹道180號地下,ok,91.64,no ALS candidate on the same street and number (or same building): check the point by hand
+000836,香港浸信教會石澳福音堂,南區,香港石澳石澳村360號,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000850,恩潮浸信會,黃大仙區,九龍鑽石山蒲崗村道200號,ok,73.07,no ALS candidate on the same street and number (or same building): check the point by hand
+000896,西貢浸信會,西貢區,新界西貢新安村97號,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000903,元朗浸信會,元朗區,新界元朗大旗嶺746號,ok,78.57,no ALS candidate on the same street and number (or same building): check the point by hand
+000904,屯門菲語浸信會,屯門區,新界屯門良田新村60號地下,ok,84.01,no ALS candidate on the same street and number (or same building): check the point by hand
+000906,富安浸信會禧年堂,沙田區,主日崇拜地址：沙田馬鞍山恒信街三號，九龍城浸信會禧年小學1樓,ok,91.0,no ALS candidate on the same street and number (or same building): check the point by hand
+000985,屯門浸信教會,屯門區,新界屯門青山公路133號玫瑰花園商場地下5號,ok,98.15,no ALS candidate on the same street and number (or same building): check the point by hand
+000988,香港仔浸信會利安福音堂,南區,香港鴨洲利東村道18號(香港仔浸信會呂明才書院校內),ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001007,亞洲神召宣教議會神召會喜信堂,黃大仙區,九龍慈雲山雙鳳街80-82號地下,ok,78.78,no ALS candidate on the same street and number (or same building): check the point by hand
+001009,亞洲神召宣教議會神召會禮拜堂石崗堂,元朗區,新界石崗七星崗151號,ok,97.08,no ALS candidate on the same street and number (or same building): check the point by hand
+001279,香港基督教培道聯愛會香港仁愛堂,灣仔區,香港銅鑼灣勵德村道36號德全樓112-118號,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001289,教會聚會所(基督徒管家)香港教會尖沙嘴聚會所,油尖旺區,九龍尖沙咀天文台道5號1樓,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001351,香港路德會復活堂,深水埗區,九龍深水埗大埔道290號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001353,香港路德會救主堂,深水埗區,九龍深水埗大埔道290號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001356,香港路德會聖雅各堂,荃灣區,新界荃灣怡樂徑2-12號海濱花園D平台二樓,ok,92.22,no ALS candidate on the same street and number (or same building): check the point by hand
+001490,華南基督教四方福音會,深水埗區,九龍深水埗西洋菜街北217號1-3樓,ok,80.98,no ALS candidate on the same street and number (or same building): check the point by hand
+001512,基石教會恩盛堂,北區,新界粉嶺和興村８號地下,ok,87.75,no ALS candidate on the same street and number (or same building): check the point by hand
+001538,基督教中國佈道會香港迦南堂,灣仔區,香港灣仔摩利臣山道70-74號凱利商業大廈4樓,ok,88.94,no ALS candidate on the same street and number (or same building): check the point by hand
+001547,基督教中國佈道會香港萬善堂,東區,香港鰂魚涌濱海街51-53號地下,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001553,基督教中華完備救恩會西貢堂,西貢區,新界西貢對面海靈恩台1號,ok,98.75,no ALS candidate on the same street and number (or same building): check the point by hand
+001581,基督教伯特利會美玉堂,九龍城區,九龍九龍城嘉林邊道45-47號,ok,72.72,no ALS candidate on the same street and number (or same building): check the point by hand
+001607,基督教門諾會愛恩堂,沙田區,新界沙田盛街1號沙田循道?理中學豐盛校園內,ok,94.42,no ALS candidate on the same street and number (or same building): check the point by hand
+001613,基督教信心會藍地福音堂,屯門區,新界屯門藍地福亨村63A,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001650,基督教宣道會長洲堂,離島區,長洲龍仔村18號D,ok,79.23,no ALS candidate on the same street and number (or same building): check the point by hand
+001667,基督教宣道會顯恩堂,西貢區,新界將軍澳田下灣村20-21號地下,ok,91.54,no ALS candidate on the same street and number (or same building): check the point by hand
+001675,基督教宣道會宣恩堂,油尖旺區,九龍大角咀晏架街4號麗華中心一樓B座,ok,73.64,no ALS candidate on the same street and number (or same building): check the point by hand
+001687,基督教宣道會愛荃堂,荃灣區,新界荃灣青山公路117-119號蘊崇大廈1樓,ok,90.57,no ALS candidate on the same street and number (or same building): check the point by hand
+001698,基督教宣道會青恩堂,葵青區,新界青衣青輝新村16號地下,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001784,基督教香港信義會真理堂,油尖旺區,九龍油麻地窩打老道50號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001785,基督教香港信義會馬氏紀念禮拜堂,油尖旺區,"九龍旺角太子道108-118號康齡大廈二樓C, G, H座",ok,88.63,no ALS candidate on the same street and number (or same building): check the point by hand
+001799,基督教香港信義會青衣靈工堂,葵青區,新界青衣涌美老屋村3號地下及1樓,ok,98.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001804,基督教香港信義會救恩堂,沙田區,新界沙田沙田頭新村2區28號地下,ok,72.99,no ALS candidate on the same street and number (or same building): check the point by hand
+001819,基督教香港信義會錦上生命堂,元朗區,新界錦田八鄉吳家村104號,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001826,基督教香港信義會靈暉堂,屯門區,新界屯門青山公路247號地段彩暉花園地下9-10號,ok,78.57,no ALS candidate on the same street and number (or same building): check the point by hand
+001903,基督教香港崇真會南華莆堂,大埔區,新界大埔南華莆村1號,ok,98.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001954,救世軍大埔隊,大埔區,新界大埔汀角路志和里5號麗和閣地下G舖,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+001958,救世軍灣仔隊,灣仔區,香港灣仔活道31號地下,ok,71.3,no ALS candidate on the same street and number (or same building): check the point by hand
+001959,救世軍卜維廉隊,黃大仙區,九龍慈雲山毓華街100號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002046,沙田基督教惠荃堂,沙田區,"新界沙田大圍田心村215號2, 3樓",ok,77.25,no ALS candidate on the same street and number (or same building): check the point by hand
+002079,基督教會崇山新村真道堂,元朗區,新界元朗崇山新村121號,ok,73.07,no ALS candidate on the same street and number (or same building): check the point by hand
+002093,基督教聖約教會麗道堂,西貢區,新界將軍澳坑口村49號地下,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002116,基督教樂道會九龍城堂,九龍城區,九龍九龍城南角道19-23號一樓,ok,82.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002263,循道衛理聯合教會藍田堂,觀塘區,九龍藍田平田村安田街2號藍田循道衛理小學轉,ok,83.33,no ALS candidate on the same street and number (or same building): check the point by hand
+002267,循道衛理聯合教會安素堂,油尖旺區,九龍油麻地窩打老道54號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002268,循道衛理聯合教會鴨脷洲堂,南區,香港香港仔鴨脷洲村利東村道一號香港真光書院,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002282,港澳信義會信恩堂,黃大仙區,九龍黃大仙親仁街8號錫安樓地下,ok,91.63,no ALS candidate on the same street and number (or same building): check the point by hand
+002316,基督教敬拜會(九龍區),深水埗區,九龍長沙灣道476號PeakCastle1503A室2樓,ok,78.33,no ALS candidate on the same street and number (or same building): check the point by hand
+002317,基督教敬拜會(荃灣區),荃灣區,新界荃灣青山公路388號中染大廈20樓1-6室,ok,90.57,no ALS candidate on the same street and number (or same building): check the point by hand
+002351,顯恩浸信會,荃灣區,新界荃灣青山公路135-143號遠東中心三樓303室,ok,86.07,no ALS candidate on the same street and number (or same building): check the point by hand
+002386,香港聖公會聖約翰座堂,中西區,香港中環花園道4-8號,ok,78.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002394,香港聖公會聖安德烈堂,油尖旺區,九龍尖沙咀彌敦道138號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002397,香港聖公會聖保羅堂,中西區,香港中環鐵崗己連拿利,ok,90.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002398,香港聖公會聖馬利亞堂,灣仔區,香港銅鑼灣大坑道2A,ok,73.3,no ALS candidate on the same street and number (or same building): check the point by hand
+002402,香港聖公會聖約瑟堂,元朗區,新界元朗錦田錦上路83A,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002410,香港聖公會聖馬可堂,九龍城區,九龍何文田石鼓街9號,ok,99.49,no ALS candidate on the same street and number (or same building): check the point by hand
+002411,香港聖公會主誕堂,東區,香港筲箕灣亞公岩道6號,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002641,上村基督徒佈道所,元朗區,新界元朗上村425A,ok,90.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002655,基督教伯大尼教會,屯門區,新界屯門良田村26北區105號地下,ok,81.19,no ALS candidate on the same street and number (or same building): check the point by hand
+002656,沙田恩惠堂,沙田區,新界大圍城河道25號城河樓二樓D、E座,ok,84.62,no ALS candidate on the same street and number (or same building): check the point by hand
+002681,基督教永光會堂,離島區,長洲大石口西灣路1號,ok,88.75,no ALS candidate on the same street and number (or same building): check the point by hand
+002696,基督教基恩會荃灣堂,荃灣區,新界荃灣青山公路189號百萬行商業大廈4樓,ok,99.57,no ALS candidate on the same street and number (or same building): check the point by hand
+002701,基督教會基樂堂,西貢區,新界將軍澳坑口村40號地下,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002745,基督教深井靈光堂,荃灣區,新界荃灣深井青山公路13咪,ok,73.21,no ALS candidate on the same street and number (or same building): check the point by hand
+002768,基督教樂道會將軍澳堂,西貢區,新界將軍澳健明村彩明商場平台一號幼稚園校舍,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002789,中國基督教播道會福溢堂,西貢區,新界將軍澳坑口村1號B地下,ok,83.8,no ALS candidate on the same street and number (or same building): check the point by hand
+002797,海濱平安福音堂,荃灣區,新界荃灣海濱花園海豐閣C 平台139-143號,ok,75.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002799,香港九龍塘基督教中華宣道會國際堂,九龍城區,"Alliance Hall, 2/F Christian Alliance International School 33 King Lam Street Lai Chi Kok, Kowloon Hong Kong",district_mismatch,91.0,no ALS candidate on the same street and number (or same building): check the point by hand
+002808,基督教宣道會寶湖堂,大埔區,新界大埔寶湖路3號寶湖花園地下106號,ok,97.67,no ALS candidate on the same street and number (or same building): check the point by hand
+002816,中國基督教播道會愛泉堂,荃灣區,新界荃灣荃景圍280號荃德花園商場7號地舖,ok,83.33,no ALS candidate on the same street and number (or same building): check the point by hand
+002929,銅鑼灣浸信會國際福音堂,東區,香港北角電器道37號凱旋大廈B座1樓,district_mismatch,95.76,no ALS candidate on the same street and number (or same building): check the point by hand
+002935,西沙浸信會,沙田區,新界馬鞍山安誠街28號富輝花園一樓商場17-22室,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+003003,Community Church Hong Kong,中西區,香港上環文咸東街35-45B號J+大廈1樓,ok,87.24,no ALS candidate on the same street and number (or same building): check the point by hand
+003176,南屯門平安福音堂,屯門區,新界屯門恆貴街3號新生命教育協會平安福音中學內,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+003217,基督教香港聯合五旬節教會元朗堂,元朗區,新界元朗安寧路192號安寧樓Ａ座二樓,ok,77.28,no ALS candidate on the same street and number (or same building): check the point by hand
+003223,基督教宣道會天水圍堂,元朗區,新界天水圍天恆村恆富樓地下(天水圍宣道幼稚園內),ok,87.04,no ALS candidate on the same street and number (or same building): check the point by hand
+003249,中華便以利會天盛堂,元朗區,新界元朗上璋圍屏湖花園2座2樓,ok,72.12,no ALS candidate on the same street and number (or same building): check the point by hand
+003269,香港(西區)潮語浸信會,中西區,香港堅尼地城李寶龍台16-18號,ok,84.26,no ALS candidate on the same street and number (or same building): check the point by hand
+003323,華南四方福音會活泉堂(英語),深水埗區,九龍深水埗西洋菜街北217號1樓,ok,81.47,no ALS candidate on the same street and number (or same building): check the point by hand
+003349,基督教尼泊爾錦光堂,元朗區,新界元朗錦田大馬路119A,ok,76.14,no ALS candidate on the same street and number (or same building): check the point by hand
+003554,中華基督教會富善懍遵堂,大埔區,新界大埔林村坪朗村58號,ok,88.41,no ALS candidate on the same street and number (or same building): check the point by hand
+003887,將軍澳平安福音堂,西貢區,新界將軍澳澳唐後街3號仁愛堂田家炳小學一樓禮堂,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+003888,粉嶺基督教恩臨堂,北區,新界粉嶺畫眉山村52號,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+003952,香港宣教會恩晴堂,元朗區,新界屏山屏夏路塘坊村121號地下,ok,78.52,no ALS candidate on the same street and number (or same building): check the point by hand
+003955,基督教香港信義會道恩堂,離島區,大嶼山東涌58區文東路44號地段(東涌東涌北公園七心硬地足球場旁),ok,70.0,no ALS candidate on the same street and number (or same building): check the point by hand
+003956,基督真光教會,荃灣區,新界荃灣荃錦公路光板田村村民福利會,ok,83.33,no ALS candidate on the same street and number (or same building): check the point by hand
+004093,教會聚會所(基督徒管家)香港教會荃灣聚會所,荃灣區,新界荃灣海霸街107號-111號昌禧大廈1字樓,ok,100.0,no ALS candidate on the same street and number (or same building): check the point by hand
+004126,基督教敬拜會(新界北區),北區,新界上水圍莆上村19巷1號,ok,98.01,no ALS candidate on the same street and number (or same building): check the point by hand
+004129,基督教敬拜會(第六區),東區,香港北角七姊妹道14-16號兆景大廈一樓A室,ok,77.5,no ALS candidate on the same street and number (or same building): check the point by hand
+004151,基督教天諾堂,元朗區,新界屏山坑頭村138號地下,ok,98.22,no ALS candidate on the same street and number (or same building): check the point by hand
+004469,中華傳道會活霖堂,元朗區,新界元朗青山公路244號元朗商會小學102室及201室,ok,91.31,no ALS candidate on the same street and number (or same building): check the point by hand
+004512,教會聚會所(基督徒管家)香港教會葵涌聚會所,葵青區,新界葵涌青山公路412號葵星中心地下100號舖,ok,99.57,no ALS candidate on the same street and number (or same building): check the point by hand
+004518,Watermark Community Church,中西區,香港西營盤高街46號,ok,70.0,no ALS candidate on the same street and number (or same building): check the point by hand
+004528,基督教以便以謝堂,北區,新界上水蓮塘尾151號,ok,90.76,no ALS candidate on the same street and number (or same building): check the point by hand
+004532,基督教從主堂,沙田區,新界沙田大圍田心村91號地下,ok,76.6,no ALS candidate on the same street and number (or same building): check the point by hand
+004579,基督教宣道會德深堂,荃灣區,新界深井青山公路48號陳記商業中心2樓E舖,ok,99.57,no ALS candidate on the same street and number (or same building): check the point by hand
+004658,基督教神恩會,荃灣區,新界荃灣青山公路633號灣景花園1座地庫2層（基督教安得兒幼稚園/幼兒園)內,ok,97.34,no ALS candidate on the same street and number (or same building): check the point by hand
+004703,荃灣浸信會東涌福音堂,離島區,新界大嶼山東涌逸東村 2號停車場4樓(政部長東涌浸信會幼稚園內),ok,80.56,no ALS candidate on the same street and number (or same building): check the point by hand
+004715,基督教鳳園松容堂,大埔區,新界大埔鳳園村81A,ok,73.07,no ALS candidate on the same street and number (or same building): check the point by hand
+003304,基督教香港崇真會錦泰堂,沙田區,新界馬鞍山錦泰苑商場一樓(崇真會美善幼稚園暨幼兒園內),fixed_district,67.78,hand-corrected point is 22995 m from a verified ALS point (building): check which is right
+003991,上環浸信會寶田福音堂,屯門區,新界屯門寶田村寶田商場202室(香港浸信會聯會寶田幼稚園內),fixed_district,82.47,hand-corrected point is 21976 m from a verified ALS point (building): check which is right
+cat47,聖多默宗徒堂,葵青區,香港新界,src:OpenStreetMap way/411332162,75.0,hand-corrected point is 17639 m from a verified ALS point (building): check which is right
+003091,香港九龍塘基督教中華宣道會長沙灣福盛堂,深水埗區,九龍長沙灣元洲村元盛樓地下(宣道會雷蔡群樂幼稚園內),fixed_district,62.22,hand-corrected point is 10899 m from a verified ALS point (building): check which is right
+000902,荃灣浸信會,荃灣區,新界荃灣青山道99-113號,fixed_district,77.5,hand-corrected point is 5895 m from a verified ALS point (number): check which is right
+004667,基督教香港崇真會水泉澳堂,沙田區,新界沙田水泉澳村修泉樓地下(基督教香港崇真會安頌幼稚園內),fixed_district,66.67,hand-corrected point is 5885 m from a verified ALS point (building): check which is right
+004670,香港路德會基督堂佈道所,觀塘區,九龍秀茂坪曉麗苑曉安閣地下路德會陳蒙恩幼稚園內,fixed_district,68.75,hand-corrected point is 4099 m from a verified ALS point (building): check which is right
+001022,神召會保羅堂,深水埗區,九龍深水埗青山道3號三樓D座,fixed_district,72.62,hand-corrected point is 1608 m from a verified ALS point (number): check which is right
+001295,循理會忠心堂,黃大仙區,九龍黃大仙福佬村道88-90號嘉福閣一字樓,fixed_district,96.66,hand-corrected point is 1380 m from a verified ALS point (number): check which is right
+000439,中華基督教禮賢會九龍堂,九龍城區,九龍又一村達之路12號,fixed_district,100.0,hand-corrected point is 1376 m from a verified ALS point (number): check which is right
+001576,基督教主恩福音會,荃灣區,新界荃灣大窩口大廈街29號1樓,fixed_district,58.98,hand-corrected point is 1284 m from a verified ALS point (number): check which is right
+002082,基督教會聖徒聚會所(旺角),油尖旺區,九龍旺角窩打老道71號A松園大廈四樓,fixed_district,89.0,hand-corrected point is 860 m from a verified ALS point (number): check which is right
+001292,循理會西營盤堂,中西區,香港西營盤皇后大道西384-386號三多樓二樓A-B1座,fixed_district,63.26,hand-corrected point is 675 m from a verified ALS point (number): check which is right
+001006,亞洲神召宣教議會神召會禮拜堂,油尖旺區,九龍旺角亞皆老街123號,fixed_district,88.04,hand-corrected point is 525 m from a verified ALS point (number): check which is right
+001670,基督教宣道會愛民堂,九龍城區,九龍何文田愛民村社區會堂二樓B室,fixed_district,70.0,hand-corrected point is 411 m from a verified ALS point (building): check which is right

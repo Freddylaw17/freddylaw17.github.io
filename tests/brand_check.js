@@ -8,11 +8,12 @@
 // Target for every count: 0 (guide p.14 "Release the system in stages").
 const fs=require('fs'),path=require('path');
 const root=path.join(__dirname,'..');
+const CITY_TOOLS=/^(london|hk)[\\/](scripts|tests)$/; // London and Hong Kong keep their own build scripts and page fragments in their folders
 const SKIP=new Set(['node_modules','build','.git','brand','tests','tools','.github']);
 function walk(dir,out){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
  if(e.name.startsWith('.')&&e.name!=='.well-known')continue;
  const p=path.join(dir,e.name);
- if(e.isDirectory()){if(!(dir===root&&SKIP.has(e.name)))walk(p,out)}
+ if(e.isDirectory()){if(!(dir===root&&SKIP.has(e.name))&&!CITY_TOOLS.test(path.relative(root,p)))walk(p,out)}
  else if(e.name.endsWith('.html'))out.push(path.relative(root,p))}return out}
 const strip=h=>h.replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ');
 // Each rule: what the guide says, and a test that returns true when a page breaks it.
@@ -27,7 +28,7 @@ const RULES={
  heat_colours:{why:'shade data with the teal scale; never colour spiritual need (guide p.10)',test:(h)=>/#(800026|bd0026|e31a1c|fc4e2a)\b/i.test(h)},
  no_church_claim:{why:'never imply that no church exists: say "no listed church" (guide p.2)',test:(h)=>/\b[Nn]o church within\b/.test(h)},
  version_in_h1:{why:'keep version, source and licence together in the page details, not the title (guide p.12)',test:(h)=>/<h1[^>]*>(?:(?!<\/h1>)[\s\S])*Version/.test(h)},
- no_skip_link:{why:'provide a skip link (guide p.11)',test:(h)=>!/class="(?:cm-skip|skip)"/.test(h)},
+ no_skip_link:{why:'provide a skip link (guide p.11)',test:(h)=>!/class="(?:cm-skip|skip|uxskip)"/.test(h)},
 };
 const args=process.argv.slice(2);
 const files=walk(root,[]).sort();
