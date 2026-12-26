@@ -1,0 +1,461 @@
+{
+ "about": "Points that fall outside the borough or ward their record names (borough, ward), and records whose ward lies in another borough (ward_borough). edge_m is the distance from the point to the named area's edge; all are within 100 m, so they are boundary cases: the ward and borough layers are drawn at different detail. point_suspect lists records whose point lies more than 100 m inside another borough (point_check = outside_borough): the listed borough usually matches the address, so the point and its ward need checking. Regenerate with: python3 scripts/validate.py --update-known",
+ "borough": {
+  "1129920": {
+   "name": "St Richard of Chichester, Hanworth",
+   "named": "Hounslow",
+   "point_in": "Richmond upon Thames",
+   "edge_m": 1,
+   "address": "St Richard's Church, 35 Forge Lane, Hanworth, Feltham",
+   "location_basis": "Church building (OpenStreetMap), matched by name"
+  },
+  "1138293": {
+   "name": "All Saints Church, Queensbury (Diocese of London)",
+   "named": "Harrow",
+   "point_in": "Brent",
+   "edge_m": 35,
+   "address": "24 Waltham Drive, Edgware",
+   "location_basis": "Church building (OpenStreetMap), matched by name"
+  },
+  "1141121": {
+   "name": "Kingdom Baptist Church",
+   "named": "Lambeth",
+   "point_in": "Southwark",
+   "edge_m": 35,
+   "address": "Kingdom Baptist Church, 61-65 Paulet Road, London",
+   "location_basis": "Church building (OpenStreetMap), matched by name"
+  },
+  "1169864": {
+   "name": "The Liberty Church",
+   "named": "Waltham Forest",
+   "point_in": "Redbridge",
+   "edge_m": 8,
+   "address": "Liberty Point, 4 High Elms, Woodford Green",
+   "location_basis": "Ministry headquarters (trustees' report 2025 and charity register)"
+  },
+  "OSMn13086802829": {
+   "name": "Maranatha Christian Church",
+   "named": "Brent",
+   "point_in": "Hammersmith and Fulham",
+   "edge_m": 1,
+   "address": "",
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMn7995586701": {
+   "name": "The King's Court",
+   "named": "Merton",
+   "point_in": "Wandsworth",
+   "edge_m": 24,
+   "address": "",
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMr15828965": {
+   "name": "Saint Agnes Church",
+   "named": "Southwark",
+   "point_in": "Lambeth",
+   "edge_m": 2,
+   "address": "37 St. Agnes Place, London",
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw289875455": {
+   "name": "Saint Augustine's Church",
+   "named": "Lewisham",
+   "point_in": "Southwark",
+   "edge_m": 84,
+   "address": "London",
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw587040921": {
+   "name": "Anchor of Hope",
+   "named": "Tower Hamlets",
+   "point_in": "Hackney",
+   "edge_m": 24,
+   "address": "59-61 Vyner Street, London",
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw90153936": {
+   "name": "Saint Andrew's",
+   "named": "Southwark",
+   "point_in": "Lambeth",
+   "edge_m": 11,
+   "address": "",
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "RC017": {
+   "name": "St Joseph",
+   "named": "Camden",
+   "point_in": "Islington",
+   "edge_m": 15,
+   "address": "St Joseph's Retreat, Highgate Hill, London",
+   "location_basis": "Church address (diocesan directory)"
+  },
+  "RC198": {
+   "name": "Our Lady Help of Christians",
+   "named": "Greenwich",
+   "point_in": "Bromley",
+   "edge_m": 29,
+   "address": "127 Mottingham Road, Mottingham, London, SE9 4ST",
+   "location_basis": "Church address (diocesan directory)"
+  }
+ },
+ "ward": {
+  "1126350": {
+   "name": "Light of God Evangelical Ministry",
+   "named": "Herne Hill & Loughborough Junction (E05014104)",
+   "point_in": "E05014098",
+   "edge_m": 2,
+   "location_basis": "Charity register contact address"
+  },
+  "1128611": {
+   "name": "Parish of Brentford",
+   "named": "Brentford West (E05013608)",
+   "point_in": "E05013627",
+   "edge_m": 1,
+   "location_basis": "Church building (OpenStreetMap), matched by name"
+  },
+  "1132126": {
+   "name": "Shoreditch Tabernacle Baptist Church",
+   "named": "Weavers (E05009335)",
+   "point_in": "E05009377",
+   "edge_m": 6,
+   "location_basis": "Main worship address (church website)"
+  },
+  "1134830": {
+   "name": "St Helen's Church, North Kensington",
+   "named": "St. Helen's (E05009404)",
+   "point_in": "E05009394",
+   "edge_m": 9,
+   "location_basis": "Charity register contact address"
+  },
+  "1143469": {
+   "name": "St Mary's Battersea",
+   "named": "St Mary's (E05014018)",
+   "point_in": "no ward (on a boundary or in a gap)",
+   "edge_m": 12,
+   "location_basis": "Charity register contact address"
+  },
+  "1154174": {
+   "name": "Grace Church Brockley",
+   "named": "Ladywell (E05013725)",
+   "point_in": "E05013718",
+   "edge_m": 3,
+   "location_basis": "Main worship address (church website)"
+  },
+  "1159284": {
+   "name": "London City Korean Church",
+   "named": "Marylebone (E05013801)",
+   "point_in": "no ward (on a boundary or in a gap)",
+   "edge_m": 4,
+   "location_basis": "Charity register contact address"
+  },
+  "1169864": {
+   "name": "The Liberty Church",
+   "named": "Hatch Lane & Highams Park North (E05013890)",
+   "point_in": "E05011238",
+   "edge_m": 7,
+   "location_basis": "Ministry headquarters (trustees' report 2025 and charity register)"
+  },
+  "1176918": {
+   "name": "St Cyprian's Church",
+   "named": "Marylebone (E05013801)",
+   "point_in": "no ward (on a boundary or in a gap)",
+   "edge_m": 4,
+   "location_basis": "Charity register contact address"
+  },
+  "1191717": {
+   "name": "Lighthouse Ministry",
+   "named": "Greenwich Peninsula (E05014082)",
+   "point_in": "no ward (on a boundary or in a gap)",
+   "edge_m": 94,
+   "location_basis": "Worship address (church website, postcode) Point moved to the centre of postcode SE10 0YE (ONS Postcode Directory via postcodes.io, 2026-12-09): it was 9477 m away."
+  },
+  "801409": {
+   "name": "The Charlton and Blackheath Christian Fellowship Trust",
+   "named": "Kidbrooke Park (E05014083)",
+   "point_in": "E05014074",
+   "edge_m": 3,
+   "location_basis": "Charity register contact address"
+  },
+  "OSMn403850652": {
+   "name": "Honor Oak Baptist Church",
+   "named": "Dulwich Hill (E05011099)",
+   "point_in": "E05011111",
+   "edge_m": 1,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw1066765230": {
+   "name": "Southville Methodist Church",
+   "named": "Feltham North (E05013613)",
+   "point_in": "E05013614",
+   "edge_m": 1,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw1155845293": {
+   "name": "House of Prayer Apostolic Church Ilford",
+   "named": "Loxford (E05011247)",
+   "point_in": "E05011240",
+   "edge_m": 1,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw1527156464": {
+   "name": "St Philip The Apostle",
+   "named": "Forest Hill (E05013722)",
+   "point_in": "E05013731",
+   "edge_m": 1,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw851840995": {
+   "name": "St Antony",
+   "named": "Sanderstead (E05011478)",
+   "point_in": "no ward (on a boundary or in a gap)",
+   "edge_m": 6,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw870831567": {
+   "name": "The Greek Orthodox Church of St. Lazarus and St. Andrew the Apostle",
+   "named": "Plashet (E05013921)",
+   "point_in": "E05013913",
+   "edge_m": 1,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw90153936": {
+   "name": "Saint Andrew's",
+   "named": "Waterloo & South Bank (E05014118)",
+   "point_in": "E05011095",
+   "edge_m": 2,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "RC326": {
+   "name": "St Francis of Assisi",
+   "named": "Stratford (E05013924)",
+   "point_in": "E05013917",
+   "edge_m": 0,
+   "location_basis": "Church address (diocesan directory)"
+  }
+ },
+ "ward_borough": {
+  "1123975": {
+   "name": "The Church of Pentecost UK",
+   "named": "Barking and Dagenham",
+   "ward": "Goodmayes (E05011244), in Redbridge",
+   "edge_m": 33,
+   "location_basis": "Charity register contact address"
+  },
+  "1129207": {
+   "name": "Deptford Methodist Church",
+   "named": "Greenwich",
+   "ward": "Deptford (E05013719), in Lewisham",
+   "edge_m": 15,
+   "location_basis": "Charity register contact address"
+  },
+  "1138293": {
+   "name": "All Saints Church, Queensbury (Diocese of London)",
+   "named": "Harrow",
+   "ward": "Queensbury (E05013508), in Brent",
+   "edge_m": 35,
+   "location_basis": "Church building (OpenStreetMap), matched by name"
+  },
+  "1141121": {
+   "name": "Kingdom Baptist Church",
+   "named": "Lambeth",
+   "ward": "Camberwell Green (E05011096), in Southwark",
+   "edge_m": 35,
+   "location_basis": "Church building (OpenStreetMap), matched by name"
+  },
+  "1149991": {
+   "name": "German Christ Church London (Deutsche Evangelische Christuskirche)",
+   "named": "Westminster",
+   "ward": "Brompton & Hans Town (E05009389), in Kensington and Chelsea",
+   "edge_m": 84,
+   "location_basis": "Main worship address (church website)"
+  },
+  "1156881": {
+   "name": "Celestial Church of Christ, Christ Ambassador Parish Land of Spiritual Freedom",
+   "named": "Lewisham",
+   "ward": "Rotherhithe (E05011112), in Southwark",
+   "edge_m": 13,
+   "location_basis": "Charity register contact address"
+  },
+  "1178836": {
+   "name": "Celestial Church of Christ Mission of God Parish",
+   "named": "Lewisham",
+   "ward": "Rotherhithe (E05011112), in Southwark",
+   "edge_m": 13,
+   "location_basis": "Charity register contact address"
+  },
+  "1181697": {
+   "name": "Restoration International Ministries",
+   "named": "Islington",
+   "ward": "Hoxton West (E05009378), in Hackney",
+   "edge_m": 22,
+   "location_basis": "Charity register contact address"
+  },
+  "1202143": {
+   "name": "Believers Worship Centre",
+   "named": "Islington",
+   "ward": "Hoxton West (E05009378), in Hackney",
+   "edge_m": 22,
+   "location_basis": "Worship address (church website, postcode) Point moved to the centre of postcode EC1V 2NX (ONS Postcode Directory via postcodes.io, 2026-12-09): it was 5761 m away."
+  },
+  "1203464": {
+   "name": "Sutton Hongkongers' Church",
+   "named": "Islington",
+   "ward": "Hoxton West (E05009378), in Hackney",
+   "edge_m": 22,
+   "location_basis": "Charity register contact address"
+  },
+  "1208660": {
+   "name": "East London Alliance Church",
+   "named": "Greenwich",
+   "ward": "Deptford (E05013719), in Lewisham",
+   "edge_m": 15,
+   "location_basis": "Charity register contact address"
+  },
+  "1214626": {
+   "name": "London Debre Ydras Saint George Ethiopian Orthodox Tewahdo Church",
+   "named": "Islington",
+   "ward": "Hoxton West (E05009378), in Hackney",
+   "edge_m": 22,
+   "location_basis": "Charity register contact address"
+  },
+  "252930": {
+   "name": "St Peter's Italian Church",
+   "named": "Camden",
+   "ward": "Clerkenwell (E05013702), in Islington",
+   "edge_m": 70,
+   "location_basis": "Main worship address (church website)"
+  },
+  "OSMn7995586701": {
+   "name": "The King's Court",
+   "named": "Merton",
+   "ward": "Wandsworth Common (E05014027), in Wandsworth",
+   "edge_m": 24,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMr15828965": {
+   "name": "Saint Agnes Church",
+   "named": "Southwark",
+   "ward": "Kennington (E05014105), in Lambeth",
+   "edge_m": 2,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw289875455": {
+   "name": "Saint Augustine's Church",
+   "named": "Lewisham",
+   "ward": "Peckham Rye (E05011111), in Southwark",
+   "edge_m": 84,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw587040921": {
+   "name": "Anchor of Hope",
+   "named": "Tower Hamlets",
+   "ward": "Victoria (E05009386), in Hackney",
+   "edge_m": 24,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "OSMw90153936": {
+   "name": "Saint Andrew's",
+   "named": "Southwark",
+   "ward": "Waterloo & South Bank (E05014118), in Lambeth",
+   "edge_m": 11,
+   "location_basis": "Church building (OpenStreetMap)"
+  },
+  "RC017": {
+   "name": "St Joseph",
+   "named": "Camden",
+   "ward": "Junction (E05013707), in Islington",
+   "edge_m": 15,
+   "location_basis": "Church address (diocesan directory)"
+  }
+ },
+ "point_suspect": {
+  "1113543": {
+   "name": "Word of Life Ministries",
+   "named": "Islington",
+   "point_in": "Hackney",
+   "edge_m": 327,
+   "postcode": "EC1V",
+   "address": ""
+  },
+  "1131256": {
+   "name": "The Reality of Grace Ministries International Limited",
+   "named": "Islington",
+   "point_in": "Hackney",
+   "edge_m": 327,
+   "postcode": "EC1V",
+   "address": ""
+  },
+  "1135963": {
+   "name": "Redeemed Christian Church of God - House of Hope for All the Nations",
+   "named": "Richmond upon Thames",
+   "point_in": "Wandsworth",
+   "edge_m": 590,
+   "postcode": "SW15",
+   "address": ""
+  },
+  "1146216": {
+   "name": "Living Springs Christian Centre",
+   "named": "Greenwich",
+   "point_in": "Lewisham",
+   "edge_m": 465,
+   "postcode": "SE8",
+   "address": ""
+  },
+  "1156050": {
+   "name": "South Harrow Christian Fellowship",
+   "named": "Brent",
+   "point_in": "Harrow",
+   "edge_m": 1214,
+   "postcode": "HA3 0UF",
+   "address": "553 Kenton Road, Harrow"
+  },
+  "1162861": {
+   "name": "The Living Ark Apostolic Ministry Limited",
+   "named": "Islington",
+   "point_in": "Hackney",
+   "edge_m": 327,
+   "postcode": "EC1V",
+   "address": ""
+  },
+  "1165975": {
+   "name": "Faith Christian Ministries London",
+   "named": "Lewisham",
+   "point_in": "Southwark",
+   "edge_m": 395,
+   "postcode": "SE23",
+   "address": ""
+  },
+  "1167558": {
+   "name": "Bethal Paradise Church",
+   "named": "Hackney",
+   "point_in": "Tower Hamlets",
+   "edge_m": 515,
+   "postcode": "E2",
+   "address": ""
+  },
+  "1186975": {
+   "name": "World Outreach Evangelism",
+   "named": "Lewisham",
+   "point_in": "Southwark",
+   "edge_m": 742,
+   "postcode": "SE16",
+   "address": ""
+  },
+  "1191797": {
+   "name": "Glorious Council International Ministries",
+   "named": "Islington",
+   "point_in": "Hackney",
+   "edge_m": 327,
+   "postcode": "EC1V",
+   "address": ""
+  },
+  "1218691": {
+   "name": "The Court of the Lord Church",
+   "named": "Bromley",
+   "point_in": "Lewisham",
+   "edge_m": 622,
+   "postcode": "BR2",
+   "address": ""
+  }
+ }
+}

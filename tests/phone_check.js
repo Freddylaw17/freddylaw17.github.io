@@ -72,7 +72,8 @@ async function check(b,base,pg,[w,h]){
       if(document.getElementById('phonefix'))for(const e of document.querySelectorAll('#list .rowb *,#card *,.title .pv,.leaflet-control-attribution')){if(!vis(e)||![...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim()))continue;
         const f=parseFloat(getComputedStyle(e).fontSize),min=e.closest('.leaflet-control-attribution')?11:12;if(f>0&&f<min-0.01){o.push('text under '+min+' px ('+f+' px): '+nm(e));break}}
       const main=document.querySelector('.main'),mb=[...document.querySelectorAll('.mapbtns .pill,.mapbtns button')].filter(vis);
-      const template=!!document.querySelector('.mapbtns');
+      // Hong Kong has .mapbtns too but its own phone layout, home link and check (hk/tests/phone_a11y_check.js); the general checks above still apply to it.
+      const template=!!document.querySelector('.mapbtns')&&!location.pathname.startsWith('/hk/');
       if(template&&(!document.getElementById('phonefix')||!document.getElementById('phonefix-js')))o.push('phone fix block missing (run phone_fix.py)');
       if(main&&mb.length){const M=main.getBoundingClientRect(),z=document.querySelector('.leaflet-control-zoom'),Z=vis(z)?z.getBoundingClientRect():null;
         mb.forEach((e,i)=>{const q=e.getBoundingClientRect();

@@ -3,7 +3,7 @@
 // Fails (exit 1) when a public map linked from the home page, or one of its language versions, breaks a rule.
 const fs=require('fs'),path=require('path');
 const ROOT=path.join(__dirname,'..'),SITE='https://churchmaps.org/';
-const OTHER_REPOS=['london/','hk/'];            // served from their own repositories
+const OTHER_REPOS=[];                          // London and Hong Kong moved into this repository on 26 Dec 2026
 const UNLISTED=['ppt/'];           // must stay out of search
 const AI_BOTS=['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-SearchBot','PerplexityBot','Google-Extended','Applebot-Extended','CCBot'];
 const rd=f=>fs.readFileSync(path.join(ROOT,f),'utf8'),ex=f=>fs.existsSync(path.join(ROOT,f));
@@ -50,7 +50,7 @@ function privacy(f){const h=rd(f);for(const [re,what] of PRIV){const m=h.match(r
 function checkPage(p,{map,generated}){
  const f=p+'index.html',h=rd(f),u=SITE+p,where=f;
  const lang=(h.match(/<html[^>]*\slang="([^"]+)"/)||[])[1];if(!lang)bad(where,'no <html lang>');
- const t=meta(h,/<title>([^<]*)<\/title>/);if(!t||t.length<15||t.length>100)bad(where,`title must be 15–100 characters (has ${t?t.length:0})`);
+ const tr=/<title>([^<]*)<\/title>/,t=meta(h,tr)||(h.match(tr)||[])[1]; // a page whose scripts mention '</head>' before its title still has oneif(!t||t.length<15||t.length>100)bad(where,`title must be 15–100 characters (has ${t?t.length:0})`);
  const d=meta(h,/<meta name="description" content="([^"]*)"/);
  if(!d||[...d].length<50||[...d].length>160)bad(where,`meta description must be 50–160 characters (has ${d?[...d].length:0}); og:description can be longer`);
  if(meta(h,/<link rel="canonical" href="([^"]*)"/)!==u)bad(where,'canonical must be '+u);

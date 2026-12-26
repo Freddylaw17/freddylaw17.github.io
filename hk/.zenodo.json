@@ -1,0 +1,39 @@
+{
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Law, Freddy"
+    }
+  ],
+  "license": "odbl-1.0",
+  "access_right": "open",
+  "notes": "Code is under the MIT licence; the data are under the Open Database License (ODbL) 1.0, as parts derive from OpenStreetMap.",
+  "title": "Hong Kong 1500 Churches and Community Data 香港 1500 間教會與社區數據",
+  "description": "<p>An open database and interactive map of 1,555 Christian churches in Hong Kong, across 18 districts and 452 District Council constituency areas. Each church has denomination, address, location, languages, services and attendance where published. Areas carry 2021 census measures, population projections to 2031, walking access to churches, MTR stations and planned housing.</p><p>香港 1,555 間教會的開放數據庫及互動地圖，涵蓋十八區及 452 個選區，附人口普查、人口推算、步行距離、港鐵及房屋規劃數據。</p><p>Map 地圖: <a href=\"https://churchmaps.org/hk/\">churchmaps.org/hk</a>. District summaries 十八區: <a href=\"https://churchmaps.org/hk/district/\">churchmaps.org/hk/district</a>.</p>",
+  "keywords": [
+    "Hong Kong",
+    "香港",
+    "churches",
+    "教會",
+    "Christianity",
+    "census",
+    "open data",
+    "map",
+    "districts"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://churchmaps.org/hk/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/Freddylaw17/hk",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "language": "eng",
+  "version": "1.0.1",
+  "publication_date": "2026-12-15"
+}

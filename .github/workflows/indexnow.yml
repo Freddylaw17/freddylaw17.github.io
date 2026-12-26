@@ -21,10 +21,7 @@ jobs:
           PRE, MODE = "https://churchmaps.org/", "root"
           sm = urllib.request.urlopen("https://churchmaps.org/sitemap.xml", timeout=30).read().decode()
           urls = re.findall(r"<loc>([^<]+)</loc>", sm)
-          if MODE == "root":
-              urls = [u for u in urls if not u.startswith(("https://churchmaps.org/london/", "https://churchmaps.org/hk/"))]
-          else:
-              urls = [u for u in urls if u.startswith(PRE)]
+          urls = [u for u in urls if u.startswith(PRE)]   # London and Hong Kong are in this repository now
           body = json.dumps({"host": "churchmaps.org", "key": K,
                              "keyLocation": f"https://churchmaps.org/{K}.txt", "urlList": urls}).encode()
           req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,

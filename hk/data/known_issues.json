@@ -1,0 +1,16 @@
+{
+ "district_mismatch": {
+  "002799": {
+   "name": "香港九龍塘基督教中華宣道會國際堂",
+   "district": "九龍城區",
+   "point_in": "深水埗區",
+   "flag": "district_mismatch"
+  },
+  "002929": {
+   "name": "銅鑼灣浸信會國際福音堂",
+   "district": "東區",
+   "point_in": "灣仔區",
+   "flag": "district_mismatch"
+  }
+ }
+}

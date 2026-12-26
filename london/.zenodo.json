@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Law, Freddy"
+    }
+  ],
+  "license": "odbl-1.0",
+  "access_right": "open",
+  "notes": "Code is under the MIT licence; the data are under the Open Database License (ODbL) 1.0, as parts derive from OpenStreetMap.",
+  "title": "5000 London Churches and London Data",
+  "description": "<p>An open database and interactive map of 5,090 churches in Greater London, across 33 boroughs and 684 wards. Each church has denomination, location (checked against postcodes), services, languages, Sunday attendance where the church has published it and Charity Commission finances. Each ward has Census 2011 and 2021 religion and population measures, deprivation, GLA population projections, planned new homes and the Church Presence Gap Index (0–100).</p><p>Map: <a href=\"https://churchmaps.org/london/\">churchmaps.org/london</a>. Borough summaries: <a href=\"https://churchmaps.org/london/borough/\">churchmaps.org/london/borough</a>.</p>",
+  "keywords": [
+    "London",
+    "churches",
+    "Christianity",
+    "census",
+    "religion",
+    "charities",
+    "open data",
+    "map",
+    "wards",
+    "boroughs"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://churchmaps.org/london/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/Freddylaw17/london",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "language": "eng",
+  "version": "1.0.1",
+  "publication_date": "2026-12-15"
+}
