@@ -141,7 +141,7 @@ RO={
 'church shown':'biserică afișată',
 'few or no residents':'puțini sau fără locuitori',
 'move in opposite directions':'merg în direcții opuse',
-'no church within a 15-minute walk':'nicio biserică la 15 minute de mers pe jos',
+'no listed church within a 15-minute walk':'nicio biserică la 15 minute de mers pe jos',
 'no figure':'fără valoare',
 'not placed':'neplasată',
 'rise together':'cresc împreună',

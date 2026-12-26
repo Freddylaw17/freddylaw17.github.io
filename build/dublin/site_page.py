@@ -64,7 +64,7 @@ C22='Census 2022 (CSO small area statistics)'
 MEAS=r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Four parts, each ranked 0–100 across the NGAP electoral divisions, then averaged: share not Christian (estimated from Census 2022), need (unemployment and social housing, Census 2022), residents per church within a 15-minute walk, and population growth 2016–2022. Higher = a larger gap. Tap an area for its rank range','Church Presence Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment on the OpenStreetMap path network, 1,200 m, from where people live. Above 20,000 means few residents can reach any church on this map','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from residential buildings, to churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from residential buildings, to churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the electoral division, Census 2022 residents. The list is incomplete: read it with the walk measures','Churches and access'],
  chr:['Christian, % (estimate)','%','Census 2022: Catholic, plus the Christian share of \u201cother religion\u201d in the local authority (detailed table F5051). Small areas publish only Catholic, other, none and not stated','Religion (Census 2022)'],
  cath:['Catholic, %','%','C22','Religion (Census 2022)'],

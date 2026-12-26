@@ -40,7 +40,7 @@ DA={
 'This map in English':'This map in English','Tradition':'Tradition','Transport':'Transport','Turn off area colours':'Slå sognefarver fra','Two sources':'To kilder',
 'Walk limit 10 minutes (800 m)':'Gangafstand 10 minutter (800 m)','Walk limit 20 minutes (1,600 m)':'Gangafstand 20 minutter (1.600 m)','Zoom in to see church points ':'Zoom ind for at se kirkepunkter ',
 'buildings from 2020 or later':'bygninger fra 2020 eller senere','church shown':'kirke vist','few or no residents':'få eller ingen indbyggere','move in opposite directions':'går i hver sin retning',
-'no church within a 15-minute walk':'ingen kirke inden for 15 minutters gang','no figure':'intet tal','not placed':'ikke placeret','rise together':'stiger sammen',
+'no listed church within a 15-minute walk':'ingen kirke inden for 15 minutters gang','no figure':'intet tal','not placed':'ikke placeret','rise together':'stiger sammen',
 'seminary or Bible college':'seminarium eller bibelskole','too uncertain to show':'for usikkert til at vise','▶ Show panel':'▶ Vis panel','◀ Hide panel':'◀ Skjul panel','✕ Show all areas':'✕ Vis alle sogne',
 'Area':'Sogn','Areas: ':'Sogne: ','District':'Kommune','District figures are residents-weighted means of their areas.':'Kommunetal er gennemsnit af sognene vægtet med indbyggere.',
 'Districts and cities: ':'Kommuner: ','Districts: ':'Kommuner: ','Postcode ':'Postnummer ',

@@ -158,7 +158,7 @@ RU={
 'church shown':'храм показан',
 'few or no residents':'мало или нет жителей',
 'move in opposite directions':'меняются в противоположных направлениях',
-'no church within a 15-minute walk':'нет храма в 15 минутах ходьбы',
+'no listed church within a 15-minute walk':'нет храма в 15 минутах ходьбы',
 'no figure':'нет данных',
 'not placed':'не размещён',
 'rise together':'растут вместе',

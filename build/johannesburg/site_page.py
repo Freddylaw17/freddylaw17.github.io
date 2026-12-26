@@ -64,7 +64,7 @@ C11='Census 2011 (Stats SA), on 2016 ward boundaries'
 MEAS=r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Three parts, each ranked 0–100 across the NGAP wards, then averaged: need (unemployment and informal dwellings, Census 2011), residents per church within a 15-minute walk, and population growth 2011–2022 (estimate). Higher = a larger gap. Tap a ward for its rank range','Church Presence Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment on the OpenStreetMap path network, 1,200 m, from where people live. Above 20,000 means few residents can reach any church on this map','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from where people live (Kontur population grid), to churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from where people live (Kontur population grid), to churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the ward, 2022 residents (estimate). The list is incomplete: read it with the walk measures','Churches and access'],
  pop:['Residents, 2022 (estimate)','','Kontur population grid (400 m hexagons) added up to wards and scaled to the Census 2022 City of Johannesburg total of 4,803,262','People'],
  grow:['Population change 2011–2022 (estimate)','%','2022 estimate against Census 2011. The 2022 ward figures are a grid estimate, so read small changes with care','People'],

@@ -141,7 +141,7 @@ UK={
 'church shown':'церкву показано',
 'few or no residents':'мало жителів або немає',
 'move in opposite directions':'змінюються в протилежних напрямках',
-'no church within a 15-minute walk':'немає церкви в межах 15 хвилин пішки',
+'no listed church within a 15-minute walk':'немає церкви в межах 15 хвилин пішки',
 'no figure':'немає даних',
 'not placed':'не розміщено',
 'rise together':'зростають разом',

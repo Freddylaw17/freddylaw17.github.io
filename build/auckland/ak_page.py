@@ -61,7 +61,7 @@ C='2023 Census (Stats NZ, totals by topic for SA2)'
 MEAS=r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Four parts, each ranked 0–100 across the NGAP statistical areas with 1,000 or more residents, then averaged: share not Christian (2023 Census), need (NZDep2023 deprivation score), residents per church within a 15-minute walk, and population growth 2018–2023. Higher = a larger gap. Tap an area for its rank range','Church Presence Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment on the OpenStreetMap path network, 1,200 m, from where people live. Above 20,000 means few residents can reach any church on this map','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from residential buildings, to churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from residential buildings, to churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the statistical area, 2023 Census residents. The list is incomplete: read it with the walk measures','Churches and access'],
  chr:['Christian, %','%','CC, religious affiliation: share of people who stated one (object to answering left out)','Religion (2023 Census)'],
  norel:['No religion, %','%','CC','Religion (2023 Census)'],isl:['Islam, %','%','CC','Religion (2023 Census)'],hin:['Hinduism, %','%','CC','Religion (2023 Census)'],bud:['Buddhism, %','%','CC','Religion (2023 Census)'],

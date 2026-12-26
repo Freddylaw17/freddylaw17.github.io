@@ -984,7 +984,7 @@ const RAMPS={cb:['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c','#fc4e2a','#b
 const MEAS={none:["No colour (plain map)"],
  gap:["Church Presence Gap Index (0–100)", "", "Two parts, each ranked 0–100 across the 132 districts with 1,000 or more residents, then averaged: residents per church within a 15-minute walk, and growth. Higher = a larger gap. Tap an area for its rank range", "Church Presence Gap Index"],
  ppc:["Residents per church within a 15-minute walk", "", "Two-step floating catchment on the OpenStreetMap path network, 1,200 m, from residents placed on their buildings. Above 50,000 means few residents can reach any church", "Churches and access"],
- beyond:["Residents with no church within a 15-minute walk, %", "%", "1,200 m on the OpenStreetMap path network from homes to churches on this map", "Churches and access"],
+ beyond:["Residents with no listed church within a 15-minute walk, %", "%", "1,200 m on the OpenStreetMap path network from homes to churches on this map", "Churches and access"],
  walk:["Average walk to the nearest church, metres", "", "Residents-weighted mean of the network distance from homes, capped at 5 km", "Churches and access"],
  ch:["Churches on this map per 10,000 residents", "", "Churches placed in the district, residents on 1 January 2025", "Churches and access"],
  pop:["Residents (1 January 2025)", "", "Rosstat via citypopulation.de: estimate for 1 January 2025", "People"],
@@ -994,7 +994,7 @@ const MEAS={none:["No colour (plain map)"],
  chg02:["Residents, change 2002–2025", "%", "Census of 9 October 2002 and estimate for 1 January 2025 (Rosstat via citypopulation.de). Blank where the figure is not published", "Growth"]};
 const PCT=new Set(['beyond','chg','chg21','chg02']),SURVEY=new Set();
 const S={view:'map',tier:'',den:'',bor:'',lang:'',prec:'',q:'',sort:'n',m:'gap',m2:'',cc:false,sch:'cb',unit:'nta',pts:'auto',dot:'auto',force:false,cls:null,sel:null,limit:60};
-const fmt=(k,v)=>v==null?(k=='ppc'?'no church within a 15-minute walk':'no figure'):k=='rent'?nf(v,2)+' €':k=='space'?nf(v,1)+' m²':k=='walk'?Math.round(v).toLocaleString(LOC)+' m':(k=='pop'||k=='dens')?Math.round(v).toLocaleString(LOC):k=='ppc'?(v>=50000?'50,000 or more':Math.round(v).toLocaleString(LOC)):(k=='chg'||k=='chg21'||k=='chg02')?(v>0?'+':'')+nf(v,1)+(LOC=='ru-RU'?' %':'%'):PCT.has(k)?nf(v,1)+(LOC=='ru-RU'?' %':'%'):nf(v,1);
+const fmt=(k,v)=>v==null?(k=='ppc'?'no listed church within a 15-minute walk':'no figure'):k=='rent'?nf(v,2)+' €':k=='space'?nf(v,1)+' m²':k=='walk'?Math.round(v).toLocaleString(LOC)+' m':(k=='pop'||k=='dens')?Math.round(v).toLocaleString(LOC):k=='ppc'?(v>=50000?'50,000 or more':Math.round(v).toLocaleString(LOC)):(k=='chg'||k=='chg21'||k=='chg02')?(v>0?'+':'')+nf(v,1)+(LOC=='ru-RU'?' %':'%'):PCT.has(k)?nf(v,1)+(LOC=='ru-RU'?' %':'%'):nf(v,1);
 const NT=D.nta.features.map(f=>f.properties);const NTI=Object.fromEntries(NT.map(n=>[n.id,n]));const ntaByName=Object.fromEntries(NT.map(n=>[n.n,n]));
 
 D.cong.forEach(c=>{c.L=c.lt||[]});
@@ -1142,7 +1142,7 @@ function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.ui==n.id);
   const gr=n.gr,NG=D.gap.n;
   $('#card').innerHTML='<button class="x" aria-label="Close">×</button><div class="tag">District · '+esc(n.b)+'</div><h2>'+esc(n.n)+'</h2>'+refLine(n)+
   (n.res?'<dl><dt>Residents (1 January 2025)</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n,['dens','chg','chg21','chg02'])+'</dl>'+
-   '<h3>Churches and access</h3><dl><dt>Churches on this map</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' per 10,000 residents)</dd><dt>Residents per church within a 15-minute walk</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>No church within a 15-minute walk</dt><dd>'+fmt('beyond',n.m.beyond[0])+' of residents</dd><dt>Average walk to the nearest church</dt><dd>'+fmt('walk',n.m.walk[0])+'</dd></dl>'+
+   '<h3>Churches and access</h3><dl><dt>Churches on this map</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' per 10,000 residents)</dd><dt>Residents per church within a 15-minute walk</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>No listed church within a 15-minute walk</dt><dd>'+fmt('beyond',n.m.beyond[0])+' of residents</dd><dt>Average walk to the nearest church</dt><dd>'+fmt('walk',n.m.walk[0])+'</dd></dl>'+
    (gr?'<h3>Church Presence Gap Index</h3><dl><dt>Score</dt><dd>'+nf(n.m.gap[0],1)+' out of 100</dd><dt>Rank</dt><dd>'+gr[0]+' of '+NG+' (1 = largest gap)</dd><dt>Rank range</dt><dd>'+gr[1]+'–'+gr[2]+' under 90% of 1,000 random weightings</dd><dt>Parts (0–100)</dt><dd>residents per church '+gr[3][0]+' · growth '+gr[3][1]+'</dd>'+(n.cc=='l'?'<dt>Reading</dt><dd>In the top fifth under at least 95% of weightings</dd>':'')+'</dl>':'<p class="hint">Not ranked: fewer than 1,000 residents.</p>')+
    '<div class="acts"><button id="zoomnta">Zoom to this area</button></div>'+
    '<h3>Shown here: '+here.length+' ('+here.filter(o=>o.ti=='d').length+' with two sources, '+here.filter(o=>o.ti=='s').length+' with one)</h3>'+(here.length?'<ul>'+here.map(o=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+'</small></button></li>').join('')+'</ul>':'<p class="hint">Nothing collected here yet. That does not mean there is no church: Protestant churches often meet in rented halls.</p>')+

@@ -138,7 +138,7 @@ NB={
 'church shown':'kirke vist',
 'few or no residents':'få eller ingen innbyggere',
 'move in opposite directions':'går i motsatt retning',
-'no church within a 15-minute walk':'ingen kirke innen 15 minutters gange',
+'no listed church within a 15-minute walk':'ingen kirke innen 15 minutters gange',
 'no figure':'ingen tall',
 'not placed':'ikke plassert',
 'rise together':'stiger sammen',

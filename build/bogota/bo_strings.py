@@ -5,7 +5,7 @@ import mx_strings as MX
 MEAS_EN=r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Three parts, each ranked 0–100 across the '+D.gap.n.toLocaleString(LOC)+' neighbourhoods with 1,000 or more residents, then averaged: homes in socio-economic strata 1–2, residents per church within a 15-minute walk, and growth in built floor area 2018–2026. Higher = a larger gap. Tap a neighbourhood for its rank range','Church Presence Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment: about 1,200 m on foot, taken as 910 m in a straight line (street-network detour 1.319, measured on OpenStreetMap). Residents placed on their census blocks. Above 50,000 means few residents can reach any church','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','About 1,200 m on foot (910 m in a straight line), from census blocks to churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','About 1,200 m on foot (910 m in a straight line), from census blocks to churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the neighbourhood, 2018 census residents. Read it with the walk measures: neighbourhoods are small','Churches and access'],
  pop:['Residents (2018 census)','','DANE, National Population and Housing Census 2018 (people counted), by city block','People'],
  dens:['Residents per hectare',' per ha','DANE, Census 2018 residents over the area of the cadastral sector','People'],
@@ -42,7 +42,7 @@ P=MX.APP
 o(P[0][0],"const LOC='en-GB',LANG='en';D.cong.forEach(c=>{c.dnx=c.dn});const DEN=Object.fromEntries(D.fam.map(",
   "const LOC='es-CO',LANG='es';D.cong.forEach(c=>{c.fm=c.ff;c.t=TRES[c.t]||c.t;c.dnx=DNES[c.dn]||c.dn;c.lt=(c.lt||[]).map(l=>LGES[l]||l)});const DEN=Object.fromEntries(D.fames.map(")
 o(P[1][0],PCT,PCT)
-o(P[2][0],"const fmt=(k,v)=>v==null?(k=='ppc'?'no church within a 15-minute walk':'no figure'):k=='dens'?N0.format(v)+' per ha':k=='pop'",
+o(P[2][0],"const fmt=(k,v)=>v==null?(k=='ppc'?'no listed church within a 15-minute walk':'no figure'):k=='dens'?N0.format(v)+' per ha':k=='pop'",
   "const fmt=(k,v)=>v==null?(k=='ppc'?'ninguna iglesia a 15 minutos a pie':'sin dato'):k=='dens'?N0.format(v)+' por ha':k=='pop'")
 o(P[3][0],"(v>=50000?'50,000 or more':","(v>=50000?'50.000 o más':")
 o(P[4][0],"'Data: DANE (Census 2018, MGN), Catastro Distrital and IDECA, Secretaría Distrital de Gobierno, Archdiocese of Bogotá, Overture Maps (CDLA Permissive 2.0), © OpenStreetMap contributors (ODbL)'",
