@@ -25,9 +25,10 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://churchmaps.org/london/"
 FORM = ("https://docs.google.com/forms/d/e/1FAIpQLSdaLDKCJtkuvz92Xxd69RItHqAGXkJtExk556lm7zQhsX7q_A/"
         "viewform?usp=pp_url&entry.548406283=London+%E5%80%AB%E6%95%A6")
-GT = '<!-- Google tag --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-SY36GE11P8\');</script>'
-CF = ("<script defer src='https://static.cloudflareinsights.com/beacon.min.js' "
-      "data-cf-beacon='{\"token\": \"8e891e6416bf46d38b02eb0858897c32\"}'></script>")
+# The site's analytics rule (tools/analytics.py in this repository; /privacy/): the tags load only if the visitor has
+# not switched analytics off and the browser does not send Global Privacy Control.
+GT = "<!-- Google tag --><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){try{if(localStorage.getItem('cm-analytics')==='off'||navigator.globalPrivacyControl===true)return}catch(e){}var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-SY36GE11P8';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-SY36GE11P8',{allow_google_signals:false,allow_ad_personalization_signals:false})})();</script>"
+CF = '<script>(function(){try{if(localStorage.getItem(\'cm-analytics\')===\'off\'||navigator.globalPrivacyControl===true)return}catch(e){}var s=document.createElement(\'script\');s.defer=true;s.src=\'https://static.cloudflareinsights.com/beacon.min.js\';s.setAttribute(\'data-cf-beacon\',\'{"token": "8e891e6416bf46d38b02eb0858897c32"}\');(document.body||document.head).appendChild(s)})();</script>'
 e = html.escape
 PERSON = {"@type": "Person", "@id": "https://churchmaps.org/about/#freddy-law", "name": "Freddy Law",
           "url": "https://linktr.ee/freddylaw"}
