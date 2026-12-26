@@ -66,7 +66,7 @@ def rate(n, pop):
 def card_residents(city):
     """Residents stated on the city's home-page card, so the rate matches the card; None if not found."""
     h = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
-    m = re.search(r'<a class="card" href="/%s/"[\s\S]*?([\d,]+) residents' % re.escape(city), h)
+    m = re.search(r'<a class="card" href="/%s/"[\s\S]*?<p class="pop">([\d,]+) residents' % re.escape(city), h)
     return int(m.group(1).replace(',', '')) if m else None
 
 

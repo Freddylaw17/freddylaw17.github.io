@@ -17,264 +17,291 @@
 <meta property="og:image" content="https://churchmaps.org/previews/home-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ChurchMaps: Where do churches meet? Free maps of public church listings in world cities.">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--bg:#f7f7fb;--panel:#fff;--ink:#17142e;--muted:#5b5875;--line:#e2e0ee;--accent:#3b2a8c;--accent-ink:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#12101f;--panel:#1c1930;--ink:#f3f2fb;--muted:#b3afcc;--line:#2f2b48;--accent:#b9a8ff;--accent-ink:#17142e}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang TC","Noto Sans TC",sans-serif}
-main,footer{max-width:960px;margin:0 auto}
-main{padding:38px 24px 30px}
-h1{font-size:clamp(28px,6vw,40px);line-height:1.15;letter-spacing:-.025em;margin:0 0 12px}
-.lead{color:var(--muted);margin:0 0 6px;max-width:89ch}
-.lead span{display:block;margin-top:4px}
-.summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;color:var(--muted);font-size:14px;margin:20px 0 14px}
-.summary strong{color:var(--ink);font-weight:650}
-.meta{color:var(--muted);font-size:14px;margin:12px 0 0}
-.summary a,.src a,footer a,details a,.meta a{color:var(--accent);text-underline-offset:3px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.card{display:flex;flex-direction:column;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
-.card:hover,.card:focus-visible{border-color:var(--accent);transform:translateY(-2px)}
-.card:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.card picture{display:block}
-.card img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:contain;border-bottom:1px solid var(--line);background:#eef0f4}
-.copy{display:flex;flex:1;flex-direction:column;min-width:0;gap:0;padding:20px 22px 22px}
-.city{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}
-.card h2{margin:0;font-size:clamp(23px,3.6vw,28px);font-weight:750;line-height:1.2;letter-spacing:-.035em}
-.card h2 span{font-size:.68em;letter-spacing:0;font-weight:650}
-.count{font-weight:650;font-size:15px;white-space:nowrap}
-.card p{margin:0;color:var(--muted)}
-.card .pop{margin-top:4px;font-size:14px;font-variant-numeric:tabular-nums}
-.rate{display:flex;gap:12px;align-items:center;margin:16px 0 12px;padding:13px 0;border-block:1px solid var(--line)}
-.rate strong{color:var(--accent);font-size:40px;font-variant-numeric:tabular-nums;letter-spacing:-.045em;line-height:1}
-.unit{font-size:14px;color:var(--ink);font-weight:600;line-height:1.33;text-wrap:balance}
-.unit small{display:block;color:var(--muted);font-size:13px;font-weight:500;margin-top:3px}
-.desc{font-size:15px;line-height:1.48;text-wrap:pretty}
-.desc span{display:block;margin-top:4px}
-.action{margin-top:auto;padding-top:16px}
-.go{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 17px;background:var(--accent);color:var(--accent-ink);border-radius:999px;font-weight:650;font-size:15px;line-height:1.3;gap:8px}
-.go::after{content:'→';font-size:1.12em}
-.wide{grid-column:1/-1;display:grid;grid-template-columns:calc(50% - 10px) minmax(0,1fr);align-items:stretch}
-.wide .art{display:flex;align-items:center;background:#eef0f4;border-right:1px solid var(--line)}
-.wide img{border:none}
-.wide .copy{padding-left:32px}
-.wide h2{font-size:25px}
-.wide .desc{font-size:14px}
-details{margin:20px 0;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-size:14px;color:var(--muted)}
-summary{font-weight:650;color:var(--accent);cursor:pointer}
-details p,details ul{margin:10px 0 4px}
-details ul{padding-left:20px}
-details li+li{margin-top:6px}
-.src,footer{font-size:14px}
-.src{margin:14px 0 0}
-footer{padding:0 24px 40px;color:var(--muted)}
-@media(max-width:800px){
- main{padding-inline:16px}.grid{gap:14px}.copy,.wide .copy{padding:16px}.count,.card .pop{font-size:14px}
- .card h2,.wide h2{font-size:23px}.rate strong{font-size:36px}.unit{font-size:13px}
-}
-@media(max-width:710px){
- main,footer{max-width:510px;padding-inline:20px}
- main{padding-top:26px}.grid{grid-template-columns:1fr;gap:16px}
- .wide{display:flex}.wide .art{border-right:0;border-bottom:1px solid var(--line)}
- .copy,.wide .copy{padding:18px 20px 20px}.card h2,.wide h2{font-size:24px}
- .wide .desc,.desc{font-size:15px}
- .summary{margin-top:16px;font-size:13px}.lead{font-size:15px}
- .go{min-height:44px}.rate{margin:14px 0 12px;gap:11px}.rate strong{font-size:38px}.unit{font-size:14px}
-}
-@media(max-width:379px){
- h1{font-size:24px}
- main,footer{padding-inline:12px}
- .copy,.wide .copy{padding:15px}
- .rate strong{font-size:33px}.unit,.unit small{font-size:13px}.go{font-size:14px;padding-inline:14px}
- .card h2,.wide h2{font-size:21px}.count,.card .pop{font-size:13px}
-}
-
-@media(min-width:711px){
- .rate{min-height:87px}
-}
-@media(min-width:711px) and (max-width:855px){
- .city{gap:4px 8px}
- .card h2{font-size:22px}
- .count{font-size:13px}
-}
-@media(max-width:430px){
- .city{gap:4px 7px}
- .count{font-size:13px}
-}
-@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
-
 /* home_build:css */
-.world{margin:22px 0 8px;padding:14px 14px 10px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
-.world svg{display:block;width:100%;height:auto}
-.world circle{stroke:var(--panel);stroke-width:1.5}
-.world a:hover circle,.world a:focus-visible circle{r:8;stroke:var(--ink)}
-.world a:focus-visible{outline:none}
-.world figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;font-size:13px;color:var(--muted);margin-top:8px}
-.legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;padding:0;list-style:none}
-.legend li{display:flex;align-items:center;gap:6px}
-.k{display:inline-block;width:11px;height:11px;border-radius:50%}
-.d-broad,.k.cov-broad,.cov-broad::before{fill:#1b7f4f;background:#1b7f4f}
-.d-partial,.k.cov-partial,.cov-partial::before{fill:#c27c0e;background:#c27c0e}
-.d-low,.k.cov-low,.cov-low::before{fill:#c0392b;background:#c0392b}
-.d-public,.k.cov-public,.cov-public::before{fill:#6b6787;background:#6b6787}
-.world.byrate .b-0,.kb-0{fill:#004640;background:#004640}
-.world.byrate .b-1,.kb-1{fill:#126960;background:#126960}
-.world.byrate .b-2,.kb-2{fill:#409887;background:#409887}
-.world.byrate .b-3,.kb-3{fill:#98CBB8;background:#98CBB8}
-.world.byrate .b-p{fill:#9a97ab}
-.world.byrate circle{stroke:#10263F;stroke-width:1}
-.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #10263F}
-.legend .lt{font-weight:600}
-.legend[hidden],.wmode[hidden]{display:none}
-.wmode{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;border:0;margin:0 0 6px;padding:0;font-size:14px}
-.wmode legend{float:left;font-weight:600;color:var(--muted);margin-right:6px;padding:0}
-.wmode label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}
-.wmode input{width:18px;height:18px;margin:0;accent-color:var(--accent)}
-.permean{font-size:14px;color:var(--muted);margin:-4px 0 14px}
-.gaps{margin:10px 0 18px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-size:15px}
-.gaps summary{font-weight:700;cursor:pointer;min-height:28px}
-.gaps ul{margin:8px 0 2px;padding-left:20px}
-.gaps li{margin:4px 0}
-.tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:14px 0 16px}
-.tools[hidden],.none[hidden],.card[hidden]{display:none}
-.tools label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted)}
-.tools .find{flex:1 1 240px}
-.viewtog{font:inherit;font-size:15px;font-weight:600;color:var(--accent);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer}
-.viewtog:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
-.grid.compact{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-/* compact list (24 Dec 2026 review): one card is about 90 px, not 190-245 px; the basis line stays (home card rule) */
-.grid.compact .card picture,.grid.compact .card .desc,.grid.compact .card .action,.grid.compact .card .pop,.grid.compact .card .count{display:none}
-.grid.compact .card .copy{padding:9px 14px 10px;display:flex;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0 10px}
-.grid.compact .card .city{flex:none;margin:0}
-.grid.compact .card h2{font-size:18px;line-height:24px}
-.grid.compact .card .cov{flex:1 1 auto;margin:0!important;font-size:13px}
-.grid.compact .rate{flex:1 0 100%;min-width:0;max-width:100%;display:block;margin:2px 0 0;padding:0;border:0;min-height:0}
-.grid.compact .rate strong{font-size:20px;line-height:24px;margin-right:6px}
-.grid.compact .unit{display:inline;font-size:13px}
-.grid.compact .rate small{display:block;margin:0;font-size:12px;line-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:900px){.grid.compact{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid.compact{grid-template-columns:1fr}}
-.tools input,.tools select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 11px;min-height:44px}
-.tools input:focus-visible,.tools select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
-.none{font-size:14px;color:var(--muted);margin:8px 0}
-.cov{display:flex;align-items:center;gap:7px;margin:8px 0 0!important;font-size:14px;font-weight:600;color:var(--ink)!important}
-.cov::before{content:"";flex:none;width:11px;height:11px;border-radius:50%}
-.cov span{font-weight:400;color:var(--muted)}
-.card:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
-@media(max-width:710px){.world{padding:8px}.world circle{r:7}}
-/* brand: Marine 1.2 */
-/* with JS on, show the search panel and map-mode switch from the first paint (the script unhides them later; showing them late moved the map, CLS) */
-.js .tools[hidden],.js .wmode[hidden]{display:flex}
-/* metric-matched fallbacks so the swap to DM Sans / Lora does not move the page (CLS); values measured from the Google Fonts latin files vs Arial/Liberation and Times/Liberation */
+/* brand: Marine 1.2. Home page, direction A "Atlas"; tokens match brand/brand.css. */
 @font-face{font-family:"DM Sans Fallback";font-weight:400;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica"),local("Roboto");size-adjust:104.8%;ascent-override:94.7%;descent-override:29.6%;line-gap-override:0%}
 @font-face{font-family:"DM Sans Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold"),local("Roboto Bold");size-adjust:102.3%;ascent-override:97%;descent-override:30.3%;line-gap-override:0%}
 @font-face{font-family:"Lora Fallback";src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("Times");size-adjust:114.5%;ascent-override:87.9%;descent-override:23.9%;line-gap-override:0%}
-:root{--bg:#F7F6EF;--panel:#fff;--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--accent:#1D426F;--accent-ink:#fff;--link:#1D426F;--focus:#10263F;--hl:#E4EDF7;--field:#6E8090;--logo:#1D426F;
- --body:"DM Sans","DM Sans Fallback","Noto Sans TC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--display:Lora,"Lora Fallback",Georgia,serif;--r:6px}
-@media (prefers-color-scheme:dark){:root{--bg:#10263F;--panel:#183451;--ink:#F7F6EF;--muted:#E4EDF7;--line:#2B4A6B;--accent:#FFBD58;--accent-ink:#10263F;--link:#E4EDF7;--focus:#FFBD58;--hl:#1D426F;--field:#6E8AA8;--logo:#fff}
- .d-broad,.k.cov-broad,.cov-broad::before{fill:#3FB57A;background:#3FB57A}.d-partial,.k.cov-partial,.cov-partial::before{fill:#E0A33A;background:#E0A33A}
- .d-low,.k.cov-low,.cov-low::before{fill:#F07A6B;background:#F07A6B}.d-public,.k.cov-public,.cov-public::before{fill:#A9A6C4;background:#A9A6C4}
- .world.byrate circle{stroke:#F7F6EF}.kb-0,.kb-1,.kb-2,.kb-3{box-shadow:inset 0 0 0 1px #F7F6EF}}
-body{font:16px/1.5 var(--body)}
-a,.summary a,.src a,footer a,details a,.meta a,summary{color:var(--link)}
-.skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--accent);color:var(--accent-ink);padding:10px 14px;border-radius:var(--r);font-weight:700}
+:root{
+ --marine:#1D426F;--navy:#10263F;--paper:#F7F6EF;--mist:#E4EDF7;--amber:#FFBD58;
+ /* roles */
+ --bg:#F7F6EF;--panel:#fff;--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--rule:#10263F;--link:#1D426F;--soft:#E4EDF7;--field:#6E8090;--focus:#10263F;
+ --btn:#1D426F;--btn-ink:#fff;--off:#B4C0CC;
+ --display:Lora,"Lora Fallback",Georgia,serif;
+ --body:"DM Sans","DM Sans Fallback","Noto Sans TC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ --r:6px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
+ --wrap:1280px;--pad:24px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{
+ --bg:#10263F;--panel:#183451;--ink:#F7F6EF;--muted:#C9D6E4;--line:#2B4A6B;--rule:#E4EDF7;--link:#E4EDF7;--soft:#183451;--field:#8FA5BC;--focus:#FFBD58;
+ --btn:#FFBD58;--btn-ink:#10263F;--off:#4A6480}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/24px var(--body);font-variant-numeric:tabular-nums lining-nums}
+img,svg{max-width:100%}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+p{margin:0 0 var(--s4)}
+h1,h2,h3{margin:0;font-weight:400}
+.wrap,main{max-width:calc(var(--wrap) + 2*var(--pad));margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--amber);color:var(--navy);padding:10px 14px;border-radius:var(--r);font-weight:700}
 .skip:focus{top:8px}
-.site{background:var(--panel);border-bottom:1px solid var(--line)}
-.site .in{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.site .home{display:flex;align-items:center;min-height:44px;color:var(--logo)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:2px}
+.mast :focus-visible,.world :focus-visible,footer :focus-visible{outline-color:var(--amber)}
+[hidden]{display:none!important}
+/* with JS on, show the search and the switches from the first paint (the script unhides them later; showing them late moved the page, CLS) */
+.js .tools[hidden],.js .controls[hidden],.js .wmode[hidden]{display:flex!important}
+/* masthead */
+.mast{background:var(--marine);color:#fff;position:relative}
 .lockup{display:block;height:28px;width:auto}
-.site nav{display:flex;gap:4px}
-.site nav a,.menu div a{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:var(--r);min-height:44px;display:flex;align-items:center}
-.site nav a:hover,.menu div a:hover{background:var(--hl)}
-.menu{display:none;position:relative;margin:0;padding:0;border:0;background:none;border-radius:0;font-size:15px}
-.menu summary{list-style:none;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:var(--r);cursor:pointer}
+.site .in{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:72px}
+.site .home{display:flex;align-items:center;min-height:44px;color:#fff}
+.site nav{display:flex;gap:var(--s1)}
+.site nav a,.menu div a{font:700 16px/22px var(--body);text-decoration:none;padding:11px 12px;border-radius:var(--r);min-height:44px;display:flex;align-items:center}
+.site nav a{color:#fff}
+.site nav a:hover{background:rgba(255,255,255,.14)}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;font:700 16px/22px var(--body);color:#fff;min-height:44px;display:flex;align-items:center;padding:0 14px;border:1px solid #fff;border-radius:var(--r);cursor:pointer}
 .menu summary::-webkit-details-marker{display:none}
-.menu div{position:absolute;right:0;top:52px;z-index:5;min-width:190px;display:flex;flex-direction:column;padding:8px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 24px rgba(16,38,63,.16)}
-main,footer{max-width:1040px}
-main{padding-top:40px}
-h1{font:400 56px/64px var(--display);letter-spacing:-.01em;margin:0 0 8px}
-.lead{font-size:18px;line-height:29px;max-width:60ch;margin:0 0 24px}
-.tools{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;gap:12px 16px;margin:0 0 24px}
-.tools label{font-size:14px;font-weight:700;color:var(--ink)}
-.tools input,.tools select{border-radius:var(--r);border-color:var(--field);background:var(--bg)}
-.findbtn{white-space:nowrap;font:700 16px/22px var(--body);background:var(--accent);color:var(--accent-ink);border:0;border-radius:var(--r);padding:11px 18px;min-height:44px;cursor:pointer}
-.viewtog{border-radius:var(--r);color:var(--link);font-weight:700}
-.findbtn:focus-visible,.viewtog:focus-visible,.tools input:focus-visible,.tools select:focus-visible,.card:focus-visible,summary:focus-visible,a:focus-visible,.wmode input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.summary strong{font:700 22px/28px var(--body)}
-.card,.world,.gaps,details,.wide .art{border-radius:var(--r)}
-.card:hover,.card:focus-visible{border-color:var(--accent);transform:none}
-.card:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
-.card h2{font:700 22px/28px var(--body);letter-spacing:0}
-.rate strong{color:var(--ink);font-weight:700;letter-spacing:-.02em}
-.go{border-radius:var(--r);font-weight:700}
-.grid.compact .rate{min-height:0}
-.trust{margin:32px 0 8px}
-.trust h2{font:400 28px/36px var(--display);margin:0 0 12px}
-.trust ul{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.trust li{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;font-size:14px;line-height:21px;color:var(--muted)}
-.trust li strong{display:block;color:var(--ink);font-size:16px;line-height:24px;margin-bottom:4px}
-.trust p{font-size:14px;color:var(--muted);margin:8px 0 0}
-@media(max-width:767px){
- .site .in{padding:8px 16px}.lockup{height:24px}.site nav{display:none}.menu{display:block}
- main{padding-top:24px}h1{font-size:36px;line-height:43px}.lead{font-size:16px;line-height:24px;margin-bottom:16px}
- .tools{padding:12px}.tools .find{flex-basis:100%}
- .trust ul{grid-template-columns:1fr;gap:8px}.trust li{padding:12px}.trust h2{font-size:24px;line-height:30px}
+.menu div{position:absolute;right:0;top:52px;z-index:5;min-width:200px;display:flex;flex-direction:column;padding:8px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 24px rgba(16,38,63,.16)}
+.menu div a{color:var(--ink)}
+.menu div a:hover{background:var(--soft)}
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;padding:var(--s5) 0 var(--s7)}
+.hero-copy{grid-column:1 / span 5}
+.heromap{grid-column:6 / span 7}
+h1{font:400 56px/64px var(--display);letter-spacing:-.01em;max-width:8.6em;margin:0 0 var(--s4)}
+.lead{font:400 18px/29px var(--body);color:var(--mist);max-width:40ch;margin:0 0 var(--s6)}
+/* the folded sheet: the world map lies on panels taken from the logo's folded map; they run off the right edge */
+@media (min-width:1024px){
+ .mast{overflow:hidden}
+ .heromap{position:relative;isolation:isolate}
+ .heromap::before{content:"";position:absolute;z-index:-1;top:-600px;bottom:-600px;left:-24px;width:200vw;pointer-events:none;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 268px,rgba(16,38,63,.10) 268px 536px)}
+ /* room for the map before the script moves it here, so the headline does not jump (CLS) */
+ .js .heromap{min-height:calc((min(100vw,1328px) - 48px) * .2287 + 96px)}
+ .js .wbox{display:none}
 }
-@media(max-width:379px){h1{font-size:32px;line-height:38px}}
-@media (prefers-reduced-motion:reduce){.card{transition:none}}
-main h1,main .lead{background:#1D426F;color:white;padding-inline:clamp(18px,4vw,40px);margin:0;max-width:none}
-main h1{padding-top:28px;padding-bottom:10px;border-radius:10px 10px 0 0}
-main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
-.tools{margin:14px 0 8px}
-.quick,.topics{display:flex;flex-wrap:wrap;gap:0 22px}
-.quick a,.topics a{display:flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
-.metrics,.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 8px;max-width:640px}
-.metrics div{display:flex;flex-direction:column-reverse;justify-content:end;border-top:2px solid var(--link);padding-top:10px}
-.metrics dd{margin:0;font:700 clamp(24px,3vw,34px)/1.3 var(--body);color:var(--link)}
-.grid.compact .rate small{display:block}
-.metrics dt,.basis{color:var(--muted);font-size:14px}
-#insights{padding:24px 0;scroll-margin-top:20px}
-#insights h2{font:400 clamp(25px,3vw,34px)/1.25 var(--display);margin:16px 0}
-.stories{grid-template-columns:repeat(3,1fr);margin-bottom:28px;max-width:none}
-.stories article{background:var(--panel);padding:20px;border-top:4px solid var(--link)}
-.stories h3{margin:0;font:700 19px/1.35 var(--body)}
-.stories p{margin-bottom:0}
-#clear{cursor:pointer;background:var(--hl);color:var(--ink);padding:10px 14px;border:none;border-radius:6px;min-height:44px;font:700 16px var(--body);margin:8px}
-#clear:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.filtering :is(.browse,.world,.gaps,#insights,.summary,.permean),.noresults :is(.summary,.permean){display:none}
-@media(max-width:760px){.metrics{grid-template-columns:repeat(2,1fr)}.stories{grid-template-columns:1fr}.quick{gap:0 14px}}
-.world{position:relative}
-.world svg{touch-action:manipulation;cursor:pointer}
-.wpick{position:absolute;z-index:5;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 6px 20px rgba(16,38,63,.18);padding:6px}
-.wpick[hidden]{display:none}
-.wpick p{margin:4px 8px 2px;font-size:13px;color:var(--muted)}
-.wpick button{display:block;width:100%;min-height:44px;padding:8px 10px;text-align:left;font:700 15px/1.2 var(--body);color:var(--link);background:none;border:0;border-radius:4px;cursor:pointer}
-.wpick button:hover,.wpick button:focus-visible{background:var(--hl);outline:2px solid var(--focus)}
-.wpick .wx{font-weight:400;color:var(--muted);text-align:center;border-top:1px solid var(--line);border-radius:0}
+/* form controls */
+label>span{display:block;font:700 14px/21px var(--body);margin-bottom:var(--s1)}
+input[type=search],select{font:400 16px/24px var(--body);color:var(--ink);background:var(--panel);border:1px solid var(--field);border-radius:var(--r);padding:9px 12px;min-height:44px;width:100%}
+select{padding-right:32px}
+.tools{display:flex;gap:var(--s3);align-items:end}
+.tools .find{flex:1 1 auto;min-width:0}
+.tools .find>span{color:#fff}
+.tools input{min-height:56px;font-size:18px;line-height:29px;color:var(--navy);background:#fff;border-color:#fff;padding-inline:var(--s4)}
+.findbtn{font:700 16px/22px var(--body);border:0;border-radius:var(--r);padding:11px var(--s5);min-height:56px;cursor:pointer;white-space:nowrap;background:var(--amber);color:var(--navy)}
+.findbtn:hover{background:#FFCB7C}
+.viewtog,#clear{font:700 16px/22px var(--body);color:var(--link);background:transparent;border:1px solid var(--link);border-radius:var(--r);padding:10px 16px;min-height:44px;cursor:pointer;white-space:nowrap}
+.viewtog:hover,#clear:hover{background:var(--soft)}
+/* directory */
+main{padding-top:var(--s6);padding-bottom:var(--s7)}
+.dirbar{display:flex;justify-content:space-between;align-items:end;gap:var(--s4) var(--s5);flex-wrap:wrap;padding-bottom:var(--s4);border-bottom:2px solid var(--rule)}
+.summary strong{display:block;font:700 28px/36px var(--body)}
+.summary span{display:block;color:var(--muted)}
+.controls{display:flex;gap:var(--s4);align-items:end}
+.controls label{min-width:190px}
+.status{display:flex;align-items:center;gap:var(--s4);flex-wrap:wrap;margin:var(--s4) 0 0}
+.status:has(#hits:empty):has(#clear[hidden]):has(#none[hidden]){display:none}
+#hits{font:700 16px/24px var(--body)}
+.none{color:var(--muted);margin:0}
+.notes{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:24px;align-items:start;margin-top:var(--s3)}
+.permean{color:var(--muted);font:400 14px/21px var(--body);max-width:88ch;margin:var(--s3) 0 0}
+.gaps{margin:0;justify-self:end}
+.gaps[open]{grid-column:1 / -1;justify-self:start}
+.gaps summary,#counts summary,.wbox>summary{font-weight:700;color:var(--link);cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:var(--s2)}
+.gaps ul,#counts ul{padding-left:20px;margin:var(--s2) 0}
+.gaps li,#counts li{margin:var(--s1) 0}
+.gaps p,.gaps ul,#counts p,#counts ul{max-width:88ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:var(--s8);margin-top:var(--s5)}
+.card{display:flex;flex-direction:column;min-width:0;color:var(--ink);text-decoration:none;border-radius:var(--r)}
+.card picture{display:block;margin-bottom:var(--s4)}
+/* the previews keep each city map's own yellow-red Gap Index colours (Freddy, 25 Dec 2026) */
+.card img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:contain;background:#EEF0F4;border:1px solid var(--line);border-radius:var(--r)}
+.card:hover img,.card:focus-visible img{border-color:var(--link)}
+.card .copy{display:flex;flex-direction:column;flex:1 1 auto;min-width:0}
+.card h2{font:700 22px/28px var(--body)}
+.card p{margin:0}
+.card .city{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;column-gap:var(--s3);padding-top:var(--s3);border-top:1px solid var(--rule)}
+.card .count,.card .pop,.card .country{font:400 14px/21px var(--body);color:var(--muted)}
+.card .count{white-space:nowrap}
+.rate{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:var(--s2);align-items:baseline;font:400 14px/21px var(--body);margin-top:var(--s3)}
+.rate strong{font:400 36px/40px var(--display);letter-spacing:-.01em}
+.unit{display:contents}
+/* public-buildings-only figures are not comparable, so they are never set as a display numeral */
+.card[data-coverage=public] .rate strong{font:700 16px/24px var(--body);letter-spacing:0}
+.unit small{grid-column:1 / -1;font:400 14px/21px var(--body);color:var(--muted);margin-top:var(--s1)}
+.card .cov{display:flex;align-items:center;gap:var(--s2);font:700 14px/21px var(--body);margin-top:var(--s3)}
+/* coverage meter: three bars, filled by grade; it never uses red or green */
+.cov::before{content:"";flex:none;width:22px;height:12px;--on:var(--link);
+ background:linear-gradient(90deg,var(--b1,var(--off)) 0 6px,transparent 6px 8px,var(--b2,var(--off)) 8px 14px,transparent 14px 16px,var(--b3,var(--off)) 16px 22px)}
+.cov-broad::before{--b1:var(--on);--b2:var(--on);--b3:var(--on)}
+.cov-partial::before{--b1:var(--on);--b2:var(--on)}
+.cov-low::before{--b1:var(--on)}
+.cov-public::before{background:none;border:2px solid var(--muted);width:12px;border-radius:2px}
+.card .pop{margin-top:var(--s1)}
+.card .desc{color:var(--muted);margin-top:var(--s3)}
+.card .action{margin-top:auto;padding-top:var(--s3)}
+.go{font:700 16px/22px var(--body);color:var(--link);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.card:hover .go{text-decoration-thickness:2px}
+.card:target{outline:3px solid var(--focus);outline-offset:6px}
 /* speed (24 Dec 2026 review): the browser skips layout and paint of a card until it comes near the screen */
-.grid .card{content-visibility:auto;contain-intrinsic-size:auto 630px}
-.grid.compact .card{contain-intrinsic-size:auto 92px}
-.wbox{margin:22px 0 8px;padding:0;border:0;background:none}
-.wbox>summary{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;font-weight:700;color:var(--link);background:var(--panel);border:1px solid var(--line);border-radius:var(--r);cursor:pointer}
-.wbox[open]>summary{margin-bottom:0}
-.wbox .world{margin-top:10px}
-.gaps p{margin:8px 0 4px}
+.grid .card{content-visibility:auto;contain-intrinsic-size:auto 560px}
+.grid.compact .card{contain-intrinsic-size:auto 88px}
+/* compact list: a gazetteer. Same markup; the rate block is flattened into the row's own grid */
+.grid.compact{column-gap:var(--s7);row-gap:0}
+/* font-size and line-height 0: the unit's loose text is its own grid item and would otherwise add an empty 24 px row */
+.grid.compact .card{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:var(--s3);align-items:center;padding:var(--s3) 0;border-bottom:1px solid var(--line);border-radius:0;font-size:0;line-height:0}
+.grid.compact .copy,.grid.compact .rate{display:contents}
+.grid.compact picture,.grid.compact .desc,.grid.compact .action,.grid.compact .pop,.grid.compact .count{display:none}
+.grid.compact .city{grid-column:1;grid-row:1;padding:0;border:0;min-width:0}
+.grid.compact h2{font-size:18px;line-height:24px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.grid.compact .country{grid-column:1;grid-row:2}
+.grid.compact .cov{grid-column:1;grid-row:3;margin:0;min-width:0}
+.grid.compact .rate strong{grid-column:2;grid-row:1 / span 2;align-self:end;justify-self:end;font-size:26px;line-height:30px}
+.grid.compact .card[data-coverage=public] .rate strong{font-size:16px;line-height:24px}
+.grid.compact .unit{font-size:0;line-height:0}
+.grid.compact .unit::before{content:"per 10,000";grid-column:2;grid-row:3;justify-self:end;font:400 14px/21px var(--body);color:var(--muted)}
+.grid.compact .unit small{grid-column:1 / span 2;grid-row:4;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* world map: always on a Marine sheet, in the masthead from 1024 px and in its box after the cards below that */
+.world{margin:0;position:relative;color:#fff;display:flex;flex-direction:column}
+.world svg{display:block;width:100%;height:auto;touch-action:manipulation;cursor:pointer;overflow:visible;order:1}
+.world figcaption{order:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s2) var(--s4);font:400 14px/21px var(--body);margin-top:var(--s3);color:var(--mist)}
+.wmode{order:3;display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);align-items:center;border:0;margin:var(--s2) 0 0;padding:0;font:400 14px/21px var(--body);color:var(--mist)}
+.wmode legend{float:left;font-weight:700;margin-right:var(--s2);padding:0}
+.wmode label{display:flex;align-items:center;gap:6px;min-height:44px;cursor:pointer}
+.wmode input{width:18px;height:18px;margin:0;accent-color:var(--amber)}
+.world a:focus-visible{outline:none}
+/* coverage is drawn by fill and ring, not by hue: full dot, ring, thin ring; public-buildings-only maps are Mist */
+.world circle{fill:var(--amber);stroke:var(--marine);stroke-width:1.5}
+.world .d-partial{fill:var(--marine);stroke:var(--amber);stroke-width:2.2}
+.world .d-low{fill:var(--marine);stroke:var(--amber);stroke-width:1.2;r:4}
+.world .d-public{fill:var(--mist);stroke:var(--marine)}
+.world a:hover circle,.world a:focus-visible circle{stroke:#fff;stroke-width:3;r:8}
+/* by rate: one colour, four sizes; public-buildings-only stay Mist and small because their figures are not comparable */
+.world.byrate circle{fill:var(--amber);stroke:var(--marine);stroke-width:1.2}
+.world.byrate .b-0{r:3}.world.byrate .b-1{r:4.5}.world.byrate .b-2{r:6}.world.byrate .b-3{r:7.5}
+.world.byrate .d-public{fill:var(--mist);r:4}
+.legend{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);margin:0;padding:0;list-style:none}
+.legend li{display:flex;align-items:center;gap:6px}
+.legend .lt{font-weight:700}
+.k{display:inline-block;width:12px;height:12px;border-radius:50%;flex:none;background:var(--amber)}
+.k.cov-partial{background:transparent;border:2.5px solid var(--amber)}
+.k.cov-low{background:transparent;border:1.5px solid var(--amber);width:10px;height:10px}
+.k.cov-public{background:var(--mist)}
+.k.kb-0{width:6px;height:6px}.k.kb-1{width:9px;height:9px}.k.kb-2{width:12px;height:12px}.k.kb-3{width:15px;height:15px}
+.wbox{margin:var(--s7) 0 0}
+.wbox .world{background:var(--marine);border-radius:var(--r);padding:var(--s4)}
+.wbox .world circle{r:7}
+.wbox .world .d-low{r:6}
+.wpick{position:absolute;z-index:5;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 6px 20px rgba(16,38,63,.18);padding:6px}
+.wpick p{margin:4px 8px 2px;font-size:14px;color:var(--muted)}
+.wpick button{display:block;width:100%;min-height:44px;padding:8px 10px;text-align:left;font:700 16px/1.2 var(--body);color:var(--link);background:none;border:0;border-radius:4px;cursor:pointer}
+.wpick button:hover,.wpick button:focus-visible{background:var(--soft);outline-color:var(--focus)}
+.wpick .wx{font-weight:400;color:var(--muted);text-align:center;border-top:1px solid var(--line);border-radius:0}
+/* totals */
+.browse{padding:var(--s7) 0;border-top:1px solid var(--line);margin-top:var(--s7)}
+.metrics{display:flex;flex-wrap:wrap;gap:var(--s5) var(--s8);margin:0}
+.metrics div{display:flex;flex-direction:column-reverse}
+.metrics dt{font:400 16px/24px var(--body);color:var(--muted)}
+.metrics dd{margin:0;font:400 56px/64px var(--display);letter-spacing:-.01em}
+.basis{font:400 14px/21px var(--body);color:var(--muted);max-width:72ch;margin:var(--s4) 0 0}
+/* insights */
+#insights{padding:var(--s8) 0;border-top:2px solid var(--rule);scroll-margin-top:var(--s5)}
+#insights h2,.trust h2{font:400 40px/48px var(--display);letter-spacing:-.005em}
+#insights>h2:first-child{max-width:20ch;margin-bottom:var(--s7)}
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s7) 24px}
+.stories article{border-top:1px solid var(--rule);padding-top:var(--s4)}
+.stories h3{font:400 30px/38px var(--display);margin-bottom:var(--s3)}
+.stories h3 a{color:var(--ink);text-decoration:none}
+.stories h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.stories p{color:var(--muted);margin:0}
+#insights>h2:not(:first-child){font:700 28px/36px var(--body);letter-spacing:0;margin:var(--s8) 0 var(--s4)}
+.topics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+.topics a{font:700 16px/22px var(--body);display:block;padding-top:var(--s3);border-top:1px solid var(--rule);min-height:44px}
+#insights>p{max-width:72ch;margin:var(--s7) 0 0;font:400 18px/29px var(--body)}
+/* how to read: a Mist band across the full width */
+.trust{background:var(--soft);box-shadow:0 0 0 100vmax var(--soft);clip-path:inset(0 -100vmax);padding-block:var(--s8)}
+.trust h2{margin-bottom:var(--s6)}
+.trust ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5)}
+.trust li{border-top:2px solid var(--rule);padding-top:var(--s4)}
+.trust li strong{display:block;font:700 22px/28px var(--body);margin-bottom:var(--s2)}
+.trust>p{max-width:72ch;margin:var(--s6) 0 var(--s3)}
+.trust .meta{font:400 14px/21px var(--body);margin:0;max-width:none}
+#counts{margin-top:var(--s6)}
+.src{font:400 14px/24px var(--body);color:var(--muted)}
+.src a{display:inline-block;min-height:24px}
+footer{background:var(--navy);color:var(--mist);font:400 14px/21px var(--body);padding:var(--s7) max(var(--pad),calc(50% - var(--wrap)/2))}
+footer a{color:#fff}
+@media (prefers-color-scheme:dark){footer{border-top:1px solid var(--line)}.card img{border-color:transparent}}
+.filtering :is(.browse,.wbox,.gaps,#insights,.summary,.permean,.heromap,.notes),.noresults :is(.summary,.permean){display:none}
+@media (max-width:1023px){
+ .hero{display:block;padding:var(--s5) 0 var(--s6)}
+ .heromap{display:none}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid.compact{column-gap:var(--s5)}
+ .stories{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:767px){
+ :root{--pad:16px}
+ .site .in{min-height:56px}.lockup{height:24px}.site nav{display:none}.menu{display:block}
+ h1{font-size:36px;line-height:43px}
+ .lead{font-size:16px;line-height:24px;margin-bottom:var(--s5)}
+ .tools{flex-wrap:wrap}
+ .tools .find{flex-basis:100%}
+ .tools input{min-height:48px;font-size:16px;line-height:24px}
+ .findbtn{min-height:48px;flex:1 1 auto}
+ main{padding-top:var(--s5)}
+ .summary strong{font-size:22px;line-height:28px}
+ .notes{display:block}
+ .dirbar{align-items:stretch}
+ .controls{width:100%}
+ .controls label{flex:1 1 auto;min-width:0}
+ .grid,.grid.compact{grid-template-columns:minmax(0,1fr);margin-top:var(--s4)}
+ .grid{row-gap:var(--s7)}
+ /* compact rows on phones: the figure sits beside the name, its unit beside the country, and the coverage line gets the full width */
+ .grid.compact h2{white-space:normal}
+ .grid.compact .rate strong{grid-row:1;align-self:end;font-size:24px;line-height:24px}
+ .grid.compact .card[data-coverage=public] .rate strong{font-size:16px;line-height:24px}
+ .grid.compact .unit::before{grid-row:2}
+ .grid.compact .cov{grid-column:1 / span 2}
+ .metrics dd{font-size:40px;line-height:48px}
+ #insights{padding:var(--s7) 0}
+ #insights h2,.trust h2{font-size:30px;line-height:38px}
+ #insights>h2:first-child{margin-bottom:var(--s6)}
+ .stories{grid-template-columns:minmax(0,1fr)}
+ .stories h3{font-size:24px;line-height:31px}
+ .topics{grid-template-columns:minmax(0,1fr);gap:0}
+ .topics a{display:flex;align-items:center;padding:var(--s3) 0}
+ #insights>p{font-size:16px;line-height:24px}
+ .trust{padding-block:var(--s7)}
+ .trust ul{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:379px){h1{font-size:32px;line-height:38px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 /* home_build:end */
 </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ChurchMaps","url":"https://churchmaps.org/","description":"Explore church maps by city. Find public church listings, compare neighbourhoods using census data and check the sources behind each map.","inLanguage":"en","author":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"hasPart":[{"@type":"WebPage","name":"São Paulo church map: 21,284 churches by district","url":"https://churchmaps.org/sao-paulo/"},{"@type":"WebPage","name":"Auckland church map: 1,484 churches by neighbourhood","url":"https://churchmaps.org/auckland/"},{"@type":"WebPage","name":"Toronto church map: 1,744 churches by neighbourhood","url":"https://churchmaps.org/toronto/"},{"@type":"WebPage","name":"Luxembourg church map: 428 churches by commune","url":"https://churchmaps.org/luxembourg/"},{"@type":"WebPage","name":"Nairobi church map: 2,400 churches by ward","url":"https://churchmaps.org/nairobi/"},{"@type":"WebPage","name":"Frankfurt Rhine-Main church map: 3,111 churches by municipality and city district","url":"https://churchmaps.org/frankfurt/"},{"@type":"WebPage","name":"Accra church map: 3,035 churches in Greater Accra","url":"https://churchmaps.org/accra/"},{"@type":"WebPage","name":"Kampala church map: 891 churches by parish","url":"https://churchmaps.org/kampala/"},{"@type":"WebPage","name":"Lagos church map: 6,319 churches by ward","url":"https://churchmaps.org/lagos/"},{"@type":"WebPage","name":"Athens church map: 1,625 churches by area","url":"https://churchmaps.org/athens/"},{"@type":"WebPage","name":"Kinshasa church map: 3,701 churches by health area","url":"https://churchmaps.org/kinshasa/"},{"@type":"WebPage","name":"London church map","url":"https://churchmaps.org/london/"},{"@type":"WebPage","name":"Sydney church map: 1,962 churches by council and local area","url":"https://churchmaps.org/sydney/"},{"@type":"WebPage","name":"Seoul church map: 3,295 churches by district and dong","url":"https://churchmaps.org/seoul/"},{"@type":"WebPage","name":"Brussels church map: 415 churches by neighbourhood","url":"https://churchmaps.org/brussels/"},{"@type":"WebPage","name":"Geneva church map: 350 churches in Grand Genève","url":"https://churchmaps.org/geneva/"},{"@type":"WebPage","name":"Map of 2,644 New York City churches, by borough and neighbourhood","url":"https://churchmaps.org/nyc/"},{"@type":"WebPage","name":"Santiago church map: 1,832 churches in Gran Santiago","url":"https://churchmaps.org/santiago/"},{"@type":"WebPage","name":"Lisbon church map: 822 churches by parish","url":"https://churchmaps.org/lisbon/"},{"@type":"WebPage","name":"Johannesburg church map: 1,330 churches by ward","url":"https://churchmaps.org/johannesburg/"},{"@type":"WebPage","name":"Mexico City church map: 2,519 churches in the 16 alcaldías","url":"https://churchmaps.org/mexico-city/"},{"@type":"WebPage","name":"Manila church map: 3,669 churches in Metro Manila","url":"https://churchmaps.org/manila/"},{"@type":"WebPage","name":"Dublin church map: 388 churches by electoral division","url":"https://churchmaps.org/dublin/"},{"@type":"WebPage","name":"Bucharest church map: 602 churches by area","url":"https://churchmaps.org/bucharest/"},{"@type":"WebPage","name":"Oslo church map: 184 churches by area","url":"https://churchmaps.org/oslo/"},{"@type":"WebPage","name":"Madrid church map: 858 churches by neighbourhood","url":"https://churchmaps.org/madrid/"},{"@type":"WebPage","name":"Vienna church map: 471 churches by Zählbezirk","url":"https://churchmaps.org/vienna/"},{"@type":"WebPage","name":"Lima church map: 2,586 churches in Lima and Callao","url":"https://churchmaps.org/lima/"},{"@type":"WebPage","name":"Bogotá church map: 1,638 churches in the 20 localidades","url":"https://churchmaps.org/bogota/"},{"@type":"WebPage","name":"Budapest church map: 384 churches by area","url":"https://churchmaps.org/budapest/"},{"@type":"WebPage","name":"Milan church map: 314 churches by neighbourhood","url":"https://churchmaps.org/milan/"},{"@type":"WebPage","name":"Buenos Aires church map: 2,998 churches by census tract","url":"https://churchmaps.org/buenos-aires/"},{"@type":"WebPage","name":"Copenhagen church map: 301 churches by parish","url":"https://churchmaps.org/copenhagen/"},{"@type":"WebPage","name":"Hong Kong church map","url":"https://churchmaps.org/hk/"},{"@type":"WebPage","name":"Dar es Salaam church map: 1,090 churches by ward","url":"https://churchmaps.org/dar-es-salaam/"},{"@type":"WebPage","name":"Taipei church map: 1,219 churches by village","url":"https://churchmaps.org/taipei/"},{"@type":"WebPage","name":"Paris church map: 1,182 churches in Paris and the inner ring","url":"https://churchmaps.org/paris/"},{"@type":"WebPage","name":"Helsinki church map: 116 churches by area","url":"https://churchmaps.org/helsinki/"},{"@type":"WebPage","name":"Prague church map: 236 churches by area","url":"https://churchmaps.org/prague/"},{"@type":"WebPage","name":"Kyiv church map: 486 churches by area","url":"https://churchmaps.org/kyiv/"},{"@type":"WebPage","name":"Jakarta church map: 1.706 churches by kecamatan and kelurahan","url":"https://churchmaps.org/jakarta/"},{"@type":"WebPage","name":"Amsterdam church map: 142 churches by district","url":"https://churchmaps.org/amsterdam/"},{"@type":"WebPage","name":"Caracas church map: 361 churches in Caracas","url":"https://churchmaps.org/caracas/"},{"@type":"WebPage","name":"Stockholm church map: 142 churches by area","url":"https://churchmaps.org/stockholm/"},{"@type":"WebPage","name":"Singapore church map: 587 churches by planning area and subzone","url":"https://churchmaps.org/singapore/"},{"@type":"WebPage","name":"Warsaw church map: 224 churches by area","url":"https://churchmaps.org/warsaw/"},{"@type":"WebPage","name":"Havana church map: 182 public churches in Havana","url":"https://churchmaps.org/havana/"},{"@type":"WebPage","name":"Jerusalem church map: 92 churches by census area","url":"https://churchmaps.org/jerusalem/"},{"@type":"WebPage","name":"Addis Ababa church map: 373 churches by woreda","url":"https://churchmaps.org/addis-ababa/"},{"@type":"WebPage","name":"Moscow church map: 855 churches by district","url":"https://churchmaps.org/moscow/"},{"@type":"WebPage","name":"Phnom Penh church map: 157 churches, by sangkat","url":"https://churchmaps.org/phnom-penh/"},{"@type":"WebPage","name":"Bangkok church map: 536 churches by subdistrict","url":"https://churchmaps.org/bangkok/"},{"@type":"WebPage","name":"Luanda church map: 488 churches by area","url":"https://churchmaps.org/luanda/"},{"@type":"WebPage","name":"ChurchMaps Tokyo","url":"https://churchmaps.org/tokyo/"},{"@type":"WebPage","name":"Almaty church map: 92 registered churches by area","url":"https://churchmaps.org/almaty/"},{"@type":"WebPage","name":"Ho Chi Minh City church map: 476 churches, by ward","url":"https://churchmaps.org/ho-chi-minh-city/"},{"@type":"WebPage","name":"Kuala Lumpur church map: 280 churches in the Klang Valley","url":"https://churchmaps.org/kuala-lumpur/"},{"@type":"WebPage","name":"Cairo church map: 424 churches by shiakha","url":"https://churchmaps.org/cairo/"},{"@type":"WebPage","name":"Yangon church map: 124 churches by ward","url":"https://churchmaps.org/yangon/"},{"@type":"WebPage","name":"Niamey church map: churches and 160 quartiers and villages","url":"https://churchmaps.org/niamey/"},{"@type":"WebPage","name":"Istanbul church map: churches by neighbourhood and district","url":"https://churchmaps.org/istanbul/"},{"@type":"WebPage","name":"Mumbai church map: 126 churches by ward","url":"https://churchmaps.org/mumbai/"},{"@type":"WebPage","name":"Baghdad church map: 58 churches by mahalla","url":"https://churchmaps.org/baghdad/"},{"@type":"WebPage","name":"Doha church map: the Religious Complex and Qatar's census zones","url":"https://churchmaps.org/doha/"},{"@type":"WebPage","name":"Karachi church map: 76 churches by union council","url":"https://churchmaps.org/karachi/"},{"@type":"WebPage","name":"Dhaka church map: 33 public churches by ward","url":"https://churchmaps.org/dhaka/"},{"@type":"WebPage","name":"Shenzhen Churches and City Data","url":"https://churchmaps.org/shenzhen/"},{"@type":"WebPage","name":"Dubai church map: churches at Oud Metha and Jebel Ali, by community","url":"https://churchmaps.org/dubai/"},{"@type":"WebPage","name":"Tunis church map: open churches and 332 areas","url":"https://churchmaps.org/tunis/"},{"@type":"WebPage","name":"Casablanca church map: recognised churches and 33 areas","url":"https://churchmaps.org/casablanca/"},{"@type":"WebPage","name":"Khartoum church map: 21 public churches, Khartoum State","url":"https://churchmaps.org/khartoum/"},{"@type":"WebPage","name":"Tehran church map: 17 historic churches by neighbourhood","url":"https://churchmaps.org/tehran/"},{"@type":"WebPage","name":"Algiers church map: open churches and the 57 communes","url":"https://churchmaps.org/algiers/"},{"@type":"WebPage","name":"Kabul and the nearest churches abroad: districts, residents and distance","url":"https://churchmaps.org/kabul/"},{"@type":"WebPage","name":"Riyadh and the nearest churches abroad: districts, residents and distance","url":"https://churchmaps.org/riyadh/"},{"@type":"WebPage","name":"Sana'a and the nearest churches abroad: areas, residents and distance","url":"https://churchmaps.org/sanaa/"}],"dateModified":"2026-12-24","license":"https://opendatacommons.org/licenses/odbl/1-0/","publisher":{"@type":"Person","name":"Freddy Law","url":"https://linktr.ee/freddylaw"},"alternateName":"churchmaps.org"}</script>
 </head>
 <body>
-<a class="skip" href="#cities">Skip to the cities</a><header class="site"><div class="in"><a class="home" href="/"><svg class="lockup" role="img" aria-label="ChurchMaps" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 497.9 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/><path transform="translate(122 58) scale(0.06 -0.06)" d="M383 -12Q278 -12 202.5 33.5Q127 79 86.5 160.5Q46 242 46 349Q46 456 86.5 538.0Q127 620 202.5 666.0Q278 712 383 712Q510 712 591.0 649.0Q672 586 692 471H545Q532 527 490.5 558.5Q449 590 382 590Q320 590 275.5 560.5Q231 531 207.0 477.5Q183 424 183 349Q183 275 207.0 221.0Q231 167 275.5 138.0Q320 109 382 109Q449 109 490.0 138.5Q531 168 544 221H692Q672 112 591.0 50.0Q510 -12 383 -12Z"/><path transform="translate(166.28 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(203.36 58) scale(0.06 -0.06)" d="M254 -12Q193 -12 149.5 13.5Q106 39 83.0 88.5Q60 138 60 211V504H195V225Q195 164 220.5 133.0Q246 102 299 102Q333 102 359.0 117.5Q385 133 400.5 162.5Q416 192 416 235V504H550V0H432L421 82Q399 39 356.0 13.5Q313 -12 254 -12Z"/><path transform="translate(240.32000000000002 58) scale(0.06 -0.06)" d="M66 0V504H186L199 411Q217 444 244.5 467.0Q272 490 307.5 503.0Q343 516 386 516V373H340Q310 373 284.5 366.0Q259 359 240.0 343.5Q221 328 211.0 301.0Q201 274 201 233V0Z"/><path transform="translate(264.86 58) scale(0.06 -0.06)" d="M310 -12Q234 -12 175.0 22.0Q116 56 83.0 115.0Q50 174 50 250Q50 328 83.0 387.5Q116 447 175.0 481.5Q234 516 310 516Q407 516 473.0 465.0Q539 414 557 325H414Q405 360 376.5 380.0Q348 400 309 400Q274 400 246.5 382.5Q219 365 203.5 331.5Q188 298 188 252Q188 217 197.0 189.5Q206 162 222.0 142.5Q238 123 260.5 113.0Q283 103 309 103Q335 103 356.5 112.0Q378 121 393.0 137.5Q408 154 414 178H557Q539 91 472.5 39.5Q406 -12 310 -12Z"/><path transform="translate(301.28000000000003 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(338.36 58) scale(0.06 -0.06)" d="M69 0V700H230L444 263L656 700H817V0H682V470L497 98H390L204 470V0Z"/><path transform="translate(391.52 58) scale(0.06 -0.06)" d="M236 -12Q173 -12 132.0 8.5Q91 29 71.5 63.5Q52 98 52 140Q52 186 75.5 221.0Q99 256 146.5 276.0Q194 296 266 296H391Q391 333 381.0 357.5Q371 382 350.0 394.0Q329 406 294 406Q256 406 229.5 389.5Q203 373 197 339H66Q71 393 101.5 432.5Q132 472 182.5 494.0Q233 516 295 516Q366 516 418.0 492.0Q470 468 498.0 423.0Q526 378 526 312V0H412L397 77Q386 57 371.0 41.0Q356 25 336.0 13.0Q316 1 291.0 -5.5Q266 -12 236 -12ZM268 92Q294 92 314.5 101.5Q335 111 350.0 127.5Q365 144 373.5 165.5Q382 187 385 212V213H282Q251 213 231.5 205.5Q212 198 203.0 184.0Q194 170 194 152Q194 132 203.0 119.0Q212 106 229.0 99.0Q246 92 268 92Z"/><path transform="translate(426.67999999999995 58) scale(0.06 -0.06)" d="M66 -220V504H186L201 434Q217 456 239.0 474.5Q261 493 291.5 504.5Q322 516 363 516Q434 516 488.0 481.0Q542 446 573.5 386.5Q605 327 605 251Q605 175 573.0 115.5Q541 56 487.0 22.0Q433 -12 364 -12Q308 -12 267.5 8.5Q227 29 201 65V-220ZM332 106Q372 106 402.5 124.0Q433 142 450.0 175.0Q467 208 467 251Q467 294 450.0 327.5Q433 361 402.5 379.5Q372 398 332 398Q293 398 262.5 379.5Q232 361 214.5 328.0Q197 295 197 252Q197 209 214.5 175.5Q232 142 262.5 124.0Q293 106 332 106Z"/><path transform="translate(465.97999999999996 58) scale(0.06 -0.06)" d="M272 -12Q203 -12 152.0 10.0Q101 32 72.0 71.0Q43 110 39 159H173Q178 140 190.0 124.5Q202 109 222.0 100.0Q242 91 270 91Q297 91 314.0 98.5Q331 106 339.5 119.0Q348 132 348 146Q348 167 336.0 178.5Q324 190 301.0 197.0Q278 204 245 211Q209 218 174.5 228.5Q140 239 113.0 255.0Q86 271 70.0 296.0Q54 321 54 358Q54 403 78.0 438.5Q102 474 148.0 495.0Q194 516 259 516Q350 516 403.0 475.0Q456 434 466 362H339Q333 385 312.5 398.5Q292 412 258 412Q222 412 203.0 399.0Q184 386 184 365Q184 351 196.5 340.0Q209 329 232.0 321.5Q255 314 288 307Q346 295 390.0 279.5Q434 264 459.0 235.5Q484 207 484 153Q484 105 458.0 67.5Q432 30 384.5 9.0Q337 -12 272 -12Z"/></svg></a><nav aria-label="Site"><a href="#cities">Cities</a><a href="#insights">Insights</a><a href="/research/">Data</a><a href="/methods/">Methods</a><a href="/about/">About</a></nav><details class="menu"><summary>Menu</summary><div><a href="#cities">Cities</a><a href="#insights">Insights</a><a href="/research/">Data</a><a href="/methods/">Methods</a><a href="/about/">About</a></div></details></div></header>
+<!-- mast --><a class="skip" href="#cities">Skip to the cities</a>
+<div class="mast">
+<header class="site"><div class="in wrap"><a class="home" href="/"><svg class="lockup" role="img" aria-label="ChurchMaps" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 497.9 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/><path transform="translate(122 58) scale(0.06 -0.06)" d="M383 -12Q278 -12 202.5 33.5Q127 79 86.5 160.5Q46 242 46 349Q46 456 86.5 538.0Q127 620 202.5 666.0Q278 712 383 712Q510 712 591.0 649.0Q672 586 692 471H545Q532 527 490.5 558.5Q449 590 382 590Q320 590 275.5 560.5Q231 531 207.0 477.5Q183 424 183 349Q183 275 207.0 221.0Q231 167 275.5 138.0Q320 109 382 109Q449 109 490.0 138.5Q531 168 544 221H692Q672 112 591.0 50.0Q510 -12 383 -12Z"/><path transform="translate(166.28 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(203.36 58) scale(0.06 -0.06)" d="M254 -12Q193 -12 149.5 13.5Q106 39 83.0 88.5Q60 138 60 211V504H195V225Q195 164 220.5 133.0Q246 102 299 102Q333 102 359.0 117.5Q385 133 400.5 162.5Q416 192 416 235V504H550V0H432L421 82Q399 39 356.0 13.5Q313 -12 254 -12Z"/><path transform="translate(240.32000000000002 58) scale(0.06 -0.06)" d="M66 0V504H186L199 411Q217 444 244.5 467.0Q272 490 307.5 503.0Q343 516 386 516V373H340Q310 373 284.5 366.0Q259 359 240.0 343.5Q221 328 211.0 301.0Q201 274 201 233V0Z"/><path transform="translate(264.86 58) scale(0.06 -0.06)" d="M310 -12Q234 -12 175.0 22.0Q116 56 83.0 115.0Q50 174 50 250Q50 328 83.0 387.5Q116 447 175.0 481.5Q234 516 310 516Q407 516 473.0 465.0Q539 414 557 325H414Q405 360 376.5 380.0Q348 400 309 400Q274 400 246.5 382.5Q219 365 203.5 331.5Q188 298 188 252Q188 217 197.0 189.5Q206 162 222.0 142.5Q238 123 260.5 113.0Q283 103 309 103Q335 103 356.5 112.0Q378 121 393.0 137.5Q408 154 414 178H557Q539 91 472.5 39.5Q406 -12 310 -12Z"/><path transform="translate(301.28000000000003 58) scale(0.06 -0.06)" d="M66 0V720H201V429Q226 469 267.5 492.5Q309 516 364 516Q427 516 470.0 489.5Q513 463 535.0 413.0Q557 363 557 289V0H423V277Q423 337 398.0 369.5Q373 402 319 402Q286 402 259.0 386.0Q232 370 216.5 339.5Q201 309 201 267V0Z"/><path transform="translate(338.36 58) scale(0.06 -0.06)" d="M69 0V700H230L444 263L656 700H817V0H682V470L497 98H390L204 470V0Z"/><path transform="translate(391.52 58) scale(0.06 -0.06)" d="M236 -12Q173 -12 132.0 8.5Q91 29 71.5 63.5Q52 98 52 140Q52 186 75.5 221.0Q99 256 146.5 276.0Q194 296 266 296H391Q391 333 381.0 357.5Q371 382 350.0 394.0Q329 406 294 406Q256 406 229.5 389.5Q203 373 197 339H66Q71 393 101.5 432.5Q132 472 182.5 494.0Q233 516 295 516Q366 516 418.0 492.0Q470 468 498.0 423.0Q526 378 526 312V0H412L397 77Q386 57 371.0 41.0Q356 25 336.0 13.0Q316 1 291.0 -5.5Q266 -12 236 -12ZM268 92Q294 92 314.5 101.5Q335 111 350.0 127.5Q365 144 373.5 165.5Q382 187 385 212V213H282Q251 213 231.5 205.5Q212 198 203.0 184.0Q194 170 194 152Q194 132 203.0 119.0Q212 106 229.0 99.0Q246 92 268 92Z"/><path transform="translate(426.67999999999995 58) scale(0.06 -0.06)" d="M66 -220V504H186L201 434Q217 456 239.0 474.5Q261 493 291.5 504.5Q322 516 363 516Q434 516 488.0 481.0Q542 446 573.5 386.5Q605 327 605 251Q605 175 573.0 115.5Q541 56 487.0 22.0Q433 -12 364 -12Q308 -12 267.5 8.5Q227 29 201 65V-220ZM332 106Q372 106 402.5 124.0Q433 142 450.0 175.0Q467 208 467 251Q467 294 450.0 327.5Q433 361 402.5 379.5Q372 398 332 398Q293 398 262.5 379.5Q232 361 214.5 328.0Q197 295 197 252Q197 209 214.5 175.5Q232 142 262.5 124.0Q293 106 332 106Z"/><path transform="translate(465.97999999999996 58) scale(0.06 -0.06)" d="M272 -12Q203 -12 152.0 10.0Q101 32 72.0 71.0Q43 110 39 159H173Q178 140 190.0 124.5Q202 109 222.0 100.0Q242 91 270 91Q297 91 314.0 98.5Q331 106 339.5 119.0Q348 132 348 146Q348 167 336.0 178.5Q324 190 301.0 197.0Q278 204 245 211Q209 218 174.5 228.5Q140 239 113.0 255.0Q86 271 70.0 296.0Q54 321 54 358Q54 403 78.0 438.5Q102 474 148.0 495.0Q194 516 259 516Q350 516 403.0 475.0Q456 434 466 362H339Q333 385 312.5 398.5Q292 412 258 412Q222 412 203.0 399.0Q184 386 184 365Q184 351 196.5 340.0Q209 329 232.0 321.5Q255 314 288 307Q346 295 390.0 279.5Q434 264 459.0 235.5Q484 207 484 153Q484 105 458.0 67.5Q432 30 384.5 9.0Q337 -12 272 -12Z"/></svg></a><nav aria-label="Site"><a href="#cities">Cities</a><a href="#insights">Insights</a><a href="/research/">Data</a><a href="/methods/">Methods</a><a href="/about/">About</a></nav><details class="menu"><summary>Menu</summary><div><a href="#cities">Cities</a><a href="#insights">Insights</a><a href="/research/">Data</a><a href="/methods/">Methods</a><a href="/about/">About</a></div></details></div></header>
+<div class="wrap"><div class="hero"><div class="hero-copy"><h1>Explore churches by city</h1><p class="lead">See where churches meet, compare neighbourhoods using census data and explore how far people live from a church.</p>
+<div class="tools" id="tools" hidden><label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos, Brazil"></label><button type="button" class="findbtn" id="findbtn">Find a city</button></div></div><div class="heromap" id="heromap"></div></div></div>
+</div><!-- /mast -->
 <main>
-  <h1>Explore churches by city</h1><p class="lead">See where churches meet, compare neighbourhoods using census data and explore how far people live from a church.</p>
   <!-- cards:start -->
-  <div class="tools" id="tools" hidden>
-    <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos, Brazil"></label>
-    <label><span>Coverage</span><select id="cov"><option value="">All</option><option value="broad">Broad coverage</option><option value="partial">Partial coverage</option><option value="low">Low coverage</option><option value="public">Public buildings only</option></select></label>
-    <button type="button" class="findbtn" id="findbtn">Find a city</button>
-    <button type="button" class="viewtog" id="viewtog" aria-pressed="false">Compact list</button>
+  <div class="dirbar">
+    <div class="summary" id="cities"><strong>Most churches per 10,000 residents first</strong><span>Coverage varies by city</span></div>
+    <div class="controls" id="controls" hidden>
+      <label><span>Coverage</span><select id="cov"><option value="">All</option><option value="broad">Broad coverage</option><option value="partial">Partial coverage</option><option value="low">Low coverage</option><option value="public">Public buildings only</option></select></label>
+      <button type="button" class="viewtog" id="viewtog" aria-pressed="false">Compact list</button>
+    </div>
   </div>
-  <p class="none" id="none" hidden>No city matches. Try another name or set Coverage to All.</p>
-  <span id="hits" role="status"></span><button id="clear" hidden>Clear filters</button>
+  <div class="status"><span id="hits" role="status"></span><button id="clear" hidden>Clear filters</button><p class="none" id="none" hidden>No city matches. Try another name or set Coverage to All.</p></div>
+  <div class="notes">
+  <p class="permean">Churches per 10,000 counts the churches on each city’s list, so it rises and falls with how complete that list is. It is not a measure of spiritual need.</p>
   <details class="gaps" id="gaps">
     <summary>Where are the gaps?</summary>
     <p>These maps can show some kinds of gap and not others. Most maps also have an <strong>Areas</strong> page listing the neighbourhoods with the largest gap, for example <a href="/lagos/areas/">Lagos</a>, <a href="/manila/areas/">Manila</a>, <a href="/nairobi/areas/">Nairobi</a> and <a href="/toronto/areas/">Toronto</a>.</p>
@@ -284,16 +311,16 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <li><strong>Gospel gap.</strong> People with little or no contact with Christians. These maps do not measure it, and on public-buildings-only maps nothing about Christians is ever estimated. For people groups, see <a href="https://joshuaproject.net/" rel="noopener">Joshua Project</a>.</li>
     </ul>
   </details>
-  <div class="summary" id="cities"><strong>Most churches per 10,000 residents first</strong><span>Coverage varies by city</span></div>
-  <p class="permean">Churches per 10,000 counts the churches on each city’s list, so it rises and falls with how complete that list is. It is not a measure of spiritual need.</p>
+  </div>
   <div class="grid">
     <a class="card" href="/sao-paulo/" id="c-sao-paulo" data-name="São Paulo" data-country="Brazil" data-coverage="broad">
       <picture><source type="image/webp" srcset="/previews/sao-paulo-800.webp 800w, /previews/sao-paulo.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/sao-paulo.png" width="1200" height="630" alt="Map of São Paulo: 96 districts shaded by the Church Presence Gap Index, with 21,344 church points" fetchpriority="high" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>São Paulo</h2><span class="count">21,284 listings</span></div>
-        <p class="pop">11,451,999 residents · 2022 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· Brazil</span></p>
+        <p class="country">Brazil</p>
         <div class="rate"><strong>18.59</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 21,284 churches in the 2022 census address list or on open maps, small halls included</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">11,451,999 residents · 2022 Census</p>
         <p class="desc">Explore 96 districts with income, favelas, growth since 2010 and walking access, in English and Portuguese.</p>
         <div class="action"><span class="go">Open São Paulo map</span></div>
       </div>
@@ -302,9 +329,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/auckland-800.webp 800w, /previews/auckland.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/auckland.png" width="1200" height="630" alt="Map of Auckland: 626 statistical areas shaded by the Church Presence Gap Index, with 1,485 church points" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Auckland</h2><span class="count">1,484 listings</span></div>
-        <p class="pop">1,656,414 residents · Stats NZ 2023 Census (Auckland Region)</p>
-        <p class="cov cov-broad">Broad coverage <span>· New Zealand</span></p>
+        <p class="country">New Zealand</p>
         <div class="rate"><strong>8.96</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 1,484 churches with a public source in the Auckland Region; 351 known only from the Charities Register are placed at the centre of their area</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">1,656,414 residents · Stats NZ 2023 Census (Auckland Region)</p>
         <p class="desc">Explore 626 statistical areas with Catholic and Anglican parishes, Methodist, Presbyterian, Pacific Island and Pentecostal churches, religion and ethnicity in the 2023 Census, deprivation, growth, trains, ferries and walking access.</p>
         <div class="action"><span class="go">Open Auckland map</span></div>
       </div>
@@ -313,9 +341,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/toronto-800.webp 800w, /previews/toronto.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/toronto.png" width="1200" height="630" alt="Map of Toronto: 158 neighbourhoods shaded by the Church Presence Gap Index, with 1,665 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Toronto</h2><span class="count">1,744 listings</span></div>
-        <p class="pop">2,794,356 residents · 2021 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· Canada</span></p>
+        <p class="country">Canada</p>
         <div class="rate"><strong>6.24</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 1,744 registered or mapped churches; 110 without a map pin</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">2,794,356 residents · 2021 Census</p>
         <p class="desc">Explore 158 neighbourhoods with census religion and languages, low income, planned homes and walking access.</p>
         <div class="action"><span class="go">Open Toronto map</span></div>
       </div>
@@ -324,9 +353,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/luxembourg-800.webp 800w, /previews/luxembourg.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/luxembourg.png" width="1200" height="630" alt="Map of Luxembourg: 99 communes and the 24 quartiers of Luxembourg City shaded by the Church Presence Gap Index, with 428 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Luxembourg</h2><span class="count">428 listings</span></div>
-        <p class="pop">690,959 residents · STATEC, 1 Jan 2026</p>
-        <p class="cov cov-broad">Broad coverage <span>· Luxembourg</span></p>
+        <p class="country">Luxembourg</p>
         <div class="rate"><strong>6.19</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 428 churches with a public source; wayside chapels left out</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">690,959 residents · STATEC, 1 Jan 2026</p>
         <p class="desc">Explore the whole Grand Duchy: 99 communes and the 24 quartiers of the capital, with need, growth and walking access. In English and French.</p>
         <div class="action"><span class="go">Open Luxembourg map</span></div>
       </div>
@@ -335,9 +365,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/nairobi-800.webp 800w, /previews/nairobi.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/nairobi.png" width="1200" height="630" alt="Map of Nairobi City County: 85 wards shaded by the Church Presence Gap Index, with 2,311 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Nairobi</h2><span class="count">2,400 listings</span></div>
-        <p class="pop">4,397,073 residents · Kenya Population and Housing Census 2019</p>
-        <p class="cov cov-partial">Partial coverage <span>· Kenya</span></p>
+        <p class="country">Kenya</p>
         <div class="rate"><strong>5.46</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 2,400 churches with a public source, 114 without a map pin; many small churches in rented rooms are not listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">4,397,073 residents · Kenya Population and Housing Census 2019</p>
         <p class="desc">Explore 85 wards across Nairobi City County with Catholic, Anglican, Presbyterian, Pentecostal, African Instituted and Adventist churches, relative wealth, growth, rail lines and walking access. In English and Kiswahili.</p>
         <div class="action"><span class="go">Open Nairobi map</span></div>
       </div>
@@ -346,9 +377,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/frankfurt-800.webp 800w, /previews/frankfurt.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/frankfurt.png?v=2" width="1200" height="630" alt="Map of the Frankfurt Rhine-Main region: 587 areas shaded by the Church Presence Gap Index, with 3,111 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Frankfurt Rhine-Main</h2><span class="count">3,111 listings</span></div>
-        <p class="pop">5,746,346 residents · 2022 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· Germany</span></p>
+        <p class="country">Germany</p>
         <div class="rate"><strong>5.41</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 3,111 churches and chapels with a public source, village chapels included</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">5,746,346 residents · 2022 Census</p>
         <p class="desc">Explore 587 towns and city districts in 26 cities and districts with census, housing, growth and walking-distance data. In English and German.</p>
         <div class="action"><span class="go">Open Frankfurt Rhine-Main map</span></div>
       </div>
@@ -357,9 +389,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/accra-800.webp 800w, /previews/accra.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/accra.png" width="1200" height="630" alt="Map of Greater Accra Region: 583 areas shaded by the Church Presence Gap Index, with 2,751 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Accra</h2><span class="count">3,035 listings</span></div>
-        <p class="pop">5,866,145 residents · 2021 Census grown to 2025</p>
-        <p class="cov cov-partial">Partial coverage <span>· Ghana</span></p>
+        <p class="country">Ghana</p>
         <div class="rate"><strong>5.17</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 3,035 churches with a public source, 291 without a map pin; many congregations meeting in schools and rented halls are not yet on the open maps</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">5,866,145 residents · 2021 Census grown to 2025</p>
         <p class="desc">Explore 583 areas across the 29 districts of Greater Accra Region with Pentecostal, charismatic, Methodist, Presbyterian, Catholic and Adventist churches, census faith and poverty figures, and walking access.</p>
         <div class="action"><span class="go">Open Accra map</span></div>
       </div>
@@ -368,9 +401,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/kampala-800.webp 800w, /previews/kampala.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/kampala.png" width="1200" height="630" alt="Map of Kampala Capital City: 96 parishes shaded by the Church Presence Gap Index, with 791 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Kampala</h2><span class="count">891 listings</span></div>
-        <p class="pop">1,797,722 residents · Uganda Census 2024</p>
-        <p class="cov cov-partial">Partial coverage <span>· Uganda</span></p>
+        <p class="country">Uganda</p>
         <div class="rate"><strong>4.96</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 891 churches with a public source, 103 without a map pin; many parish and born-again churches are not yet on the open maps</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">1,797,722 residents · Uganda Census 2024</p>
         <p class="desc">Explore 96 parishes across Kampala Capital City with Anglican, Catholic, Pentecostal, Adventist and Orthodox churches, census sanitation and youth figures, and walking access.</p>
         <div class="action"><span class="go">Open Kampala map</span></div>
       </div>
@@ -379,9 +413,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/lagos-800.webp 800w, /previews/lagos.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/lagos.png" width="1200" height="630" alt="Map of Lagos State: 376 wards shaded by the Church Presence Gap Index, with 6,322 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Lagos</h2><span class="count">6,319 listings</span></div>
-        <p class="pop">12,976,450 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-partial">Partial coverage <span>· Nigeria</span></p>
+        <p class="country">Nigeria</p>
         <div class="rate"><strong>4.87</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 6,319 listings from a parish list, a field survey and open maps; many churches not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">12,976,450 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 376 wards across 20 local government areas with growth, household wealth and walking-distance data.</p>
         <div class="action"><span class="go">Open Lagos map</span></div>
       </div>
@@ -390,9 +425,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/athens-800.webp 800w, /previews/athens.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/athens.png" width="1200" height="630" alt="Map of Athens and mainland Attica: 102 municipalities, municipal units and city districts shaded by the Church Presence Gap Index, with 1,625 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Athens</h2><span class="count">1,625 listings</span></div>
-        <p class="pop">3,744,050 residents · Census 2021 (mainland Attica)</p>
-        <p class="cov cov-partial">Partial coverage <span>· Greece</span></p>
+        <p class="country">Greece</p>
         <div class="rate"><strong>4.34</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 1,625 churches with a public source; cemetery, institutional and small country chapels left out, many evangelical and migrant churches in rented halls not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">3,744,050 residents · Census 2021 (mainland Attica)</p>
         <p class="desc">Explore 102 municipalities, municipal units and city districts with Metro, tram, growth, citizenship, education, work and walking-distance data. In English and Greek.</p>
         <div class="action"><span class="go">Open Athens map</span></div>
       </div>
@@ -401,9 +437,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/kinshasa-800.webp 800w, /previews/kinshasa.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/kinshasa.png" width="1200" height="630" alt="Map of Kinshasa: 404 health areas shaded by the Church Presence Gap Index, with 3,654 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Kinshasa</h2><span class="count">3,701 listings</span></div>
-        <p class="pop">9,531,376 residents · WorldPop estimate 2025 (no census since 1984)</p>
-        <p class="cov cov-partial">Partial coverage <span>· DR Congo</span></p>
+        <p class="country">DR Congo</p>
         <div class="rate"><strong>3.88</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 3,701 churches with a public source, 85 without a map pin; UN estimates of about 17 million residents would halve the figure</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">9,531,376 residents · WorldPop estimate 2025 (no census since 1984)</p>
         <p class="desc">Explore 404 health areas across the city-province with Catholic, Protestant (ECC), Pentecostal, revival and New Apostolic churches from a 2022 field survey and open maps, relative wealth, growth and walking access. In English and French.</p>
         <div class="action"><span class="go">Open Kinshasa map</span></div>
       </div>
@@ -412,9 +449,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/london-800.webp 800w, /previews/london.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/london.png" width="1200" height="630" alt="Map of London wards shaded by the Church Presence Gap Index, with 5,090 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>London</h2><span class="count">5,090 listings</span></div>
-        <p class="pop">8,799,689 residents · 2021 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· United Kingdom</span></p>
+        <p class="country">United Kingdom</p>
         <div class="rate"><strong>3.79</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 3,335 churches with confirmed venues</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">8,799,689 residents · 2021 Census</p>
         <p class="desc">Explore 684 wards with census trends, population projections, transport and planned homes.</p>
         <div class="action"><span class="go">Open London map</span></div>
       </div>
@@ -423,9 +461,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/sydney-800.webp 800w, /previews/sydney.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/sydney.png?v=2" width="1200" height="630" alt="Map of Greater Sydney: 359 local areas shaded by the Church Presence Gap Index, with 1,963 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Sydney</h2><span class="count">1,962 listings</span></div>
-        <p class="pop">5,638,830 residents · June 2025</p>
-        <p class="cov cov-broad">Broad coverage <span>· Australia</span></p>
+        <p class="country">Australia</p>
         <div class="rate"><strong>3.48</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 1,962 listings; 468 placed at their suburb centre</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">5,638,830 residents · June 2025</p>
         <p class="desc">Explore 359 local areas across 34 councils with census religion, languages, disadvantage, growth and walking-distance data.</p>
         <div class="action"><span class="go">Open Sydney map</span></div>
       </div>
@@ -434,9 +473,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/seoul-800.webp 800w, /previews/seoul.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/seoul.png?v=3" width="1200" height="630" alt="Map of Seoul: 425 dongs shaded by the Church Presence Gap Index, with 3,212 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Seoul</h2><span class="count">3,295 listings</span></div>
-        <p class="pop">9,550,519 residents · Sep 2026 register</p>
-        <p class="cov cov-partial">Partial coverage <span>· South Korea</span></p>
+        <p class="country">South Korea</p>
         <div class="rate"><strong>3.45</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 3,295 listings from a partial directory</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">9,550,519 residents · Sep 2026 register</p>
         <p class="desc">Explore 425 dongs across 25 districts with welfare, housing, subway and walking-distance data. In English and Korean.</p>
         <div class="action"><span class="go">Open Seoul map</span></div>
       </div>
@@ -445,9 +485,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/brussels-800.webp 800w, /previews/brussels.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/brussels.png" width="1200" height="630" alt="Map of Brussels: 145 neighbourhoods shaded by the Church Presence Gap Index, with 415 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Brussels</h2><span class="count">415 listings</span></div>
-        <p class="pop">1,255,834 residents · 1 January 2026 (Statbel)</p>
-        <p class="cov cov-broad">Broad coverage <span>· Belgium</span></p>
+        <p class="country">Belgium</p>
         <div class="rate"><strong>3.30</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 415 churches with a public source</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">1,255,834 residents · 1 January 2026 (Statbel)</p>
         <p class="desc">Explore 145 neighbourhoods across the 19 communes of the Brussels-Capital Region with need, growth and walking access. In English, French and Dutch.</p>
         <div class="action"><span class="go">Open Brussels map</span></div>
       </div>
@@ -456,9 +497,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/geneva-800.webp 800w, /previews/geneva.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/geneva.png?v=2" width="1200" height="630" alt="Map of Grand Genève: 224 communes and Geneva city sectors shaded by the Church Presence Gap Index, with 350 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Grand Genève</h2><span class="count">350 listings</span></div>
-        <p class="pop">1,088,643 residents · 2025 (Swiss side) and 2022 (French side)</p>
-        <p class="cov cov-broad">Broad coverage <span>· Switzerland and France</span></p>
+        <p class="country">Switzerland and France</p>
         <div class="rate"><strong>3.22</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 350 churches with a public source</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">1,088,643 residents · 2025 (Swiss side) and 2022 (French side)</p>
         <p class="desc">Explore Geneva, Nyon and the French Genevois across the border: 224 communes and city sectors with need, growth and walking access. In English and French.</p>
         <div class="action"><span class="go">Open Grand Genève map</span></div>
       </div>
@@ -467,9 +509,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/nyc-800.webp 800w, /previews/nyc.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/nyc.png?v=3" width="1200" height="630" alt="Map of New York City: 197 neighbourhoods shaded by the share of residents born outside the United States, with 2,468 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>New York City</h2><span class="count">2,644 listings</span></div>
-        <p class="pop">8,804,190 residents · 2020 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· United States</span></p>
+        <p class="country">United States</p>
         <div class="rate"><strong>3.00</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 2,644 listings, 176 without a map pin</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">8,804,190 residents · 2020 Census</p>
         <p class="desc">Explore 197 neighbourhoods across five boroughs with census, language and community data.</p>
         <div class="action"><span class="go">Open NYC map</span></div>
       </div>
@@ -478,9 +521,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/santiago-800.webp 800w, /previews/santiago.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/santiago.png" width="1200" height="630" alt="Map of Santiago: 1,660 census zones shaded by the Church Presence Gap Index, with 1,832 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Santiago</h2><span class="count">1,832 listings</span></div>
-        <p class="pop">6,255,650 residents · INE, 2024 census</p>
-        <p class="cov cov-partial">Partial coverage <span>· Chile</span></p>
+        <p class="country">Chile</p>
         <div class="rate"><strong>2.93</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 1,832 churches with a public source in Gran Santiago; 1,072 of them from online listings only</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">6,255,650 residents · INE, 2024 census</p>
         <p class="desc">Explore 1,660 census zones in 39 comunas with Catholic parishes, Pentecostal and other evangelical churches, people with no religion, schooling, Metro and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Santiago map</span></div>
       </div>
@@ -489,9 +533,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/lisbon-800.webp 800w, /previews/lisbon.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/lisbon.png" width="1200" height="630" alt="Map of the Lisbon Metropolitan Area: 118 parishes shaded by the Church Presence Gap Index, with 826 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Lisbon</h2><span class="count">822 listings</span></div>
-        <p class="pop">2,870,208 residents · Statistics Portugal census, 2021</p>
-        <p class="cov cov-partial">Partial coverage <span>· Portugal</span></p>
+        <p class="country">Portugal</p>
         <div class="rate"><strong>2.86</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 822 churches with a public source in the 18 municipalities; Catholic chapels and unsigned meeting rooms are not listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">2,870,208 residents · Statistics Portugal census, 2021</p>
         <p class="desc">Explore 118 parishes (freguesias) across the Lisbon Metropolitan Area with Catholic parish churches, evangelical, Protestant, Orthodox and Adventist churches, schooling, new building, rail and Metro lines and walking access. In English and Portuguese.</p>
         <div class="action"><span class="go">Open Lisbon map</span></div>
       </div>
@@ -500,9 +545,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/johannesburg-800.webp 800w, /previews/johannesburg.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/johannesburg.png" width="1200" height="630" alt="Map of Johannesburg: 135 wards shaded by the Church Presence Gap Index, with 1,331 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Johannesburg</h2><span class="count">1,330 listings</span></div>
-        <p class="pop">4,803,262 residents · Census 2022</p>
-        <p class="cov cov-partial">Partial coverage <span>· South Africa</span></p>
+        <p class="country">South Africa</p>
         <div class="rate"><strong>2.77</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 1,330 churches with a public source in the City of Johannesburg, most from business listings; many Zionist, Apostolic and small Pentecostal churches not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">4,803,262 residents · Census 2022</p>
         <p class="desc">Explore 135 wards from Soweto and Orange Farm to Sandton, Alexandra and Diepsloot with population group, home language, unemployment, informal housing, growth, Gautrain and walking access.</p>
         <div class="action"><span class="go">Open Johannesburg map</span></div>
       </div>
@@ -511,9 +557,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/mexico-city-800.webp 800w, /previews/mexico-city.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/mexico-city.png" width="1200" height="630" alt="Map of Mexico City: 2,453 neighbourhoods shaded by the Church Presence Gap Index, with 2,519 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Mexico City</h2><span class="count">2,519 listings</span></div>
-        <p class="pop">9,209,944 residents · INEGI census, 2020</p>
-        <p class="cov cov-partial">Partial coverage <span>· Mexico</span></p>
+        <p class="country">Mexico</p>
         <div class="rate"><strong>2.74</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 2,519 churches and chapels with a public source in the 16 alcaldías; homes and unsigned meeting places are not listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">9,209,944 residents · INEGI census, 2020</p>
         <p class="desc">Explore 2,453 neighbourhoods (AGEB) with Catholic parishes and chapels, evangelical and Protestant churches, religion in the 2020 census, schooling, growth, Metro and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Mexico City map</span></div>
       </div>
@@ -522,9 +569,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/manila-800.webp 800w, /previews/manila.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/manila.png" width="1200" height="630" alt="Map of Metro Manila: 1,710 barangays shaded by the Church Presence Gap Index, with 3,669 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Manila</h2><span class="count">3,669 listings</span></div>
-        <p class="pop">13,484,462 residents · 2020 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· Philippines</span></p>
+        <p class="country">Philippines</p>
         <div class="rate"><strong>2.72</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 3,669 churches with a public source: Catholic parishes and other churches; barangay chapels not counted</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">13,484,462 residents · 2020 Census</p>
         <p class="desc">Explore 1,710 barangays across Metro Manila's 16 cities and Pateros with growth, rail and walking-distance data.</p>
         <div class="action"><span class="go">Open Manila map</span></div>
       </div>
@@ -533,9 +581,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/dublin-800.webp 800w, /previews/dublin.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/dublin.png" width="1200" height="630" alt="Map of Dublin: 322 electoral divisions shaded by the Church Presence Gap Index, with 388 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Dublin</h2><span class="count">388 listings</span></div>
-        <p class="pop">1,458,154 residents · Census 2022</p>
-        <p class="cov cov-partial">Partial coverage <span>· Ireland</span></p>
+        <p class="country">Ireland</p>
         <div class="rate"><strong>2.66</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 388 churches with a public source in County Dublin; many newer migrant churches not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">1,458,154 residents · Census 2022</p>
         <p class="desc">Explore 322 electoral divisions with Catholic and Church of Ireland parishes, Methodist, Presbyterian and Pentecostal churches, religion and birthplace in the 2022 census, social housing, growth, Luas, DART and walking access.</p>
         <div class="action"><span class="go">Open Dublin map</span></div>
       </div>
@@ -544,9 +593,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/bucharest-800.webp 800w, /previews/bucharest.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/bucharest.png" width="1200" height="630" alt="Map of Bucharest and Ilfov County: 133 neighbourhoods, towns and communes shaded by the Church Presence Gap Index, with 602 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Bucharest</h2><span class="count">602 listings</span></div>
-        <p class="pop">2,313,519 residents · 1 January 2025 (Bucharest and Ilfov County)</p>
-        <p class="cov cov-partial">Partial coverage <span>· Romania</span></p>
+        <p class="country">Romania</p>
         <div class="rate"><strong>2.60</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 602 churches with a public source; hospital and cemetery chapels left out, many Baptist and Pentecostal halls not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">2,313,519 residents · 1 January 2025 (Bucharest and Ilfov County)</p>
         <p class="desc">Explore 93 Bucharest neighbourhoods and 40 Ilfov towns and communes with Metro, growth, recent movers, age and walking-distance data. In English and Romanian.</p>
         <div class="action"><span class="go">Open Bucharest map</span></div>
       </div>
@@ -555,9 +605,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/oslo-800.webp 800w, /previews/oslo.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/oslo.png" width="1200" height="630" alt="Map of Oslo: 98 sub-districts shaded by the Church Presence Gap Index, with 184 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Oslo</h2><span class="count">184 listings</span></div>
-        <p class="pop">726,544 residents · 1 January 2026 (Oslo kommune)</p>
-        <p class="cov cov-partial">Partial coverage <span>· Norway</span></p>
+        <p class="country">Norway</p>
         <div class="rate"><strong>2.53</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 184 churches with a public source; cemetery and institutional chapels left out, some migrant churches in rented rooms and Catholic Mass centres not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">726,544 residents · 1 January 2026 (Oslo kommune)</p>
         <p class="desc">Explore 98 sub-districts across 15 districts with low income, growth to 2036, T-bane and walking-distance data. In English and Norwegian.</p>
         <div class="action"><span class="go">Open Oslo map</span></div>
       </div>
@@ -566,9 +617,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/madrid-800.webp 800w, /previews/madrid.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/madrid.png" width="1200" height="630" alt="Map of Madrid: 131 neighbourhoods shaded by the Church Presence Gap Index, with 843 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Madrid</h2><span class="count">858 listings</span></div>
-        <p class="pop">3,497,277 residents · municipal register, 1 January 2026</p>
-        <p class="cov cov-broad">Broad coverage <span>· Spain</span></p>
+        <p class="country">Spain</p>
         <div class="rate"><strong>2.45</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 858 listings in the city of Madrid; 79 placed at a neighbourhood centre and 15 without a map pin</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">3,497,277 residents · municipal register, 1 January 2026</p>
         <p class="desc">Explore 131 neighbourhoods (barrios) with Catholic parishes, registered Protestant and Orthodox churches, income poverty, growth, Metro and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Madrid map</span></div>
       </div>
@@ -577,9 +629,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/vienna-800.webp 800w, /previews/vienna.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/vienna.png" width="1200" height="630" alt="Map of Vienna: 250 census districts shaded by the Church Presence Gap Index, with 471 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Vienna</h2><span class="count">471 listings</span></div>
-        <p class="pop">2,040,914 residents · Stadt Wien, 1 Jan 2026</p>
-        <p class="cov cov-broad">Broad coverage <span>· Austria</span></p>
+        <p class="country">Austria</p>
         <div class="rate"><strong>2.31</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 471 churches and chapels with a public source</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">2,040,914 residents · Stadt Wien, 1 Jan 2026</p>
         <p class="desc">Explore 23 districts and 250 census districts with walking access, housing and population growth data.</p>
         <div class="action"><span class="go">Open Vienna map</span></div>
       </div>
@@ -588,9 +641,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/lima-800.webp 800w, /previews/lima.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/lima.png" width="1200" height="630" alt="Map of Lima and Callao: 2,160 small areas shaded by the Church Presence Gap Index, with 2,587 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Lima</h2><span class="count">2,586 listings</span></div>
-        <p class="pop">11,235,987 residents · INEI, 2025 census</p>
-        <p class="cov cov-partial">Partial coverage <span>· Peru</span></p>
+        <p class="country">Peru</p>
         <div class="rate"><strong>2.30</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 2,586 churches with a public source in Lima Metropolitana and Callao; 1,664 of them from online listings only</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">11,235,987 residents · INEI, 2025 census</p>
         <p class="desc">Explore 2,160 small areas with Catholic parishes, Protestant and evangelical churches, poverty, religion in the 2017 census, growth, the Metro and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Lima map</span></div>
       </div>
@@ -599,9 +653,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/bogota-800.webp 800w, /previews/bogota.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/bogota.png" width="1200" height="630" alt="Map of Bogotá: 1,230 cadastral sectors shaded by the Church Presence Gap Index, with 1,639 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Bogotá</h2><span class="count">1,638 listings</span></div>
-        <p class="pop">7,149,480 residents · DANE, 2018 census</p>
-        <p class="cov cov-partial">Partial coverage <span>· Colombia</span></p>
+        <p class="country">Colombia</p>
         <div class="rate"><strong>2.29</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 1,638 churches with a public source in the 20 localidades of Bogotá; 999 of them from online listings only</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">7,149,480 residents · DANE, 2018 census</p>
         <p class="desc">Explore 1,230 cadastral sectors with Catholic parishes, Protestant and evangelical churches, strata, new building, TransMilenio, Metro Line 1 and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Bogotá map</span></div>
       </div>
@@ -610,9 +665,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/budapest-800.webp 800w, /previews/budapest.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/budapest.png" width="1200" height="630" alt="Map of Budapest: 203 neighbourhoods shaded by the Church Presence Gap Index, with 384 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Budapest</h2><span class="count">384 listings</span></div>
-        <p class="pop">1,675,777 residents · KSH estimate, 1 January 2026</p>
-        <p class="cov cov-partial">Partial coverage <span>· Hungary</span></p>
+        <p class="country">Hungary</p>
         <div class="rate"><strong>2.29</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 384 churches with a public source in the City of Budapest; hospital and school chapels left out, many Baptist, Pentecostal and free church halls not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">1,675,777 residents · KSH estimate, 1 January 2026</p>
         <p class="desc">Explore 203 neighbourhoods in 23 districts with Catholic, Reformed, Lutheran and free churches, Metro, growth, recent movers, age and walking-distance data. In English and Hungarian.</p>
         <div class="action"><span class="go">Open Budapest map</span></div>
       </div>
@@ -621,9 +677,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/milan-800.webp 800w, /previews/milan.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/milan.png" width="1200" height="630" alt="Map of Milan: 88 neighbourhoods shaded by the Church Presence Gap Index, with 314 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Milan</h2><span class="count">314 listings</span></div>
-        <p class="pop">1,399,079 residents · City of Milan register, 2025</p>
-        <p class="cov cov-broad">Broad coverage <span>· Italy</span></p>
+        <p class="country">Italy</p>
         <div class="rate"><strong>2.24</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 314 churches with a public source in the City of Milan</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">1,399,079 residents · City of Milan register, 2025</p>
         <p class="desc">Explore 88 neighbourhoods (NIL) with Catholic parishes, Orthodox and Protestant churches, income, growth, Metro and walking access. In English and Italian.</p>
         <div class="action"><span class="go">Open Milan map</span></div>
       </div>
@@ -632,9 +689,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/buenos-aires-800.webp 800w, /previews/buenos-aires.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/buenos-aires.png" width="1200" height="630" alt="Map of Greater Buenos Aires: 1,376 census tracts shaded by the Church Presence Gap Index, with 3,003 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Buenos Aires</h2><span class="count">2,998 listings</span></div>
-        <p class="pop">13,971,005 residents · INDEC Census 2022</p>
-        <p class="cov cov-broad">Broad coverage <span>· Argentina</span></p>
+        <p class="country">Argentina</p>
         <div class="rate"><strong>2.15</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 2,998 churches with a public source in the City of Buenos Aires and the 24 surrounding partidos</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">13,971,005 residents · INDEC Census 2022</p>
         <p class="desc">Explore 1,376 census tracts with Catholic parishes, evangelical and other churches, household deprivation, growth, rail and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Buenos Aires map</span></div>
       </div>
@@ -643,9 +701,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/copenhagen-800.webp 800w, /previews/copenhagen.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/copenhagen.png" width="1200" height="630" alt="Map of Copenhagen: 128 Church of Denmark parishes shaded by the Church Presence Gap Index, with 301 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Copenhagen</h2><span class="count">301 listings</span></div>
-        <p class="pop">1,426,232 residents · Statistics Denmark, 1 October 2026</p>
-        <p class="cov cov-broad">Broad coverage <span>· Denmark</span></p>
+        <p class="country">Denmark</p>
         <div class="rate"><strong>2.11</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 301 churches with a public source in Copenhagen, Frederiksberg and the 15 suburban municipalities</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">1,426,232 residents · Statistics Denmark, 1 October 2026</p>
         <p class="desc">Explore 128 parishes with Church of Denmark, Catholic, Orthodox, free and migrant churches, church membership, unemployment, growth, Metro and walking access. In English and Danish.</p>
         <div class="action"><span class="go">Open Copenhagen map</span></div>
       </div>
@@ -654,9 +713,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/hk-800.webp 800w, /previews/hk.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/hk.png" width="1200" height="630" alt="Map of Hong Kong: 452 constituency areas shaded by churches per 10,000 people (darker means fewer), with 1,456 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Hong Kong</h2><span class="count">1,555 listings</span></div>
-        <p class="pop">7,411,945 residents · 2021 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· China (Hong Kong SAR)</span></p>
+        <p class="country">China (Hong Kong SAR)</p>
         <div class="rate"><strong>2.10</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 1,555 listings, 99 without a map pin</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">7,411,945 residents · 2021 Census</p>
         <p class="desc">Explore 18 districts and 452 constituency areas with census, housing and MTR data.</p>
         <div class="action"><span class="go">Open Hong Kong map</span></div>
       </div>
@@ -665,9 +725,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/dar-es-salaam-800.webp 800w, /previews/dar-es-salaam.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/dar-es-salaam.png" width="1200" height="630" alt="Map of Dar es Salaam Region: 102 wards shaded by the Church Presence Gap Index, with 1,078 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Dar es Salaam</h2><span class="count">1,090 listings</span></div>
-        <p class="pop">5,383,728 residents · Tanzania Population and Housing Census 2022</p>
-        <p class="cov cov-partial">Partial coverage <span>· Tanzania</span></p>
+        <p class="country">Tanzania</p>
         <div class="rate"><strong>2.02</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 1,090 churches with a public source, 31 without a map pin; Temeke and Kigamboni are thinly mapped</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">5,383,728 residents · Tanzania Population and Housing Census 2022</p>
         <p class="desc">Explore 102 wards across the five districts of Dar es Salaam with Catholic, Lutheran, Anglican, Moravian, Pentecostal and Adventist churches, relative wealth, growth and walking access. In English and Kiswahili.</p>
         <div class="action"><span class="go">Open Dar es Salaam map</span></div>
       </div>
@@ -676,9 +737,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/taipei-800.webp 800w, /previews/taipei.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/taipei.png" width="1200" height="630" alt="Map of Taipei City and New Taipei City: 1,495 villages shaded by the Church Presence Gap Index, with 1,220 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Taipei</h2><span class="count">1,219 listings</span></div>
-        <p class="pop">6,449,758 residents · Household register, Nov 2026</p>
-        <p class="cov cov-broad">Broad coverage <span>· Taiwan</span></p>
+        <p class="country">Taiwan</p>
         <div class="rate"><strong>1.89</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 1,219 churches with a public source in Taipei City and New Taipei City; Local Church halls left out</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">6,449,758 residents · Household register, Nov 2026</p>
         <p class="desc">Explore 1,495 villages across Taipei City and New Taipei City with income, ageing, growth and walking-distance data.</p>
         <div class="action"><span class="go">Open Taipei map</span></div>
       </div>
@@ -687,9 +749,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/paris-800.webp 800w, /previews/paris.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/paris.png?v=2" width="1200" height="630" alt="Map of Paris and the inner ring: 2,752 neighbourhoods shaded by the Church Presence Gap Index, with 1,185 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Paris</h2><span class="count">1,182 listings</span></div>
-        <p class="pop">6,862,396 residents · 2022 Census</p>
-        <p class="cov cov-broad">Broad coverage <span>· France</span></p>
+        <p class="country">France</p>
         <div class="rate"><strong>1.72</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 1,182 listings in Paris and the inner ring; 53 placed at a neighbourhood centre</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">6,862,396 residents · 2022 Census</p>
         <p class="desc">Explore 2,752 neighbourhoods across Paris and its three inner départements with poverty, social housing, growth and walking-distance data.</p>
         <div class="action"><span class="go">Open Paris map</span></div>
       </div>
@@ -698,9 +761,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/helsinki-800.webp 800w, /previews/helsinki.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/helsinki.png" width="1200" height="630" alt="Map of Helsinki: 147 sub-districts shaded by the Church Presence Gap Index, with 116 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Helsinki</h2><span class="count">116 listings</span></div>
-        <p class="pop">680,521 residents · 31 December 2025</p>
-        <p class="cov cov-partial">Partial coverage <span>· Finland</span></p>
+        <p class="country">Finland</p>
         <div class="rate"><strong>1.70</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 116 churches with a public source; residents with a known sub-district (city total 694,392); cemetery and institutional chapels left out, some free churches in rented halls not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">680,521 residents · 31 December 2025</p>
         <p class="desc">Explore 147 sub-districts across 8 major districts with income, mother tongue, growth to 2035, Metro and walking-distance data. In English and Finnish.</p>
         <div class="action"><span class="go">Open Helsinki map</span></div>
       </div>
@@ -709,9 +773,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/prague-800.webp 800w, /previews/prague.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/prague.png" width="1200" height="630" alt="Map of Prague: 131 areas shaded by the Church Presence Gap Index, with 242 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Prague</h2><span class="count">236 listings</span></div>
-        <p class="pop">1,397,880 residents · 31 December 2024</p>
-        <p class="cov cov-partial">Partial coverage <span>· Czechia</span></p>
+        <p class="country">Czechia</p>
         <div class="rate"><strong>1.69</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 236 churches with a public source; Catholic churches only where the Archdiocese lists regular services, some free churches in rented halls not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">1,397,880 residents · 31 December 2024</p>
         <p class="desc">Explore 131 areas across 22 administrative districts with census faith, birthplace, growth, metro and walking-distance data. In English and Czech.</p>
         <div class="action"><span class="go">Open Prague map</span></div>
       </div>
@@ -720,9 +785,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/kyiv-800.webp 800w, /previews/kyiv.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/kyiv.png" width="1200" height="630" alt="Map of Kyiv: 107 neighbourhoods in 10 districts shaded by the Church Presence Gap Index, with 486 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Kyiv</h2><span class="count">486 listings</span></div>
-        <p class="pop">2,952,301 residents · State Statistics Service of Ukraine estimate, 1 January 2022</p>
-        <p class="cov cov-partial">Partial coverage <span>· Ukraine</span></p>
+        <p class="country">Ukraine</p>
         <div class="rate"><strong>1.65</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 486 churches with a public source; the state register counts about 880 Christian communities, so many evangelical churches in rented halls are not yet listed. Residents are the last official pre-war estimate</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">2,952,301 residents · State Statistics Service of Ukraine estimate, 1 January 2022</p>
         <p class="desc">Explore 107 neighbourhoods in 10 districts with Ukrainian Orthodox (UOC), Orthodox Church of Ukraine (OCU), Greek Catholic, Catholic and Protestant churches, Metro and walking access. In English and Ukrainian.</p>
         <div class="action"><span class="go">Open Kyiv map</span></div>
       </div>
@@ -731,9 +797,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/jakarta-800.webp 800w, /previews/jakarta.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/jakarta.png?v=1" width="1200" height="630" alt="Map of Jakarta: 267 kelurahan shaded by the Church Presence Gap Index, with 1,688 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Jakarta</h2><span class="count">1,706 listings</span></div>
-        <p class="pop">10,881,514 residents · population register 2025</p>
-        <p class="cov cov-broad">Broad coverage <span>· Indonesia</span></p>
+        <p class="country">Indonesia</p>
         <div class="rate"><strong>1.57</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 1,706 listings in DKI Jakarta; 469 placed at a kelurahan centre and 18 without a map pin</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">10,881,514 residents · population register 2025</p>
         <p class="desc">Explore 267 kelurahan with synods, religion on the population register, slum neighbourhoods, rail and walking-distance data. Also in Bahasa Indonesia.</p>
         <div class="action"><span class="go">Open Jakarta map</span></div>
       </div>
@@ -742,9 +809,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/amsterdam-800.webp 800w, /previews/amsterdam.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/amsterdam.png" width="1200" height="630" alt="Map of Amsterdam: 110 districts shaded by the Church Presence Gap Index, with 143 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Amsterdam</h2><span class="count">142 listings</span></div>
-        <p class="pop">931,290 residents · 1 January 2024 (CBS)</p>
-        <p class="cov cov-broad">Broad coverage <span>· Netherlands</span></p>
+        <p class="country">Netherlands</p>
         <div class="rate"><strong>1.52</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 142 churches with a public source</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">931,290 residents · 1 January 2024 (CBS)</p>
         <p class="desc">Explore 110 districts of Amsterdam and Weesp with need, social housing, growth and walking access. In English and Dutch.</p>
         <div class="action"><span class="go">Open Amsterdam map</span></div>
       </div>
@@ -753,9 +821,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/caracas-800.webp 800w, /previews/caracas.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/caracas.png" width="1200" height="630" alt="Map of Caracas: 731 small areas shaded by the Church Presence Gap Index, with 361 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Caracas</h2><span class="count">361 listings</span></div>
-        <p class="pop">2,466,025 residents · 2026 model on 2011 census parish shares</p>
-        <p class="cov cov-partial">Partial coverage <span>· Venezuela</span></p>
+        <p class="country">Venezuela</p>
         <div class="rate"><strong>1.46</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 361 churches with a public source in the 5 municipalities of Caracas; 173 of them from online listings only. Residents are a dated model: no census since 2011</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">2,466,025 residents · 2026 model on 2011 census parish shares</p>
         <p class="desc">Explore 731 small areas in 32 parishes with Catholic parishes, Protestant and evangelical churches, the Metro and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Caracas map</span></div>
       </div>
@@ -764,9 +833,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/stockholm-800.webp 800w, /previews/stockholm.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/stockholm.png" width="1200" height="630" alt="Map of Stockholm: 127 areas shaded by the Church Presence Gap Index, with 142 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Stockholm</h2><span class="count">142 listings</span></div>
-        <p class="pop">999,248 residents · 31 December 2025</p>
-        <p class="cov cov-partial">Partial coverage <span>· Sweden</span></p>
+        <p class="country">Sweden</p>
         <div class="rate"><strong>1.42</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 142 churches with a public source; cemetery and institutional chapels left out, some free churches in rented rooms not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">999,248 residents · 31 December 2025</p>
         <p class="desc">Explore 127 areas across 11 district areas with income, foreign background, growth, Tunnelbana and walking-distance data. In English and Swedish.</p>
         <div class="action"><span class="go">Open Stockholm map</span></div>
       </div>
@@ -775,9 +845,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/singapore-800.webp 800w, /previews/singapore.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/singapore.png?v=3" width="1200" height="630" alt="Map of Singapore: 332 subzones shaded by the Church Presence Gap Index, with 577 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Singapore</h2><span class="count">587 listings</span></div>
-        <p class="pop">4,204,560 residents · June 2025</p>
-        <p class="cov cov-broad">Broad coverage <span>· Singapore</span></p>
+        <p class="country">Singapore</p>
         <div class="rate"><strong>1.40</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 587 listings, 15 without a map pin</small></span></div>
+        <p class="cov cov-broad">Broad coverage</p>
+        <p class="pop">4,204,560 residents · June 2025</p>
         <p class="desc">Explore 332 subzones across 55 planning areas with HDB, MRT, growth and walking-distance data.</p>
         <div class="action"><span class="go">Open Singapore map</span></div>
       </div>
@@ -786,9 +857,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/warsaw-800.webp 800w, /previews/warsaw.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/warsaw.png" width="1200" height="630" alt="Map of Warsaw: 143 neighbourhood areas shaded by the Church Presence Gap Index, with 224 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Warsaw</h2><span class="count">224 listings</span></div>
-        <p class="pop">1,866,729 residents · 31 December 2025</p>
-        <p class="cov cov-partial">Partial coverage <span>· Poland</span></p>
+        <p class="country">Poland</p>
         <div class="rate"><strong>1.20</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 224 churches with a public source; chapels left out, many Protestant halls not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">1,866,729 residents · 31 December 2025</p>
         <p class="desc">Explore 143 neighbourhood areas across 18 districts with Metro, growth, age and walking-distance data.</p>
         <div class="action"><span class="go">Open Warsaw map</span></div>
       </div>
@@ -797,9 +869,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/havana-800.webp 800w, /previews/havana.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/havana.png" width="1200" height="630" alt="Map of Havana: 1,344 small areas shaded by the Church Presence Gap Index, with 182 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Havana</h2><span class="count">182 listings</span></div>
-        <p class="pop">1,814,207 residents · ONEI effective population, end of 2023</p>
-        <p class="cov cov-public">Public buildings only <span>· Cuba</span></p>
+        <p class="country">Cuba</p>
         <div class="rate"><strong>1.00</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 182 public church buildings of the Catholic Church and of denominations recognised in Cuba, in the 15 municipalities of Havana; house churches are not shown. No census since 2012</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">1,814,207 residents · ONEI effective population, end of 2023</p>
         <p class="desc">Explore 1,344 small areas in 15 municipalities with Catholic, Protestant and Orthodox churches, railways and walking access. In English and Spanish.</p>
         <div class="action"><span class="go">Open Havana map</span></div>
       </div>
@@ -808,9 +881,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/jerusalem-800.webp 800w, /previews/jerusalem.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/jerusalem.png" width="1200" height="630" alt="Map of Jerusalem: 200 census areas shaded by the share of residents without a church within a 15-minute walk, with 93 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Jerusalem</h2><span class="count">92 listings</span></div>
-        <p class="pop">1,005,940 residents · 2022 Census</p>
-        <p class="cov cov-partial">Partial coverage <span>· Jerusalem</span></p>
+        <p class="country">Jerusalem</p>
         <div class="rate"><strong>0.91</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 92 churches with a public source, each checked by hand; many small congregations not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">1,005,940 residents · 2022 Census</p>
         <p class="desc">Explore 200 census areas in 28 quarters with Orthodox, Catholic, Armenian, Anglican, Lutheran, evangelical and Messianic churches, holy sites and monasteries, census data and walking access. In English, Arabic and Hebrew.</p>
         <div class="action"><span class="go">Open Jerusalem map</span></div>
       </div>
@@ -819,9 +893,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/addis-ababa-800.webp 800w, /previews/addis-ababa.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/addis-ababa.png" width="1200" height="630" alt="Map of Addis Ababa: 116 woredas shaded by the Church Presence Gap Index, with 373 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Addis Ababa</h2><span class="count">373 listings</span></div>
-        <p class="pop">4,499,412 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-low">Low coverage <span>· Ethiopia</span></p>
+        <p class="country">Ethiopia</p>
         <div class="rate"><strong>0.83</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 373 churches with a public source; most parishes and congregations not yet listed</small></span></div>
+        <p class="cov cov-low">Low coverage</p>
+        <p class="pop">4,499,412 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 116 woredas in 11 sub-cities with Orthodox, Catholic, Lutheran, Kale Heywet, Mennonite and Pentecostal churches, household wealth, growth, light rail and walking access. In English and Amharic.</p>
         <div class="action"><span class="go">Open Addis Ababa map</span></div>
       </div>
@@ -830,9 +905,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/moscow-800.webp 800w, /previews/moscow.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/moscow.png" width="1200" height="630" alt="Map of Moscow: 132 districts shaded by the Church Presence Gap Index, with 855 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Moscow</h2><span class="count">855 listings</span></div>
-        <p class="pop">13,274,285 residents · 1 January 2025</p>
-        <p class="cov cov-partial">Partial coverage <span>· Russia</span></p>
+        <p class="country">Russia</p>
         <div class="rate"><strong>0.64</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 855 churches with a public source; many Protestant halls not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">13,274,285 residents · 1 January 2025</p>
         <p class="desc">Explore 132 districts across 12 okrugs with Metro, growth and walking-distance data.</p>
         <div class="action"><span class="go">Open Moscow map</span></div>
       </div>
@@ -841,9 +917,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/phnom-penh-800.webp 800w, /previews/phnom-penh.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/phnom-penh.png" width="1200" height="630" alt="Map of Phnom Penh: 105 sangkats shaded by the Church Presence Gap Index, with 157 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Phnom Penh</h2><span class="count">157 listings</span></div>
-        <p class="pop">2,543,729 residents · 2024 projection</p>
-        <p class="cov cov-partial">Partial coverage <span>· Cambodia</span></p>
+        <p class="country">Cambodia</p>
         <div class="rate"><strong>0.62</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 157 churches with a public listing, checked by hand; many small Khmer churches not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">2,543,729 residents · 2024 projection</p>
         <p class="desc">Explore 105 sangkats across 14 khans with growth, age and walking-distance data.</p>
         <div class="action"><span class="go">Open Phnom Penh map</span></div>
       </div>
@@ -852,9 +929,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/bangkok-800.webp 800w, /previews/bangkok.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/bangkok.png" width="1200" height="630" alt="Map of Bangkok: 169 subdistricts shaded by the Church Presence Gap Index, with 536 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Bangkok</h2><span class="count">536 listings</span></div>
-        <p class="pop">8,890,112 residents · 2025 Census</p>
-        <p class="cov cov-partial">Partial coverage <span>· Thailand</span></p>
+        <p class="country">Thailand</p>
         <div class="rate"><strong>0.60</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 536 listings; many small churches not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">8,890,112 residents · 2025 Census</p>
         <p class="desc">Explore 169 subdistricts across 50 districts with growth, rail and walking-distance data.</p>
         <div class="action"><span class="go">Open Bangkok map</span></div>
       </div>
@@ -863,9 +941,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/luanda-800.webp 800w, /previews/luanda.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/luanda.png" width="1200" height="630" alt="Map of Luanda: 561 areas shaded by the Church Presence Gap Index, with 459 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Luanda</h2><span class="count">488 listings</span></div>
-        <p class="pop">8,665,510 residents · INE Angola 2024 Census</p>
-        <p class="cov cov-low">Low coverage <span>· Angola</span></p>
+        <p class="country">Angola</p>
         <div class="rate"><strong>0.56</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 488 churches with a public source, 29 without a map pin; most churches in Luanda are not yet on any public list</small></span></div>
+        <p class="cov cov-low">Low coverage</p>
+        <p class="pop">8,665,510 residents · INE Angola 2024 Census</p>
         <p class="desc">Explore 561 areas across the 16 municipalities of Luanda Province with Catholic parishes, Protestant, Pentecostal and Adventist churches from a Catholic directory and open maps, relative wealth, growth and walking access. In English and Portuguese.</p>
         <div class="action"><span class="go">Open Luanda map</span></div>
       </div>
@@ -874,9 +953,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/tokyo/preview-800.webp 800w, /tokyo/preview.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="/tokyo/preview.png" width="1200" height="630" alt="Tokyo’s 23 special wards by registered population, with dots for church neighbourhoods" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Tokyo</h2><span class="count">436 listings</span></div>
-        <p class="pop">9,796,723 residents · Jan 2026 register</p>
-        <p class="cov cov-partial">Partial coverage <span>· Japan</span></p>
+        <p class="country">Japan</p>
         <div class="rate"><strong>0.45</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 436 listings from a partial directory</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">9,796,723 residents · Jan 2026 register</p>
         <p class="desc">Explore 23 special wards, household data and worship times. Coverage varies by denomination.</p>
         <div class="action"><span class="go">Open Tokyo map</span></div>
       </div>
@@ -885,9 +965,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/almaty-800.webp 800w, /previews/almaty.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/almaty.png" width="1200" height="630" alt="Map of Almaty: 143 areas shaded by the Church Presence Gap Index, with 92 registered churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Almaty</h2><span class="count">92 listings</span></div>
-        <p class="pop">2,348,103 residents · 1 January 2026 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Kazakhstan</span></p>
+        <p class="country">Kazakhstan</p>
         <div class="rate"><strong>0.39</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 92 registered churches with a public building; congregations meeting at flat or office addresses not shown</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">2,348,103 residents · 1 January 2026 estimate</p>
         <p class="desc">Explore 143 areas across 8 city districts with Orthodox, Catholic, Lutheran, Baptist, Presbyterian, Pentecostal and Adventist churches, growth, Metro and walking access. In English and Russian.</p>
         <div class="action"><span class="go">Open Almaty map</span></div>
       </div>
@@ -896,9 +977,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/ho-chi-minh-city-800.webp 800w, /previews/ho-chi-minh-city.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/ho-chi-minh-city.png" width="1200" height="630" alt="Map of Ho Chi Minh City: 168 wards and communes shaded by the Church Presence Gap Index, with 476 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Ho Chi Minh City</h2><span class="count">476 listings</span></div>
-        <p class="pop">14,002,598 residents · official total, 2024</p>
-        <p class="cov cov-public">Public buildings only <span>· Vietnam</span></p>
+        <p class="country">Vietnam</p>
         <div class="rate"><strong>0.34</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 476 churches with a public source: Catholic parishes and churches of recognised Protestant bodies</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">14,002,598 residents · official total, 2024</p>
         <p class="desc">Explore 168 wards and communes of the enlarged city, including the former Bình Dương and Bà Rịa–Vũng Tàu, with growth, metro and walking-distance data.</p>
         <div class="action"><span class="go">Open Ho Chi Minh City map</span></div>
       </div>
@@ -907,9 +989,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/kuala-lumpur-800.webp 800w, /previews/kuala-lumpur.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/kuala-lumpur.png" width="1200" height="630" alt="Map of Greater Kuala Lumpur: 52 constituencies shaded by the Church Presence Gap Index, with 280 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Kuala Lumpur</h2><span class="count">280 listings</span></div>
-        <p class="pop">8,229,949 residents · 2020 Census</p>
-        <p class="cov cov-partial">Partial coverage <span>· Malaysia</span></p>
+        <p class="country">Malaysia</p>
         <div class="rate"><strong>0.34</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 280 churches with a public source; many shop-office churches not yet listed</small></span></div>
+        <p class="cov cov-partial">Partial coverage</p>
+        <p class="pop">8,229,949 residents · 2020 Census</p>
         <p class="desc">Explore 52 constituencies across Kuala Lumpur, Putrajaya and five Selangor districts with income, rail and walking-distance data.</p>
         <div class="action"><span class="go">Open Kuala Lumpur map</span></div>
       </div>
@@ -918,9 +1001,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/cairo-800.webp 800w, /previews/cairo.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/cairo.png" width="1200" height="630" alt="Map of Greater Cairo: 445 shiakhas shaded by the Church Presence Gap Index, with 424 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Cairo</h2><span class="count">424 listings</span></div>
-        <p class="pop">20,243,306 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Egypt</span></p>
+        <p class="country">Egypt</p>
         <div class="rate"><strong>0.21</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 424 churches with a public source; most Coptic Orthodox and Protestant churches not yet listed</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">20,243,306 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 445 shiakhas in 64 districts of Greater Cairo with Coptic Orthodox, Catholic, Evangelical, Anglican and other churches, household wealth, growth, Metro lines and walking access. In English and Arabic.</p>
         <div class="action"><span class="go">Open Cairo map</span></div>
       </div>
@@ -929,9 +1013,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/yangon-800.webp 800w, /previews/yangon.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/yangon.png" width="1200" height="630" alt="Map of Yangon: 655 wards shaded by the share of residents with no church on the map within a 15-minute walk, with 124 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Yangon</h2><span class="count">124 listings</span></div>
-        <p class="pop">6,403,809 residents · 2023 projection from the 2014 census</p>
-        <p class="cov cov-public">Public buildings only <span>· Myanmar</span></p>
+        <p class="country">Myanmar</p>
         <div class="rate"><strong>0.19</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 124 churches of established denominations, each checked by hand; most of the city's churches not yet listed</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">6,403,809 residents · 2023 projection from the 2014 census</p>
         <p class="desc">Explore 655 wards across the 33 townships of Yangon City with Baptist, Catholic, Anglican, Methodist, Pentecostal and Adventist churches, density, growth and walking access.</p>
         <div class="action"><span class="go">Open Yangon map</span></div>
       </div>
@@ -940,9 +1025,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/niamey-800.webp 800w, /previews/niamey.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/niamey.png" width="1200" height="630" alt="Map of Niamey: 160 quartiers and villages shaded by road distance to the nearest of 23 publicly listed churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Niamey</h2><span class="count">23 listings</span></div>
-        <p class="pop">1,581,430 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-low">Low coverage <span>· Niger</span></p>
+        <p class="country">Niger</p>
         <div class="rate"><strong>0.15</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 23 publicly listed churches, each checked by hand; many more meet in the city</small></span></div>
+        <p class="cov cov-low">Low coverage</p>
+        <p class="pop">1,581,430 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 160 quartiers and villages of Niamey with Catholic parishes and Protestant churches, population, growth, household wealth and road distance to church.</p>
         <div class="action"><span class="go">Open Niamey map</span></div>
       </div>
@@ -951,9 +1037,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/istanbul-800.webp 800w, /previews/istanbul.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/istanbul.png" width="1200" height="630" alt="Map of Istanbul: 963 neighbourhoods shaded by distance to the nearest church, with 172 church points" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Istanbul</h2><span class="count">175 listings</span></div>
-        <p class="pop">15,907,951 residents · end of 2022</p>
-        <p class="cov cov-public">Public buildings only <span>· Türkiye</span></p>
+        <p class="country">Türkiye</p>
         <div class="rate"><strong>0.11</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 175 historic and recognised churches with a public source</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">15,907,951 residents · end of 2022</p>
         <p class="desc">Explore 963 neighbourhoods with population, growth and distance to the nearest church, in English and Turkish.</p>
         <div class="action"><span class="go">Open Istanbul map</span></div>
       </div>
@@ -962,9 +1049,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/mumbai-800.webp 800w, /previews/mumbai.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/mumbai.png" width="1200" height="630" alt="Map of Greater Mumbai: 227 electoral wards shaded by the Church Presence Gap Index, with 126 churches" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Mumbai</h2><span class="count">126 listings</span></div>
-        <p class="pop">12,442,373 residents · 2011 Census</p>
-        <p class="cov cov-low">Low coverage <span>· India</span></p>
+        <p class="country">India</p>
         <div class="rate"><strong>0.10</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on all 126 listings; most Protestant churches not yet listed</small></span></div>
+        <p class="cov cov-low">Low coverage</p>
+        <p class="pop">12,442,373 residents · 2011 Census</p>
         <p class="desc">Explore 227 electoral wards across 24 administrative wards with slum, rail and walking-distance data.</p>
         <div class="action"><span class="go">Open Mumbai map</span></div>
       </div>
@@ -973,9 +1061,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/baghdad-800.webp 800w, /previews/baghdad.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/baghdad.png" width="1200" height="630" alt="Map of Baghdad: 517 areas shaded by the share of residents with no church on the map within a 15-minute walk, with 58 public church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Baghdad</h2><span class="count">58 listings</span></div>
-        <p class="pop">7,245,597 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Iraq</span></p>
+        <p class="country">Iraq</p>
         <div class="rate"><strong>0.080</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 58 public church buildings of recognised churches, each checked by hand; some churches not yet listed</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">7,245,597 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 517 areas of the City of Baghdad with Chaldean, Syriac, Assyrian, Armenian, Latin, Orthodox and Protestant churches, growth and walking access.</p>
         <div class="action"><span class="go">Open Baghdad map</span></div>
       </div>
@@ -984,9 +1073,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/doha-800.webp 800w, /previews/doha.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/doha.png?v=1" width="1200" height="630" alt="Map of Qatar: 91 census zones shaded by road distance to the Religious Complex in Doha, the only church site" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Doha</h2><span class="count">12 church buildings</span></div>
-        <p class="pop">2,846,118 residents · 2020 census (all of Qatar)</p>
-        <p class="cov cov-public">Public buildings only <span>· Qatar</span></p>
+        <p class="country">Qatar</p>
         <div class="rate"><strong>0.042</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 12 church buildings on Qatar's one church site</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">2,846,118 residents · 2020 census (all of Qatar)</p>
         <p class="desc">Explore Qatar's 91 census zones with population, growth, labour accommodation and road distance to church.</p>
         <div class="action"><span class="go">Open Doha map</span></div>
       </div>
@@ -995,9 +1085,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/karachi-800.webp 800w, /previews/karachi.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/karachi.png" width="1200" height="630" alt="Map of Karachi: 184 union councils shaded by the share of residents with no church on the map within a 15-minute walk, with 76 public church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Karachi</h2><span class="count">76 listings</span></div>
-        <p class="pop">19,100,098 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Pakistan</span></p>
+        <p class="country">Pakistan</p>
         <div class="rate"><strong>0.040</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 76 public church buildings, each checked by hand; most of the city's churches not yet listed</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">19,100,098 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 184 union councils across Karachi's towns and cantonments with Catholic, Church of Pakistan, Presbyterian, Methodist, Salvation Army, Adventist and Pentecostal churches, household wealth, growth and walking access.</p>
         <div class="action"><span class="go">Open Karachi map</span></div>
       </div>
@@ -1006,9 +1097,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/dhaka-800.webp 800w, /previews/dhaka.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/dhaka.png" width="1200" height="630" alt="Map of Dhaka: 110 census areas shaded by the Church Presence Gap Index, with 33 public church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Dhaka</h2><span class="count">33 listings</span></div>
-        <p class="pop">10,295,786 residents · 2022 Census</p>
-        <p class="cov cov-public">Public buildings only <span>· Bangladesh</span></p>
+        <p class="country">Bangladesh</p>
         <div class="rate"><strong>0.032</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 33 public church buildings, each checked by hand; most of the city's congregations not yet listed</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">10,295,786 residents · 2022 Census</p>
         <p class="desc">Explore 110 areas of Dhaka North and South with Catholic, Church of Bangladesh, Baptist, Armenian, Assemblies of God, Methodist and Adventist churches, Christians by ward, household wealth, growth and distance to a church.</p>
         <div class="action"><span class="go">Open Dhaka map</span></div>
       </div>
@@ -1017,9 +1109,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/shenzhen-800.webp 800w, /previews/shenzhen.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/shenzhen.png" width="1200" height="630" alt="Map of Shenzhen: 74 subdistricts shaded by the Church Building Access Index, with 56 public church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Shenzhen</h2><span class="count">56 public church buildings</span></div>
-        <p class="pop">17,494,398 residents · 2020 Census</p>
-        <p class="cov cov-public">Public buildings only <span>· China</span></p>
+        <p class="country">China</p>
         <div class="rate"><strong>0.032</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 56 public church buildings, not meeting points</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">17,494,398 residents · 2020 Census</p>
         <p class="desc">Explore walking access, metro lines and population across 10 districts and 74 subdistricts.</p>
         <div class="action"><span class="go">Open Shenzhen map</span></div>
       </div>
@@ -1028,9 +1121,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/dubai-800.webp 800w, /previews/dubai.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/dubai.png?v=2" width="1200" height="630" alt="Map of Dubai: 222 communities shaded by road distance to the nearest church site, with the two church sites" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Dubai</h2><span class="count">11 church buildings</span></div>
-        <p class="pop">3,654,991 residents · end of 2023</p>
-        <p class="cov cov-public">Public buildings only <span>· United Arab Emirates</span></p>
+        <p class="country">United Arab Emirates</p>
         <div class="rate"><strong>0.030</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 11 church buildings on two licensed sites</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">3,654,991 residents · end of 2023</p>
         <p class="desc">Explore 222 communities with population, growth, worker accommodation and road distance to church.</p>
         <div class="action"><span class="go">Open Dubai map</span></div>
       </div>
@@ -1039,9 +1133,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/tunis-800.webp 800w, /previews/tunis.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/tunis.png" width="1200" height="630" alt="Map of Grand Tunis: 332 areas shaded by road distance to the nearest of the 8 officially open church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Tunis</h2><span class="count">8 church buildings</span></div>
-        <p class="pop">2,995,866 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Tunisia</span></p>
+        <p class="country">Tunisia</p>
         <div class="rate"><strong>0.027</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 8 officially open church buildings, each checked by hand</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">2,995,866 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 332 areas of Grand Tunis with population, growth, household wealth and road distance to church.</p>
         <div class="action"><span class="go">Open Tunis map</span></div>
       </div>
@@ -1050,9 +1145,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/casablanca-800.webp 800w, /previews/casablanca.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/casablanca.png" width="1200" height="630" alt="Map of Greater Casablanca: 33 arrondissements and communes shaded by road distance to the nearest of the 10 officially recognised church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Casablanca</h2><span class="count">10 church buildings</span></div>
-        <p class="pop">4,750,204 residents · 2024 census</p>
-        <p class="cov cov-public">Public buildings only <span>· Morocco</span></p>
+        <p class="country">Morocco</p>
         <div class="rate"><strong>0.021</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 10 officially recognised church buildings, each checked by hand</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">4,750,204 residents · 2024 census</p>
         <p class="desc">Explore 33 arrondissements and communes of Greater Casablanca with census population, growth, household wealth and road distance to church.</p>
         <div class="action"><span class="go">Open Casablanca map</span></div>
       </div>
@@ -1061,9 +1157,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/khartoum-800.webp 800w, /previews/khartoum.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/khartoum.png" width="1200" height="630" alt="Map of Khartoum State: 614 areas shaded by the average walk to the nearest church on the map, with 21 public church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Khartoum</h2><span class="count">21 listings</span></div>
-        <p class="pop">10,359,461 residents · WorldPop 2025 pre-war model</p>
-        <p class="cov cov-public">Public buildings only <span>· Sudan</span></p>
+        <p class="country">Sudan</p>
         <div class="rate"><strong>0.020</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 21 public church buildings, each checked by hand; many damaged or closed in the war since 2023, and most not yet listed</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">10,359,461 residents · WorldPop 2025 pre-war model</p>
         <p class="desc">Explore Khartoum, Omdurman and Bahri in 614 areas with Catholic, Coptic, Greek and Ethiopian Orthodox, Episcopal, Presbyterian and other Protestant churches, modelled residents and walking access. A record of buildings, not of open churches.</p>
         <div class="action"><span class="go">Open Khartoum map</span></div>
       </div>
@@ -1072,9 +1169,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/tehran-800.webp 800w, /previews/tehran.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/tehran.png" width="1200" height="630" alt="Map of Tehran: 374 neighbourhoods shaded by distance to the nearest church on the map, with 17 historic church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Tehran</h2><span class="count">17 listings</span></div>
-        <p class="pop">9,693,823 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Iran</span></p>
+        <p class="country">Iran</p>
         <div class="rate"><strong>0.018</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 17 publicly documented church buildings of recognised churches, each checked by hand</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">9,693,823 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 374 neighbourhoods of the City of Tehran with its Armenian, Assyrian, Chaldean, Catholic and Orthodox church buildings, growth and distance to a church.</p>
         <div class="action"><span class="go">Open Tehran map</span></div>
       </div>
@@ -1083,9 +1181,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/algiers-800.webp 800w, /previews/algiers.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/algiers.png" width="1200" height="630" alt="Map of Algiers: 57 communes shaded by road distance to the nearest of the 4 officially open church buildings" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Algiers</h2><span class="count">4 church buildings</span></div>
-        <p class="pop">4,116,248 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Algeria</span></p>
+        <p class="country">Algeria</p>
         <div class="rate"><strong>0.0097</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 4 officially open church buildings, each checked by hand</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">4,116,248 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore the 57 communes of the wilaya of Algiers with population, growth, household wealth and road distance to church.</p>
         <div class="action"><span class="go">Open Algiers map</span></div>
       </div>
@@ -1094,9 +1193,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/kabul-800.webp 800w, /previews/kabul.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/kabul.png" width="1200" height="630" alt="Map of Kabul: 1,278 small cells in 22 districts shaded by road distance to the nearest public church, in Peshawar, Pakistan" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Kabul</h2><span class="count">0 public church buildings</span></div>
-        <p class="pop">5,972,788 residents · WorldPop 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Afghanistan</span></p>
+        <p class="country">Afghanistan</p>
         <div class="rate"><strong>0.0</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 0 public church buildings; Afghanistan has none open to the public</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">5,972,788 residents · WorldPop 2025 estimate</p>
         <p class="desc">Explore 22 districts with residents, growth since 2020 and road distance to the nearest public church abroad.</p>
         <div class="action"><span class="go">Open Kabul map</span></div>
       </div>
@@ -1105,9 +1205,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/riyadh-800.webp 800w, /previews/riyadh.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/riyadh.png" width="1200" height="630" alt="Map of Riyadh: 189 districts shaded by road distance to the nearest public church, in Bahrain" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Riyadh</h2><span class="count">0 public church buildings</span></div>
-        <p class="pop">6,924,566 residents · 2022 Census</p>
-        <p class="cov cov-public">Public buildings only <span>· Saudi Arabia</span></p>
+        <p class="country">Saudi Arabia</p>
         <div class="rate"><strong>0.0</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 0 public church buildings; Saudi Arabia has none</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">6,924,566 residents · 2022 Census</p>
         <p class="desc">Explore 189 districts with residents, Metro access and road distance to the nearest public church abroad.</p>
         <div class="action"><span class="go">Open Riyadh map</span></div>
       </div>
@@ -1116,9 +1217,10 @@ main .lead{padding-bottom:26px;border-radius:0 0 10px 10px;text-wrap:balance}
       <picture><source type="image/webp" srcset="/previews/sanaa-800.webp 800w, /previews/sanaa.webp 1200w" sizes="(max-width: 710px) 94vw, 470px"><img src="previews/sanaa.png" width="1200" height="630" alt="Map of Sana’a: 473 areas shaded by residents per km², with the distance to the nearest public churches in Eritrea, Djibouti and Oman" loading="lazy" decoding="async"></picture>
       <div class="copy">
         <div class="city"><h2>Sana’a</h2><span class="count">0 public church buildings</span></div>
-        <p class="pop">3,849,871 residents · 2025 estimate</p>
-        <p class="cov cov-public">Public buildings only <span>· Yemen</span></p>
+        <p class="country">Yemen</p>
         <div class="rate"><strong>0.0</strong><span class="unit">churches per 10,000 residents<small lang="en">Based on 0 church buildings open for public worship in the city</small></span></div>
+        <p class="cov cov-public">Public buildings only</p>
+        <p class="pop">3,849,871 residents · 2025 estimate</p>
         <p class="desc">Explore 473 areas in 10 districts with residents, density, displaced people and distance to the nearest public church abroad.</p>
         <div class="action"><span class="go">Open Sana’a map</span></div>
       </div>
@@ -1246,6 +1348,8 @@ function jump(city){const el=$('c-'+city);send('world_map_click',{city});
  if(el&&el.hidden){q.value='';cov.value='';apply(1)}
  if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true});history.replaceState(null,'',location.pathname+location.search+'#'+el.id)}}
 const wf=$('world'),wm=$('wmode'),wb=$('wbox');
+/* from 1024 px the world map sits in the masthead beside the headline; below that it stays in its box after the cards */
+{const mq=matchMedia('(min-width:1024px)'),slot=$('heromap'),place=()=>{(mq.matches?slot:wb).appendChild(wf)};place();mq.addEventListener('change',place)}
 /* phones: the world map starts closed (Freddy 24 Dec 2026); it opens by itself when a link points into it */
 if(wb&&matchMedia('(max-width:710px)').matches&&!/^#(world|wbox)$/.test(location.hash))wb.open=false;
 /* world map on a phone (24 Dec 2026 review): a dot is only 4-7 px wide, so a tap picks the nearest dot within 24 px;
@@ -1268,7 +1372,7 @@ if(wf&&wm){const lc=wf.querySelector('.lg-cov'),lr=wf.querySelector('.lg-rate');
  wm.addEventListener('change',e=>{setm(e.target.value);send('home_worldmode',{mode:e.target.value})});wm.hidden=false}
 $('findbtn').addEventListener('click',()=>{apply(1);const el=cards.find(c=>!c.hidden);if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.focus({preventScroll:true})}});
 q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('findbtn').click()}});
-$('tools').hidden=false;apply(0);
+$('tools').hidden=false;$('controls').hidden=false;apply(0);
 }catch(e){}})();
 </script>
 </body>

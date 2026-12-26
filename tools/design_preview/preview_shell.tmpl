@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChurchMaps 首頁視覺升級：兩個方向預覽</title>
+<meta name="claude:search" content="ChurchMaps 視覺升級的預覽稿。第二步：方向 A「地圖集」套用後的首頁（可切換手機、平板及桌面闊度）和六類內容頁的前後對照；第一步：兩個設計方向的比較、九個參考網站研究及驗證紀錄。網站尚未有任何改動上線。">
+<style>
+html, body { height: 100%; margin: 0; }
+body {
+  display: flex; flex-direction: column;
+  font: 15px/1.4 system-ui, -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  color: #F2F4F7; background: #2B3038;
+}
+.bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px;
+  padding: 8px 12px; background: #1B1F26; border-bottom: 1px solid #000;
+}
+.bar h1 { font-size: 15px; font-weight: 600; margin: 0 auto 0 0; }
+.bar h1 small { font-weight: 400; font-size: 13px; color: #B9C0CB; margin-left: 6px; }
+.group { display: flex; align-items: center; gap: 8px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.group legend { float: left; padding: 0; margin-right: 8px; font-size: 13px; color: #B9C0CB; line-height: 36px; }
+.seg { display: flex; border: 1px solid #5A6370; border-radius: 6px; overflow: hidden; }
+.seg button {
+  appearance: none; border: 0; border-left: 1px solid #5A6370; margin: 0;
+  background: transparent; color: #F2F4F7; font: inherit; font-size: 14px;
+  min-height: 36px; padding: 0 12px; cursor: pointer; white-space: nowrap;
+}
+.seg button:first-child { border-left: 0; }
+.seg button[aria-pressed="true"] { background: #F2F4F7; color: #1B1F26; font-weight: 600; }
+.seg button:focus-visible { outline: 3px solid #FFBD58; outline-offset: -3px; }
+@media (pointer: coarse) { .seg button { min-height: 44px; } .group legend { line-height: 44px; } }
+/* On a phone the window is already phone-sized: keep one short row with the direction switch only. */
+@media (max-width: 640px) {
+  .bar { padding: 6px 12px; justify-content: center; }
+  .bar h1, #width-group { display: none; }
+  .seg button { min-height: 44px; padding: 0 16px; }
+  .group legend { line-height: 44px; }
+}
+.stage { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; background: #2B3038; }
+#view { position: absolute; top: 0; left: 0; border: 0; background: #fff; transform-origin: 0 0; }
+.note {
+  position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 2;
+  max-width: 640px; margin: 0 auto; padding: 12px 14px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+  background: #1B1F26; border: 1px solid #5A6370; border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .35);
+}
+.note[hidden] { display: none; }
+.note p { margin: 0; flex: 1 1 260px; font-size: 14px; }
+.note code { font: inherit; color: #FFBD58; word-break: break-all; }
+.note a { color: #F2F4F7; }
+.note button {
+  appearance: none; background: transparent; color: #F2F4F7; font: inherit; font-size: 14px;
+  border: 1px solid #5A6370; border-radius: 6px; min-height: 36px; padding: 0 12px; cursor: pointer;
+}
+.note a:focus-visible, .note button:focus-visible { outline: 3px solid #FFBD58; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <h1>ChurchMaps 視覺升級預覽稿<small>尚未上線</small></h1>
+  <fieldset class="group">
+    <legend>檢視</legend>
+    <div class="seg" id="dirs">
+      <button type="button" data-dir="home" aria-pressed="true">第二步首頁</button>
+      <button type="button" data-dir="pages" aria-pressed="false">各頁對照</button>
+      <button type="button" data-dir="step4" aria-pressed="false">第四步報告</button>
+      <button type="button" data-dir="overview" aria-pressed="false">第一步</button>
+    </div>
+  </fieldset>
+  <fieldset class="group" id="width-group">
+    <legend>闊度</legend>
+    <div class="seg" id="widths">
+      <button type="button" data-width="0" aria-pressed="true">實際闊度</button>
+      <button type="button" data-width="390" aria-pressed="false">手機 390</button>
+      <button type="button" data-width="768" aria-pressed="false">平板 768</button>
+      <button type="button" data-width="1440" aria-pressed="false">桌面 1440</button>
+    </div>
+  </fieldset>
+</header>
+<main class="stage" id="stage">
+  <iframe id="view" title="第二步：方向 A 套用後的首頁" src="home/index.html"></iframe>
+  <div class="note" id="note" role="status" hidden>
+    <p>此預覽只包含首頁。這個連結在現行網站通往 <code id="note-path"></code></p>
+    <a id="note-open" href="https://churchmaps.org/">開啟現行頁面</a>
+    <button type="button" id="note-close">關閉</button>
+  </div>
+</main>
+<script>
+// Review shell: shows one of two home-page mock-ups in a frame of a chosen width.
+(function () {
+  var frame = document.getElementById('view');
+  var stage = document.getElementById('stage');
+  var note = document.getElementById('note');
+  var names = { home: '第二步：方向 A 套用後的首頁', pages: '第二步：各頁前後對照', step4: '第四步：上線前報告（效能、對比度、五秒測試）', overview: '第一步總覽：兩個方向、比較及參考研究', a: '方向 A「地圖集」首頁設計稿', b: '方向 B「街坊」首頁設計稿' };
+  var dir = 'home';
+  var flat = { overview: 1, pages: 1, step4: 1 }; // views that are read at the window's own width
+  var width = 0; // 0 = as wide as this window
+
+  function press(group, attr, value) {
+    var buttons = document.getElementById(group).querySelectorAll('button');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute(attr) === String(value)));
+    }
+  }
+
+  // A preset wider than the window is scaled down to fit, so the whole layout stays visible.
+  // A classic scrollbar takes room inside the frame: widen a preset by that much, so the layout is exactly as wide as named.
+  function gutter() {
+    try {
+      var w = frame.contentWindow, d = frame.contentDocument;
+      return w && d && d.documentElement ? Math.max(0, w.innerWidth - d.documentElement.clientWidth) : 0;
+    } catch (err) { return 0; }
+  }
+
+  function layout() {
+    var sw = stage.clientWidth, sh = stage.clientHeight;
+    var w = width && !flat[dir] ? width + gutter() : sw;
+    var k = Math.min(1, sw / w);
+    frame.style.width = w + 'px';
+    frame.style.height = Math.round(sh / k) + 'px';
+    frame.style.transform = k < 1 ? 'scale(' + k + ')' : 'none';
+    frame.style.left = Math.round((sw - w * k) / 2) + 'px';
+  }
+
+  function show(next) {
+    if (!names[next]) next = 'home';
+    note.hidden = true;
+    document.getElementById('width-group').style.visibility = flat[next] ? 'hidden' : '';
+    press('dirs', 'data-dir', next);
+    if (next === dir && frame.getAttribute('src')) return;
+    dir = next;
+    frame.title = names[dir];
+    frame.src = dir + '/index.html';
+    layout();
+  }
+
+  document.getElementById('dirs').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    var d = b.getAttribute('data-dir');
+    location.hash = d;
+  });
+  document.getElementById('widths').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    width = Number(b.getAttribute('data-width'));
+    press('widths', 'data-width', width);
+    layout();
+  });
+  document.getElementById('note-close').addEventListener('click', function () { note.hidden = true; });
+
+  // A mock-up reports a link that would leave the home page; say where it leads instead of following it.
+  window.addEventListener('message', function (e) {
+    if (e.source !== frame.contentWindow || !e.data) return;
+    if (e.data.previewView === 'a' || e.data.previewView === 'b') { location.hash = 'direction-' + e.data.previewView; return; }
+    if (typeof e.data.previewLink !== 'string') return;
+    var href = e.data.previewLink;
+    var open = document.getElementById('note-open');
+    var url = /^https:\/\//.test(href) ? href : (href.charAt(0) === '/' ? 'https://churchmaps.org' + href : '');
+    document.getElementById('note-path').textContent = href;
+    open.hidden = !url;
+    if (url) open.href = url;
+    note.hidden = false;
+  });
+
+  function route() { var k = location.hash.slice(1); show(k === 'direction-b' ? 'b' : k === 'direction-a' ? 'a' : k); layout(); }
+  window.addEventListener('hashchange', route);
+  window.addEventListener('resize', layout);
+  frame.addEventListener('load', layout);
+  route();
+  layout();
+})();
+</script>
+</body>
+</html>

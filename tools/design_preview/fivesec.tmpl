@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five-second test</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:18px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#10263F;background:#F7F6EF}
+main{max-width:640px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;line-height:1.2;margin:0 0 16px}
+p{margin:0 0 16px}
+label{display:block;font-weight:700;margin:24px 0 8px}
+textarea,select{width:100%;font:inherit;color:inherit;padding:10px 12px;border:1px solid #455C72;border-radius:6px;background:#fff}
+textarea{min-height:76px;resize:vertical}
+button{font:inherit;font-weight:700;min-height:48px;padding:10px 20px;border:0;border-radius:6px;background:#1D426F;color:#fff;cursor:pointer;margin-top:24px}
+button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #10263F;outline-offset:2px}
+#show{position:fixed;inset:0;background:#fff;display:none;overflow:hidden}
+#show img{display:block;width:100%;height:auto}
+#count{font-size:64px;font-weight:700;text-align:center;margin:96px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid #D5DCE3;border-radius:6px;padding:12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}
+[hidden]{display:none!important}
+.small{font-size:15px;color:#455C72}
+</style>
+</head>
+<body>
+<main id="intro">
+  <h1>A five-second look at a web page</h1>
+  <p>You will see one web page for five seconds. Just look at it as you would any page you had opened. Then answer six short questions from memory.</p>
+  <p>There are no right answers. We are testing the page, not you. Nothing about you is recorded: no name, no email.</p>
+  <button type="button" id="start">Show me the page</button>
+</main>
+<main id="ready" hidden><p id="count" aria-live="assertive">3</p></main>
+<div id="show"><img id="pic" alt=""></div>
+<main id="form" hidden>
+  <h1>From memory</h1>
+  <p class="small">Please do not go back. A short answer is fine; "not sure" is a fine answer too.</p>
+  <label for="q1">1. What is this website for?</label><textarea id="q1"></textarea>
+  <label for="q2">2. What would you do first on that page?</label><textarea id="q2"></textarea>
+  <label for="q3">3. What was the website called?</label><textarea id="q3"></textarea>
+  <label for="q4">4. Who do you think it is made for?</label><textarea id="q4"></textarea>
+  <label for="q5">5. Three words for how the page looked.</label><textarea id="q5"></textarea>
+  <label for="q6">6. How far would you trust what this site tells you?</label>
+  <select id="q6"><option value="">Choose one</option><option>1 – not at all</option><option>2</option><option>3</option><option>4</option><option>5 – completely</option></select>
+  <button type="button" id="done">Finish</button>
+</main>
+<main id="end" hidden>
+  <h1>Thank you</h1>
+  <p>Please send the text below to the person who asked you to take part.</p>
+  <pre id="out"></pre>
+  <button type="button" id="copy">Copy the answers</button>
+  <p class="small" id="copied" role="status"></p>
+</main>
+<script>
+// Five-second test. ?v=new or ?v=current fixes the version; otherwise one is drawn at random, so that neither the
+// participant nor the facilitator chooses it. The picture is the first screen of the home page at the nearest size.
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var q = new URLSearchParams(location.search);
+  var v = q.get('v') === 'new' || q.get('v') === 'current' ? q.get('v') : (Math.random() < 0.5 ? 'new' : 'current');
+  var size = innerWidth < 700 ? 'phone' : 'desktop';
+  var pic = $('pic');
+  pic.src = 'img/' + v + '-' + size + '.webp';
+  var shownMs = 0;
+  $('start').onclick = function () {
+    $('intro').hidden = true; $('ready').hidden = false;
+    var n = 3;
+    var t = setInterval(function () {
+      n--;
+      if (n > 0) { $('count').textContent = n; return; }
+      clearInterval(t);
+      $('ready').hidden = true; $('show').style.display = 'block';
+      var t0 = performance.now();
+      setTimeout(function () {
+        shownMs = Math.round(performance.now() - t0);
+        $('show').style.display = 'none'; $('form').hidden = false; $('q1').focus();
+      }, 5000);
+    }, 1000);
+  };
+  $('done').onclick = function () {
+    var code = (v === 'new' ? 'N' : 'C') + (size === 'phone' ? 'P' : 'D');
+    var lines = ['five-second test | version ' + code + ' | shown ' + shownMs + ' ms | window ' + innerWidth + 'x' + innerHeight];
+    for (var i = 1; i <= 6; i++) lines.push(i + '. ' + ($('q' + i).value.trim().replace(/\s+/g, ' ') || '(blank)'));
+    $('out').textContent = lines.join('\n');
+    $('form').hidden = true; $('end').hidden = false;
+  };
+  $('copy').onclick = function () {
+    var text = $('out').textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(
+      function () { $('copied').textContent = 'Copied.'; },
+      function () { var r = document.createRange(); r.selectNodeContents($('out')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); $('copied').textContent = 'Selected. Press copy on your device.'; });
+  };
+})();
+</script>
+</body>
+</html>
