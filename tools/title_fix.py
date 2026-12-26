@@ -111,7 +111,7 @@ def undo(s):
 def pages():
     for f in sorted(glob.glob(os.path.join(ROOT, '*', 'index.html')) + glob.glob(os.path.join(ROOT, '*', '*', 'index.html'))):
         key = os.path.relpath(os.path.dirname(f), ROOT).replace(os.sep, '/')
-        if key.split('/')[0] in ('ukevents', 'ukchinese', 'build', 'node_modules'):
+        if key.split('/')[0] in ('build', 'node_modules'):
             continue
         yield key, f
 

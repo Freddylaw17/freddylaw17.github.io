@@ -23,7 +23,7 @@ research_cities.py, home_build.py for /methods/, remove_churches.py ...):
 import os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_TOP = {'node_modules', 'build', 'tools', 'tests', 'brand', 'ukevents', 'ukchinese'}
+SKIP_TOP = {'node_modules', 'build', 'tools', 'tests', 'brand'}
 MAP_APP = re.compile(r'<script[^>]+src="[^"]*(?:maplibre|leaflet)[^"]*"|new maplibregl\.Map|L\.map\(|<div id="map"', re.I)
 FONTS_RE = re.compile(r'<!-- brand:fonts -->.*?<!-- /brand:fonts -->\n?', re.S)
 HEADER_RE = re.compile(r'<!-- brand:header -->.*?<!-- /brand:header -->\n?', re.S)

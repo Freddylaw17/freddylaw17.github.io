@@ -37,7 +37,7 @@ separate repositories served under this domain; the Shenzhen map is the `shenzhe
 - Riyadh: `riyadh/` in this repository → https://churchmaps.org/riyadh/ (English only). Saudi Arabia has no public church, so the map counts none: it shows the 189 districts of Riyadh city by estimated residents (2022 census total shared out by the Kontur grid), Metro access and road distance to the nearest public church abroad, and lists six public churches in Bahrain, Qatar and Kuwait. It must never show private, home, compound or embassy gatherings; `tests/riyadh_check.js` fails if any church point lies inside Saudi Arabia. Built by scripts kept outside the repository; the page embeds its data.
 - Sana'a: `sanaa/` in this repository → https://churchmaps.org/sanaa/ (English only). No church building in Sana'a is open for public worship, so the map counts none: it shows 473 areas (drawn around OpenStreetMap named places) in the 10 districts of Amanat al-Asimah (OCHA COD-AB), residents = Yemen Population Taskforce 2025 district estimates incl. displaced people shared out by WorldPop 2025, and straight-line distance to 11 public churches of recognised churches in Eritrea, Djibouti and Oman. Safety rule (tests/sanaa_check.js): no church point inside Yemen; never show, count or estimate private gatherings, converts or believers; no names of people. Build scripts: /mnt/project-files/sanaa-church-map/.
 - Kabul: `kabul/` in this repository → https://churchmaps.org/kabul/ (English only). Afghanistan has no church building open to the public, so the map counts none: it shows Kabul's 22 city districts and 1,278 H3 cells by WorldPop 2025 residents, growth since 2020 and road distance (through Torkham) to the nearest public church abroad, and lists five public churches in Peshawar, Termez and Dushanbe. It must never show, count or hint at private gatherings, converts or estimates of Christians, and names no people; `tests/kabul_check.js` fails if any church point lies inside Afghanistan or the page mentions such things. Built by scripts kept outside the repository; the page embeds its data.
-- UK Christian events: `ukevents/` → https://churchmaps.org/ukevents/ (unlisted, `noindex`). A moderated list of UK Christian events built from a Google Sheet by `tools/ukevents_build.py`, with submissions through a Google Form; see [ukevents/README.md](ukevents/README.md). Checked by `tests/ukevents_check.js`.
+- UK Christian events and the UK & Ireland Chinese church map moved to project500.cc on 26 December 2026 (`project500.cc/ukchristianevents/`, `project500.cc/ukchinesechurches/`); their files, tools and checks now live in the `ginnydebrief` repository and were removed from this one.
 - Tokyo is a standalone map under [`tokyo/`](tokyo/) at https://churchmaps.org/tokyo/. Serve the repository over HTTP to test its local JSON files. The [methods](https://churchmaps.org/tokyo/#v=about) explain neighbourhood locations and coverage.
 
 This is the GitHub Pages user site (`freddylaw17.github.io`); its custom domain
@@ -69,8 +69,8 @@ added or rebuilt:
    reciprocal `hreflang` between the English page and its language versions, plus `x-default`;
    a `<noscript>` summary of 40 words or more; a schema.org `Dataset` with name, description, licence,
    creator and every downloadable file; listed in `sitemap.xml` with `lastmod` and in `llms.txt`.
-3. **Site rules:** `robots.txt` allows every crawler and names the AI crawlers; `/ukchinese/` and `/ppt/`
-   stay `noindex` and out of `sitemap.xml` and `llms.txt`; the `llms.txt` introduction does not state a
+3. **Site rules:** `robots.txt` allows every crawler and names the AI crawlers; `/ppt/`
+   stays `noindex` and out of `sitemap.xml` and `llms.txt`; the `llms.txt` introduction does not state a
    number of cities; no private mobiles, personal e-mail addresses or claude.ai links in generated pages.
 
 `tests/seo_check.js` (run by `.github/workflows/check-seo.yml` on every pull request) fails when any
@@ -272,8 +272,7 @@ ChurchMaps is Freddy Law's own ministry, so it has its own brand, never London C
   beside the date (Freddy, 24 Dec 2026). Some builders in `build/<city>/` copy another city's page and replace its old
   title by exact text, so the old title is kept in `data-was`: run `python3 tools/title_fix.py --undo` before such a
   builder and `python3 tools/title_fix.py` after it. CI runs `--check`. A new language page needs its title in `LOCAL`.
-- `tools/brand_shell.py` puts the shell on every content page (all pages except map apps, the home page, `ukevents/`
-  and `ukchinese/`): fonts + `brand.css` before `</head>`, `body.cm` (plus `cm-light` when the page CSS has no dark
+- `tools/brand_shell.py` puts the shell on every content page (all pages except map apps, the home page): fonts + `brand.css` before `</head>`, `body.cm` (plus `cm-light` when the page CSS has no dark
   theme), the header after `<body>`, `id="main"` for the skip link, and the old purple in the page CSS swapped for
   Marine. It is idempotent. **Run `python3 tools/brand_shell.py` after any generator that writes content pages**
   (`seo_pages.js`, `area_pages.js`, `research_cities.py`, `remove_churches.py`, a city's facts builder); CI runs it with
@@ -381,7 +380,7 @@ or rebuilding any page; never paste a Google tag by hand):
 - Maps graded `"coverage": "public"` in `tools/home_cities.json` (only public, recognised church buildings,
   because of law or safety) load **no analytics at all**. They keep a local `gtag()` that only fills an
   in-page array, so the maps' own usage-event code still runs and sends nothing.
-- Page builders that write their own HTML (`tokyo/tools/build_pages.py`, `tools/ukevents_build.py`)
+- Page builders that write their own HTML (`tokyo/tools/build_pages.py`)
   import `TRACK` from `tools/analytics.py` instead of keeping a copy of the tag.
 - Every home-page city must be in `tools/home_cities.json` (country, region, lat, lon, coverage), and
   /privacy/ must name exactly the maps that load no analytics.

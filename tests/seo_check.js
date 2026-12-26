@@ -4,7 +4,7 @@
 const fs=require('fs'),path=require('path');
 const ROOT=path.join(__dirname,'..'),SITE='https://churchmaps.org/';
 const OTHER_REPOS=['london/','hk/'];            // served from their own repositories
-const UNLISTED=['ukchinese/','ppt/','ukevents/'];           // must stay out of search
+const UNLISTED=['ppt/'];           // must stay out of search
 const AI_BOTS=['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-SearchBot','PerplexityBot','Google-Extended','Applebot-Extended','CCBot'];
 const rd=f=>fs.readFileSync(path.join(ROOT,f),'utf8'),ex=f=>fs.existsSync(path.join(ROOT,f));
 const errs=[];const bad=(where,msg)=>errs.push(`${where}: ${msg}`);
