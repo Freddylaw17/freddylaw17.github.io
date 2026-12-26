@@ -488,7 +488,7 @@ A_BODY = f'''<body class="dir-a">
    <h1>{h1}</h1>
    <p class="lead">{lead}</p>
    <div class="tools" id="tools">
-    <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos, Brazil"></label>
+    <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos or Brazil"></label>
     <button type="button" class="findbtn" id="findbtn">Find a city</button>
    </div>
   </div>
@@ -728,7 +728,7 @@ B_BODY = f'''<body class="dir-b">
  </div>
  <div class="toolsband wrap">
   <div class="tools" id="tools">
-   <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos, Brazil"></label>
+   <label class="find"><span>Find a city or country</span><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Lagos or Brazil"></label>
    <label><span>Coverage</span><select id="cov">{cov_opts}</select></label>
    <button type="button" class="findbtn" id="findbtn">Find a city</button>
    <button type="button" class="viewtog" id="viewtog" aria-pressed="false">Compact list</button>
