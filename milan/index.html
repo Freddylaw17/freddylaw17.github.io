@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/milan/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/milan/"><link rel="alternate" hreflang="it" href="https://churchmaps.org/milan/it/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/milan/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Milan church map: 314 churches by neighbourhood | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of 314 churches in Milan, by neighbourhood">
@@ -679,9 +679,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	}@media(max-width:860px){.uxhdr{flex-wrap:wrap;row-gap:6px}}
 </style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -883,12 +883,34 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .inc-line input{width:18px;height:18px;margin:0}
 .inc-line a{margin-left:6px}
 </style>
-</head>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --></head>
 <body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Milan Churches and Data</h1><p>A free, open map of 314 churches with a public source in the City of Milan. 228 are Catholic churches in the list of the Archdiocese of Milan, 37 are Protestant, Orthodox and Anglican churches listed by the City of Milan register of religious organisations or by church bodies, and 49 come from OpenStreetMap only, across 88 neighbourhoods (NIL) in 9 Municipi. Area colours show residents, income, growth, walking access to churches and a Church Presence Gap Index.</p><p>It is a sourced directory with stated gaps, not a census. The interactive map needs JavaScript. <a href="/milan/it/" hreflang="it" lang="it">Versione italiana</a></p><p>Also: <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/milan/facts/">Key facts</a> · <a href="/milan/churches/">Full list of churches</a> · <a href="/milan/areas/">High-gap areas</a> · <a href="/milan/data/milan_churches.csv">milan_churches.csv</a> · <a href="/milan/data/milan_churches.geojson">milan_churches.geojson</a> · <a href="/milan/data/milan_neighbourhoods.csv">milan_neighbourhoods.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Skip to the map</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Milan Churches &lt;em&gt;and Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Milan <em>church map</em></h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Milan Churches &lt;em&gt;and Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Milan <em>church map</em></h1>
   <div class="byline">Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · City of Milan · a sourced directory with stated gaps · 23 December 2026<span class="pvx"> · Version 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="View">
@@ -1073,10 +1095,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Municipi: ':'Neighbourhoods: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText(TITLE,x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Municipi: ':'Neighbourhoods: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText(TITLE,x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString(LOC)+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString(LOC)+' of ':'')+D.cong.length.toLocaleString(LOC)+' churches with a source · ':'')+'churchmaps.org/milan · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='milan_church_map.png';a.click()},'image/png')}
@@ -1186,7 +1208,7 @@ function findings(){const nd=D.cong.filter(c=>c.ti=='d').length,ns=D.cong.length
   '<p><b>The top '+K+' (about 15%) by Municipio:</b> '+DP.map(([k,v])=>esc(k)+' '+v).join(', ')+'.</p>'+
   '<p class="hint">The highest neighbourhoods are on the edge of the city: in the north (Municipio 9: Affori, Bovisasca, Bruzzano, Comasina, Dergano), in the south-east (Municipio 4: Rogoredo\u2013Santa Giulia, Ponte Lambro, Corvetto) and in the west (Quarto Cagnino, Quinto Romano, Lorenteggio). Rogoredo\u2013Santa Giulia combines new housing (the Santa Giulia development, with the arena built for the 2026 Winter Olympics) with few churches. A high rank is a place to look, not proof that no church serves the neighbourhood: every street in Milan belongs to a Catholic parish, and many migrant congregations meet in places that no open list records.</p>'+
   '<h3>Does the order hold when the method changes?</h3><p>Each line changes one choice and compares the new order with the main one: the rank correlation (1 = the same order) and how many of the main top '+K+' stay in the top '+K+'.</p><div class="tscroll"><table><thead><tr><th>Change</th><th class="num">Rank correlation</th><th class="num">Top '+K+' kept</th></tr></thead><tbody>'+Object.entries(D.gap.sens).map(([k,v])=>trow(k,v)).join('')+Object.entries(D.gap.drop).map(([k,v])=>trow(k,v)).join('')+'</tbody></table></div><p class="hint">The walking limit hardly changes the order. Leaving out residents per church changes it most. Read the index with its parts.</p>'+
-  '<h3>Where residents have no listed church within a 15-minute walk</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#3b2a8c']],N0.format(Math.round(v[1]))+' of '+N0.format(Math.round(v[0]))+' ('+N1.format(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Milan is dense and every quarter has a parish church: '+N1.format(100*(1-out/tp))+'% of residents have a church on this map within 1,200 m on foot. Those who do not live mostly in the large post-war estates on the western and southern edge (Gallaratese\u2013San Leonardo\u2013Lampugnano, Gratosoglio), in Quarto Oggiaro, Bicocca and the new Cascina Merlata district by the former Expo site. A church that is not on this map does not count, so these are upper limits.</p>'+
+  '<h3>Where residents have no listed church within a 15-minute walk</h3>'+bars(PA.map(([k,v])=>[k,[[v[1],'#1D426F']],N0.format(Math.round(v[1]))+' of '+N0.format(Math.round(v[0]))+' ('+N1.format(100*v[1]/v[0])+'%)']),PA[0][1][1])+'<p class="hint">Milan is dense and every quarter has a parish church: '+N1.format(100*(1-out/tp))+'% of residents have a church on this map within 1,200 m on foot. Those who do not live mostly in the large post-war estates on the western and southern edge (Gallaratese\u2013San Leonardo\u2013Lampugnano, Gratosoglio), in Quarto Oggiaro, Bicocca and the new Cascina Merlata district by the former Expo site. A church that is not on this map does not count, so these are upper limits.</p>'+
   '<h3>Languages and communities</h3>'+(LG.length?bars(LG.map(([l,n])=>[l,[[n,'#17192a']],String(n)]),LG[0][1]):'<p>None.</p>')+'<p class="hint">Only where a church\u2019s name names a language or community. Catholic communities of migrants (Filipino, Latin American, Sri Lankan, Chinese, Ukrainian Greek Catholic and others) worship in parish churches and are not counted separately.</p>'}
 function about(){$('#aboutIn').innerHTML='<h2>Method and sources</h2><p>This map is for churches, parishes, mission groups and researchers in Milan who want to see where congregations are, who lives around them and which neighbourhoods are growing. It covers the City of Milan (Comune di Milano): '+NT.length+' neighbourhoods (NIL) in '+D.boro.length+' Municipi, about 1.4 million people. It is a sourced directory with stated gaps, not a census of churches: please send corrections with the button on any church card. It uses the same layout and Church Presence Gap Index as the ChurchMaps London map, so the cities can be compared. Version 1.0, 23 December 2026. <a href="'+OTHER+'">'+OTHERL+'</a></p>'+
   '<h3>Why the City of Milan, and why English and Italian?</h3><p>The Comune is the area the City publishes its neighbourhood (NIL) statistics for, and it lies inside the Archdiocese of Milan, so the Catholic list is complete for it. The Metropolitan City of Milan (3.2 million people, 133 municipalities) would add towns such as Sesto San Giovanni, Cinisello Balsamo and Rho, where several migrant churches and the Coptic Orthodox cathedral are; it could be a later version. The map opens in English, like every ChurchMaps city, for mission agencies, international churches and Milan\u2019s large international community; the Italian version is for local parishes and churches, who will use it most.</p>'+

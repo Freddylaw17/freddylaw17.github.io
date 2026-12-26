@@ -6,7 +6,7 @@
 <meta name="description" content="Free map of Qatar's 12 church buildings and 3 named congregations, all on the government-allotted Religious Complex in Doha, with the country's 83 census…">
 <link rel="canonical" href="https://churchmaps.org/doha/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Doha church map: the Religious Complex and Qatar's census zones | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of Doha churches and Qatar census zones">
@@ -676,9 +676,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}</style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -851,11 +851,33 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 }
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>
-<body>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --><body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Doha Churches and Qatar Data</h1><p>A free, open map of the 15 churches and congregations in Qatar that have a public source: 12 church buildings on the Religious Complex at Mesaimeer (Abu Hamour) in Doha, the only site where the State of Qatar allows church buildings, and 3 congregations that a published source says meet in them. Colours show Qatar's 83 census zones with residents (2020 census, 2,846,118 people) by residents, growth, men per 100 women and road distance to the complex. Private gatherings are never shown.</p><p>The interactive map needs JavaScript. Data: <a href="/doha/data/doha_churches.csv">doha_churches.csv</a> · <a href="/doha/data/doha_churches.geojson">doha_churches.geojson</a> · <a href="/doha/data/qatar_zones.csv">qatar_zones.csv</a></p><p>Also: <a href="/dubai/">Dubai church map</a> · <a href="/riyadh/">Riyadh map</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/doha/facts/">Key facts</a> · <a href="/doha/churches/">Full list of churches</a> · <a href="/doha/data/doha_churches.csv">doha_churches.csv</a> · <a href="/doha/data/doha_churches.geojson">doha_churches.geojson</a> · <a href="/doha/data/qatar_zones.csv">qatar_zones.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Skip to the map</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Doha Churches and &lt;em&gt;Qatar Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Doha <em>church map</em></h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Doha Churches and &lt;em&gt;Qatar Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Doha <em>church map</em></h1>
   <div class="byline">Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · a sourced directory with stated gaps · 23 December 2026<span class="pvx"> · Version 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="View">
@@ -1042,10 +1064,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Municipalities: ':'Zones: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText('Doha Churches and Qatar Data',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Municipalities: ':'Zones: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText('Doha Churches and Qatar Data',x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString()+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/doha · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='doha_church_map.png';a.click()},'image/png')}
@@ -1153,7 +1175,7 @@ function findings(){const nb=D.cong.filter(c=>c.ti=='d').length,nh=D.cong.length
   const pc=v=>Math.round(100*v/tp)+'%';
   $('#findIn').innerHTML='<h2>What the work shows so far</h2><p>These are findings about Qatar\u2019s one church site and about the people who live around it and far from it, not a count of Qatar\u2019s Christians. Every church shown can be traced to a public source named on its card.</p>'+
   '<div class="tiles"><div class="tile"><b>1</b><span>church site for the whole country: the Religious Complex at Mesaimeer, in Abu Hamour on the south side of Doha</span></div><div class="tile"><b>'+nb+'</b><span>church buildings on that site with a public source</span></div><div class="tile"><b>'+nh+'</b><span>congregations named as meeting in them; more than a hundred more do</span></div><div class="tile"><b>'+pc(far)+'</b><span>of residents ('+Math.round(far/1000).toLocaleString()+',000) live 15 km or more by road from the complex</span></div><div class="tile"><b>'+pc(wp)+'</b><span>of residents ('+Math.round(wp/1000).toLocaleString()+',000) live in zones with 300 or more men per 100 women: labour accommodation</span></div></div>'+
-  '<h3>How far residents live from the church site, by road</h3>'+bars(band.map(([l,v])=>[l,[[v,'#3b2a8c']],Math.round(v/1000).toLocaleString()+',000 ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
+  '<h3>How far residents live from the church site, by road</h3>'+bars(band.map(([l,v])=>[l,[[v,'#1D426F']],Math.round(v/1000).toLocaleString()+',000 ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
   '<p class="hint">Residents in the 2020 census, counted at the middle of their zone\u2019s buildings. Road distance on the OpenStreetMap network to the Religious Complex. A zone is counted in one band as a whole, and Qatar\u2019s zones are large, so the bands are rough: no zone has its middle within 5 km of the complex, although parts of Abu Hamour and Mesaimeer are much closer.</p>'+
   '<h3>Distance gap: the 20 highest zones</h3><p>In London the Church Presence Gap Index has four parts: not Christian, need, residents per church within a walk, and growth. Qatar publishes none of the first three for its zones, and every church stands on one site, so a walking measure says nothing. The Doha map therefore uses two parts with equal weight, each ranked 0 to 100 across the '+D.gap.n+' zones with 1,000 or more residents: <b>residents</b> and <b>road distance to the Religious Complex</b>. A high score means many people a long way from any church building. The rank range shows the best and worst rank under the main method and four variants.</p>'+
   '<div class="tscroll"><table><thead><tr><th>Rank</th><th>Zone</th><th>Municipality</th><th class="num">Residents</th><th class="num">Road km</th><th class="num">Men per 100 women</th><th>Rank range</th></tr></thead><tbody>'+top.map(n=>'<tr><td class="num">'+n.gr[0]+'</td><td>'+esc(n.n)+'</td><td>'+esc(n.b)+'</td><td class="num">'+fmt('pop',n.m.pop[0])+'</td><td class="num">'+n.m.road[0].toFixed(1)+'</td><td class="num">'+(n.m.men[0]==null?'–':Math.round(n.m.men[0]).toLocaleString())+'</td><td>'+n.gr[1]+'\u2013'+n.gr[2]+'</td></tr>').join('')+'</tbody></table></div>'+

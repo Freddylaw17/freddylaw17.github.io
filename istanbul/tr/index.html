@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/istanbul/tr/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/istanbul/"><link rel="alternate" hreflang="tr" href="https://churchmaps.org/istanbul/tr/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/istanbul/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>İstanbul kilise haritası: mahalle ve ilçelere göre kiliseler | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="İstanbul Kiliseleri ve İstanbul Verileri">
@@ -677,9 +677,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}</style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -850,11 +850,33 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 }
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>
-<body>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --><body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>İstanbul Kiliseleri ve İstanbul Verileri</h1><p>İstanbul’da kamuya açık bir kaynağı olan 175 kilisenin ücretsiz, açık haritası: Rum, Rus, Bulgar ve Romen Ortodoks; Ermeni, Süryani ve Kıpti; Katolik, Anglikan ve Protestan. Renkler İstanbul’un 963 mahallesini nüfusa, büyümeye ve en yakın kiliseye uzaklığa göre gösterir.</p><p>Boşlukları belirtilmiş, kaynaklı bir rehberdir; sayım değildir. Etkileşimli harita JavaScript gerektirir.</p><p><a href="/london/">Londra kilise haritası</a> · <a href="/">ChurchMaps</a> · Hazırlayan: Freddy Law.</p><p class="seo-links"><a href="/istanbul/tr/facts/">Temel bilgiler</a> · <a href="/istanbul/tr/churches/">Kiliselerin tam listesi</a> · <a href="/istanbul/data/istanbul_churches.csv">istanbul_churches.csv</a> · <a href="/istanbul/data/istanbul_churches.geojson">istanbul_churches.geojson</a> · <a href="/istanbul/data/istanbul_neighbourhoods.csv">istanbul_neighbourhoods.csv</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Haritaya geç</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;İstanbul Kiliseleri ve &lt;em&gt;İstanbul Verileri&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Sürüm 1.0&lt;/span&gt;&lt;/h1&gt;">İstanbul kilise haritası</h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;İstanbul Kiliseleri ve &lt;em&gt;İstanbul Verileri&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Sürüm 1.0&lt;/span&gt;&lt;/h1&gt;">İstanbul kilise haritası</h1>
   <div class="byline">Hazırlayan <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · boşlukları belirtilmiş kaynaklı bir rehber · 22 Aralık 2026<span class="pvx"> · Sürüm 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="Görünüm">
@@ -1028,10 +1050,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xsub').checked)LY.lines.forEach(x=>{g.strokeStyle=x.c;g.lineWidth=2.4;x.g.forEach(q=>{g.beginPath();q.forEach((c,i)=>{const p=P(c);i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])});g.stroke()})});
   if($('#xst').value!='none')LY.st.forEach(s=>{const v=$('#xst').value;if(v=='ada'&&!s[4])return;if(v=='fer'&&s[4])return;const p=P([s[1],s[0]]),z=map.getZoom();g.beginPath();g.arc(p[0],p[1],z>=13?4.5:z>=11.5?3:2,0,7);g.fillStyle=s[4]?'#fff':'#bfe3f7';g.fill();g.strokeStyle=s[4]?'#17192a':'#0a6aa1';g.lineWidth=1;g.stroke()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked&&map.getZoom()>=11){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=anyFilter(),cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'İlçeler: ':'Mahalleler: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText('İstanbul Kiliseleri ve İstanbul Verileri',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked&&map.getZoom()>=11){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=anyFilter(),cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'İlçeler: ':'Mahalleler: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText('İstanbul Kiliseleri ve İstanbul Verileri',x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('En düşük:  '+fmt(S.m,breaks[0]??vals[0])+' altı',x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' ve üzeri',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Koyu = yüksek. Renkler filtrelerden etkilenmez.',x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?N(F.length)+' / ':'')+N(D.cong.length)+' kaynaklı kilise · ':'')+'churchmaps.org/istanbul · veri '+DATA_DATE+' · ODbL · '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='istanbul_church_map.png';a.click()},'image/png')}
@@ -1144,7 +1166,7 @@ function findings(){const {R,tp,DB,none,np,far,pc}=stats();
   const SENS={'Walking distance on the street network instead of straight-line distance':'Kuş uçuşu yerine sokak ağı üzerinden yürüme mesafesi','Residents in 2017 instead of 2022':'2022 yerine 2017 nüfusu','Add growth 2013\u20132022 as a third part':'Üçüncü bileşen olarak 2013\u20132022 büyümesi','Residents per km\u00b2 instead of residents':'Nüfus yerine km² başına nüfus'};
   $('#findIn').innerHTML='<h2>Çalışmanın şimdiye kadar gösterdikleri</h2><p>Bunlar, kamuya açık bir kaynağı olan İstanbul kiliseleri ve çevrelerindeki mahalleler hakkındaki bulgulardır; İstanbul’daki Hristiyanların sayımı değildir. Gösterilen her kilisenin kaynağı kartında yazılıdır.</p>'+
   '<div class="tiles"><div class="tile"><b>'+N(D.cong.length)+'</b><span>kaynaklı kilise: '+fam.O+' Doğu Ortodoks, '+fam.A+' Ermeni, Süryani veya Kıpti, '+fam.C+' Katolik, '+fam.P+' Protestan veya Anglikan</span></div><div class="tile"><b>'+per+'</b><span>10.000 kişi başına kilise (Londra: 3,79)</span></div><div class="tile"><b>39 ilçeden '+none.length+'</b><span>ilçede bu haritada kilise yok; bu ilçelerde '+(np/1e6).toLocaleString(LOC,{maximumFractionDigits:1})+' milyon kişi yaşıyor ('+pc(np)+')</span></div><div class="tile"><b>'+pc(far)+'</b><span>nüfusun, bu haritadaki herhangi bir kiliseye kuş uçuşu 5 km veya daha uzakta yaşayan kısmı</span></div><div class="tile"><b>'+D.cong.filter(c=>c.b=='Fatih'||c.b=='Beyoğlu').length+'</b><span>kilise yalnızca iki ilçede: tarihî yarımada (Fatih) ve Pera (Beyoğlu)</span></div></div>'+
-  '<h3>Nüfusun en yakın kiliseye uzaklığı</h3>'+bars(band.map(([l,v])=>[l,[[v,'#3b2a8c']],(v/1e6).toLocaleString(LOC,{maximumFractionDigits:2})+' mn ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
+  '<h3>Nüfusun en yakın kiliseye uzaklığı</h3>'+bars(band.map(([l,v])=>[l,[[v,'#1D426F']],(v/1e6).toLocaleString(LOC,{maximumFractionDigits:2})+' mn ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
   '<p class="hint">2022 sonu nüfusu (mn = milyon), mahalle içindeki bir noktada sayılmıştır. Herhangi bir geleneğe ait en yakın kiliseye kuş uçuşu uzaklık. Her mahalle bütünüyle tek bir dilime sayılır.</p>'+
   '<h3>İlçelere göre kiliseler</h3><p>İstanbul’un kiliseleri Rum, Ermeni, Levanten ve Süryani toplulukların yaşadığı yerlerde inşa edildi: tarihî yarımada, Galata ve Pera, Boğaz köyleri, Kadıköy ve Adalar. Şehir o zamandan beri, büyük ölçüde son kırk yılda, tarihî bir Hristiyan topluluğu olmayan ilçelere doğru büyüdü.</p>'+
   '<div class="tscroll"><table><thead><tr><th>İlçe</th><th class="num">Nüfus 2022</th><th class="num">Kilise</th><th class="num">100.000 kişi başına</th></tr></thead><tbody>'+DB.map(b=>'<tr><td>'+esc(b.n)+'</td><td class="num">'+N(b.pop)+'</td><td class="num">'+b.nc+'</td><td class="num">'+(b.nc?(1e5*b.nc/b.pop).toLocaleString(LOC,{maximumFractionDigits:2}):'0')+'</td></tr>').join('')+'</tbody></table></div>'+

@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://churchmaps.org/casablanca/">
 <link rel="alternate" hreflang="en" href="https://churchmaps.org/casablanca/"><link rel="alternate" hreflang="fr" href="https://churchmaps.org/casablanca/fr/"><link rel="alternate" hreflang="x-default" href="https://churchmaps.org/casablanca/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+
 <title>Casablanca church map: recognised churches and 33 areas | ChurchMaps</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChurchMaps">
 <meta property="og:title" content="Map of Casablanca churches and areas">
@@ -677,9 +677,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}</style>
 <style>
-:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#3b2a8c;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
+:root{--ink:#17192a;--muted:#5d6278;--line:#d9dce6;--bg:#eef0f4;--panel:#fff;--accent:#1D426F;--water:#c9d6e6;--warn:#7a4d00;--warnbg:#fff3d1;
 --shadow:0 6px 24px rgba(23,25,42,.14);--fs-1:12px;--fs-2:14px;--fs-3:16px;--fs-4:26px;
---f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-display:"Lora","Segoe UI",system-ui,sans-serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --cC:#b23a3a;--cE:#7d3c98;--cP:#0f7c86}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{font-family:var(--f-body);font-size:var(--fs-2);color:var(--ink);background:var(--bg);line-height:1.4}
@@ -852,11 +852,33 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 }
 @media (max-width:370px){ .uxhdr .views button{font-size:12px} }
 </style>
-<body>
+<!-- brand:map --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Lora:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><style id="cm-map">
+:root{--ink:#10263F;--muted:#455C72;--line:#D5DCE3;--bg:#F7F6EF;--accent:#1D426F;--shadow:0 6px 24px rgba(16,38,63,.14);
+--f-display:Lora,Georgia,"Times New Roman",serif;--f-body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.cm-skip{position:absolute;left:8px;top:-60px;z-index:2000;background:#FFBD58;color:#10263F;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.cm-skip:focus{top:8px}
+.topbar{background:#1D426F;color:#fff;border-bottom:0}
+.topbar .brand{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.topbar .cm-home{grid-row:1/3;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#fff;margin-left:-6px}
+.topbar .cm-mark{height:26px;width:auto;display:block}
+.topbar .title{font-weight:500;letter-spacing:-.005em;line-height:1.15;color:#fff}
+.topbar .title em{color:#fff;font-weight:400}
+.topbar .title .pv{background:#FFBD58;color:#10263F}
+.topbar .byline{color:#E4EDF7}
+.topbar .byline a{color:#fff}
+.topbar :focus-visible{outline-color:#FFBD58}
+.topbar .views{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);border-radius:6px}
+.topbar .views button{color:#fff;border-radius:4px}
+.topbar .views button[aria-pressed=true]{background:#F7F6EF;color:#10263F}
+.topbar .uxcopy{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);border-radius:6px}
+.uxtab,.wlegend,.zoomhint,.zoomhint button,.wlegend h3 button,.card .acts a,select,input[type=search],.mapbtns button,.leaflet-bar{border-radius:6px!important}
+.refline{background:#E4EDF7}
+.pf-mini .pf-mt{white-space:normal}
+</style><!-- /brand:map --><body>
 <noscript><div style="max-width:760px;margin:24px auto;padding:0 18px;font:16px/1.5 system-ui,sans-serif"><h1>Casablanca Churches and Casablanca Data</h1><p>A free, open map of the 10 church buildings in Greater Casablanca that are officially recognised, publicly listed and open: six Catholic churches of the Archdiocese of Rabat (Notre-Dame de Lourdes, Saint-François, Anfa Maârif, Carmel Saint-Joseph, Notre-Dame de Guadalupe and Saint-Jacques in Mohammédia), the Anglican church of St John the Evangelist, the temple of the Evangelical Church in Morocco (EEAM), and the Russian and Greek Orthodox churches. Colours show the 33 arrondissements and areas of Casablanca, Mohammédia, Nouaceur and Médiouna (4,750,204 residents, 2024 census) by residents, growth, household wealth and road distance to the nearest church. Private gatherings are never shown.</p><p>The interactive map needs JavaScript. Data: <a href="/casablanca/data/casablanca_churches.csv">casablanca_churches.csv</a> · <a href="/casablanca/data/casablanca_churches.geojson">casablanca_churches.geojson</a> · <a href="/casablanca/data/casablanca_areas.csv">casablanca_areas.csv</a></p><p>Also: <a href="/casablanca/fr/">Carte en français</a> · <a href="/algiers/">Algiers church map</a> · <a href="/cairo/">Cairo church map</a> · <a href="/london/">London church map</a> · <a href="/">ChurchMaps home</a>. Made by Freddy Law.</p><p class="seo-links"><a href="/casablanca/facts/">Key facts</a> · <a href="/casablanca/churches/">Full list of churches</a> · <a href="/casablanca/data/casablanca_areas.csv">casablanca_areas.csv</a> · <a href="/casablanca/data/casablanca_churches.csv">casablanca_churches.csv</a> · <a href="/casablanca/data/casablanca_churches.geojson">casablanca_churches.geojson</a></p></div></noscript>
-<div class="shell" id="shell">
+<a class="cm-skip" href="#map">Skip to the map</a><div class="shell" id="shell">
 <header class="topbar">
-  <div class="brand"><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Casablanca Churches and &lt;em&gt;Casablanca Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Casablanca <em>church map</em></h1>
+  <div class="brand"><a class="cm-home" href="/" aria-label="ChurchMaps home"><svg class="cm-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 78" fill="currentColor"><path fill-rule="evenodd" d="M0 1L22 11L22 78L0 68ZM25 11L50 0L75 11L75 78L50 68L25 78ZM78 11L100 1L100 68L78 78ZM45 13L55 13L55 27L70 27L70 37L55 37L55 64L45 64L45 37L30 37L30 27L45 27Z"/></svg></a><h1 class="title" data-was="&lt;h1 class=&quot;title&quot;&gt;Casablanca Churches and &lt;em&gt;Casablanca Data&lt;/em&gt; &lt;span class=&quot;pv&quot;&gt;Version 1.0&lt;/span&gt;&lt;/h1&gt;">Casablanca <em>church map</em></h1>
   <div class="byline">Made by <a href="https://linktr.ee/freddylaw" target="_blank" rel="noopener">Freddy Law</a> · a sourced directory with stated gaps · 23 December 2026<span class="pvx"> · Version 1.0</span></div></div>
   <div class="uxhdr">
     <nav class="views" aria-label="View">
@@ -1043,10 +1065,10 @@ function exportPng(){const sz=map.getSize(),sc=2,cv=document.createElement('canv
   if($('#xnh').value)LY.hs.forEach(s=>{if(!nhShown(s))return;const p=P([s[1],s[0]]);g.beginPath();g.arc(p[0],p[1],nhR(s),0,7);if(s[4]){g.fillStyle='rgba(27,122,61,.08)';g.fill();g.strokeStyle=NHC;g.lineWidth=2}else{g.fillStyle='rgba(232,137,12,.85)';g.fill();g.strokeStyle='#fff';g.lineWidth=1}g.stroke()});
   if($('#xsc').value)LY.sch.forEach(s=>{if(!scShown(s))return;const p=P([s[1],s[0]]);g.save();g.translate(p[0],p[1]);if(s[3]==4)g.rotate(Math.PI/4);g.fillStyle=SCC[s[3]];g.strokeStyle='#fff';g.lineWidth=1.5;g.fillRect(-4.5,-4.5,9,9);g.strokeRect(-4.5,-4.5,9,9);g.restore()});
   if(ptsVisible()){const dark=S.dot=='dark'||(S.dot=='auto'&&S.m!='none'),z=map.getZoom(),r=dark?(z>=13?4.5:3):(z>=13?6:4.5);F.forEach(c=>{if(c.la==null)return;const p=P([c.lo,c.la]);g.beginPath();g.arc(p[0],p[1],r,0,7);g.fillStyle=dark?'#17192a':DEN[c.g][1];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()})}
-  if($('#xlab').checked){g.font='700 13px "Public Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
-  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Districts: ':'Areas: ')+MEAS[S.m][0];g.font='12px "Public Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
-  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "Public Sans",system-ui,sans-serif';
-  g.fillText('Casablanca Churches and Casablanca Data',x0+10,y0+20);g.font='12px "Public Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
+  if($('#xlab').checked){g.font='700 13px "DM Sans",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#fff';g.fillStyle='#17192a';D.boro.forEach(f=>{const n=f.properties.n,c=[f.properties.c[1],f.properties.c[0]],p=P(c);g.strokeText(n,p[0],p[1]);g.fillText(n,p[0],p[1])})}
+  const any=S.den||S.tier||S.bor||S.lang||S.prec||S.q,cl=S.m=='none'?[]:cols(),ml=S.m=='none'?'':(S.unit=='bor'?'Districts: ':'Areas: ')+MEAS[S.m][0];g.font='12px "DM Sans",system-ui,sans-serif';const bw=Math.min(sz.x-24,Math.max(330,g.measureText(ml).width+24)),bh=(S.m=='none'?62:120)+(fdesc()?16:0),x0=12,y0=sz.y-bh-12;g.textAlign='left';
+  g.fillStyle='rgba(255,255,255,.95)';g.fillRect(x0,y0,bw,bh);g.strokeStyle='#d9dce6';g.lineWidth=1;g.strokeRect(x0,y0,bw,bh);g.fillStyle='#17192a';g.font='700 14px "DM Sans",system-ui,sans-serif';
+  g.fillText('Casablanca Churches and Casablanca Data',x0+10,y0+20);g.font='12px "DM Sans",system-ui,sans-serif';let y=y0+38;if(fdesc()){g.fillText(fdesc(),x0+10,y,bw-20);y+=16}
   if(S.m!='none'){g.fillText(ml,x0+10,y,bw-20);y+=8;const w=(bw-20)/cl.length;cl.forEach((c,i)=>{g.fillStyle=c;g.fillRect(x0+10+i*w,y,w,12)});g.strokeStyle='#d9dce6';g.strokeRect(x0+10,y,bw-20,12);y+=26;g.fillStyle='#5d6278';g.fillText('Lowest: under '+fmt(S.m,breaks[0]??vals[0]),x0+10,y);g.textAlign='right';g.fillText(fmt(S.m,breaks[breaks.length-1]??vals[vals.length-1])+' or more',x0+bw-10,y);g.textAlign='left';y+=16;g.fillText('Darker = higher. '+(CHM.has(S.m)?'Colours count all '+D.cong.length.toLocaleString()+' churches, not only those shown.':'Colours are not affected by filters.'),x0+10,y,bw-20);y+=16}
   g.fillStyle='#5d6278';g.fillText((ptsVisible()?(any?F.length.toLocaleString()+' of ':'')+D.cong.length.toLocaleString()+' churches with a source · ':'')+'churchmaps.org/dubai · data '+DATA_DATE+' · ODbL · exported '+new Date().toISOString().slice(0,10),x0+10,y,bw-20);
   cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='dubai_church_map.png';a.click()},'image/png')}
@@ -1153,7 +1175,7 @@ function findings(){const nb=D.cong.length,SU=D.summ;
   $('#findIn').innerHTML='<h2>What the work shows so far</h2><p>These are findings about the few church buildings that are officially open in Greater Casablanca and about the people who live near them and far from them. They are not a count of Christians in Casablanca. Every church shown can be traced to the public sources named on its card.</p>'+
   '<div class="tiles"><div class="tile"><b>'+nb+'</b><span>officially recognised church buildings with a public source: 9 in central and western Casablanca, 1 in Mohammédia</span></div><div class="tile"><b>'+mil(tp)+'</b><span>residents of Greater Casablanca in the 2024 census</span></div><div class="tile"><b>'+Math.round(SU.wmedian)+' km</b><span>by road from the middle resident to the nearest church shown</span></div><div class="tile"><b>'+Math.round(SU.far10)+'%</b><span>of residents live more than 10 km by road from a church shown</span></div><div class="tile"><b>'+Math.round(100-SU.walk)+'%</b><span>of residents have no church shown within a 15-minute walk</span></div></div>'+
   '<h3>Where the churches are</h3><p>Nine of the '+nb+' stand within 6 km of each other in the city built in the first half of the 20th century: around the city centre, Maârif, Anfa, Oasis and the port. The tenth is the Catholic parish of Saint-Jacques in Mohammédia. Casablanca has since grown far to the east, south and west. The big working-class arrondissements of Sidi Moumen, Sidi Bernoussi, Moulay Rachid and Aïn Chock, and the fast-growing towns of Dar Bouazza, Bouskoura, Médiouna and Oulad Azzouz, have no open church building; their people live 5 to 25 km by road from the nearest one.</p>'+
-  '<h3>How far residents live from a church shown, by road</h3>'+bars(band.map(([l,v])=>[l,[[v,'#3b2a8c']],Math.round(v/1000).toLocaleString()+',000 ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
+  '<h3>How far residents live from a church shown, by road</h3>'+bars(band.map(([l,v])=>[l,[[v,'#1D426F']],Math.round(v/1000).toLocaleString()+',000 ('+pc(v)+')']),Math.max(...band.map(b=>b[1])))+
   '<p class="hint">Residents-weighted average road distance in each area, from 100 m population cells along the OpenStreetMap road network (one-way streets respected). An area is counted in one band as a whole, so the bands are rough. Counted cell by cell instead, '+Math.round(SU.far5)+'% of residents live more than 5 km by road from a church shown and '+Math.round(SU.far10)+'% more than 10 km.</p>'+
   '<h3>Distance gap: the 20 highest areas</h3><p>In London the Church Presence Gap Index has four parts: not Christian, need, residents per church within a walk, and growth. Morocco publishes no religion figures, and with '+nb+' churches a walking measure is empty almost everywhere. Like the Algiers, Dubai and Doha maps, this map uses two parts with equal weight, each ranked 0 to 100 across the '+D.gap.n+' areas: <b>residents</b> and <b>road distance to the nearest church shown</b>. A high score means many people a long way from any open church building. The rank range shows the best and worst rank under the main method and four variants.</p>'+
   '<div class="tscroll"><table><thead><tr><th>Rank</th><th>Area</th><th>District</th><th class="num">Residents</th><th class="num">Road km</th><th class="num">Wealth index</th><th>Rank range</th></tr></thead><tbody>'+top.map(n=>'<tr><td class="num">'+n.gr[0]+'</td><td>'+esc(n.n)+'</td><td>'+esc(n.b)+'</td><td class="num">'+fmt('pop',n.m.pop[0])+'</td><td class="num">'+n.m.road[0].toFixed(1)+'</td><td class="num">'+(n.m.men[0]==null?'–':n.m.men[0].toFixed(2))+'</td><td>'+n.gr[1]+'\u2013'+n.gr[2]+'</td></tr>').join('')+'</tbody></table></div>'+
