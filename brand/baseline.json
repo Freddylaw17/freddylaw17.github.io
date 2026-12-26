@@ -1,17 +1,17 @@
 {
  "note": "Upper limits for tests/brand_check.js. Lower them with --update after a clean-up; never raise them by hand.",
  "updated": "2026-12-26",
- "pages": 1836,
+ "pages": 1729,
  "counts": {
-  "no_brand_shell": 229,
-  "no_brand_fonts": 110,
-  "old_purple": 108,
-  "old_fonts": 52,
+  "no_brand_shell": 122,
+  "no_brand_fonts": 3,
+  "old_purple": 1,
+  "old_fonts": 51,
   "name_two_words": 0,
-  "title_not_brand_suffix": 141,
+  "title_not_brand_suffix": 34,
   "heat_colours": 119,
   "no_church_claim": 0,
   "version_in_h1": 0,
-  "no_skip_link": 108
+  "no_skip_link": 1
  }
 }

@@ -95,12 +95,12 @@ async function grab(page,cfg){
 function html(cfg,d){
  const pinned=d.pts.length,dot=cfg.dot?cfg.dot(pinned):pinned.toLocaleString('en-GB')+' mapped';
  const size=cfg.size||(cfg.name.length<=8?92:cfg.name.length<=10?80:62);
- return `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#eef0f5;font-family:"DejaVu Sans",Verdana,sans-serif;color:#17192a}
+ return `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#F7F6EF;font-family:"DejaVu Sans",Verdana,sans-serif;color:#10263F}
 canvas{position:absolute;left:0;top:0}.t{position:absolute;left:45px}</style><canvas id="c" width="1200" height="630"></canvas>
 <div class="t" style="top:88px;font-size:30px;font-weight:700">ChurchMaps</div>
-<div class="t" style="top:${128+(92-size)/2}px;font-size:${size}px;font-weight:700;color:#3b2a8c;letter-spacing:-2px;white-space:nowrap">${cfg.name}</div>
+<div class="t" style="top:${128+(92-size)/2}px;font-size:${size}px;font-weight:700;color:#1D426F;letter-spacing:-2px;white-space:nowrap">${cfg.name}</div>
 <div class="t" style="top:243px;font-size:37px;color:#4a4e69">${cfg.areas}</div>
-<div class="t" style="top:353px;font-size:31px"><span style="display:inline-block;width:22px;height:22px;border-radius:50%;background:#3b2a8c;margin-right:15px"></span>${dot}</div>
+<div class="t" style="top:353px;font-size:31px"><span style="display:inline-block;width:22px;height:22px;border-radius:50%;background:#1D426F;margin-right:15px"></span>${dot}</div>
 <div class="t" style="top:418px;font-size:29px">${cfg.legend}</div><div class="t" style="top:463px;display:flex">${RAMP.map(s=>`<i style="width:37px;height:18px;background:${s}"></i>`).join('')}</div>
 <div class="t" style="top:492px;font-size:23px;width:296px;display:flex;justify-content:space-between"><span>Lower</span><span>Higher</span></div>
 <div class="t" style="top:594px;font-size:16px;color:#4a4e69">${cfg.attr}</div>
@@ -114,7 +114,7 @@ c.save();c.beginPath();c.rect(460,0,740,630);c.clip();c.setTransform(s,0,0,s,ox,
 const shape=new Path2D;for(const p of P){const q=new Path2D;for(const r of p.r){r.forEach(([x,y],i)=>i?q.lineTo(X(x),Y(y)):q.moveTo(X(x),Y(y)));q.closePath()}c.fillStyle=p.c;c.fill(q,'evenodd');shape.addPath(q)}
 c.strokeStyle='#fff';c.lineWidth=1.1/s;c.lineJoin='round';c.stroke(shape);
 const R=${cfg.dotR||0}||Math.max(1.7,Math.min(4.2,4.2/Math.sqrt(Q.length/450)));
-for(const [x,y] of Q){c.beginPath();c.arc(X(x),Y(y),R/s,0,7);c.fillStyle='#3b2a8c';c.fill();if(!${!!cfg.noStroke}){c.lineWidth=(R>2.5?1.3:.7)/s;c.strokeStyle='#fff';c.stroke()}}
+for(const [x,y] of Q){c.beginPath();c.arc(X(x),Y(y),R/s,0,7);c.fillStyle='#1D426F';c.fill();if(!${!!cfg.noStroke}){c.lineWidth=(R>2.5?1.3:.7)/s;c.strokeStyle='#fff';c.stroke()}}
 c.restore();
 document.title='done'</script>`;
 }
