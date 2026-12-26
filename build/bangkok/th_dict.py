@@ -92,7 +92,7 @@ TH = {
 'Growth': 'การเติบโต',
 'Projected population change 2025–2030, %': 'การเปลี่ยนแปลงของประชากรที่คาดการณ์ ค.ศ. 2025–2030 (%)',
 'WorldPop R2025A projection, 100 m. A model, not a forecast by the Bangkok Metropolitan Administration': 'การคาดการณ์ของ WorldPop R2025A ระดับ 100 ม. เป็นแบบจำลอง ไม่ใช่การคาดการณ์ของกรุงเทพมหานคร',
-'no church within a 15-minute walk': 'ไม่มีคริสตจักรภายในระยะเดิน 15 นาที',
+'no listed church within a 15-minute walk': 'ไม่มีคริสตจักรภายในระยะเดิน 15 นาที',
 'no figure': 'ไม่มีตัวเลข', '500,000 or more': '500,000 ขึ้นไป',
 'Data: NSO 2025 census (preliminary), WorldPop R2025A (CC BY 4.0), OCHA/RTSD boundaries via HDX, Overture Maps places (CDLA-Permissive-2.0), © OpenStreetMap contributors (ODbL)':
  'ข้อมูล: สำมะโนประชากร ค.ศ. 2025 ของสำนักงานสถิติแห่งชาติ (เบื้องต้น), WorldPop R2025A (CC BY 4.0), ขอบเขตจาก OCHA/กรมแผนที่ทหาร ผ่าน HDX, Overture Maps places (CDLA-Permissive-2.0), © ผู้ร่วมพัฒนา OpenStreetMap (ODbL)',
@@ -156,7 +156,7 @@ TH = {
 ' here · ': ' ที่นี่ · ', ' in the middle Bangkok subdistrict': ' ในแขวงที่อยู่ตรงกลางของกรุงเทพฯ',
 'Source: ': 'แหล่งข้อมูล: ', 'Area': 'พื้นที่', ' km²': ' ตร.กม.',
 'Churches on this map': 'คริสตจักรบนแผนที่นี้', ' per 10,000 residents)': ' ต่อผู้อยู่อาศัย 10,000 คน)',
-'No church within a 15-minute walk': 'ไม่มีคริสตจักรภายในระยะเดิน 15 นาที', ' of residents': ' ของผู้อยู่อาศัย',
+'No listed church within a 15-minute walk': 'ไม่มีคริสตจักรภายในระยะเดิน 15 นาที', ' of residents': ' ของผู้อยู่อาศัย',
 'Score': 'คะแนน', ' of 100': ' จาก 100', 'Rank': 'อันดับ', ' (1 = largest gap)': ' (1 = ช่องว่างมากที่สุด)',
 'Rank range': 'ช่วงอันดับ', ' under 90% of 1,000 random weightings': ' ใน 90% ของการสุ่มน้ำหนัก 1,000 ครั้ง',
 'Parts (0–100)': 'ส่วนประกอบ (0–100)', 'residents per church ': 'ผู้อยู่อาศัยต่อคริสตจักร ', ' · growth ': ' · การเติบโต ',

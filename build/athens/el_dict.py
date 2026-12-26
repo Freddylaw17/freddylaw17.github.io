@@ -140,7 +140,7 @@ EL={
 'church shown':'εκκλησία στον χάρτη',
 'few or no residents':'λίγοι ή καθόλου κάτοικοι',
 'move in opposite directions':'κινούνται αντίθετα',
-'no church within a 15-minute walk':'καμία εκκλησία σε 15 λεπτά με τα πόδια',
+'no listed church within a 15-minute walk':'καμία εκκλησία σε 15 λεπτά με τα πόδια',
 'no figure':'χωρίς τιμή',
 'not placed':'δεν τοποθετήθηκε',
 'rise together':'αυξάνονται μαζί',

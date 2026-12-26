@@ -25,7 +25,7 @@ for f in A:
     mm['beyond']=[R(ac.get('beyond')),None,ok and ac.get('beyond') is not None]
     rows[sid]=mm;M0[sid]={k:v[0] for k,v in mm.items()}
 # ---- Church Presence Gap Index, Jakarta version (see advice note): four parts, equal weight, ranked 0-100 across kelurahan
-#  1 Christian residents per church within a 15-minute walk  2 residents with no church within a 15-minute walk
+#  1 Christian residents per church within a 15-minute walk  2 residents with no listed church within a 15-minute walk
 #  3 need = slum RW share (2023) and low schooling (2019) together  4 growth 2024-2025
 # The share of residents who are not Christian is NOT a part here: in Jakarta it would rank Muslim neighbourhoods as "gaps".
 E_=[f['properties']['id'] for f in A if f['properties']['res'] and 'Seribu' not in f['properties']['r']]

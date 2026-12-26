@@ -143,7 +143,7 @@ HU={
 'church shown':'templom látható',
 'few or no residents':'kevés vagy nincs lakos',
 'move in opposite directions':'ellentétes irányba mozognak',
-'no church within a 15-minute walk':'15 perces sétán belül nincs templom',
+'no listed church within a 15-minute walk':'15 perces sétán belül nincs templom',
 'no figure':'nincs adat',
 'not placed':'nincs elhelyezve',
 'rise together':'együtt nőnek',

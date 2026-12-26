@@ -65,7 +65,7 @@ x=a.index('const MEAS={');y=a.index('const PCT=')
 MEAS=r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Four parts, each ranked 0–100 across the NGAP neighbourhoods, then averaged: share not Christian (2021 Census), low income (LIM-AT, 2021 Census), residents per church within a 15-minute walk, and planned homes per 100 residents (City Planning development pipeline). Higher = a larger gap. Tap a neighbourhood for its rank range','Church Presence Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment on the OpenStreetMap path network, 1,200 m, from where people live. Churches placed at a neighbourhood centre are included. Above 20,000 means few residents can reach any church on this map','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from residential buildings, to churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','1,200 m on the OpenStreetMap path network from residential buildings, to churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the neighbourhood, 2021 Census residents. The list is incomplete: read it with the walk measures','Churches and access'],
  chr:['Christian, %','%','2021 Census, religion (residents in private households)','Religion (2021 Census)'],
  cath:['Catholic, %','%','2021 Census','Religion (2021 Census)'],ang:['Anglican, %','%','2021 Census','Religion (2021 Census)'],

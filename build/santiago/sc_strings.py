@@ -17,7 +17,7 @@ TRES={"Catholic":"Católica","Orthodox and Eastern":"Ortodoxa y oriental","Prote
 MEAS_EN=r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Three parts, each ranked 0–100 across the '+D.gap.n.toLocaleString(LOC)+' census zones with 1,000 or more residents, then averaged: fewer years of schooling, residents aged 15+ with no religion, and residents per church within a 15-minute walk. Higher = a larger gap. Tap a zone for its rank range','Church Presence Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment: about 1,200 m on foot, taken as 927 m in a straight line (street-network detour 1.294, measured on OpenStreetMap). Residents placed on their census blocks. Above 50,000 means few residents can reach any church','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','About 1,200 m on foot (927 m in a straight line), from census blocks to churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','About 1,200 m on foot (927 m in a straight line), from census blocks to churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the zone, 2024 census residents. Read it with the walk measures: zones are small','Churches and access'],
  pop:['Residents (2024 census)','','INE, Censo de Población y Vivienda 2024 (people counted), by census zone','People'],
  dens:['Residents per hectare',' per ha','INE, Census 2024 residents over the area of the census zone','People'],

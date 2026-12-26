@@ -155,11 +155,11 @@ function areaPage(id,g,a,slugs,image){
  let card=a.card.replace(/<div class="tag">[\s\S]*?<\/div>/,'').replace(/<h2>[\s\S]*?<\/h2>/,'');
  const dd=(label)=>{const m=card.match(new RegExp('<dt>'+label+'[^<]*</dt><dd>([^<]*)</dd>'));return m?plain(m[1]):''};
  const resLabel=(card.match(/<dt>(Residents[^<]*)<\/dt>/)||[])[1]||'Residents',res=dd('Residents');
- const noWalk=dd('No church within a 15-minute walk'),onMap=dd('Churches on this map');
+ const noWalk=dd('No listed church within a 15-minute walk'),onMap=dd('Churches on this map');
  const peers=g.areas.filter(x=>x!==a&&x.b===a.b).sort((x,y)=>x.gr[0]-y.gr[0]);
  const name=a.n+(a.b&&!a.n.includes(a.b)?`, ${a.b}`:'');
  const title=clip(`${a.n}, ${city}: church presence and access`,84)+' | ChurchMaps';
- let desc=`${a.n}, ${city}: rank ${a.gr[0]} of ${g.n} ${units} on the Church Presence Gap Index${res?`, ${res} residents`:''}${noWalk?`, ${noWalk.replace(/ of residents$/,'')} with no church within a 15-minute walk`:''}.`;
+ let desc=`${a.n}, ${city}: rank ${a.gr[0]} of ${g.n} ${units} on the Church Presence Gap Index${res?`, ${res} residents`:''}${noWalk?`, ${noWalk.replace(/ of residents$/,'')} with no listed church within a 15-minute walk`:''}.`;
  if(desc.length>160)desc=`${a.n}, ${city}: rank ${a.gr[0]} of ${g.n} ${units} on the Church Presence Gap Index${res?`, ${res} residents`:''}.`;
  desc=clip(desc,160);
  const lead=`${esc(a.n)} is ${art} ${esc(kind)}${where?` in ${esc(where)}`:''}. Of the ${g.n.toLocaleString('en-GB')} ${esc(units)} that the ${esc(city)} church map ranks, it is number ${a.gr[0]} on the Church Presence Gap Index (1 = largest gap). When the parts of the index are weighted at random 1,000 times, its rank falls between ${a.gr[1]} and ${a.gr[2]} in 90% of them, and it stays in the top fifth in at least 95%. That stable result is why it has its own page.`;

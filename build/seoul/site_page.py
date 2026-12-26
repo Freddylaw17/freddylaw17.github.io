@@ -100,7 +100,7 @@ def build(lang):
     MEAS,PLACED=TX.texts(lang,D['gap']['n'],N,{})
     app=app[:i]+MEAS+'\n'+app[j:]
     ra("const PCT=new Set(['beyond','chr','cath','norel','chrpa','bud','isl','hin','u15','o65','chi','mal','ind','oth','hdb12','noemp','uni','en','zh','dia','ms','ta','hdb','condo','landed','chg'])","const PCT=new Set(['beyond','chr','prot','cath','norel','guchr','bud','u15','o65','fgn','basic','alone','one','apt','villa','det','chg'])")
-    ra("const fmt=(k,v)=>v==null?(k=='ppc'?'no church within a 15-minute walk':'no figure')",L("const fmt=(k,v)=>v==null?(k=='ppc'?'no church within a 15-minute walk':'no figure')","const fmt=(k,v)=>v==null?(k=='ppc'?'걸어서 15분 안에 교회 없음':'수치 없음')"))
+    ra("const fmt=(k,v)=>v==null?(k=='ppc'?'no listed church within a 15-minute walk':'no figure')",L("const fmt=(k,v)=>v==null?(k=='ppc'?'no listed church within a 15-minute walk':'no figure')","const fmt=(k,v)=>v==null?(k=='ppc'?'걸어서 15분 안에 교회 없음':'수치 없음')"))
     ra("k=='ppc'?(v>=50000?'50,000 or more'",L("k=='ppc'?(v>=50000?'50,000 or more'","k=='ppc'?(v>=50000?'50,000 이상'"))
     ra("const ntaByName=Object.fromEntries(NT.map(n=>[n.n,n]));","const ntaByName=Object.fromEntries(NT.map(n=>[n.b+'|'+n.n,n]));")
     ra("const n=ntaByName[c.nt];","const n=ntaByName[c.b+'|'+c.nt];")
@@ -201,7 +201,7 @@ NTA['en']=r"""function openNta(n,l){S.sel=null;const here=D.cong.filter(c=>c.nt=
   const gr=n.gr,NG=D.gap.n;
   $('#card').innerHTML='<button class="x" aria-label="Close">×</button><div class="tag">Dong · '+esc(n.b)+'</div><h2>'+esc(n.n)+(n.nl?' <span lang="ko" style="font-weight:600">'+esc(n.nl)+'</span>':'')+'</h2>'+refLine(n)+
   (n.res?'<dl><dt>Residents, September 2026</dt><dd>'+fmt('pop',n.m.pop[0])+'</dd>'+ntaRows(n,['chg','chr','prot','cath','norel','guchr','u15','o65','fgn','basic','alone','one','apt','villa','det'])+'</dl>'+
-   '<h3>Churches and access</h3><dl><dt>Churches on this map</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' per 10,000 residents)</dd><dt>Residents per church within a 15-minute walk</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>No church within a 15-minute walk</dt><dd>'+fmt('beyond',n.m.beyond[0])+' of residents</dd></dl>'+
+   '<h3>Churches and access</h3><dl><dt>Churches on this map</dt><dd>'+here.length+' ('+fmt('ch',n.m.ch[0])+' per 10,000 residents)</dd><dt>Residents per church within a 15-minute walk</dt><dd>'+fmt('ppc',n.m.ppc[0])+'</dd><dt>No listed church within a 15-minute walk</dt><dd>'+fmt('beyond',n.m.beyond[0])+' of residents</dd></dl>'+
    (gr?'<h3>Church Presence Gap Index</h3><dl><dt>Score</dt><dd>'+n.m.gap[0].toFixed(1)+' of 100</dd><dt>Rank</dt><dd>'+gr[0]+' of '+NG+' (1 = largest gap)</dd><dt>Rank range</dt><dd>'+gr[1]+'–'+gr[2]+' under 90% of 1,000 random weightings</dd><dt>Parts (0–100)</dt><dd>not Christian '+gr[3][0]+' · need '+gr[3][1]+' · residents per church '+gr[3][2]+' · growth '+gr[3][3]+'</dd>'+(n.cc=='l'?'<dt>Reading</dt><dd>In the top fifth under at least 95% of weightings</dd>':'')+'</dl>':'<p class="hint">Not ranked: fewer than 1,000 residents.</p>')+
    '<div class="acts"><button id="zoomnta">Zoom to this dong</button></div>'+
    '<h3>On this map here: '+here.length+' ('+here.filter(o=>o.ti=='d').length+' from directories, '+here.filter(o=>o.ti=='s').length+' OpenStreetMap only)</h3>'+(here.length?'<ul>'+here.map(o=>'<li><button data-c="'+o.id+'">'+esc(o.n)+' <small>'+esc(o.fm)+'</small></button></li>').join('')+'</ul>':'<p class="hint">Nothing collected here yet. That does not mean there is no church.</p>')+

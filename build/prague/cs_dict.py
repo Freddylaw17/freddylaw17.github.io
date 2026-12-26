@@ -36,7 +36,7 @@ PL={' (areas only)':' (jen území)',' (rank correlation ':' (pořadová korelac
 'Sort: area':'Řadit: území','Squares with buildings from 2020 or later (':'Čtverce s budovami z roku 2020 nebo novějšími (','Stations':'Stanice','This map in English':'This map in English','Tradition':'Tradice',
 'Transport':'Doprava','Turn off area colours':'Vypnout barvy území','Two sources':'Dva zdroje','Walk limit 10 minutes (800 m)':'Limit chůze 10 minut (800 m)','Walk limit 20 minutes (1,600 m)':'Limit chůze 20 minut (1 600 m)',
 'Zoom in to see church points ':'Přibližte pro zobrazení bodů kostelů ','buildings from 2020 or later':'budovy z roku 2020 nebo novější','church shown':'zobrazený kostel','few or no residents':'málo nebo žádní obyvatelé',
-'move in opposite directions':'mění opačným směrem','no church within a 15-minute walk':'bez kostela do 15 minut chůze','no figure':'bez údaje','not placed':'neumístěno','rise together':'rostou spolu',
+'move in opposite directions':'mění opačným směrem','no listed church within a 15-minute walk':'bez kostela do 15 minut chůze','no figure':'bez údaje','not placed':'neumístěno','rise together':'rostou spolu',
 'seminary or Bible college':'seminář nebo biblická škola','too uncertain to show':'příliš nejisté','▶ Show panel':'▶ Zobrazit panel','◀ Hide panel':'◀ Skrýt panel','✕ Show all areas':'✕ Zobrazit všechna území',
 ' District names (when zoomed in)':' Názvy správních obvodů (při přiblížení)',' District outlines':' Hranice správních obvodů',' Metro and Esko suburban rail lines':' Linky metra a příměstské železnice Esko',
 ' areas that stay in the top fifth of the Gap Index under almost every weighting':' území, která téměř při každém vážení zůstávají v horní pětině indexu mezer','Area':'Území','Areas: ':'Území: ',

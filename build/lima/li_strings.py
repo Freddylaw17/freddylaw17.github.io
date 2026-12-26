@@ -2,7 +2,7 @@
 MEAS_EN=r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Three parts, each ranked 0–100 across the '+D.gap.n.toLocaleString(LOC)+' areas with 1,000 or more residents, then averaged: monetary poverty in the district, residents per church within a 15-minute walk, and district growth 2017–2025. Higher = a larger gap. Tap an area for its rank range','Church Presence Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment: about 1,200 m on foot, taken as 905 m in a straight line (street-network detour 1.326, measured on OpenStreetMap). Residents placed on a 150 m grid inside each area. Above 50,000 means few residents can reach any church','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','About 1,200 m on foot (905 m in a straight line), from where people live to the churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','About 1,200 m on foot (905 m in a straight line), from where people live to the churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the area, Census 2025 residents. Read it with the walk measures: areas are small','Churches and access'],
  pop:['Residents (Census 2025)','','INEI, Census 2025 district totals (counted and estimated), shared out inside each district by the Kontur population grid (400 m hexagons)','People'],
  dens:['Residents per hectare',' per ha','Census 2025 residents of the area over its land area','People'],

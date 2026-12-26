@@ -61,7 +61,7 @@ MEAS=r"""const MEAS={none:['No colour (plain map)'],
 a=a[:x]+MEAS+a[y:]
 a=cut(a,'const PCT=new Set([','])',"const PCT=new Set(['beyond','gro','u15','o65'])")
 a=rep(a,"k=='inc'?'RM '+Math.round(v).toLocaleString():k=='cppc'?(v>=100000?'100,000 or more':(Math.round(v/100)*100).toLocaleString()):","k=='ppc'?(v>=100000?'100,000 or more':(Math.round(v/100)*100).toLocaleString()):")
-a=rep(a,"(k=='ppc'||k=='cppc')?'no church within a 15-minute walk'","k=='ppc'?'no church within a 15-minute walk'")
+a=rep(a,"(k=='ppc'||k=='cppc')?'no listed church within a 15-minute walk'","k=='ppc'?'no listed church within a 15-minute walk'")
 a=rep(a,"/* ---------- district figures (residents-weighted mean of constituency values) */","/* ---------- former province figures (residents-weighted mean of ward values) */")
 a=rep(a,"const SGB=[[2.85,101.40],[3.32,101.82]];","const SGB=[[10.38,106.40],[11.30,107.35]];")
 a=rep(a,"minZoom:9,maxZoom:18,zoomSnap:.25,attributionControl:true,maxBounds:[[2.4,101.0],[3.7,102.2]]","minZoom:8,maxZoom:18,zoomSnap:.25,attributionControl:true,maxBounds:[[8.2,105.6],[11.9,108.0]]")

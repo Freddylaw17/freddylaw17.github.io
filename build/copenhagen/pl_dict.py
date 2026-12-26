@@ -141,7 +141,7 @@ PL={
 'church shown':'pokazany kościół',
 'few or no residents':'mało mieszkańców lub brak',
 'move in opposite directions':'zmieniają się w przeciwnych kierunkach',
-'no church within a 15-minute walk':'brak kościoła w zasięgu 15 minut pieszo',
+'no listed church within a 15-minute walk':'brak kościoła w zasięgu 15 minut pieszo',
 'no figure':'brak danych',
 'not placed':'nie umieszczono',
 'rise together':'rosną razem',

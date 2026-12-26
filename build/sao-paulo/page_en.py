@@ -78,7 +78,7 @@ i=src.index('const MEAS={');j=src.index('const PCT=')
 src=src[:i]+r"""const MEAS={none:['No colour (plain map)'],
  gap:['Church Presence Gap Index (0–100)','','Three parts, each ranked 0–100 across the '+D.gap.n.toLocaleString(LOC)+' districts, then averaged: need (lower average income of household heads), residents per church within a 15-minute walk, and population growth 2010–2022. Higher = a larger gap. IBGE publishes religion only for the whole city, so there is no “not Christian” part','Gap Index'],
  ppc:['Residents per church within a 15-minute walk','','Two-step floating catchment on the OpenStreetMap path network: 1,200 m on foot from homes to churches on this map. Blank where no resident can reach any church in 15 minutes','Churches and access'],
- beyond:['Residents with no church within a 15-minute walk, %','%','1,200 m on foot along OpenStreetMap streets and paths, from the homes in the IBGE census address list, to churches on this map','Churches and access'],
+ beyond:['Residents with no listed church within a 15-minute walk, %','%','1,200 m on foot along OpenStreetMap streets and paths, from the homes in the IBGE census address list, to churches on this map','Churches and access'],
  ch:['Churches on this map per 10,000 residents','','Churches placed in the district, residents at the 2022 census. The census list counts small halls and large churches alike','Churches and access'],
  pop:['Residents (Census 2022)','','IBGE, Census 2022, results by district','People'],
  u15:['Aged under 15','%','IBGE, Census 2022, results by district','People'],o65:['Aged 60 or over','%','IBGE, Census 2022, results by district','People'],

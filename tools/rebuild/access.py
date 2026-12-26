@@ -18,7 +18,7 @@ the nearest network node (snap distance counted, capped at 300 m). A church serv
 residents within 1,200 m on the network; its supply is 1 / residents served. A
 resident's access is the sum of supplies of the churches within reach; an area's
 residents per church (ppc) is 1 / its population-weighted mean access, and 'beyond'
-is the share of its residents with no church within reach.
+is the share of its residents with no listed church within reach.
 
   python3 tools/rebuild/access.py <city> [--ref GITREF] [--out FILE]
 
